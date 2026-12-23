@@ -18,6 +18,7 @@
     "validate:postal": "node scripts/validate-postal.js",
     "validate:lookup": "node --max-old-space-size=4096 scripts/validate-postal-lookup.js",
     "validate:all": "npm run validate && npm run validate:postal && npm run validate:lookup",
+    "check:stability": "node scripts/check-stability.js",
     "test": "node --test"
   },
   "keywords": [
