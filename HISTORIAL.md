@@ -23,7 +23,7 @@ sirvió 3,6 millones de peticiones y 2.847 GB, y había sitios descargando país
 | Buscar un código postal | Descargar el país (hasta 14 MB) | `/postal-lookup`: 13.619 archivos de máximo 300 KB | `623c2c7` |
 | Tabla detallada de Colombia (barrios, veredas, límites, DANE) | Solo en el sitio codigospostales.co | `/postal-codes-detail/CO.json` y `CO.csv`, con su generador | `8c537a8` |
 | Control contra borrar o renombrar archivos publicados | No existía | `npm run check:stability` | `667fa73` |
-| Registro de cambios, guía para contribuir, código de conducta, formularios de reporte, guía de actualización y archivos base del repo | No existían | `CHANGELOG.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `.github/ISSUE_TEMPLATE/`, `docs/refreshing-the-data.md`, `CLAUDE.md`, `BACKLOG.md`, `HISTORIAL.md` | commit de documentación de la 1.1.0 |
+| Registro de cambios, guía para contribuir, código de conducta, formularios de reporte, guía de actualización y archivos base del repo | No existían | `CHANGELOG.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `.github/ISSUE_TEMPLATE/`, `.github/pull_request_template.md`, `docs/refreshing-the-data.md`, `CLAUDE.md`, `BACKLOG.md`, `HISTORIAL.md` | `548bdc0`, `5de65bf`, `42e30ad` y el de la plantilla de pull request |
 
 Comprobaciones antes de publicar:
 
@@ -54,7 +54,11 @@ Decisiones que conviene recordar:
   midiendo: con 200 KB salían 23.700 archivos y con 400 KB solo se ahorraba un tercio.
 
 Cambios fuera del código (en GitHub): se crearon la etiqueta de issues `data error` y la
-versión `v1.1.0` con el registro de cambios como notas.
+versión `v1.1.0` (sobre el commit `42e30ad`) con el registro de cambios como notas.
+
+Comprobado después de publicar: los archivos nuevos responden desde el CDN en `@1.1.0`, `@1` y
+`@main`; `@1.0.0` y `@ab77d11` siguen sirviendo los datos de junio; los dos formularios de
+reporte abren bien en GitHub; el perfil de comunidad del repo pasó de 42 % a 71 %.
 
 Cómo revertir:
 
