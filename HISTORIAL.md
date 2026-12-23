@@ -1,112 +1,120 @@
 # HISTORIAL - world-countries-cities-db
 
-Lo que se hizo, con fecha, commit y cómo revertirlo. Lo más reciente va primero. Lo que nota
-quien usa los datos está, en inglés, en `CHANGELOG.md`; el detalle de cada cambio está en el
-mensaje de su commit.
+The history log: what was done, with date, commit and how to revert it. Most recent first.
+What users of the data notice is in `CHANGELOG.md`; the detail of each change is in its commit
+message.
 
-## 2026-12-23 - A dónde va el repo, y descripción y temas en GitHub
+## 2026-12-23 - Working files translated to English
 
-Quién: srestre. Motivo: el repo ya trae códigos postales y aeropuertos, pero su ficha en GitHub
-solo hablaba de países y ciudades, y en ninguna parte decía para qué existe ni cómo ayudar.
+Who: srestre. Why: this is a public repo with users around the world, and `CLAUDE.md`,
+`BACKLOG.md`, this file and the note in `.env.example` had been added in Spanish only (commit
+`42e30ad`). They are now in English, like the rest of the repo. The file names stay, and
+`CLAUDE.md` now states the language rule. No data and no code changed. To revert:
+`git revert` of this commit.
 
-| Qué | Antes | Después | Cómo revertir |
-|-----|-------|---------|---------------|
-| Descripción del repo en GitHub | "World countries, states & cities database (JSON, CSV, SQL, YAML), split by country/region/subregion/bundle for granular CDN calls. Bilingual EN/ES names + ready-to-use LATAM country-city dataset. Data from dr5hn & Yerikmiller (ODbL)." | Menciona también los códigos postales de 125 países, los archivos livianos, los aeropuertos y las cuatro fuentes | `gh repo edit --description` con el texto de antes |
-| Temas del repo | Tenía `odbl`, `yaml`, `sql` y `countries-database` | En su lugar: `postal-codes`, `zip-codes`, `codigos-postales` y `airports` (GitHub admite 20 temas y ya había 20) | `gh repo edit --add-topic` y `--remove-topic` |
-| README: sección "Where this is going" | No existía | Dice la meta (un lugar abierto y bien organizado para los datos geográficos básicos), reconoce que todavía no lo es y que depende de sus fuentes, y pide tres ayudas concretas | `git revert` del commit |
-| README: insignia del CDN | Fija, decía solo "jsDelivr" | Muestra las peticiones del último mes y se actualiza sola | `git revert` del commit |
+## 2026-12-23 - Where the repo is going, and description and topics on GitHub
 
-Decisión: la meta se dice como propósito y como invitación, no como logro. El repo deriva de
-dr5hn, GeoNames, 4-72 y OurAirports y lo mantiene muy poca gente; presentarlo como "el repo
-mundial" habría sido falso y descortés con esas fuentes.
+Who: srestre. Why: the repo already carries postal codes and airports, but its GitHub page
+only mentioned countries and cities, and nowhere did it say what it exists for or how to help.
 
-## 2026-12-23 - Versión 1.1.0: datos frescos, archivos livianos y reglas de estabilidad
+| What | Before | After | How to revert |
+|------|--------|-------|---------------|
+| Repo description on GitHub | "World countries, states & cities database (JSON, CSV, SQL, YAML), split by country/region/subregion/bundle for granular CDN calls. Bilingual EN/ES names + ready-to-use LATAM country-city dataset. Data from dr5hn & Yerikmiller (ODbL)." | Also mentions the postal codes of 125 countries, the light files, the airports and the four sources | `gh repo edit --description` with the earlier text |
+| Repo topics | Had `odbl`, `yaml`, `sql` and `countries-database` | In their place: `postal-codes`, `zip-codes`, `codigos-postales` and `airports` (GitHub allows 20 topics and there were already 20) | `gh repo edit --add-topic` and `--remove-topic` |
+| README: "Where this is going" section | Did not exist | States the goal (an open, well organized place for basic geographic data), admits it is not there yet and that it depends on its sources, and asks for three concrete kinds of help | `git revert` of the commit |
+| README: CDN badge | Static, said only "jsDelivr" | Shows the requests of the last month and updates itself | `git revert` of the commit |
 
-Quién: srestre. Primera versión desde junio de 2026 (la 1.0.0 es anterior a los códigos
-postales). Motivo: el repo se usa mucho más de lo que se mantenía. En el último mes jsDelivr
-sirvió 3,6 millones de peticiones y 2.847 GB, y había sitios descargando países enteros de
-8 MB para resolver un solo código postal.
+Decision: the goal is stated as a purpose and an invitation, not as an achievement. The repo
+derives from dr5hn, GeoNames, 4-72 and OurAirports and very few people maintain it; presenting
+it as "the world repo" would have been false and discourteous to those sources.
 
-| Qué | Antes | Después | Commit |
-|-----|-------|---------|--------|
-| Documentos internos de planeación (`docs/superpowers`) | En el repo público | Quitados | `94b9761` |
-| Fecha de los datos | Solo se deducía del historial | `metadata/data-info.json`, escrita por cada generador | `35de484` |
-| Lista de archivos vigentes por país en códigos postales | No existía | `postal-codes/files.json` | `35de484` |
-| Territorios sin ninguna ciudad en `/flat-cities` | 27 | 5 (22 toman la capital que da la fuente) | `35de484`, `2802f29` |
-| Países, estados y ciudades | 250 / 5.308 / 156.025 (junio) | 250 / 5.327 / 172.352 | `2802f29` |
-| Códigos postales | 121 países, 3.190.093 registros | 125 países, 3.199.555 registros | `2db4eec` |
-| Aeropuertos | 9.768 | 9.764 | `2db4eec` |
-| Buscar un código postal | Descargar el país (hasta 14 MB) | `/postal-lookup`: 13.619 archivos de máximo 300 KB | `623c2c7` |
-| Tabla detallada de Colombia (barrios, veredas, límites, DANE) | Solo en el sitio codigospostales.co | `/postal-codes-detail/CO.json` y `CO.csv`, con su generador | `8c537a8` |
-| Control contra borrar o renombrar archivos publicados | No existía | `npm run check:stability` | `667fa73` |
-| Registro de cambios, guía para contribuir, código de conducta, formularios de reporte, guía de actualización y archivos base del repo | No existían | `CHANGELOG.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `.github/ISSUE_TEMPLATE/`, `.github/pull_request_template.md`, `docs/refreshing-the-data.md`, `CLAUDE.md`, `BACKLOG.md`, `HISTORIAL.md` | `548bdc0`, `5de65bf`, `42e30ad` y el de la plantilla de pull request |
+## 2026-12-23 - Version 1.1.0: fresh data, light files and stability rules
 
-Comprobaciones antes de publicar:
+Who: srestre. First release since June 2026 (1.0.0 predates the postal codes). Why: the repo
+is used far more than it was maintained. In the last month jsDelivr served 3.6 million
+requests and 2,847 GB, and sites were downloading whole countries of 8 MB to resolve a single
+postal code.
 
-- Comparación país por país de los datos nuevos contra los publicados. Las ciudades que
-  desaparecen son limpieza de la fuente (unidades administrativas que figuraban como ciudades
-  en Rumania, Tailandia, Hungría, Eslovaquia, Japón y Estados Unidos, y nombres rumanos
-  reescritos con las letras correctas); las capitales y ciudades principales revisadas siguen
-  presentes.
-- Ningún archivo publicado se borró ni se renombró, ni contra la etiqueta `v1.0.0` ni contra
-  el commit `ab77d11`, que es el que más sitios tienen fijado en el CDN.
-- Los 3.199.555 registros de `/postal-codes` están, una sola vez y con los mismos valores, en
-  los archivos de `/postal-lookup` (`npm run validate:lookup`).
-- La tabla de Colombia generada aquí coincide fila por fila con la que publica
-  codigospostales.co (3.681 códigos, 0 diferencias).
-- `postal-codes/CO.json` y `CO.csv` no cambiaron ni un byte.
-- 30 pruebas unitarias y los tres validadores en verde.
+| What | Before | After | Commit |
+|------|--------|-------|--------|
+| Internal planning documents (`docs/superpowers`) | In the public repo | Removed | `94b9761` |
+| Date of the data | Could only be inferred from the history | `metadata/data-info.json`, written by each generator | `35de484` |
+| List of current files per country in postal codes | Did not exist | `postal-codes/files.json` | `35de484` |
+| Territories with no city in `/flat-cities` | 27 | 5 (22 take the capital the source gives) | `35de484`, `2802f29` |
+| Countries, states and cities | 250 / 5,308 / 156,025 (June) | 250 / 5,327 / 172,352 | `2802f29` |
+| Postal codes | 121 countries, 3,190,093 records | 125 countries, 3,199,555 records | `2db4eec` |
+| Airports | 9,768 | 9,764 | `2db4eec` |
+| Looking up a postal code | Download the country (up to 14 MB) | `/postal-lookup`: 13,619 files of at most 300 KB | `623c2c7` |
+| Detailed table of Colombia (neighborhoods, veredas, boundaries, DANE codes) | Only on the site codigospostales.co | `/postal-codes-detail/CO.json` and `CO.csv`, with its generator | `8c537a8` |
+| Check against deleting or renaming published files | Did not exist | `npm run check:stability` | `667fa73` |
+| Changelog, contributing guide, code of conduct, report forms, refresh guide and base files of the repo | Did not exist | `CHANGELOG.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `.github/ISSUE_TEMPLATE/`, `.github/pull_request_template.md`, `docs/refreshing-the-data.md`, `CLAUDE.md`, `BACKLOG.md`, `HISTORIAL.md` | `548bdc0`, `5de65bf`, `42e30ad`, `248c310` |
 
-Decisiones que conviene recordar:
+Checks before publishing:
 
-- **Indonesia.** La fuente ahora trae la provincia de cada código y el país pasa a un archivo
-  por provincia. Los cuatro archivos anteriores (`postal-codes/ID/unknown-1` y `unknown-2`, en
-  JSON y CSV) se dejaron congelados con los datos de junio para no romper a quien los cargue.
-  Se borran en la versión 2.0.0.
-- **Número de versión.** 1.1.0 y no 2.0.0: desde la 1.0.0 solo se agregaron archivos y se
-  actualizaron valores; no se quitó ni se renombró nada.
-- **Formato de `/postal-lookup`.** Filas como arreglos con una cabecera `fields`, no objetos:
-  en objetos la carpeta pesaba 761 MB; así pesa 342 MB. El tope de 300 KB por archivo se eligió
-  midiendo: con 200 KB salían 23.700 archivos y con 400 KB solo se ahorraba un tercio.
+- Country by country comparison of the new data against the published data. The cities that
+  disappear are cleanup at the source (administrative units that were listed as cities in
+  Romania, Thailand, Hungary, Slovakia, Japan and the United States, and Romanian names
+  respelled with the correct letters); the capitals and main cities reviewed are still
+  present.
+- No published file was deleted or renamed, neither against the `v1.0.0` tag nor against
+  commit `ab77d11`, the one most sites have pinned on the CDN.
+- The 3,199,555 records of `/postal-codes` are, exactly once and with the same values, in the
+  files of `/postal-lookup` (`npm run validate:lookup`).
+- The Colombia table generated here matches, row by row, the one codigospostales.co publishes
+  (3,681 codes, 0 differences).
+- `postal-codes/CO.json` and `CO.csv` did not change by a single byte.
+- 30 unit tests and the three validators pass.
 
-Cambios fuera del código (en GitHub): se crearon la etiqueta de issues `data error` y la
-versión `v1.1.0` (sobre el commit `42e30ad`) con el registro de cambios como notas.
+Decisions worth remembering:
 
-Comprobado después de publicar: los archivos nuevos responden desde el CDN en `@1.1.0`, `@1` y
-`@main`; `@1.0.0` y `@ab77d11` siguen sirviendo los datos de junio; los dos formularios de
-reporte abren bien en GitHub; el perfil de comunidad del repo pasó de 42 % a 71 %.
+- **Indonesia.** The source now gives the province of each code and the country moves to one
+  file per province. The four earlier files (`postal-codes/ID/unknown-1` and `unknown-2`, in
+  JSON and CSV) were left frozen with the June data so as not to break whoever loads them.
+  They are deleted in version 2.0.0.
+- **Version number.** 1.1.0 and not 2.0.0: since 1.0.0 files were only added and values
+  updated; nothing was removed or renamed.
+- **Format of `/postal-lookup`.** Rows as arrays with a `fields` header, not objects: as
+  objects the folder weighed 761 MB; this way it weighs 342 MB. The 300 KB cap per file was
+  chosen by measuring: 200 KB gave 23,700 files and 400 KB saved only a third.
 
-Cómo revertir:
+Changes outside the code (on GitHub): the issue label `data error` and the release `v1.1.0`
+(on commit `42e30ad`) were created, with the changelog as release notes.
 
-- Un cambio puntual: `git revert <commit>` del commit de la tabla. No se reescribe el
-  historial.
-- Los datos frescos: `git revert 2802f29 2db4eec` devuelve ciudades, códigos postales y
-  aeropuertos a junio. Después hay que regenerar `/postal-lookup` (`npm run build:lookup`),
-  porque se deriva de `/postal-codes`.
-- La versión: una etiqueta publicada no se mueve ni se borra (el CDN la guarda para siempre).
-  Si la 1.1.0 saliera mal, se corrige y se publica la 1.1.1.
-- Quien necesite los datos anteriores los tiene en `@1.0.0` o en `@ab77d11`.
+Checked after publishing: the new files respond from the CDN at `@1.1.0`, `@1` and `@main`;
+`@1.0.0` and `@ab77d11` still serve the June data; both report forms open correctly on GitHub;
+the community profile of the repo went from 42% to 71%.
 
-## 2026-12-23 - Aviso de licencia de la fuente LATAM y enlace al sitio
+How to revert:
 
-Quién: srestre.
+- A single change: `git revert <commit>` with the commit from the table. History is not
+  rewritten.
+- The fresh data: `git revert 2802f29 2db4eec` takes cities, postal codes and airports back to
+  June. `/postal-lookup` then has to be regenerated (`npm run build:lookup`), because it is
+  derived from `/postal-codes`.
+- The release: a published tag is not moved or deleted (the CDN keeps it forever). If 1.1.0
+  turned out wrong, it gets fixed and released as 1.1.1.
+- Whoever needs the earlier data has it at `@1.0.0` or at `@ab77d11`.
 
-- `879b496`: se agregó `LICENSE-LATAM-SOURCE` con el aviso MIT de Yerikmiller y se corrigió el
-  texto de README, `LICENSE` y `LICENSE-DATA-POSTAL`: esa fuente es MIT y `/latam` se
-  distribuye aquí bajo ODbL porque deriva de dr5hn. Antes el README decía que era ODbL.
-  Revertir: `git revert 879b496`.
-- `ba84476`: sección "See it in use" del README con el enlace a codigospostales.co, el sitio
-  hecho sobre estos datos. Revertir: `git revert ba84476`.
-- En GitHub: se activaron el escaneo de secretos y la protección de push, y una regla que
-  impide borrar `main` o forzar un push sobre ella. Revertir: en la configuración del repo
-  (Settings, Code security y Rules).
+## 2026-12-23 - License notice of the LATAM source and link to the site
 
-## Antes de diciembre de 2026
+Who: srestre.
 
-Sin este archivo. El historial está en `git log`; lo principal:
+- `879b496`: added `LICENSE-LATAM-SOURCE` with Yerikmiller's MIT notice and corrected the text
+  of README, `LICENSE` and `LICENSE-DATA-POSTAL`: that source is MIT and `/latam` is
+  distributed here under ODbL because it derives from dr5hn. The README used to say it was
+  ODbL. Revert: `git revert 879b496`.
+- `ba84476`: "See it in use" section of the README with the link to codigospostales.co, the
+  site built on this data. Revert: `git revert ba84476`.
+- On GitHub: secret scanning and push protection were turned on, plus a rule that prevents
+  deleting `main` or force pushing to it. Revert: in the repo settings (Settings, Code
+  security and Rules).
 
-- 2026-06-26, `ab77d11`: aeropuertos de OurAirports.
-- 2026-06-24, `3d1335f` y `080b165`: zonas y centroides de los códigos postales de Colombia
+## Before December 2026
+
+This file did not exist. The history is in `git log`; the main points:
+
+- 2026-06-26, `ab77d11`: airports from OurAirports.
+- 2026-06-24, `3d1335f` and `080b165`: zones and centroids of the Colombian postal codes
   (4-72).
-- 2026-06-22: códigos postales del mundo desde GeoNames.
-- 2026-06-05, `v1.0.0`: primera versión, con países, estados, ciudades y el conjunto LATAM.
+- 2026-06-22: world postal codes from GeoNames.
+- 2026-06-05, `v1.0.0`: first release, with countries, states, cities and the LATAM set.

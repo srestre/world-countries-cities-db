@@ -1,70 +1,77 @@
 # CLAUDE.md - world-countries-cities-db
 
-Repo **público** de datos abiertos: países, estados, ciudades, códigos postales y aeropuertos,
-servidos por jsDelivr. Lo que se sube aquí lo ve todo el mundo: nunca van secretos, datos de
-clientes, datos personales ni notas internas. Un push a `main` es una publicación: los sitios
-que cargan `@main` reciben el cambio en unas horas.
+**Public** open data repo: countries, states, cities, postal codes and airports, served by
+jsDelivr. Everything pushed here is visible to everyone: never secrets, client data, personal
+data or internal notes. A push to `main` is a release: sites that load `@main` get the change
+within a few hours.
 
-## Reglas que rompen sitios ajenos si se incumplen
+## Rules that break other people's sites if ignored
 
-- **No se borra ni se renombra ningún archivo publicado, ni se quita o renombra un campo.**
-  Hay sitios que piden estas rutas al CDN desde `@main`, desde `@1` y desde commits fijos. Un
-  archivo que la fuente deja de producir se queda congelado y se anota como obsoleto en
-  `CHANGELOG.md`. Lo comprueba `npm run check:stability`.
-- **Los datos nuevos van en archivos o carpetas nuevas.** No se cambia la forma de un archivo
-  que ya existe.
-- **No se editan a mano los archivos generados**: se cambia el generador en `scripts/` y se
-  ejecuta. **No se inventan datos**: todo valor viene de una fuente que se puede citar.
-- **Antes de aceptar datos regenerados se comparan con los publicados**, país por país. El
-  procedimiento está en `docs/refreshing-the-data.md`.
+- **No published file is deleted or renamed, and no field is removed or renamed.** Sites
+  request these paths from the CDN at `@main`, at `@1` and at pinned commits. A file the source
+  stops producing stays frozen and is listed as deprecated in `CHANGELOG.md`.
+  `npm run check:stability` checks it.
+- **New data goes in new files or folders.** The shape of an existing file does not change.
+- **Generated files are not edited by hand**: change the generator in `scripts/` and run it.
+  **No data is invented**: every value comes from a source that can be cited.
+- **Regenerated data is compared with the published data before it is accepted**, country by
+  country. The procedure is in `docs/refreshing-the-data.md`.
 
-## Comandos
+## Language
+
+Everything in this repo is written in English: code, comments, commit messages and documents.
+The documents a contributor meets first also carry a Spanish version (`CONTRIBUTING.md`,
+`CODE_OF_CONDUCT.md`, the issue forms and the pull request template), and the README has a
+Spanish summary. `HISTORIAL.md` (the history log) and `BACKLOG.md` keep those file names.
+
+## Commands
 
 ```bash
-npm test                 # pruebas de los helpers (node --test, sin dependencias)
-npm run validate:all     # formatos, índices y cada código postal presente en /postal-lookup
-npm run check:stability  # nada publicado se borró ni se renombró desde la última versión
-npm run build:all        # regenera ciudades, LATAM, códigos postales y archivos livianos
+npm test                 # helper tests (node --test, no dependencies)
+npm run validate:all     # formats, indexes and every postal code present in /postal-lookup
+npm run check:stability  # nothing published was deleted or renamed since the last release
+npm run build:all        # regenerates cities, LATAM, postal codes and light files
 ```
 
-Los tres primeros pasan en verde antes de cada push. Node 20 o superior, cero dependencias.
-Python solo para Colombia y aeropuertos.
+The first three pass before every push. Node 20 or later, zero dependencies. Python only for
+Colombia and airports.
 
-## Trampas
+## Traps
 
-- `POSTAL_ONLY=CO npm run build:postal` reescribe `postal-codes/index.json` y `files.json` solo
-  con esos países. Sirve para probar; después se corre el generador completo o se descartan
-  esos dos archivos.
-- `postal-lookup/index.json` guarda el largo de prefijo de cada país y el generador lo lee
-  para no cambiarlo. Si se borra, el generador vuelve a elegir y puede renombrar todos los
-  archivos de un país.
-- La tabla de Colombia (`scripts/build-postal-detail-co.py`) se detiene si la lista oficial de
-  4-72 y `postal-codes/CO.csv` no tienen los mismos códigos. No se fuerza: primero se
-  regeneran las zonas desde el shapefile.
-- Las coordenadas de Colombia en `/postal-codes` salen de `data/co-postal-zones-4-72.json`
-  (centroides del shapefile de 4-72), no de GeoNames.
-- `Shapefile_Codigo_Postal.zip` (68 MB) es la fuente cruda de las zonas: se descarga a mano, se
-  queda en local y está en `.gitignore`. El validador avisa de su tamaño; es normal.
-- `postal-codes/ID/unknown-*` son archivos congelados (datos de junio de 2026). No se borran
-  hasta la versión 2.0.0.
-- Los nombres de los archivos de `/postal-lookup` solo llevan A-Z y 0-9. El generador falla si
-  un prefijo coincide con un nombre reservado de Windows (CON, AUX, NUL...).
-- Sin GitHub Actions: las pruebas corren en la máquina antes del push.
+- `POSTAL_ONLY=CO npm run build:postal` rewrites `postal-codes/index.json` and `files.json`
+  with only those countries. Useful for testing; afterwards run the full generator or discard
+  those two files.
+- `postal-lookup/index.json` stores the prefix length of each country and the generator reads
+  it so as not to change it. If it is deleted, the generator chooses again and may rename every
+  file of a country.
+- The Colombia table (`scripts/build-postal-detail-co.py`) stops if the official 4-72 list and
+  `postal-codes/CO.csv` do not have the same codes. Do not force it: regenerate the zones from
+  the shapefile first.
+- The Colombian coordinates in `/postal-codes` come from `data/co-postal-zones-4-72.json`
+  (centroids of the 4-72 shapefile), not from GeoNames.
+- `Shapefile_Codigo_Postal.zip` (68 MB) is the raw source of the zones: it is downloaded by
+  hand, stays local and is in `.gitignore`. The validator warns about its size; that is
+  expected.
+- `postal-codes/ID/unknown-*` are frozen files (data from June 2026). They are not deleted
+  until version 2.0.0.
+- File names in `/postal-lookup` only use A-Z and 0-9. The generator fails if a prefix matches
+  a reserved Windows name (CON, AUX, NUL...).
+- No GitHub Actions: the tests run on the maintainer's machine before the push.
 
-## Versiones
+## Versions
 
-Semver sobre la promesa de estabilidad (README y cabecera de `CHANGELOG.md`): mayor si se
-quita algo, menor si se agregan datos o se actualizan, parche si se corrige. La etiqueta
-`vX.Y.Z` se crea después de publicar y comprobar, y una etiqueta publicada no se mueve.
+Semver over the stability promise (README and the header of `CHANGELOG.md`): major if
+something is removed, minor if data is added or refreshed, patch for a fix. The `vX.Y.Z` tag is
+created after publishing and checking, and a published tag is never moved.
 
-## Licencias
+## Licenses
 
-Cada carpeta tiene la licencia de su fuente (ver README): ODbL para ciudades, CC BY 4.0 para
-códigos postales de GeoNames, CC BY-SA 4.0 para lo de 4-72, dominio público para aeropuertos y
-MIT para el código. Una fuente nueva solo entra si su licencia permite redistribuir.
+Each folder carries the license of its source (see README): ODbL for cities, CC BY 4.0 for
+GeoNames postal codes, CC BY-SA 4.0 for the 4-72 data, public domain for airports and MIT for
+the code. A new source only comes in if its license allows redistribution.
 
-## Dónde se anota cada cosa
+## Where each thing is noted
 
-- Lo que nota un usuario: `CHANGELOG.md` (en inglés).
-- Lo hecho, con fecha, commit y cómo revertir: `HISTORIAL.md`.
-- Lo pendiente: `BACKLOG.md`.
+- What a user notices: `CHANGELOG.md`.
+- What was done, with date, commit and how to revert: `HISTORIAL.md`.
+- What is pending: `BACKLOG.md`.

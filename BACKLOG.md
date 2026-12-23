@@ -1,38 +1,39 @@
 # BACKLOG - world-countries-cities-db
 
-Lo que falta. Lo que se cierra pasa a `HISTORIAL.md` en el mismo commit.
+What is left to do. What gets closed moves to `HISTORIAL.md` in the same commit.
 
-## Próximo
+## Next
 
-- **Actualizar los datos entre marzo y junio de 2027.** Procedimiento en
-  `docs/refreshing-the-data.md`. Publicar como 1.2.0.
-- **Atender los reportes de datos** que lleguen por el formulario: confirmar, ubicar la fuente
-  y llevar el error allá.
+- **Refresh the data between March and June 2027.** Procedure in
+  `docs/refreshing-the-data.md`. Release as 1.2.0.
+- **Handle the data reports** that arrive through the issue form: confirm, find the source and
+  take the error there.
 
-## Mejoras de datos
+## Data improvements
 
-- **Tildes en los nombres de Colombia de `/postal-codes/CO`.** GeoNames trae "Medellin" e
-  "Ibague"; solo 18 de 1.051 lugares llevan tilde. La tabla de `/postal-codes-detail` ya las
-  tiene. Corregirlas en `/postal-codes/CO` cambia valores que hay sitios guardando: evaluar
-  hacerlo en un campo nuevo (`place_es`) en vez de tocar `place`.
-- **396 filas duplicadas exactas en la fuente de códigos postales** (Japón 380, India 12 y una
-  en Australia, Bielorrusia, Francia y Suiza; conteo del 2026-12-23). Vienen así de GeoNames;
-  reportarlas allá. No se quitan aquí para no apartarse de la fuente sin decirlo.
-- **Cinco territorios siguen sin ninguna ciudad** (AQ, BV, HM, TK, UM): la fuente no les da
-  ciudades ni capital. Solo se llenan si aparece una fuente abierta que se pueda citar.
-- **Detalle postal de otros países** con fuente oficial abierta, en `/postal-codes-detail`,
-  igual que Colombia.
+- **Accents in the Colombian names of `/postal-codes/CO`.** GeoNames has "Medellin" and
+  "Ibague"; only 18 of 1,051 places carry an accent. The table in `/postal-codes-detail`
+  already has them. Fixing them in `/postal-codes/CO` changes values that sites have stored:
+  consider a new field (`place_es`) instead of touching `place`.
+- **396 exact duplicate rows in the postal code source** (Japan 380, India 12 and one each in
+  Australia, Belarus, France and Switzerland; counted on 2026-12-23). They come that way from
+  GeoNames; report them there. They are not removed here, so as not to drift from the source
+  without saying so.
+- **Five territories still have no city** (AQ, BV, HM, TK, UM): the source gives them neither
+  cities nor a capital. They get filled only if an open source that can be cited turns up.
+- **Postal detail for other countries** with an open official source, in
+  `/postal-codes-detail`, like Colombia.
 
-## Mejoras de uso
+## Usability improvements
 
-- **Paquete en npm** para quien prefiera instalar en vez de usar el CDN. El repo pesa 2 GB: el
-  paquete tendría que llevar solo los datos de ciudades.
-- **Copia citable con DOI** (Zenodo) de cada versión, para quien use los datos en
-  investigación.
-- **Ejemplos listos para copiar**: select encadenado país, estado y ciudad, y autocompletar
-  ciudad a partir del código postal con `/postal-lookup`.
+- **npm package** for those who prefer installing over using the CDN. The repo weighs 2 GB:
+  the package would have to carry only the city data.
+- **Citable copy with a DOI** (Zenodo) of each release, for those who use the data in
+  research.
+- **Copy-and-paste examples**: a chained country, state and city select, and city autocomplete
+  from a postal code with `/postal-lookup`.
 
-## Para la versión 2.0.0 (cuando haya que romper algo)
+## For version 2.0.0 (when something has to break)
 
-- Borrar `postal-codes/ID/unknown-1.*` y `unknown-2.*` (congelados desde 1.1.0).
-- Revisar el largo de prefijo de `/postal-lookup` si algún archivo creció demasiado.
+- Delete `postal-codes/ID/unknown-1.*` and `unknown-2.*` (frozen since 1.1.0).
+- Review the prefix length of `/postal-lookup` if a file grew too large.
