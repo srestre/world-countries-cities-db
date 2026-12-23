@@ -30,6 +30,10 @@
       longitude: -17.447938
       cities:
         -
+          name: "Bargny"
+          latitude: 14.69707
+          longitude: -17.23015
+        -
           name: "Dakar"
           latitude: 14.6937
           longitude: -17.44406
@@ -37,6 +41,10 @@
           name: "Dakar Department"
           latitude: 14.71403
           longitude: -17.45534
+        -
+          name: "Diamniadio"
+          latitude: 14.72051
+          longitude: -17.1816
         -
           name: "Guédiawaye Department"
           latitude: 14.7761
@@ -58,9 +66,17 @@
           latitude: 14.76515
           longitude: -17.35198
         -
+          name: "Rufisque"
+          latitude: 14.71542
+          longitude: -17.27334
+        -
           name: "Rufisque Department"
           latitude: 14.74339
           longitude: -17.19841
+        -
+          name: "Sébikhotane"
+          latitude: 14.74521
+          longitude: -17.13783
     -
       name: "Diourbel Region"
       native: "Diourbel Region"
@@ -71,6 +87,14 @@
       latitude: 14.7844539
       longitude: -16.0316451
       cities:
+        -
+          name: "Bambey"
+          latitude: 14.70074
+          longitude: -16.45911
+        -
+          name: "Diourbel"
+          latitude: 14.64792
+          longitude: -16.24363
         -
           name: "Mbacké"
           latitude: 14.80828
@@ -102,6 +126,10 @@
           latitude: 14.18333
           longitude: -16.66667
         -
+          name: "Fatick"
+          latitude: 14.33236
+          longitude: -16.40513
+        -
           name: "Fatick Department"
           latitude: 14.25909
           longitude: -16.49884
@@ -110,11 +138,7 @@
           latitude: 14.13333
           longitude: -16.46667
         -
-          name: "Guinguinéo"
-          latitude: 14.26667
-          longitude: -15.95
-        -
-          name: "Passi"
+          name: "Passy"
           latitude: 13.98333
           longitude: -16.26667
         -
@@ -157,6 +181,14 @@
           name: "Gandiaye"
           latitude: 14.23333
           longitude: -16.26667
+        -
+          name: "Guinguinéo"
+          latitude: 14.26667
+          longitude: -15.95
+        -
+          name: "Kahone"
+          latitude: 14.15838
+          longitude: -16.03572
         -
           name: "Kaolack"
           latitude: 14.15197
@@ -239,6 +271,10 @@
           name: "Guéoul"
           latitude: 15.48333
           longitude: -16.35
+        -
+          name: "Kébémer"
+          latitude: 15.365
+          longitude: -16.4339
         -
           name: "Linguere Department"
           latitude: 15.359
@@ -356,6 +392,10 @@
       longitude: -13.3190328
       cities:
         -
+          name: "Koumpentoum"
+          latitude: 13.98333
+          longitude: -14.56667
+        -
           name: "Tambacounda"
           latitude: 13.77073
           longitude: -13.66734
@@ -386,6 +426,10 @@
           latitude: 14.76667
           longitude: -16.7
         -
+          name: "Mboro"
+          latitude: 15.14051
+          longitude: -16.88682
+        -
           name: "Mbour"
           latitude: 14.40569
           longitude: -16.85559
@@ -402,6 +446,14 @@
           latitude: 14.77099
           longitude: -17.06107
         -
+          name: "Sali"
+          latitude: 14.44111
+          longitude: -17.01944
+        -
+          name: "Thiadiaye"
+          latitude: 14.41667
+          longitude: -16.7
+        -
           name: "Thiès"
           latitude: 14.73004
           longitude: -16.86974
@@ -409,10 +461,6 @@
           name: "Thiès Nones"
           latitude: 14.78333
           longitude: -16.96667
-        -
-          name: "Tiadiaye"
-          latitude: 14.41667
-          longitude: -16.7
         -
           name: "Tivaouane"
           latitude: 15.08519

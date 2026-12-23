@@ -23,7 +23,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 (2713, 'Cacheu', 'Cache', 93, 'GW', 'CA', 'region', 'región', 12.1954331, -16.0991895),
 (2719, 'Gabú', 'Gabú', 93, 'GW', 'GA', 'region', 'región', 12.1170351, -14.1762506),
 (2721, 'Leste', 'Leste', 93, 'GW', 'L', 'province', 'provincia', 12.17, -14.37),
-(2717, 'Norte', 'Norte', 93, 'GW', 'N', 'province', 'provincia', 7.8721811, 123.8857747),
+(2717, 'Norte', 'Norte', 93, 'GW', 'N', 'province', 'provincia', 12.1696, -15.6335),
 (2718, 'Oio', 'Oio', 93, 'GW', 'OI', 'region', 'región', 12.2876092, -15.3387658),
 (2715, 'Quinara', 'Quinara', 93, 'GW', 'QU', 'region', 'región', 11.6340114, -15.0952685),
 (2716, 'Sul', 'No', 93, 'GW', 'S', 'province', 'provincia', 11.4088213, -16.0042494),
@@ -43,5 +43,6 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (53816, 'Farim', 2718, 93, 12.48389, -15.22167),
 (53818, 'Mansôa', 2718, 93, 12.07333, -15.31889),
 (53810, 'Buba', 2715, 93, 11.58889, -14.99583),
+(164777, 'Fulacunda', 2715, 93, 11.77665, -15.17177),
 (53814, 'Catió', 2712, 93, 11.2825, -15.25472),
 (53819, 'Quebo', 2712, 93, 11.33333, -14.93333);

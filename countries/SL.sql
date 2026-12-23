@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS cities (
 );
 
 INSERT INTO countries (id, name, name_es, iso2, iso3, region, region_es, subregion, subregion_es, capital, currency, latitude, longitude, emoji) VALUES
-(198, 'Sierra Leone', 'Sierra Leone', 'SL', 'SLE', 'Africa', 'África', 'Western Africa', 'África Occidental', 'Freetown', 'SLL', 8.5, -11.5, '🇸🇱');
+(198, 'Sierra Leone', 'Sierra Leone', 'SL', 'SLE', 'Africa', 'África', 'Western Africa', 'África Occidental', 'Freetown', 'SLE', 8.5, -11.5, '🇸🇱');
 
 INSERT INTO states (id, name, native, country_id, country_code, state_code, type, type_es, latitude, longitude) VALUES
 (914, 'Eastern', 'Eastern', 198, 'SL', 'E', 'province', 'provincia', 8.2050971, -10.8437383),
@@ -79,6 +79,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (104659, 'Masaka', 911, 198, 8.66492, -11.8026),
 (104660, 'Masingbi', 911, 198, 8.78197, -11.95171),
 (104661, 'Masoyila', 911, 198, 8.61119, -13.19101),
+(165545, 'Mile 91', 911, 198, 8.46596, -12.21457),
 (104676, 'Sawkta', 911, 198, 8.6323, -13.2025),
 (104678, 'Seidu', 911, 198, 9.01801, -10.59496),
 (104683, 'Tintafor', 911, 198, 8.62667, -13.215),
@@ -101,6 +102,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (104663, 'Mogbwemo', 912, 198, 7.76237, -12.30864),
 (104665, 'Moyamba', 912, 198, 8.15898, -12.43168),
 (104666, 'Moyamba District', 912, 198, 8.0629, -12.44401),
+(165544, 'Njala', 912, 198, 8.23231, -12.01558),
 (104667, 'Palima', 912, 198, 8.11996, -11.50702),
 (104671, 'Potoru', 912, 198, 7.50596, -11.47897),
 (104672, 'Pujehun', 912, 198, 7.35806, -11.72083),

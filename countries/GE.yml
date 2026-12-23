@@ -54,6 +54,10 @@
           latitude: 43.10547
           longitude: 40.62067
         -
+          name: "Gulripshi"
+          latitude: 42.93057
+          longitude: 41.10257
+        -
           name: "Kelasuri"
           latitude: 42.97877
           longitude: 41.07067
@@ -142,6 +146,10 @@
       longitude: 41.9828262
       cities:
         -
+          name: "Chokhatauri"
+          latitude: 42.01896
+          longitude: 42.23945
+        -
           name: "Lanchkhuti"
           latitude: 42.09027
           longitude: 42.03239
@@ -208,6 +216,10 @@
           latitude: 42.0898
           longitude: 43.08662
         -
+          name: "Terjola"
+          latitude: 42.18058
+          longitude: 42.9776
+        -
           name: "Tqibuli"
           latitude: 42.35121
           longitude: 42.99874
@@ -238,17 +250,21 @@
           latitude: 42.03111
           longitude: 45.2075
         -
+          name: "Dedoplistsqaro"
+          latitude: 41.46566
+          longitude: 46.10385
+        -
           name: "Gurjaani"
           latitude: 41.74292
           longitude: 45.80111
         -
+          name: "Kvareli"
+          latitude: 41.95493
+          longitude: 45.81716
+        -
           name: "Lagodekhi"
           latitude: 41.82681
           longitude: 46.27667
-        -
-          name: "Qvareli"
-          latitude: 41.95493
-          longitude: 45.81716
         -
           name: "Sagarejo"
           latitude: 41.73397
@@ -316,13 +332,13 @@
           latitude: 41.38333
           longitude: 44.85
         -
-          name: "Naghvarevi"
-          latitude: 41.35272
-          longitude: 44.76178
-        -
           name: "Rust’avi"
           latitude: 41.54949
           longitude: 44.99323
+        -
+          name: "Shaumiani"
+          latitude: 41.35272
+          longitude: 44.76178
         -
           name: "T’et’ri Tsqaro"
           latitude: 41.54448
@@ -353,6 +369,10 @@
           name: "Akhalgori"
           latitude: 42.12597
           longitude: 44.48333
+        -
+          name: "Dusheti"
+          latitude: 42.08642
+          longitude: 44.695
         -
           name: "Dzegvi"
           latitude: 41.84569
@@ -407,6 +427,10 @@
           name: "Oni"
           latitude: 42.57944
           longitude: 43.4425
+        -
+          name: "Tsageri"
+          latitude: 42.64534
+          longitude: 42.76911
     -
       name: "Samegrelo-Zemo Svaneti"
       native: "სამეგრელო-ზემო სვანეთი"
@@ -549,6 +573,10 @@
           name: "Goris Munitsip’alit’et’i"
           latitude: 42.06667
           longitude: 44.11667
+        -
+          name: "Kareli"
+          latitude: 42.0215
+          longitude: 43.89553
         -
           name: "Kaspi"
           latitude: 41.9252

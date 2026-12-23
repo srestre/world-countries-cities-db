@@ -120,6 +120,10 @@
       longitude: 19.2158871
       cities:
         -
+          name: "Dekoa"
+          latitude: 6.32229
+          longitude: 19.07922
+        -
           name: "Sibut"
           latitude: 5.71801
           longitude: 19.07389
@@ -133,6 +137,10 @@
       latitude: 4.1034548
       longitude: 17.5653592
       cities:
+        -
+          name: "Bobangui"
+          latitude: 4.05
+          longitude: 18.11667
         -
           name: "Boda"
           latitude: 4.31887
@@ -208,7 +216,7 @@
       longitude: 19.1923579
       cities:
         -
-          name: "Kaga Bandoro"
+          name: "Kaga-Bandoro"
           latitude: 6.98961
           longitude: 19.18744
     -
@@ -248,9 +256,17 @@
           latitude: 4.80048
           longitude: 18.12747
         -
+          name: "Bossembélé"
+          latitude: 5.26667
+          longitude: 17.65
+        -
           name: "Damara"
           latitude: 4.96075
           longitude: 18.7035
+        -
+          name: "Yaloké"
+          latitude: 5.31953
+          longitude: 17.10114
     -
       name: "Ouaka"
       native: "Ouuaka"

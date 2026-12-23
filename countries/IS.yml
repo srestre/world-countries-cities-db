@@ -252,10 +252,6 @@
           latitude: 64.83333
           longitude: -14.25
         -
-          name: "Egilsstaðir"
-          latitude: 65.26687
-          longitude: -14.39485
-        -
           name: "Eskifjörður"
           latitude: 65.07306
           longitude: -14.01525
@@ -385,7 +381,7 @@
           latitude: 64.0671
           longitude: -21.93774
     -
-      name: "Hörðarsveit"
+      name: "Hörgársveit"
       native: "Hörðarsveit"
       code: "HRG"
       iso3166_2: "IS-HRG"
@@ -575,6 +571,10 @@
       longitude: -14.55
       cities:
         -
+          name: "Egilsstaðir"
+          latitude: 65.26687
+          longitude: -14.39485
+        -
           name: "Fljótsdalshérað"
           latitude: 65.2502
           longitude: -15.37211
@@ -663,7 +663,10 @@
       latitude: 63.82
       longitude: -20.42
       cities:
-        []
+        -
+          name: "Hella"
+          latitude: 63.8348
+          longitude: -20.40084
     -
       name: "Reykhólahreppur"
       native: "Reykhólahreppur"
@@ -1014,8 +1017,8 @@
       iso3166_2: "IS-3"
       type: "region"
       type_es: "región"
-      latitude: 52.6241496
-      longitude: -1.153756
+      latitude: 64.53333333
+      longitude: -21.91666667
       cities:
         []
     -

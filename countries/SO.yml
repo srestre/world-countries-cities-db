@@ -29,7 +29,10 @@
       latitude: 10.6951152
       longitude: 43.4904963
       cities:
-        []
+        -
+          name: "Borama"
+          latitude: 9.93611
+          longitude: 43.18278
     -
       name: "Bakool"
       native: "Bakool"
@@ -101,6 +104,10 @@
           latitude: 11.96611
           longitude: 50.75694
         -
+          name: "El Dibir"
+          latitude: 11.76667
+          longitude: 51.21667
+        -
           name: "Iskushuban"
           latitude: 10.2837
           longitude: 50.23
@@ -126,6 +133,10 @@
           name: "Buurhakaba"
           latitude: 2.80257
           longitude: 44.07805
+        -
+          name: "Diinsoor"
+          latitude: 2.4085
+          longitude: 42.9771
     -
       name: "Galguduud"
       native: "Galguduud"
@@ -136,6 +147,10 @@
       latitude: 5.0755014
       longitude: 46.8803363
       cities:
+        -
+          name: "Adado"
+          latitude: 6.13603
+          longitude: 46.62761
         -
           name: "Ceelbuur"
           latitude: 4.68501
@@ -162,6 +177,10 @@
           name: "Baardheere"
           latitude: 2.34464
           longitude: 42.27644
+        -
+          name: "Beled Hawo"
+          latitude: 3.9284
+          longitude: 41.87997
         -
           name: "Garbahaarrey"
           latitude: 3.32892
@@ -211,6 +230,10 @@
           latitude: 0.06968
           longitude: 42.74497
         -
+          name: "Kaambooni"
+          latitude: -1.63772
+          longitude: 41.5866
+        -
           name: "Kismayo"
           latitude: -0.35817
           longitude: 42.54536
@@ -250,6 +273,10 @@
       latitude: 1.4325937
       longitude: 42.6559939
       cities:
+        -
+          name: "Bu’aale"
+          latitude: 1.2516825
+          longitude: 42.5761364
         -
           name: "Dujuuma"
           latitude: 1.25311
@@ -302,6 +329,10 @@
           name: "Hobyo"
           latitude: 5.3505
           longitude: 48.5268
+        -
+          name: "Saaxo"
+          latitude: 6.77287
+          longitude: 46.79689
         -
           name: "Xarardheere"
           latitude: 4.6544

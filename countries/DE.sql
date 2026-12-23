@@ -91,6 +91,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (23849, 'Bad Rappenau', 3006, 82, 49.23848, 9.1018),
 (23851, 'Bad Rippoldsau-Schapbach', 3006, 82, 48.42883, 8.32584),
 (23874, 'Bad Säckingen', 3006, 82, 47.55371, 7.94612),
+(28897, 'Bad Saulgau', 3006, 82, 48.01676, 9.50064),
 (23863, 'Bad Schussenried', 3006, 82, 48.00468, 9.65741),
 (23876, 'Bad Teinach-Zavelstein', 3006, 82, 48.69051, 8.69285),
 (23891, 'Bad Überkingen', 3006, 82, 48.59991, 9.79586),
@@ -239,7 +240,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (24878, 'Eggingen', 3006, 82, 47.7, 8.4),
 (24888, 'Ehingen', 3006, 82, 48.28259, 9.72749),
 (24891, 'Ehningen', 3006, 82, 48.65882, 8.94124),
-(24905, 'Eichstetten', 3006, 82, 48.09427, 7.74244),
+(167862, 'Eichstetten', 3006, 82, 48.09427, 7.74244),
 (24911, 'Eigeltingen', 3006, 82, 47.85802, 8.89784),
 (24916, 'Eimeldingen', 3006, 82, 47.63333, 7.6),
 (24925, 'Eisenbach', 3006, 82, 47.96117, 8.26802),
@@ -372,7 +373,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (25965, 'Haßmersheim', 3006, 82, 49.3, 9.15),
 (25937, 'Hattenhofen', 3006, 82, 48.66648, 9.57456),
 (25949, 'Hausach', 3006, 82, 48.28426, 8.17602),
-(25952, 'Hausen', 3006, 82, 47.68128, 7.83986),
+(167863, 'Hausen', 3006, 82, 47.68128, 7.83986),
 (26297, 'Häusern', 3006, 82, 47.75, 8.16667),
 (25960, 'Hayingen', 3006, 82, 48.27531, 9.4776),
 (25968, 'Hechingen', 3006, 82, 48.35149, 8.96317),
@@ -490,7 +491,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (26744, 'Krautheim', 3006, 82, 49.38789, 9.63553),
 (26752, 'Kressbronn am Bodensee', 3006, 82, 47.5976, 9.59707),
 (26768, 'Kronau', 3006, 82, 49.2225, 8.63111),
-(26789, 'Kuchen', 3006, 82, 48.63583, 9.79989),
+(167864, 'Kuchen', 3006, 82, 48.63583, 9.79989),
 (26853, 'Külsheim', 3006, 82, 49.66942, 9.52361),
 (26856, 'Künzelsau', 3006, 82, 49.2818, 9.68352),
 (26799, 'Kupferzell', 3006, 82, 49.22778, 9.69),
@@ -532,9 +533,9 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (27190, 'Löchgau', 3006, 82, 49.00361, 9.10639),
 (27129, 'Loffenau', 3006, 82, 48.77214, 8.38463),
 (27193, 'Löffingen', 3006, 82, 47.88405, 8.34384),
-(27147, 'Lonsee', 3006, 82, 48.5434, 9.91999),
-(27148, 'Lorch', 3006, 82, 48.79833, 9.6914);
+(27147, 'Lonsee', 3006, 82, 48.5434, 9.91999);
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(27148, 'Lorch', 3006, 82, 48.79833, 9.6914),
 (27197, 'Lörrach', 3006, 82, 47.61497, 7.66457),
 (27157, 'Loßburg', 3006, 82, 48.4, 8.45),
 (27154, 'Lottstetten', 3006, 82, 47.63333, 8.56667),
@@ -758,7 +759,6 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (28887, 'Sasbachwalden', 3006, 82, 48.61667, 8.13333),
 (28893, 'Satteldorf', 3006, 82, 49.16953, 10.07957),
 (28896, 'Sauldorf', 3006, 82, 47.94371, 9.10833),
-(28897, 'Saulgau', 3006, 82, 48.01676, 9.50064),
 (28908, 'Schallstadt', 3006, 82, 47.95855, 7.75755),
 (28917, 'Schechingen', 3006, 82, 48.87341, 9.91744),
 (28919, 'Scheer', 3006, 82, 48.07292, 9.29486),
@@ -828,7 +828,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (29369, 'Steinen', 3006, 82, 47.64446, 7.73914),
 (29370, 'Steinenbronn', 3006, 82, 48.66667, 9.11667),
 (29381, 'Steinheim am Albuch', 3006, 82, 48.6909, 10.06382),
-(29382, 'Steinheim am der Murr', 3006, 82, 48.96821, 9.27708),
+(29382, 'Steinheim an der Murr', 3006, 82, 48.96821, 9.27708),
 (29389, 'Steinmauern', 3006, 82, 48.90095, 8.19692),
 (29394, 'Steißlingen', 3006, 82, 47.8, 8.93333),
 (29402, 'Sternenfels', 3006, 82, 49.05139, 8.85083),
@@ -928,7 +928,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (30083, 'Weil im Schönbuch', 3006, 82, 48.6227, 9.06355),
 (30092, 'Weilheim', 3006, 82, 47.66667, 8.23333),
 (30093, 'Weilheim an der Teck', 3006, 82, 48.61572, 9.53751),
-(30100, 'Weingarten', 3006, 82, 49.05457, 8.52678),
+(167867, 'Weingarten', 3006, 82, 49.05457, 8.52678),
 (30101, 'Weinheim', 3006, 82, 49.54887, 8.66697),
 (30102, 'Weinsberg', 3006, 82, 49.15127, 9.28762),
 (30104, 'Weinstadt-Endersbach', 3006, 82, 48.81311, 9.36387),
@@ -1059,6 +1059,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (23715, 'Attenhofen', 3009, 82, 48.65072, 11.8485),
 (23716, 'Attenkirchen', 3009, 82, 48.50526, 11.76011),
 (23718, 'Atting', 3009, 82, 48.89412, 12.48776),
+(163983, 'Au', 3009, 82, 47.46258, 10.28342),
 (23722, 'Au in der Hallertau', 3009, 82, 48.55838, 11.74138),
 (23723, 'Aub', 3009, 82, 49.55267, 10.0653),
 (23725, 'Auerbach', 3009, 82, 48.80353, 13.09952),
@@ -1534,9 +1535,9 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (25847, 'Haldenwang', 3009, 82, 47.8, 10.35),
 (25849, 'Halfing', 3009, 82, 47.95197, 12.27525),
 (25850, 'Hallbergmoos', 3009, 82, 48.32747, 11.75142),
-(25856, 'Hallerndorf', 3009, 82, 49.75909, 10.97946),
-(25857, 'Hallstadt', 3009, 82, 49.92901, 10.87539);
+(25856, 'Hallerndorf', 3009, 82, 49.75909, 10.97946);
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(25857, 'Hallstadt', 3009, 82, 49.92901, 10.87539),
 (25876, 'Hammelburg', 3009, 82, 50.11633, 9.89143),
 (25895, 'Happurg', 3009, 82, 49.49372, 11.47119),
 (25898, 'Harburg', 3009, 82, 48.78674, 10.68927),
@@ -1982,6 +1983,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (27817, 'Neuötting', 3009, 82, 48.24102, 12.68998),
 (27785, 'Neureichenau', 3009, 82, 48.74861, 13.74699),
 (27786, 'Neuried', 3009, 82, 48.09322, 11.46561),
+(164611, 'Neusäß', 3009, 82, 48.39249, 10.83333),
 (27789, 'Neuschönau', 3009, 82, 48.88419, 13.47576),
 (27790, 'Neusitz', 3009, 82, 49.37185, 10.22559),
 (27791, 'Neusorg', 3009, 82, 49.93333, 11.96667),
@@ -2034,10 +2036,10 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (28002, 'Obernbreit', 3009, 82, 49.65863, 10.16424),
 (28003, 'Obernburg am Main', 3009, 82, 49.83577, 9.13101),
 (28006, 'Oberndorf', 3009, 82, 48.66918, 10.86749),
-(28011, 'Obernzell', 3009, 82, 48.55485, 13.63729),
-(28012, 'Obernzenn', 3009, 82, 49.45193, 10.4667),
-(28013, 'Oberostendorf', 3009, 82, 47.9436, 10.7427);
+(28011, 'Obernzell', 3009, 82, 48.55485, 13.63729);
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(28012, 'Obernzenn', 3009, 82, 49.45193, 10.4667),
+(28013, 'Oberostendorf', 3009, 82, 47.9436, 10.7427),
 (28015, 'Oberottmarshausen', 3009, 82, 48.23716, 10.85754),
 (28016, 'Oberpframmern', 3009, 82, 48.02202, 11.81331),
 (28017, 'Oberpleichfeld', 3009, 82, 49.87694, 10.08682),
@@ -2282,7 +2284,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (28763, 'Runding', 3009, 82, 49.21513, 12.76208),
 (28812, 'Saal', 3009, 82, 48.90099, 11.93196),
 (28813, 'Saal an der Saale', 3009, 82, 50.31673, 10.35769),
-(28821, 'Sachsen', 3009, 82, 49.28999, 10.65971),
+(28821, 'Sachsen bei Ansbach', 3009, 82, 49.28999, 10.65971),
 (28825, 'Sachsenkam', 3009, 82, 47.80543, 11.64396),
 (28829, 'Sailauf', 3009, 82, 50.02461, 9.25932),
 (28831, 'Salching', 3009, 82, 48.81047, 12.57043),
@@ -2535,10 +2537,10 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (29771, 'Untermerzbach', 3009, 82, 50.12754, 10.85634),
 (29773, 'Unterneukirchen', 3009, 82, 48.16667, 12.61667),
 (29774, 'Unterpleichfeld', 3009, 82, 49.86886, 10.04399),
-(29776, 'Unterreit', 3009, 82, 48.11667, 12.33333),
-(29777, 'Unterschleißheim', 3009, 82, 48.28038, 11.57684),
-(29779, 'Untersiemau', 3009, 82, 50.19415, 10.97448);
+(29776, 'Unterreit', 3009, 82, 48.11667, 12.33333);
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(29777, 'Unterschleißheim', 3009, 82, 48.28038, 11.57684),
+(29779, 'Untersiemau', 3009, 82, 50.19415, 10.97448),
 (29780, 'Untersteinach', 3009, 82, 50.13333, 11.51667),
 (29781, 'Unterthingau', 3009, 82, 47.77155, 10.50446),
 (29783, 'Unterwössen', 3009, 82, 47.73333, 12.46667),
@@ -2747,7 +2749,6 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (23621, 'Altglienicke', 3010, 82, 52.41116, 13.5355),
 (23959, 'Baumschulenweg', 3010, 82, 52.46583, 13.48523),
 (24053, 'Berlin', 3010, 82, 52.52437, 13.41053),
-(24054, 'Berlin Köpenick', 3010, 82, 52.44254, 13.58228),
 (24055, 'Berlin Treptow', 3010, 82, 52.49376, 13.44469),
 (24111, 'Biesdorf', 3010, 82, 52.50906, 13.5534),
 (24165, 'Blankenburg', 3010, 82, 52.59293, 13.45516),
@@ -2787,7 +2788,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (26545, 'Kaulsdorf', 3010, 82, 52.51732, 13.58871),
 (26655, 'Kladow', 3010, 82, 52.45423, 13.14445),
 (26716, 'Konradshöhe', 3010, 82, 52.58535, 13.22758),
-(26842, 'Köpenick', 3010, 82, 52.4455, 13.57455),
+(24054, 'Köpenick', 3010, 82, 52.44254, 13.58228),
 (26756, 'Kreuzberg', 3010, 82, 52.49973, 13.40338),
 (26948, 'Lankwitz', 3010, 82, 52.43623, 13.3459),
 (27078, 'Lichtenberg', 3010, 82, 52.51395, 13.49975),
@@ -3037,9 +3038,9 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (30107, 'Weisen', 3013, 82, 53.02518, 11.7871),
 (30150, 'Welzow', 3013, 82, 51.58381, 14.17082),
 (30157, 'Wendisch Rietz', 3013, 82, 52.21613, 14.00845),
-(30167, 'Werben', 3013, 82, 51.81667, 14.18333),
-(30170, 'Werder', 3013, 82, 52.37874, 12.934);
+(30167, 'Werben', 3013, 82, 51.81667, 14.18333);
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(30170, 'Werder', 3013, 82, 52.37874, 12.934),
 (30173, 'Werftpfuhl', 3013, 82, 52.66014, 13.79351),
 (30183, 'Werneuchen', 3013, 82, 52.63275, 13.73437),
 (30256, 'Wiesenau', 3013, 82, 52.23071, 14.59107),
@@ -3321,8 +3322,8 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (27650, 'Naumburg', 3018, 82, 51.24816, 9.16569),
 (27661, 'Neckarsteinach', 3018, 82, 49.40735, 8.84342),
 (27675, 'Nentershausen', 3018, 82, 51.01667, 9.93333),
-(27688, 'Neu Isenburg', 3018, 82, 50.04832, 8.69406),
 (27692, 'Neu-Anspach', 3018, 82, 50.31667, 8.5),
+(27688, 'Neu-Isenburg', 3018, 82, 50.04832, 8.69406),
 (27729, 'Neuental', 3018, 82, 51, 9.21667),
 (27748, 'Neuhof', 3018, 82, 50.45313, 9.6175),
 (27761, 'Neukirchen', 3018, 82, 50.86906, 9.34655),
@@ -3525,6 +3526,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (23991, 'Bei der Höhne', 3008, 82, 53.51351, 9.11191),
 (24004, 'Belm', 3008, 82, 52.3, 8.13333),
 (24007, 'Bendestorf', 3008, 82, 53.33583, 9.96154),
+(163984, 'Bensersiel', 3008, 82, 53.672967, 7.576333),
 (24031, 'Berge', 3008, 82, 52.62326, 7.7455),
 (24033, 'Bergen', 3008, 82, 52.80837, 9.96374),
 (24036, 'Bergen an der Dumme', 3008, 82, 52.89109, 10.95629),
@@ -3537,10 +3539,10 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (24092, 'Beverstedt', 3008, 82, 53.43413, 8.81915),
 (24109, 'Bienenbüttel', 3008, 82, 53.14157, 10.48679),
 (24120, 'Bilshausen', 3008, 82, 51.62974, 10.15859),
-(24125, 'Binnen', 3008, 82, 52.61667, 9.13333),
-(24129, 'Bippen', 3008, 82, 52.58333, 7.73333),
-(24155, 'Bispingen', 3008, 82, 53.08312, 9.99772);
+(24125, 'Binnen', 3008, 82, 52.61667, 9.13333);
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(24129, 'Bippen', 3008, 82, 52.58333, 7.73333),
+(24155, 'Bispingen', 3008, 82, 53.08312, 9.99772),
 (24156, 'Bissendorf', 3008, 82, 52.23333, 8.16667),
 (24175, 'Bleckede', 3008, 82, 53.28972, 10.73372),
 (24179, 'Blender', 3008, 82, 52.91667, 9.13333),
@@ -3585,6 +3587,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (24499, 'Bühren', 3008, 82, 52.80629, 8.2188),
 (24402, 'Bunde', 3008, 82, 53.18333, 7.26667),
 (24415, 'Burgdorf', 3008, 82, 52.44628, 10.0064),
+(163985, 'Burhave', 3008, 82, 53.5744, 8.3625),
 (24449, 'Butjadingen', 3008, 82, 53.54722, 8.335),
 (24457, 'Buxtehude', 3008, 82, 53.46716, 9.68636),
 (24511, 'Cadenberge', 3008, 82, 53.76926, 9.06269),
@@ -4037,11 +4040,11 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (29059, 'Schwanewede', 3008, 82, 53.23333, 8.6),
 (29062, 'Schwarme', 3008, 82, 52.9, 9.01667),
 (29063, 'Schwarmstedt', 3008, 82, 52.67794, 9.61767),
-(29147, 'Seeburg', 3008, 82, 51.56667, 10.15),
+(29147, 'Seeburg', 3008, 82, 51.56667, 10.15);
+INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (29161, 'Seelze', 3008, 82, 52.39635, 9.59727),
 (29163, 'Seesen', 3008, 82, 51.89095, 10.17847),
-(29165, 'Seevetal', 3008, 82, 53.4, 9.96667);
-INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(29165, 'Seevetal', 3008, 82, 53.4, 9.96667),
 (29166, 'Seggebruch', 3008, 82, 52.3005, 9.09462),
 (29167, 'Sehlde', 3008, 82, 52.03887, 10.26569),
 (29168, 'Sehlem', 3008, 82, 52.01236, 9.97593),
@@ -4480,6 +4483,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (23844, 'Bad Oeynhausen', 3017, 82, 52.20699, 8.80365),
 (23857, 'Bad Salzuflen', 3017, 82, 52.0862, 8.74434),
 (23859, 'Bad Sassendorf', 3017, 82, 51.58333, 8.16667),
+(30456, 'Bad Wünnenberg', 3017, 82, 51.52002, 8.69934),
 (23898, 'Baesweiler', 3017, 82, 50.90964, 6.18874),
 (23914, 'Balve', 3017, 82, 51.3315, 7.86424),
 (23918, 'Bamenohl', 3017, 82, 51.16527, 7.98412),
@@ -4495,7 +4499,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (24080, 'Bestwig', 3017, 82, 51.36081, 8.40082),
 (24093, 'Beverungen', 3017, 82, 51.66801, 9.37417),
 (24107, 'Bielefeld', 3017, 82, 52.03333, 8.53333),
-(24116, 'Bilderstoeckchen', 3017, 82, 50.96983, 6.92997),
+(24116, 'Bilderstöckchen', 3017, 82, 50.96983, 6.92997),
 (24117, 'Billerbeck', 3017, 82, 51.97829, 7.29261),
 (24131, 'Birgte', 3017, 82, 52.2479, 7.64833),
 (24169, 'Blankenheim', 3017, 82, 50.43333, 6.65),
@@ -4523,7 +4527,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (24445, 'Burscheid', 3017, 82, 51.08468, 7.11393),
 (24526, 'Castrop-Rauxel', 3017, 82, 51.55657, 7.31155),
 (24547, 'Coesfeld', 3017, 82, 51.94349, 7.16809),
-(24577, 'Dahlem', 3017, 82, 50.38607, 6.54768),
+(167861, 'Dahlem', 3017, 82, 50.38607, 6.54768),
 (24602, 'Datteln', 3017, 82, 51.65598, 7.3453),
 (24621, 'Delbrück', 3017, 82, 51.76503, 8.56223),
 (24647, 'Detmold', 3017, 82, 51.93855, 8.87318),
@@ -4537,12 +4541,12 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (24766, 'Drensteinfurt', 3017, 82, 51.79535, 7.73815),
 (24771, 'Drolshagen', 3017, 82, 51.02358, 7.77355),
 (24780, 'Duisburg', 3017, 82, 51.43247, 6.76516),
-(24805, 'Dülmen', 3017, 82, 51.83149, 7.28075),
+(24805, 'Dülmen', 3017, 82, 51.83149, 7.28075);
+INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (24810, 'Düren', 3017, 82, 50.80434, 6.49299),
 (24817, 'Düsseldorf', 3017, 82, 51.22172, 6.77616),
 (24818, 'Düsseldorf District', 3017, 82, 51.4, 6.6),
-(24819, 'Düsseldorf-Pempelfort', 3017, 82, 51.23812, 6.78678);
-INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(24819, 'Düsseldorf-Pempelfort', 3017, 82, 51.23812, 6.78678),
 (24912, 'Eil', 3017, 82, 50.89362, 7.07967),
 (24937, 'Eitorf', 3017, 82, 50.76667, 7.45),
 (24963, 'Elsdorf', 3017, 82, 50.93739, 6.56828),
@@ -4874,11 +4878,10 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (30339, 'Wipperfürth', 3017, 82, 51.1161, 7.39865),
 (30349, 'Witten', 3017, 82, 51.44362, 7.35258),
 (30454, 'Wülfrath', 3017, 82, 51.28195, 7.03821),
-(30456, 'Wünnenberg', 3017, 82, 51.52002, 8.69934),
 (30420, 'Wuppertal', 3017, 82, 51.25627, 7.14816),
 (30458, 'Würselen', 3017, 82, 50.81809, 6.1347),
 (30461, 'Xanten', 3017, 82, 51.65877, 6.45297),
-(30526, 'Zulpich', 3017, 82, 50.69447, 6.65414),
+(30526, 'Zülpich', 3017, 82, 50.69447, 6.65414),
 (23462, 'Aach', 3019, 82, 49.78333, 6.6),
 (23486, 'Adenau', 3019, 82, 50.38238, 6.93291),
 (23512, 'Ahrbrück', 3019, 82, 50.48225, 6.98804),
@@ -4930,7 +4933,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (24003, 'Bellheim', 3019, 82, 49.19833, 8.27944),
 (24005, 'Beltheim', 3019, 82, 50.10606, 7.46208),
 (24008, 'Bendorf', 3019, 82, 50.42289, 7.57924),
-(24026, 'Berg', 3019, 82, 48.98403, 8.20232),
+(167860, 'Berg', 3019, 82, 48.98403, 8.20232),
 (24067, 'Bernkastel-Kues', 3019, 82, 49.91602, 7.07664),
 (24082, 'Bettingen', 3019, 82, 49.94211, 6.4016),
 (24083, 'Betzdorf', 3019, 82, 50.79094, 7.87189),
@@ -5039,11 +5042,11 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (25150, 'Feilbingert', 3019, 82, 49.76667, 7.8),
 (25158, 'Fell', 3019, 82, 49.76667, 6.78333),
 (25179, 'Fischbach', 3019, 82, 49.08771, 7.7116),
-(25183, 'Flacht', 3019, 82, 50.34528, 8.05028),
+(25183, 'Flacht', 3019, 82, 50.34528, 8.05028);
+INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (25185, 'Flammersfeld', 3019, 82, 50.64711, 7.52713),
 (25194, 'Flomborn', 3019, 82, 49.69056, 8.14917),
-(25195, 'Flonheim', 3019, 82, 49.785, 8.04);
-INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(25195, 'Flonheim', 3019, 82, 49.785, 8.04),
 (25321, 'Föhren', 3019, 82, 49.85929, 6.7648),
 (25210, 'Framersheim', 3019, 82, 49.75806, 8.17417),
 (25217, 'Frankenstein', 3019, 82, 49.44015, 7.97744),
@@ -5310,7 +5313,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (27653, 'Nauort', 3019, 82, 50.46667, 7.63333),
 (27654, 'Nauroth', 3019, 82, 50.69927, 7.87543),
 (27676, 'Nentershausen', 3019, 82, 50.41667, 7.93333),
-(27708, 'Neuburg', 3019, 82, 48.98933, 8.24715),
+(167866, 'Neuburg', 3019, 82, 48.98933, 8.24715),
 (27730, 'Neuerburg', 3019, 82, 50.00102, 6.94828),
 (27751, 'Neuhäusel', 3019, 82, 50.3836, 7.7096),
 (27750, 'Neuhofen', 3019, 82, 49.42778, 8.42472),
@@ -5540,11 +5543,11 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (30153, 'Wendelsheim', 3019, 82, 49.76667, 8),
 (30182, 'Wernersberg', 3019, 82, 49.19062, 7.92756),
 (30192, 'Weselberg', 3019, 82, 49.33662, 7.6078),
-(30204, 'Westerburg', 3019, 82, 50.55938, 7.97482),
+(30204, 'Westerburg', 3019, 82, 50.55938, 7.97482);
+INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (30219, 'Westheim', 3019, 82, 49.2464, 8.32357),
 (30221, 'Westhofen', 3019, 82, 49.70444, 8.24806),
-(30233, 'Weyerbusch', 3019, 82, 50.71667, 7.55);
-INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(30233, 'Weyerbusch', 3019, 82, 50.71667, 7.55),
 (30282, 'Wilgartswiesen', 3019, 82, 49.20891, 7.87346),
 (30306, 'Wiltingen', 3019, 82, 49.65919, 6.59255),
 (30309, 'Wincheringen', 3019, 82, 49.60904, 6.42597),
@@ -5840,7 +5843,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (27057, 'Leubnitz', 3021, 82, 50.72313, 12.3566),
 (27058, 'Leubsdorf', 3021, 82, 50.8, 13.16667),
 (27067, 'Leutersdorf', 3021, 82, 50.95, 14.65),
-(27080, 'Lichtenberg', 3021, 82, 50.83492, 13.42478),
+(167865, 'Lichtenberg', 3021, 82, 50.83492, 13.42478),
 (27083, 'Lichtenstein', 3021, 82, 50.75659, 12.63025),
 (27084, 'Lichtentanne', 3021, 82, 50.69255, 12.42585),
 (27091, 'Liebstadt', 3021, 82, 50.86417, 13.85694),
@@ -6041,11 +6044,11 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (30139, 'Weißkeißel', 3021, 82, 51.49405, 14.71515),
 (30140, 'Weißwasser', 3021, 82, 51.50403, 14.64017),
 (30168, 'Werda', 3021, 82, 50.43811, 12.30473),
-(30169, 'Werdau', 3021, 82, 50.73604, 12.37534),
+(30169, 'Werdau', 3021, 82, 50.73604, 12.37534);
+INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (30177, 'Wermsdorf', 3021, 82, 51.28333, 12.95),
 (30239, 'Wiedemar', 3021, 82, 51.46667, 12.2),
-(30243, 'Wiednitz', 3021, 82, 51.38608, 14.02683);
-INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(30243, 'Wiednitz', 3021, 82, 51.38608, 14.02683),
 (30252, 'Wiesa', 3021, 82, 50.61114, 13.01377),
 (30276, 'Wildenfels', 3021, 82, 50.66784, 12.60886),
 (30277, 'Wildenhain', 3021, 82, 51.3076, 13.47678),
@@ -6542,11 +6545,11 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (25519, 'Glücksburg', 3005, 82, 54.83522, 9.54853),
 (25520, 'Glückstadt', 3005, 82, 53.78893, 9.42576),
 (25524, 'Gnutz', 3005, 82, 54.13333, 9.81667),
-(25527, 'Goel', 3005, 82, 54.2835, 10.94036),
+(25527, 'Goel', 3005, 82, 54.2835, 10.94036);
+INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (25586, 'Grebin', 3005, 82, 54.2, 10.5),
 (25597, 'Gremersdorf', 3005, 82, 54.33333, 10.93333),
-(25731, 'Grömitz', 3005, 82, 54.15, 10.96667);
-INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(25731, 'Grömitz', 3005, 82, 54.15, 10.96667),
 (25733, 'Grönwohld', 3005, 82, 53.64162, 10.40784),
 (25622, 'Groß Grönau', 3005, 82, 53.8, 10.75),
 (25626, 'Groß Kummerfeld', 3005, 82, 54.05, 10.08333),
@@ -6972,6 +6975,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (26618, 'Kirchheim', 3015, 82, 50.88333, 11.01667),
 (26638, 'Kirchworbis', 3015, 82, 51.41122, 10.39625),
 (26671, 'Kleinfurra', 3015, 82, 51.41556, 10.76454),
+(28221, 'Kleinschmalkalden', 3015, 82, 50.79631, 10.47489),
 (26681, 'Kleinwenden', 3015, 82, 51.41611, 10.65902),
 (26682, 'Klettbach', 3015, 82, 50.91667, 11.15),
 (26816, 'Kölleda', 3015, 82, 51.18745, 11.24488),
@@ -7042,12 +7046,11 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (28122, 'Oppurg', 3015, 82, 50.71065, 11.65289),
 (28126, 'Orlamünde', 3015, 82, 50.77486, 11.51929),
 (28207, 'Oßmanstedt', 3015, 82, 51.01815, 11.42746),
-(28221, 'Pappenheim', 3015, 82, 50.79631, 10.47489),
-(28318, 'Plaue', 3015, 82, 50.77835, 10.89969),
+(28318, 'Plaue', 3015, 82, 50.77835, 10.89969);
+INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (28417, 'Pölzig', 3015, 82, 50.95, 12.2),
 (28350, 'Ponitz', 3015, 82, 50.85762, 12.42309),
-(28420, 'Pößneck', 3015, 82, 50.69358, 11.59229);
-INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(28420, 'Pößneck', 3015, 82, 50.69358, 11.59229),
 (28394, 'Probstzella', 3015, 82, 50.53333, 11.38333),
 (28472, 'Ranis', 3015, 82, 50.66132, 11.56912),
 (28481, 'Rastenberg', 3015, 82, 51.17496, 11.42029),

@@ -20,6 +20,17 @@
   emoji: "🇫🇮"
   states:
     -
+      name: "Åland Islands"
+      native: "Åland"
+      code: "01"
+      iso3166_2: "FI-01"
+      type: "region"
+      type_es: "región"
+      latitude: 60.25
+      longitude: 20
+      cities:
+        []
+    -
       name: "Central Finland"
       native: "Suomen keskus"
       code: "08"
@@ -334,6 +345,10 @@
           latitude: 60.30672
           longitude: 22.30097
         -
+          name: "Pargas"
+          latitude: 60.29972
+          longitude: 22.3004
+        -
           name: "Perniö"
           latitude: 60.2
           longitude: 23.13333
@@ -405,10 +420,6 @@
           name: "Vahto"
           latitude: 60.6
           longitude: 22.3
-        -
-          name: "Väståboland"
-          latitude: 60.29972
-          longitude: 22.3004
         -
           name: "Västanfjärd"
           latitude: 60.05
@@ -901,7 +912,14 @@
       latitude: 62.9370461
       longitude: 27.4942995
       cities:
-        []
+        -
+          name: "Kuopio"
+          latitude: 62.89238
+          longitude: 27.67703
+        -
+          name: "Varkaus"
+          latitude: 62.31533
+          longitude: 27.873
     -
       name: "Ostrobothnia"
       native: "Ostrobothnia"
@@ -1845,6 +1863,10 @@
           latitude: 60.12381
           longitude: 24.43853
         -
+          name: "Klaukkala"
+          latitude: 60.38244
+          longitude: 24.751
+        -
           name: "Koukkuniemi"
           latitude: 60.15261
           longitude: 24.76467
@@ -1916,6 +1938,10 @@
           name: "Raaseporin"
           latitude: 60.00273
           longitude: 23.55499
+        -
+          name: "Raseborg"
+          latitude: 59.97735
+          longitude: 23.43967
         -
           name: "Ruotsinpyhtää"
           latitude: 60.5268

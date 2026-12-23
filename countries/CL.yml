@@ -326,6 +326,10 @@
           latitude: -37.28333333
           longitude: -71.95
         -
+          name: "Villa Mercedes"
+          latitude: -37.40421
+          longitude: -71.97949
+        -
           name: "Yumbel"
           latitude: -37.0982
           longitude: -72.56084
@@ -406,8 +410,8 @@
       iso3166_2: "CL-AR"
       type: "region"
       type_es: "región"
-      latitude: -40.9071314
-      longitude: -73.157326
+      latitude: -38.9
+      longitude: -72.66666667
       cities:
         -
           name: "Angol"
@@ -482,6 +486,10 @@
           latitude: -38.74451
           longitude: -72.95025
         -
+          name: "Nueva Toltén"
+          latitude: -39.17852
+          longitude: -73.16448
+        -
           name: "Padre Las Casas"
           latitude: -38.76666667
           longitude: -72.6
@@ -517,10 +525,6 @@
           name: "Teodoro Schmidt"
           latitude: -38.96666667
           longitude: -73.05
-        -
-          name: "Toltén"
-          latitude: -39.17852
-          longitude: -73.16448
         -
           name: "Traiguén"
           latitude: -38.2496
@@ -902,6 +906,10 @@
           latitude: -52.71666667
           longitude: -69.25
         -
+          name: "Puerto Williams"
+          latitude: -54.93355
+          longitude: -67.60963
+        -
           name: "Punta Arenas"
           latitude: -53.1627
           longitude: -70.9081
@@ -1156,13 +1164,33 @@
       longitude: -70.6205518
       cities:
         -
+          name: "Buin"
+          latitude: -33.73257
+          longitude: -70.74281
+        -
           name: "Colina"
           latitude: -33.2
           longitude: -70.68333333
         -
+          name: "El Monte"
+          latitude: -33.67969
+          longitude: -70.98482
+        -
+          name: "Lampa"
+          latitude: -33.2863
+          longitude: -70.87561
+        -
           name: "Melipilla"
           latitude: -33.68909
           longitude: -71.21528
+        -
+          name: "Paine"
+          latitude: -33.80796
+          longitude: -70.74109
+        -
+          name: "Peñaflor"
+          latitude: -33.60627
+          longitude: -70.87649
         -
           name: "Puente Alto"
           latitude: -33.61169
@@ -1264,6 +1292,10 @@
           latitude: -33.45
           longitude: -71.66666667
         -
+          name: "Hanga Roa"
+          latitude: -27.15253
+          longitude: -109.42438
+        -
           name: "Hijuelas"
           latitude: -32.8
           longitude: -71.16666667
@@ -1273,8 +1305,8 @@
           longitude: -109.29749
         -
           name: "Juan Fernández"
-          latitude: -30.0256427
-          longitude: -82.0519208
+          latitude: -33.61666667
+          longitude: -78.86666667
         -
           name: "La Calera"
           latitude: -32.78333333

@@ -30,6 +30,10 @@
       longitude: 26.2154174
       cities:
         -
+          name: "Bobonong"
+          latitude: -21.96554
+          longitude: 28.43625
+        -
           name: "Gobojango"
           latitude: -21.8327
           longitude: 28.72882
@@ -157,6 +161,10 @@
           name: "Tonota"
           latitude: -21.44236
           longitude: 27.46153
+        -
+          name: "Tutume"
+          latitude: -20.4943
+          longitude: 27.03479
     -
       name: "Chobe"
       native: "Chobe"
@@ -167,7 +175,10 @@
       latitude: -18.5
       longitude: 25
       cities:
-        []
+        -
+          name: "Kasane"
+          latitude: -17.80165
+          longitude: 25.16024
     -
       name: "Francistown"
       native: "Francistown"
@@ -277,8 +288,8 @@
           longitude: 26.15
         -
           name: "Pilane"
-          latitude: -24.45
-          longitude: 26.13333
+          latitude: -24.405
+          longitude: 26.085
     -
       name: "Kweneng"
       native: "Kweneng"
@@ -449,6 +460,10 @@
           name: "Ramotswa"
           latitude: -24.87158
           longitude: 25.86989
+        -
+          name: "Tlokweng"
+          latitude: -24.66861
+          longitude: 25.97111
     -
       name: "Southern"
       native: "Southern"
@@ -834,7 +849,7 @@
       longitude: 28.0579408
       cities:
         -
-          name: "Leribe"
+          name: "Hlotse"
           latitude: -28.87185
           longitude: 28.04501
         -
@@ -979,7 +994,7 @@
           latitude: -22.41667
           longitude: 14.96667
         -
-          name: "Hentiesbaai"
+          name: "Henties Bay"
           latitude: -22.11667
           longitude: 14.28333
         -
@@ -1102,7 +1117,10 @@
       latitude: -18.256111
       longitude: 18.970201
       cities:
-        []
+        -
+          name: "Nkurenkuru"
+          latitude: -17.64182
+          longitude: 18.61966
     -
       name: "Khomas"
       native: "Khomas"
@@ -1169,6 +1187,10 @@
       latitude: -17.5877369
       longitude: 16.7737955
       cities:
+        -
+          name: "Eenhana"
+          latitude: -17.48535
+          longitude: 16.3294
         -
           name: "Oshikango"
           latitude: -17.4
@@ -1349,6 +1371,10 @@
           latitude: -32.55895
           longitude: 27.45919
         -
+          name: "Barkly East"
+          latitude: -30.9683
+          longitude: 27.59567
+        -
           name: "Bhisho"
           latitude: -32.84721
           longitude: 27.44218
@@ -1377,6 +1403,10 @@
           latitude: -32.16422
           longitude: 25.61918
         -
+          name: "Dimbaza"
+          latitude: -32.83483
+          longitude: 27.21742
+        -
           name: "Dordrecht"
           latitude: -31.372
           longitude: 27.04878
@@ -1385,29 +1415,41 @@
           latitude: -33.01529
           longitude: 27.91162
         -
-          name: "Elliot"
-          latitude: -31.33333
-          longitude: 27.85
-        -
           name: "Fort Beaufort"
           latitude: -32.77477
           longitude: 26.63376
+        -
+          name: "Gonubie"
+          latitude: -32.94433
+          longitude: 28.01496
+        -
+          name: "Gqeberha"
+          latitude: -33.96109
+          longitude: 25.61494
         -
           name: "Graaff-Reinet"
           latitude: -32.25215
           longitude: 24.53075
         -
-          name: "Grahamstown"
-          latitude: -33.30422
-          longitude: 26.53276
+          name: "Humansdorp"
+          latitude: -34.02903
+          longitude: 24.76912
         -
           name: "Ilinge"
           latitude: -31.97676
           longitude: 27.04267
         -
+          name: "Jeffreys Bay"
+          latitude: -34.04526
+          longitude: 24.92146
+        -
           name: "Joe Gqabi"
           latitude: -30.94178
           longitude: 27.06053
+        -
+          name: "Khowa"
+          latitude: -31.33333
+          longitude: 27.85
         -
           name: "Kirkwood"
           latitude: -33.39829
@@ -1417,9 +1459,21 @@
           latitude: -34.00333
           longitude: 24.73142
         -
+          name: "KwaNojoli"
+          latitude: -32.72173
+          longitude: 25.58804
+        -
           name: "Lady Frere"
           latitude: -31.70312
           longitude: 27.2329
+        -
+          name: "Makhanda"
+          latitude: -33.30422
+          longitude: 26.53276
+        -
+          name: "Mdantsane"
+          latitude: -32.93324
+          longitude: 27.77656
         -
           name: "Middelburg"
           latitude: -31.49285
@@ -1429,9 +1483,17 @@
           latitude: -31.39675
           longitude: 26.36246
         -
+          name: "Mount Ayliff"
+          latitude: -30.80821
+          longitude: 29.36644
+        -
           name: "Mthatha"
           latitude: -31.58893
           longitude: 28.78443
+        -
+          name: "Ndevana"
+          latitude: -32.90769
+          longitude: 27.50973
         -
           name: "Nelson Mandela Bay Metropolitan"
           latitude: -33.80399
@@ -1445,10 +1507,6 @@
           latitude: -33.58601
           longitude: 26.88329
         -
-          name: "Port Elizabeth"
-          latitude: -33.96109
-          longitude: 25.61494
-        -
           name: "Port Saint John’s"
           latitude: -31.62291
           longitude: 29.54477
@@ -1461,13 +1519,13 @@
           latitude: -31.89756
           longitude: 26.87533
         -
-          name: "Somerset East"
-          latitude: -32.72173
-          longitude: 25.58804
-        -
           name: "Stutterheim"
           latitude: -32.57076
           longitude: 27.42396
+        -
+          name: "Tlokoeng"
+          latitude: -30.69268
+          longitude: 28.5061
         -
           name: "Uitenhage"
           latitude: -33.75757
@@ -1515,6 +1573,10 @@
           latitude: -28.70008
           longitude: 26.45968
         -
+          name: "Bultfontein"
+          latitude: -28.28756
+          longitude: 26.14996
+        -
           name: "Clocolan"
           latitude: -28.91367
           longitude: 27.56555
@@ -1526,6 +1588,14 @@
           name: "Fezile Dabi"
           latitude: -27.33918
           longitude: 27.71927
+        -
+          name: "Ficksburg"
+          latitude: -28.872
+          longitude: 27.87506
+        -
+          name: "Fouriesburg"
+          latitude: -28.61961
+          longitude: 28.20966
         -
           name: "Frankfort"
           latitude: -27.27888
@@ -1571,6 +1641,10 @@
           latitude: -27.8791
           longitude: 27.91348
         -
+          name: "Mamafubedu"
+          latitude: -27.66606
+          longitude: 28.13132
+        -
           name: "Mangaung Metropolitan"
           latitude: -29.15627
           longitude: 26.35116
@@ -1578,6 +1652,10 @@
           name: "Marquard"
           latitude: -28.66449
           longitude: 27.43048
+        -
+          name: "Odendaalsrus"
+          latitude: -27.87394
+          longitude: 26.69072
         -
           name: "Parys"
           latitude: -26.9033
@@ -1610,6 +1688,10 @@
           name: "Theunissen"
           latitude: -28.41098
           longitude: 26.70107
+        -
+          name: "Trompsburg"
+          latitude: -30.03363
+          longitude: 25.78041
         -
           name: "Ventersburg"
           latitude: -28.08561
@@ -1733,6 +1815,22 @@
           latitude: -26.1989
           longitude: 28.31262
         -
+          name: "Etwatwa"
+          latitude: -26.12516
+          longitude: 28.45472
+        -
+          name: "Fochville"
+          latitude: -26.48862
+          longitude: 27.49387
+        -
+          name: "Ga-Rankuwa"
+          latitude: -25.61692
+          longitude: 27.99471
+        -
+          name: "Germiston"
+          latitude: -26.215
+          longitude: 28.164
+        -
           name: "Heidelberg"
           latitude: -26.50476
           longitude: 28.35921
@@ -1801,7 +1899,7 @@
           latitude: -26.25
           longitude: 28.4
         -
-          name: "Tembisa"
+          name: "Thembisa"
           latitude: -25.99636
           longitude: 28.2268
         -
@@ -1863,6 +1961,10 @@
           latitude: -28.76197
           longitude: 31.89329
         -
+          name: "eMuziwezinto"
+          latitude: -30.31002
+          longitude: 30.66275
+        -
           name: "Eshowe"
           latitude: -28.88649
           longitude: 31.4699
@@ -1870,6 +1972,10 @@
           name: "eSikhaleni"
           latitude: -28.87097
           longitude: 31.89961
+        -
+          name: "Estcourt"
+          latitude: -29.01269
+          longitude: 29.86619
         -
           name: "eThekwini Metropolitan"
           latitude: -29.8667
@@ -1895,6 +2001,14 @@
           latitude: -29.27326
           longitude: 31.14253
         -
+          name: "Ixopo"
+          latitude: -30.15
+          longitude: 30.08333
+        -
+          name: "King Cetshwayo District Municipality"
+          latitude: -28.70046
+          longitude: 31.51527
+        -
           name: "Kokstad"
           latitude: -30.54723
           longitude: 29.42412
@@ -1903,15 +2017,23 @@
           latitude: -29.32816
           longitude: 31.28954
         -
+          name: "Ladysmith"
+          latitude: -28.55874
+          longitude: 29.77896
+        -
           name: "Margate"
           latitude: -30.8636
           longitude: 30.37052
+        -
+          name: "Mkuze"
+          latitude: -27.61641
+          longitude: 32.03861
         -
           name: "Mondlo"
           latitude: -27.98299
           longitude: 30.71769
         -
-          name: "Mooirivier"
+          name: "Mooi River"
           latitude: -29.20824
           longitude: 29.9946
         -
@@ -1927,6 +2049,10 @@
           latitude: -28.41789
           longitude: 32.18483
         -
+          name: "Ncotshane"
+          latitude: -27.342
+          longitude: 31.58
+        -
           name: "Ndwedwe"
           latitude: -29.51686
           longitude: 30.92687
@@ -1935,9 +2061,17 @@
           latitude: -27.75796
           longitude: 29.9318
         -
+          name: "Ntuzuma"
+          latitude: -29.739
+          longitude: 30.949
+        -
           name: "Pietermaritzburg"
           latitude: -29.61679
           longitude: 30.39278
+        -
+          name: "Pinetown"
+          latitude: -29.82068
+          longitude: 30.88674
         -
           name: "Port Shepstone"
           latitude: -30.74137
@@ -1955,6 +2089,10 @@
           latitude: -30.28666
           longitude: 30.75316
         -
+          name: "Shakaskraal"
+          latitude: -29.44931
+          longitude: 31.21532
+        -
           name: "Sisonke"
           latitude: -30.11082
           longitude: 29.66009
@@ -1962,6 +2100,10 @@
           name: "Sundumbili"
           latitude: -29.13371
           longitude: 31.39752
+        -
+          name: "Tongaat"
+          latitude: -29.57366
+          longitude: 31.11552
         -
           name: "Ugu"
           latitude: -30.54365
@@ -1987,10 +2129,6 @@
           latitude: -28.7192
           longitude: 29.65799
         -
-          name: "uThungulu"
-          latitude: -28.70046
-          longitude: 31.51527
-        -
           name: "Utrecht"
           latitude: -27.65862
           longitude: 30.32166
@@ -2013,9 +2151,9 @@
       longitude: 29.3959199
       cities:
         -
-          name: "Bochum"
-          latitude: -23.28609
-          longitude: 29.13964
+          name: "Amandelbult"
+          latitude: -24.81811
+          longitude: 27.29659
         -
           name: "Capricorn"
           latitude: -23.48163
@@ -2037,9 +2175,17 @@
           latitude: -24.2
           longitude: 29.5
         -
+          name: "Lephalale"
+          latitude: -23.66607
+          longitude: 27.74477
+        -
           name: "Louis Trichardt"
           latitude: -23.04385
           longitude: 29.90319
+        -
+          name: "Malamulele"
+          latitude: -22.97111
+          longitude: 30.67361
         -
           name: "Mankoeng"
           latitude: -23.9
@@ -2052,6 +2198,10 @@
           name: "Mokopane"
           latitude: -24.19436
           longitude: 29.00974
+        -
+          name: "Mookgophong"
+          latitude: -24.51667
+          longitude: 28.71667
         -
           name: "Mopani"
           latitude: -23.76661
@@ -2077,6 +2227,10 @@
           latitude: -24.82806
           longitude: 29.83803
         -
+          name: "Senwabarwana"
+          latitude: -23.28609
+          longitude: 29.13964
+        -
           name: "Thabazimbi"
           latitude: -24.59165
           longitude: 27.41155
@@ -2092,6 +2246,10 @@
           name: "Tzaneen"
           latitude: -23.83322
           longitude: 30.16351
+        -
+          name: "Vaalwater"
+          latitude: -24.2957
+          longitude: 28.11415
         -
           name: "Vhembe"
           latitude: -22.75467
@@ -2123,10 +2281,6 @@
           latitude: -25.78842
           longitude: 31.05319
         -
-          name: "Belfast"
-          latitude: -25.68991
-          longitude: 30.03504
-        -
           name: "Bethal"
           latitude: -26.45794
           longitude: 29.46553
@@ -2151,6 +2305,10 @@
           latitude: -25.351
           longitude: 31.361
         -
+          name: "eMakhazeni"
+          latitude: -25.68991
+          longitude: 30.03504
+        -
           name: "eMbalenhle"
           latitude: -26.53333
           longitude: 29.06667
@@ -2167,6 +2325,10 @@
           latitude: -26.15881
           longitude: 29.71528
         -
+          name: "Kinross"
+          latitude: -26.41663
+          longitude: 29.08668
+        -
           name: "Komatipoort"
           latitude: -25.43321
           longitude: 31.95478
@@ -2175,17 +2337,25 @@
           latitude: -26.27391
           longitude: 29.2253
         -
+          name: "Leslie"
+          latitude: -26.36737
+          longitude: 28.9189
+        -
           name: "Lydenburg"
           latitude: -25.09598
           longitude: 30.44393
         -
+          name: "Matsulu"
+          latitude: -25.52297
+          longitude: 31.35693
+        -
+          name: "Mbombela"
+          latitude: -25.47448
+          longitude: 30.97033
+        -
           name: "Middelburg"
           latitude: -25.77507
           longitude: 29.46482
-        -
-          name: "Nelspruit"
-          latitude: -25.47448
-          longitude: 30.97033
         -
           name: "Nkangala"
           latitude: -25.71222
@@ -2194,6 +2364,10 @@
           name: "Piet Retief"
           latitude: -27.00706
           longitude: 30.81323
+        -
+          name: "Sabie"
+          latitude: -25.0999
+          longitude: 30.78001
         -
           name: "Secunda"
           latitude: -26.55
@@ -2206,6 +2380,10 @@
           name: "Standerton"
           latitude: -26.93366
           longitude: 29.24152
+        -
+          name: "Trichardt"
+          latitude: -26.49155
+          longitude: 29.22878
         -
           name: "Volksrust"
           latitude: -27.36541
@@ -2253,17 +2431,17 @@
           latitude: -26.63765
           longitude: 24.27462
         -
-          name: "Fochville"
-          latitude: -26.48862
-          longitude: 27.49387
+          name: "Hartbeesfontein"
+          latitude: -26.76566
+          longitude: 26.42024
         -
-          name: "Ga-Rankuwa"
-          latitude: -25.61692
-          longitude: 27.99471
+          name: "Hartbeespoort"
+          latitude: -25.7287
+          longitude: 27.87
         -
-          name: "Jan Kempdorp"
-          latitude: -27.92246
-          longitude: 24.83051
+          name: "Itsoseng"
+          latitude: -26.08159
+          longitude: 25.88124
         -
           name: "Klerksdorp"
           latitude: -26.85213
@@ -2272,6 +2450,10 @@
           name: "Koster"
           latitude: -25.86301
           longitude: 26.89756
+        -
+          name: "Leeudoringstad"
+          latitude: -27.23712
+          longitude: 26.23514
         -
           name: "Lichtenburg"
           latitude: -26.152
@@ -2285,6 +2467,14 @@
           latitude: -25.44152
           longitude: 27.28165
         -
+          name: "Makwassie"
+          latitude: -27.31564
+          longitude: 25.99497
+        -
+          name: "Marikana"
+          latitude: -25.699
+          longitude: 27.47475
+        -
           name: "Mmabatho"
           latitude: -25.85
           longitude: 25.63333
@@ -2296,6 +2486,10 @@
           name: "Orkney"
           latitude: -26.98023
           longitude: 26.67272
+        -
+          name: "Ottosdal"
+          latitude: -26.80908
+          longitude: 26.00538
         -
           name: "Potchefstroom"
           latitude: -26.71667
@@ -2312,6 +2506,10 @@
           name: "Stilfontein"
           latitude: -26.84493
           longitude: 26.76829
+        -
+          name: "Ventersdorp"
+          latitude: -26.31401
+          longitude: 26.82223
         -
           name: "Vryburg"
           latitude: -26.95659
@@ -2370,6 +2568,10 @@
           name: "Fraserburg"
           latitude: -31.91566
           longitude: 21.51335
+        -
+          name: "Jan Kempdorp"
+          latitude: -27.92246
+          longitude: 24.83051
         -
           name: "John Taolo Gaetsewe"
           latitude: -27.04549
@@ -2465,6 +2667,10 @@
           latitude: -34.66739
           longitude: 20.23086
         -
+          name: "Ashton"
+          latitude: -33.83136
+          longitude: 20.05595
+        -
           name: "Atlantis"
           latitude: -33.56668
           longitude: 18.48335
@@ -2525,9 +2731,21 @@
           latitude: -33.49035
           longitude: 22.53523
         -
+          name: "Dysselsdorp"
+          latitude: -33.57565
+          longitude: 22.44391
+        -
           name: "Eden"
           latitude: -33.82139
           longitude: 22.01263
+        -
+          name: "Franschhoek"
+          latitude: -33.91075
+          longitude: 19.1198
+        -
+          name: "Gansbaai"
+          latitude: -34.58301
+          longitude: 19.35048
         -
           name: "George"
           latitude: -33.963
@@ -2536,6 +2754,10 @@
           name: "Grabouw"
           latitude: -34.15152
           longitude: 19.01509
+        -
+          name: "Groot-Brakrivier"
+          latitude: -34.04368
+          longitude: 22.22574
         -
           name: "Hardys Memories of Africa"
           latitude: -33.90539
@@ -2792,9 +3014,17 @@
           latitude: -14.06779
           longitude: 32.43917
         -
+          name: "Chama"
+          latitude: -11.21303
+          longitude: 33.1521
+        -
           name: "Chipata"
           latitude: -13.63333
           longitude: 32.65
+        -
+          name: "Katete"
+          latitude: -14.05
+          longitude: 32.08333
         -
           name: "Lundazi"
           latitude: -12.29292
@@ -2873,10 +3103,6 @@
       latitude: -11.1005259
       longitude: 31.639964
       cities:
-        -
-          name: "Chama"
-          latitude: -11.21303
-          longitude: 33.1521
         -
           name: "Chinsali"
           latitude: -10.54142
@@ -2996,6 +3222,10 @@
           latitude: -15.74092
           longitude: 26.04146
         -
+          name: "Kalomo"
+          latitude: -17.02581
+          longitude: 26.48369
+        -
           name: "Livingstone"
           latitude: -17.84194
           longitude: 25.85425
@@ -3038,8 +3268,8 @@
       iso3166_2: "ZM-01"
       type: "province"
       type_es: "provincia"
-      latitude: 6.9016086
-      longitude: 80.0087746
+      latitude: -16.05611111
+      longitude: 23.75222222
       cities:
         -
           name: "Kalabo"

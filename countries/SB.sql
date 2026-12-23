@@ -29,7 +29,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (102905, 'Tulagi', 4784, 202, -9.10306, 160.15056),
-(102902, 'Honiara', 4785, 202, -9.43333, 159.95),
+(102902, 'Honiara', 4778, 202, -9.43333, 159.95),
 (102900, 'Buala', 4780, 202, -8.14497, 159.59212),
 (102903, 'Kirakira', 4782, 202, -10.45442, 161.92045),
 (102899, 'Auki', 4783, 202, -8.76778, 160.69778),

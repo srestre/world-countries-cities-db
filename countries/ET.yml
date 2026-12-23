@@ -94,6 +94,10 @@
           latitude: 12.11667
           longitude: 37.78333
         -
+          name: "Āykel"
+          latitude: 12.55
+          longitude: 37.06667
+        -
           name: "Bahir Dar"
           latitude: 11.59364
           longitude: 37.39077
@@ -110,9 +114,17 @@
           latitude: 10.7
           longitude: 37.06667
         -
+          name: "Chagni"
+          latitude: 10.95627
+          longitude: 36.50456
+        -
           name: "Dabat"
           latitude: 12.98417
           longitude: 37.765
+        -
+          name: "Dangila"
+          latitude: 11.26667
+          longitude: 36.83333
         -
           name: "Debark’"
           latitude: 13.15611
@@ -142,7 +154,11 @@
           latitude: 10.16667
           longitude: 38.13333
         -
-          name: "Desē"
+          name: "Dembech’a"
+          latitude: 10.55
+          longitude: 37.48333
+        -
+          name: "Dessie"
           latitude: 11.13333
           longitude: 39.63333
         -
@@ -162,9 +178,25 @@
           latitude: 11.08155
           longitude: 39.74339
         -
-          name: "Lalībela"
+          name: "Lalibela"
           latitude: 12.03219
           longitude: 39.04756
+        -
+          name: "Mersa"
+          latitude: 11.66667
+          longitude: 39.65
+        -
+          name: "Metemma"
+          latitude: 12.95479
+          longitude: 36.15549
+        -
+          name: "Mot’a"
+          latitude: 11.08333
+          longitude: 37.86667
+        -
+          name: "Nefas Mewch’a"
+          latitude: 11.73333
+          longitude: 38.46667
         -
           name: "North Shewa Zone"
           latitude: 9.769
@@ -178,6 +210,10 @@
           latitude: 12.01667
           longitude: 39.63333
         -
+          name: "Sek’ot’a"
+          latitude: 12.63056
+          longitude: 39.03472
+        -
           name: "South Gondar Zone"
           latitude: 11.8385
           longitude: 38.09954
@@ -189,6 +225,10 @@
           name: "Wag Hemra Zone"
           latitude: 12.765
           longitude: 38.843
+        -
+          name: "Weldiya"
+          latitude: 11.8277
+          longitude: 39.59164
         -
           name: "Were Īlu"
           latitude: 10.58964
@@ -212,9 +252,59 @@
           latitude: 10
           longitude: 34.5
         -
+          name: "Bambesi"
+          latitude: 9.75
+          longitude: 34.73333
+        -
+          name: "Mambuk"
+          latitude: 11.28333
+          longitude: 36.21667
+        -
           name: "Metekel"
           latitude: 10.42673
           longitude: 35.71975
+    -
+      name: "Central Ethiopia"
+      native: "ማዕከላዊ ኢትዮጵያ ክልላዊ መንግስት"
+      code: "55"
+      iso3166_2: null
+      type: "region"
+      type_es: "región"
+      latitude: 7.66666667
+      longitude: 38
+      cities:
+        -
+          name: "Alaba Special Wereda"
+          latitude: 7.45347
+          longitude: 38.21189
+        -
+          name: "Butajīra"
+          latitude: 8.11667
+          longitude: 38.36667
+        -
+          name: "Guraghe Zone"
+          latitude: 8.25
+          longitude: 38
+        -
+          name: "Hadiya Zone"
+          latitude: 7.5
+          longitude: 37.75
+        -
+          name: "Hosa’ina"
+          latitude: 7.54978
+          longitude: 37.85374
+        -
+          name: "K’olīto"
+          latitude: 7.31667
+          longitude: 38.08333
+        -
+          name: "Kembata Alaba Tembaro Zone"
+          latitude: 7.27039
+          longitude: 37.77887
+        -
+          name: "Yem"
+          latitude: 7.83333
+          longitude: 37.5
     -
       name: "Dire Dawa"
       native: "አዝናኝ"
@@ -272,6 +362,10 @@
       longitude: 40.0299727
       cities:
         -
+          name: "‘Alem T’ēna"
+          latitude: 8.3
+          longitude: 38.95
+        -
           name: "Ādīs ‘Alem"
           latitude: 9.03333
           longitude: 38.4
@@ -279,6 +373,10 @@
           name: "Āgaro"
           latitude: 7.85
           longitude: 36.65
+        -
+          name: "Arsi Negele"
+          latitude: 7.3547
+          longitude: 38.67465
         -
           name: "Arsi Zone"
           latitude: 7.5
@@ -292,6 +390,14 @@
           latitude: 9.08569
           longitude: 40.86708
         -
+          name: "Āsela"
+          latitude: 7.95
+          longitude: 39.13333
+        -
+          name: "Bale Robe"
+          latitude: 7.12294
+          longitude: 40.00412
+        -
           name: "Bedelē"
           latitude: 8.456
           longitude: 36.35302
@@ -300,9 +406,17 @@
           latitude: 8.9
           longitude: 40.78333
         -
+          name: "Bek’ojī"
+          latitude: 7.53333
+          longitude: 39.25
+        -
           name: "Bishoftu"
           latitude: 8.75225
           longitude: 38.97846
+        -
+          name: "Burayu"
+          latitude: 9.03528
+          longitude: 38.66083
         -
           name: "Deder"
           latitude: 9.31168
@@ -360,9 +474,17 @@
           latitude: 7.01667
           longitude: 39.98333
         -
+          name: "Gobēsa"
+          latitude: 7.61667
+          longitude: 39.5
+        -
           name: "Gorē"
           latitude: 8.15
           longitude: 35.53333
+        -
+          name: "Guder"
+          latitude: 8.97054
+          longitude: 37.76117
         -
           name: "Guji Zone"
           latitude: 5.588
@@ -388,6 +510,10 @@
           latitude: 8.27526
           longitude: 35.75596
         -
+          name: "Īteya"
+          latitude: 8.13333
+          longitude: 39.23333
+        -
           name: "Jimma"
           latitude: 7.67344
           longitude: 36.83441
@@ -408,6 +534,10 @@
           latitude: 4.05
           longitude: 38.3
         -
+          name: "Mek’ī"
+          latitude: 8.15
+          longitude: 38.81667
+        -
           name: "Mendī"
           latitude: 9.8
           longitude: 35.1
@@ -420,6 +550,10 @@
           latitude: 8.3
           longitude: 35.58333
         -
+          name: "Mī’ēso"
+          latitude: 9.23478
+          longitude: 40.75593
+        -
           name: "Mojo"
           latitude: 8.58679
           longitude: 39.12111
@@ -428,13 +562,25 @@
           latitude: 8.55
           longitude: 39.26667
         -
+          name: "Negēlē"
+          latitude: 5.31667
+          longitude: 39.58333
+        -
           name: "Nejo"
           latitude: 9.5
           longitude: 35.5
         -
+          name: "Nek’emtē"
+          latitude: 9.08333
+          longitude: 36.55
+        -
           name: "North Shewa Zone"
           latitude: 9.66915
           longitude: 38.8124
+        -
+          name: "Sagurē"
+          latitude: 7.75
+          longitude: 39.15
         -
           name: "Sebeta"
           latitude: 8.91667
@@ -452,7 +598,7 @@
           latitude: 9.56667
           longitude: 37.1
         -
-          name: "Shashemenē"
+          name: "Shashamane"
           latitude: 7.2
           longitude: 38.6
         -
@@ -467,6 +613,10 @@
           name: "Waliso"
           latitude: 8.53417
           longitude: 37.96515
+        -
+          name: "Welench’ītī"
+          latitude: 8.66667
+          longitude: 39.43333
         -
           name: "Wenjī"
           latitude: 8.45
@@ -497,10 +647,6 @@
       latitude: 6.5
       longitude: 38.5
       cities:
-        -
-          name: "Dīla"
-          latitude: 6.41667
-          longitude: 38.31667
         -
           name: "Hāgere Selam"
           latitude: 6.48333
@@ -540,17 +686,33 @@
           latitude: 5.25
           longitude: 43
         -
+          name: "Degeh Bur"
+          latitude: 8.22056
+          longitude: 43.55722
+        -
           name: "Degehabur Zone"
           latitude: 8.25
           longitude: 43.75
+        -
+          name: "Gode"
+          latitude: 5.95056
+          longitude: 43.55186
         -
           name: "Gode Zone"
           latitude: 6
           longitude: 43.75
         -
+          name: "Hartīshēk"
+          latitude: 9.15722
+          longitude: 43.35417
+        -
           name: "Jijiga"
           latitude: 9.35
           longitude: 42.8
+        -
+          name: "Kebri Dahar"
+          latitude: 6.74
+          longitude: 44.27806
         -
           name: "Liben zone"
           latitude: 4.75
@@ -559,20 +721,20 @@
           name: "Shinile Zone"
           latitude: 10.17097
           longitude: 41.83748
+        -
+          name: "Warder"
+          latitude: 6.97444
+          longitude: 45.34083
     -
-      name: "Southern Nations, Nationalities, and Peoples"
-      native: "ደቡብ ብሔር ብሔረሰቦችና ሕዝቦች"
-      code: "SN"
-      iso3166_2: "ET-SN"
+      name: "South Ethiopia"
+      native: "ደቡብ ኢትዮጵያ ክልላዊ መንግስት"
+      code: "56"
+      iso3166_2: null
       type: "region"
       type_es: "región"
-      latitude: 6.5156911
-      longitude: 36.954107
+      latitude: 6.852949
+      longitude: 37.754543
       cities:
-        -
-          name: "Alaba Special Wereda"
-          latitude: 7.45347
-          longitude: 38.21189
         -
           name: "Arba Minch"
           latitude: 6.03333
@@ -590,9 +752,9 @@
           latitude: 6.96667
           longitude: 37.86667
         -
-          name: "Butajīra"
-          latitude: 8.11667
-          longitude: 38.36667
+          name: "Dīla"
+          latitude: 6.4125
+          longitude: 38.31166667
         -
           name: "Felege Neway"
           latitude: 6.3
@@ -606,33 +768,13 @@
           latitude: 5.65
           longitude: 37.36667
         -
-          name: "Guraghe Zone"
-          latitude: 8.25
-          longitude: 38
-        -
-          name: "Hadiya Zone"
-          latitude: 7.5
-          longitude: 37.75
-        -
-          name: "Hosa’ina"
-          latitude: 7.54978
-          longitude: 37.85374
-        -
           name: "Jinka"
           latitude: 5.65
           longitude: 36.65
         -
-          name: "K’olīto"
-          latitude: 7.31667
-          longitude: 38.08333
-        -
-          name: "Kembata Alaba Tembaro Zone"
-          latitude: 7.27039
-          longitude: 37.77887
-        -
           name: "Konso"
-          latitude: 5.25
-          longitude: 37.48333
+          latitude: 5.34166667
+          longitude: 37.44166667
         -
           name: "Lobuni"
           latitude: 4.83333
@@ -649,10 +791,6 @@
           name: "Wolayita Zone"
           latitude: 6.84312
           longitude: 37.70051
-        -
-          name: "Yem"
-          latitude: 7.83333
-          longitude: 37.5
     -
       name: "Southwest Ethiopia Peoples"
       native: "ደቡብ ምዕራብ የኢትዮጵያ ሕዝቦች"
@@ -698,13 +836,29 @@
           latitude: 14.277
           longitude: 39.462
         -
+          name: "Adwa"
+          latitude: 14.16347
+          longitude: 38.89924
+        -
+          name: "Alamata"
+          latitude: 12.416
+          longitude: 39.55971
+        -
           name: "Axum"
           latitude: 14.12109
           longitude: 38.72337
         -
+          name: "Idaga Hamus"
+          latitude: 14.18722
+          longitude: 39.56389
+        -
           name: "Inda Silasē"
           latitude: 14.10307
           longitude: 38.28289
+        -
+          name: "Intich’o"
+          latitude: 14.27889
+          longitude: 39.15
         -
           name: "Korem"
           latitude: 12.50583

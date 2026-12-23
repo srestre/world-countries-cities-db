@@ -1,7 +1,10 @@
 country_iso2,country_name,country_name_es,region,region_es,subregion,subregion_es,state_code,state_name,state_type,state_type_es,city_name,latitude,longitude
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Barič,44.6507,20.25941
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Bečmen,44.77983,20.20577
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Belgrade,44.80401,20.46513
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Boljevci,44.72355,20.22348
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Dobanovci,44.82631,20.22487
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Grabovac,44.60049,20.08539
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Lazarevac,44.38534,20.2557
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Mala Moštanica,44.63834,20.306
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Obrenovac,44.65486,20.20017
@@ -12,7 +15,6 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,c
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Stepojevac,44.51278,20.295
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Stubline,44.57476,20.13477
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Surčin,44.79306,20.28028
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Tabanović,44.82018,19.64128
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Ugrinovci,44.87635,20.18763
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Umka,44.67806,20.30472
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,00,Belgrade,city,ciudad,Velika Moštanica,44.66486,20.35395
@@ -25,16 +27,17 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,14,Bor,district,di
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,14,Bor,district,distrito,Majdanpek,44.4252547,21.8092733
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,14,Bor,district,distrito,Negotin,44.2181618,22.4516206
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Golubac,44.6355216,21.5952559
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Klenje,44.80794,19.43508
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Kučevo,44.4893875,21.6349977
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Malo Crniće,44.5401398,21.1980262
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Petrovac na Mlavi,44.3539737,21.2805067
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Požarevac,44.62133,21.18782
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Radenka,44.58345,21.76469
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Ševica,44.50883,21.72296
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Turija,44.52273,21.63945
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Veliko Gradište,44.7519641,21.4628213
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Žabari,44.3852213,21.0449872
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,11,Braničevo,district,distrito,Žagubica,44.1554445,21.6931799
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,02,Central Banat,district,distrito,Aleksandrovo,45.63755,20.59288
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,02,Central Banat,district,distrito,Aradac,45.38346,20.30137
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,02,Central Banat,district,distrito,Banatski Despotovac,45.36606,20.66407
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,02,Central Banat,district,distrito,Banatski Dvor,45.51866,20.51146
@@ -91,7 +94,6 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,23,Jablanica,distr
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,23,Jablanica,district,distrito,Medveđa,42.8327856,21.533889
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,23,Jablanica,district,distrito,Vlasotince,42.9664898,22.0939966
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,09,Kolubara,district,distrito,Gornja Bukovica,44.33987,19.81368
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,09,Kolubara,district,distrito,Joševa,44.58772,19.40967
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,09,Kolubara,district,distrito,Lajkovac,44.3680995,20.1411036
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,09,Kolubara,district,distrito,Ljig,44.2228104,20.2138996
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,09,Kolubara,district,distrito,Mionica,44.2559528,20.0596617
@@ -114,12 +116,17 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Dobrić,44.70224,19.57931
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Donji Dobrić,44.61183,19.33109
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Draginje,44.53302,19.7625
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Drenovac,44.86649,19.70943
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Dublje,44.80117,19.50902
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Glušci,44.89021,19.54913
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Jadranska Lešnica,44.5973,19.35209
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Jarebice,44.53995,19.42418
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Jelenča,44.727,19.735
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Jevremovac,44.72172,19.66364
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Joševa,44.58772,19.40967
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Klenje,44.80794,19.43508
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Koceljeva,44.4629934,19.7868054
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Kozjak,45.18264,20.86381
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Krivaja,44.55021,19.59153
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Krupanj,44.36556,19.36194
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Lešnica,44.6525,19.31
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Lipnički Šor,44.58058,19.26572
@@ -139,6 +146,7 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Ševarice,44.86704,19.66006
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Sinošević,44.61503,19.63601
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Štitar,44.79415,19.59529
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Tabanović,44.82018,19.64128
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Tršić,44.49502,19.2649
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Uzveće,44.87861,19.60356
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,08,Mačva,district,distrito,Vladimirci,44.61472,19.78528
@@ -148,7 +156,6 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,17,Moravica,distri
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,17,Moravica,district,distrito,Ivanjica,43.583665,20.2155694
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,17,Moravica,district,distrito,Lučani,43.8585493,20.1166175
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,17,Moravica,district,distrito,Prislonica,43.95223,20.43521
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,20,Nišava,district,distrito,Aleksandrovo,45.63755,20.59288
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,20,Nišava,district,distrito,Aleksinac,43.5525548,21.6311332
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,20,Nišava,district,distrito,Doljevac,43.2226265,21.7628833
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,20,Nišava,district,distrito,Gadžin Han,43.2305349,22.0131253
@@ -157,7 +164,6 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,20,Nišava,distric
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,20,Nišava,district,distrito,Ražanj,43.7092473,21.4113126
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,20,Nišava,district,distrito,Svrljig,43.4693758,21.8047277
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,01,North Bačka,district,distrito,Bačka Topola,45.81516,19.6318
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,01,North Bačka,district,distrito,Krivaja,44.55021,19.59153
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,01,North Bačka,district,distrito,Mali Iđoš,45.7140624,19.5867858
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,01,North Bačka,district,distrito,Subotica,46.1,19.66667
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Ada,45.7860409,19.8478856
@@ -167,6 +173,7 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,dis
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Bašaid,45.64102,20.41434
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Čoka,45.9425,20.14333
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Gornji Breg,45.91995,20.01766
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Iđoš,45.82648,20.31791
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Jazovo,45.89876,20.2213
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Kanjiža,46.06667,20.05
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Kikinda,45.82972,20.46528
@@ -181,7 +188,6 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,dis
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Sajan,45.84227,20.27815
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Sanad,45.97596,20.10816
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Senta,45.9275,20.07722
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,03,North Banat,district,distrito,Tiszahegyes,45.82648,20.31791
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,24,Pčinja,district,distrito,Biljača,42.35518,21.74781
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,24,Pčinja,district,distrito,Bosilegrad,42.5023374,22.4194044
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,24,Pčinja,district,distrito,Bujanovac,42.4567548,21.7472647
@@ -190,6 +196,7 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,24,Pčinja,distric
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,24,Pčinja,district,distrito,Radovnica,42.43364,22.22861
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,24,Pčinja,district,distrito,Rajince,42.3787,21.69591
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,24,Pčinja,district,distrito,Samoljica,42.38445,21.73708
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,24,Pčinja,district,distrito,Sumulicë,42.38682,21.734
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,24,Pčinja,district,distrito,Surdulica,42.6900819,22.1559905
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,24,Pčinja,district,distrito,Trgovište,42.3565985,22.0235102
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,24,Pčinja,district,distrito,Vladičin Han,42.7073832,22.0441392
@@ -200,17 +207,13 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,22,Pirot,district,
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,22,Pirot,district,distrito,Bela Palanka,43.2142107,22.2989844
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,22,Pirot,district,distrito,Dimitrovgrad,43.0214083,22.7395098
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,22,Pirot,district,distrito,Pirot,43.17528,22.59278
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,22,Pirot,district,distrito,Sumulicë,42.38682,21.734
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,10,Podunavlje,district,distrito,Lugavčina,44.52314,21.07083
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,10,Podunavlje,district,distrito,Smederevo,44.66436,20.92763
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,10,Podunavlje,district,distrito,Smederevska Palanka,44.36548,20.95885
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,10,Podunavlje,district,distrito,Velika Plana,44.3257876,20.9703228
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,13,Pomoravlje,district,distrito,Ćuprija,43.9275,21.37
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,13,Pomoravlje,district,distrito,Despotovac,44.0947262,21.3991349
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,13,Pomoravlje,district,distrito,Drenovac,44.86649,19.70943
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,13,Pomoravlje,district,distrito,Dublje,44.80117,19.50902
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,13,Pomoravlje,district,distrito,Duboka,44.52223,21.7603
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,13,Pomoravlje,district,distrito,Grabovac,44.60049,20.08539
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,13,Pomoravlje,district,distrito,Jagodina,43.97713,21.26121
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,13,Pomoravlje,district,distrito,Paraćin,43.86083,21.40778
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,13,Pomoravlje,district,distrito,Rekovac,43.8657725,21.0287754
@@ -222,7 +225,6 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,19,Rasina,district
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,19,Rasina,district,distrito,Kruševac,43.58,21.33389
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,19,Rasina,district,distrito,Trstenik,43.61694,21.0025
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,19,Rasina,district,distrito,Varvarin,43.7230694,21.3409852
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,18,Raška,district,distrito,Jarebice,44.53995,19.42418
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,18,Raška,district,distrito,Kraljevo,43.72583,20.68944
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,18,Raška,district,distrito,Novi Pazar,43.13667,20.51222
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,18,Raška,district,distrito,Raška,43.26694,20.65278
@@ -258,7 +260,6 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,06,South Bačka,di
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,06,South Bačka,district,distrito,Stepanovićevo,45.41369,19.7
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,06,South Bačka,district,distrito,Temerin,45.4281743,19.8137948
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,06,South Bačka,district,distrito,Titel,45.20611,20.29444
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,06,South Bačka,district,distrito,Turija,44.52273,21.63945
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,06,South Bačka,district,distrito,Veternik,45.25446,19.7588
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,06,South Bačka,district,distrito,Vilovo,45.24859,20.15521
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,06,South Bačka,district,distrito,Vrbas,45.57139,19.64083
@@ -281,6 +282,7 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,04,South Banat,dis
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,04,South Banat,district,distrito,Jermenovci,45.18635,21.0455
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,04,South Banat,district,distrito,Kovačica,45.11167,20.62139
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,04,South Banat,district,distrito,Kovin,44.7475,20.97611
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,04,South Banat,district,distrito,Kozjak,45.18264,20.86381
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,04,South Banat,district,distrito,Kuštilj,45.03487,21.37989
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,04,South Banat,district,distrito,Lokve,45.15198,21.03073
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,04,South Banat,district,distrito,Margita,45.21598,21.17527
@@ -316,6 +318,7 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,07,Srem,district,d
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,07,Srem,district,distrito,Jarak,44.91843,19.75477
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,07,Srem,district,distrito,Klenak,44.78846,19.71004
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,07,Srem,district,distrito,Krčedin,45.13871,20.13308
+RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,07,Srem,district,distrito,Kupinovo,44.70708,20.04959
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,07,Srem,district,distrito,Ljukovo,45.02604,20.02737
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,07,Srem,district,distrito,Mačvanska Mitrovica,44.96739,19.59314
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,07,Srem,district,distrito,Nikinci,44.85017,19.82321
@@ -350,7 +353,6 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,12,Šumadija,distr
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,12,Šumadija,district,distrito,Topola,44.2520489,20.6686305
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,21,Toplica,district,distrito,Blace,43.2987419,21.2484485
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,21,Toplica,district,distrito,Ðurići,43.82533,19.41233
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,21,Toplica,district,distrito,Kupinovo,44.70708,20.04959
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,21,Toplica,district,distrito,Kuršumlija,43.1378428,21.2430921
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,21,Toplica,district,distrito,Prokuplje,43.23417,21.58806
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,21,Toplica,district,distrito,Žitorađa,43.1849275,21.6164132
@@ -370,7 +372,6 @@ RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,05,West Bačka,dis
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,05,West Bačka,district,distrito,Sonta,45.59427,19.09719
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,05,West Bačka,district,distrito,Stanišić,45.93895,19.16709
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,15,Zaječar,district,distrito,Boljevac,43.8311432,21.9215862
-RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,15,Zaječar,district,distrito,Boljevci,44.72355,20.22348
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,15,Zaječar,district,distrito,Knjazevac,43.56634,22.25701
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,15,Zaječar,district,distrito,Sokobanja,43.6343146,21.8244259
 RS,Serbia,Serbia,Europe,Europa,Southern Europe,Europa del Sur,15,Zaječar,district,distrito,Zaječar,43.69917,21.98778

@@ -1,5 +1,5 @@
 -
-  name: "Palestinian Territory Occupied"
+  name: "Palestine"
   name_es: "Palestina"
   native: "فلسطين"
   iso2: "PS"
@@ -266,7 +266,7 @@
           latitude: 32.3852361
           longitude: 35.3028793
     -
-      name: "Jericho "
+      name: "Jericho"
       native: "أريحا"
       code: "JRH"
       iso3166_2: "PS-JRH"
@@ -319,8 +319,12 @@
           longitude: 35.1802353
         -
           name: "East Jerusalem"
-          latitude: 31.7965043
-          longitude: 35.0105434
+          latitude: 31.78336
+          longitude: 35.23388
+        -
+          name: "Har Adar"
+          latitude: 31.82754
+          longitude: 35.13093
         -
           name: "Hizma"
           latitude: 31.8364954
@@ -481,8 +485,8 @@
       cities:
         -
           name: "Al Qarya as Suwaydiya"
-          latitude: 31.3231655
-          longitude: 34.2015753
+          latitude: 31.32363
+          longitude: 34.22078
         -
           name: "Al-Bayuk"
           latitude: 31.2634786
@@ -545,6 +549,10 @@
           name: "Kharbatha al-Misbah"
           latitude: 31.8853003
           longitude: 35.0514733
+        -
+          name: "Modiin Ilit"
+          latitude: 31.93221
+          longitude: 35.04416
         -
           name: "Ni'lin"
           latitude: 31.9468773

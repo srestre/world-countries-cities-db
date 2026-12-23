@@ -7,9 +7,9 @@
   numeric_code: "178"
   phonecode: "242"
   capital: "Brazzaville"
-  currency: "CDF"
-  currency_name: "Congolese Franc"
-  currency_symbol: "FC"
+  currency: "XAF"
+  currency_name: "Central African CFA franc"
+  currency_symbol: "FCFA"
   tld: ".cg"
   region: "Africa"
   region_es: "África"
@@ -30,13 +30,29 @@
       longitude: 13.3972129
       cities:
         -
+          name: "Bouansa"
+          latitude: -4.21861
+          longitude: 13.76167
+        -
           name: "Kayes"
           latitude: -4.20493
           longitude: 13.28608
         -
+          name: "Loutété"
+          latitude: -4.29611
+          longitude: 13.85083
+        -
           name: "Madingou"
           latitude: -4.15361
           longitude: 13.55
+        -
+          name: "Mouyondzi"
+          latitude: -3.99437
+          longitude: 13.92719
+        -
+          name: "Nkayi"
+          latitude: -4.18396
+          longitude: 13.2859
     -
       name: "Brazzaville"
       native: "Brazzaville"
@@ -69,6 +85,10 @@
           name: "Owando"
           latitude: -0.48193
           longitude: 15.89988
+        -
+          name: "Oyo"
+          latitude: -1.165
+          longitude: 15.97
     -
       name: "Cuvette-Ouest"
       native: "Cuvette-Ouest"
@@ -93,7 +113,10 @@
       latitude: -4.1960964
       longitude: 11.9104388
       cities:
-        []
+        -
+          name: "Loango"
+          latitude: -4.65602
+          longitude: 11.81032
     -
       name: "Lékoumou"
       native: "Chambre à coucher"
@@ -118,6 +141,10 @@
       latitude: 1.6788828
       longitude: 17.4747723
       cities:
+        -
+          name: "Bétou"
+          latitude: 3.055
+          longitude: 18.51722
         -
           name: "Impfondo"
           latitude: 1.61804

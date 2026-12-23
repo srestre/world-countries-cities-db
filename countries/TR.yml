@@ -91,8 +91,8 @@
           longitude: 35.79949
         -
           name: "Yüreğir"
-          latitude: 36.99205
-          longitude: 35.45402
+          latitude: 36.97439
+          longitude: 35.35916
     -
       name: "Adıyaman"
       native: "Adıyaman"
@@ -103,6 +103,10 @@
       latitude: 37.78936
       longitude: 38.3141101
       cities:
+        -
+          name: "Adıyaman"
+          latitude: 37.76441
+          longitude: 38.27629
         -
           name: "Besni"
           latitude: 37.69278
@@ -123,10 +127,6 @@
           name: "Kâhta"
           latitude: 37.78552
           longitude: 38.6237
-        -
-          name: "Merkez"
-          latitude: 37.74454
-          longitude: 38.26801
         -
           name: "Samsat"
           latitude: 37.58194
@@ -149,6 +149,10 @@
       latitude: 38.6852729
       longitude: 30.6427411
       cities:
+        -
+          name: "Afyonkarahisar"
+          latitude: 38.75805556
+          longitude: 30.53861111
         -
           name: "Başmakçı"
           latitude: 37.89722
@@ -201,10 +205,6 @@
           name: "Kızılören"
           latitude: 38.25806
           longitude: 30.15167
-        -
-          name: "Merkez"
-          latitude: 38.79698
-          longitude: 30.51951
         -
           name: "Sandıklı"
           latitude: 38.46472
@@ -278,6 +278,10 @@
           latitude: 38.87484
           longitude: 33.91674
         -
+          name: "Aksaray"
+          latitude: 38.3686
+          longitude: 34.0297
+        -
           name: "Eskil"
           latitude: 38.41158
           longitude: 33.41994
@@ -289,10 +293,6 @@
           name: "Güzelyurt"
           latitude: 38.27722
           longitude: 34.37194
-        -
-          name: "Merkez"
-          latitude: 38.3706
-          longitude: 34.02843
         -
           name: "Ortaköy"
           latitude: 38.73728
@@ -316,6 +316,10 @@
       longitude: 35.8329148
       cities:
         -
+          name: "Amasya"
+          latitude: 40.65333
+          longitude: 35.83306
+        -
           name: "Göynücek"
           latitude: 40.39917
           longitude: 35.525
@@ -327,10 +331,6 @@
           name: "Hamamözü"
           latitude: 40.79539
           longitude: 35.03367
-        -
-          name: "Merkez"
-          latitude: 40.61939
-          longitude: 35.87016
         -
           name: "Merzifon"
           latitude: 40.88348
@@ -359,8 +359,8 @@
           longitude: 33.08614
         -
           name: "Altındağ"
-          latitude: 40.0011
-          longitude: 32.97022
+          latitude: 39.96673
+          longitude: 32.92254
         -
           name: "Ankara"
           latitude: 39.9034367
@@ -683,8 +683,8 @@
           longitude: 28.05167
         -
           name: "Kuşadası"
-          latitude: 37.86014
-          longitude: 27.25713
+          latitude: 37.8632398
+          longitude: 27.266873
         -
           name: "Kuyucak"
           latitude: 37.9133
@@ -721,8 +721,8 @@
           longitude: 27.88639
         -
           name: "Ayvalık"
-          latitude: 39.31927
-          longitude: 26.69341
+          latitude: 39.31666667
+          longitude: 26.7
         -
           name: "Balya"
           latitude: 39.74861
@@ -832,6 +832,10 @@
       longitude: 41.2573924
       cities:
         -
+          name: "Batman"
+          latitude: 37.88738
+          longitude: 41.13221
+        -
           name: "Beşiri"
           latitude: 37.91573
           longitude: 41.2865
@@ -847,10 +851,6 @@
           name: "Kozluk"
           latitude: 38.19249
           longitude: 41.48705
-        -
-          name: "Merkez"
-          latitude: 37.84362
-          longitude: 41.18341
         -
           name: "Sason"
           latitude: 38.32767
@@ -980,6 +980,10 @@
           latitude: 38.7489
           longitude: 42.48007
         -
+          name: "Bitlis"
+          latitude: 38.40115
+          longitude: 42.10784
+        -
           name: "Güroymak"
           latitude: 38.5758
           longitude: 42.01558
@@ -987,10 +991,6 @@
           name: "Hizan"
           latitude: 38.22498
           longitude: 42.4183
-        -
-          name: "Merkez"
-          latitude: 38.31702
-          longitude: 42.10065
         -
           name: "Mutki"
           latitude: 38.40624
@@ -1068,6 +1068,10 @@
           latitude: 37.45917
           longitude: 30.595
         -
+          name: "Burdur"
+          latitude: 37.71666667
+          longitude: 30.28333333
+        -
           name: "Çavdır"
           latitude: 37.16483
           longitude: 29.69937
@@ -1088,10 +1092,6 @@
           latitude: 37.35222
           longitude: 30.06306
         -
-          name: "Merkez"
-          latitude: 37.62762
-          longitude: 30.20408
-        -
           name: "Tefenni"
           latitude: 37.30968
           longitude: 29.77538
@@ -1109,6 +1109,10 @@
       latitude: 40.1825734
       longitude: 29.0675039
       cities:
+        -
+          name: "Bursa"
+          latitude: 40.19559
+          longitude: 29.06013
         -
           name: "Büyükorhan"
           latitude: 39.78223
@@ -1167,16 +1171,16 @@
           longitude: 29.30889
         -
           name: "Osmangazi"
-          latitude: 40.15644
-          longitude: 29.08753
+          latitude: 40.19671
+          longitude: 29.05935
         -
           name: "Yenişehir"
           latitude: 40.26444
           longitude: 29.65306
         -
           name: "Yıldırım"
-          latitude: 40.19567
-          longitude: 29.0364
+          latitude: 40.18851
+          longitude: 29.10974
     -
       name: "Çanakkale"
       native: "Çanakkale"
@@ -1207,6 +1211,10 @@
           name: "Çan"
           latitude: 40.03328
           longitude: 27.05236
+        -
+          name: "Çanakkale"
+          latitude: 40.15552
+          longitude: 26.41271
         -
           name: "Eceabat"
           latitude: 40.18416
@@ -1315,6 +1323,10 @@
           name: "Boğazkale"
           latitude: 40.03031
           longitude: 34.61745
+        -
+          name: "Çorum"
+          latitude: 40.54889
+          longitude: 34.95333
         -
           name: "Dodurga"
           latitude: 40.85489
@@ -1457,8 +1469,8 @@
       cities:
         -
           name: "Bağlar"
-          latitude: 37.91068
-          longitude: 40.22627
+          latitude: 37.91375
+          longitude: 40.20584
         -
           name: "Bismil"
           latitude: 37.84514
@@ -1479,6 +1491,10 @@
           name: "Dicle"
           latitude: 38.36571
           longitude: 40.0645
+        -
+          name: "Diyarbakır"
+          latitude: 37.91363
+          longitude: 40.21721
         -
           name: "Eğil"
           latitude: 38.25748
@@ -1638,6 +1654,10 @@
           latitude: 38.56866
           longitude: 38.81634
         -
+          name: "Elazığ"
+          latitude: 38.66666667
+          longitude: 39.21666667
+        -
           name: "Karakoçan"
           latitude: 38.95178
           longitude: 40.02706
@@ -1653,10 +1673,6 @@
           name: "Maden"
           latitude: 38.39354
           longitude: 39.67252
-        -
-          name: "Merkez"
-          latitude: 38.6679
-          longitude: 39.21567
         -
           name: "Palu"
           latitude: 38.69135
@@ -1733,6 +1749,10 @@
           name: "Çat"
           latitude: 39.61055
           longitude: 40.97851
+        -
+          name: "Erzurum"
+          latitude: 39.90861
+          longitude: 41.27694
         -
           name: "Hınıs"
           latitude: 39.35766
@@ -1882,6 +1902,10 @@
           latitude: 37.42559
           longitude: 37.78175
         -
+          name: "Gaziantep"
+          latitude: 37.05944
+          longitude: 37.3825
+        -
           name: "İslahiye"
           latitude: 36.96528
           longitude: 36.70972
@@ -1956,6 +1980,10 @@
           latitude: 41.06436
           longitude: 39.14274
         -
+          name: "Giresun"
+          latitude: 40.9
+          longitude: 38.41666667
+        -
           name: "Görele"
           latitude: 41.03083
           longitude: 39.00306
@@ -1967,10 +1995,6 @@
           name: "Keşap"
           latitude: 40.91387
           longitude: 38.51442
-        -
-          name: "Merkez"
-          latitude: 40.8266
-          longitude: 38.36085
         -
           name: "Piraziz"
           latitude: 40.92244
@@ -1998,6 +2022,10 @@
       longitude: 39.384968
       cities:
         -
+          name: "Gümüşhane"
+          latitude: 40.46001
+          longitude: 39.47176
+        -
           name: "Kelkit"
           latitude: 40.12682
           longitude: 39.43424
@@ -2009,10 +2037,6 @@
           name: "Kürtün"
           latitude: 40.69516
           longitude: 39.09468
-        -
-          name: "Merkez"
-          latitude: 40.46843
-          longitude: 39.67441
         -
           name: "Şiran"
           latitude: 40.19064
@@ -2079,8 +2103,8 @@
           longitude: 36.19489
         -
           name: "Defne"
-          latitude: 36.23739
-          longitude: 36.16364
+          latitude: 36.1951853
+          longitude: 36.1476639
         -
           name: "Dörtyol"
           latitude: 36.83917
@@ -2137,8 +2161,8 @@
           longitude: 44.519167
         -
           name: "Karakoyunlu"
-          latitude: 39.87036
-          longitude: 43.63014
+          latitude: 39.97058
+          longitude: 44.17678
         -
           name: "Merkez"
           latitude: 39.92371
@@ -2313,8 +2337,8 @@
           longitude: 28.6825162
         -
           name: "Kadıköy"
-          latitude: 40.98229
-          longitude: 29.09032
+          latitude: 40.97882
+          longitude: 29.08268
         -
           name: "Kâğıthane"
           latitude: 41.08319
@@ -2325,8 +2349,8 @@
           longitude: 29.2119
         -
           name: "Küçükçekmece"
-          latitude: 41.06947
-          longitude: 28.76983
+          latitude: 40.99104
+          longitude: 28.77123
         -
           name: "Maltepe"
           latitude: 40.9589
@@ -2353,16 +2377,16 @@
           longitude: 28.1989
         -
           name: "Şişli"
-          latitude: 41.12514
-          longitude: 29.00013
+          latitude: 41.06046
+          longitude: 28.98717
         -
           name: "Sultanbeyli"
           latitude: 40.95264
           longitude: 29.26797
         -
           name: "Sultangazi"
-          latitude: 41.21792
-          longitude: 28.7174
+          latitude: 41.10652
+          longitude: 28.86847
         -
           name: "Tuzla"
           latitude: 40.86368
@@ -2395,8 +2419,8 @@
           longitude: 27.04375
         -
           name: "Balçova"
-          latitude: 38.37302
-          longitude: 27.08714
+          latitude: 38.39201
+          longitude: 27.04258
         -
           name: "Bayındır"
           latitude: 38.21741
@@ -3009,8 +3033,8 @@
       cities:
         -
           name: "Başiskele"
-          latitude: 40.64574
-          longitude: 29.90015
+          latitude: 40.7129276
+          longitude: 29.9286975
         -
           name: "Çayırova"
           latitude: 40.82784
@@ -3033,8 +3057,8 @@
           longitude: 29.43068
         -
           name: "Gölcük"
-          latitude: 40.70323
-          longitude: 29.87216
+          latitude: 40.71501
+          longitude: 29.81824
         -
           name: "İzmit"
           latitude: 40.77521
@@ -3295,8 +3319,8 @@
           longitude: 37.92882
         -
           name: "Kale"
-          latitude: 39.03333
-          longitude: 38
+          latitude: 38.41538
+          longitude: 38.77092
         -
           name: "Kuluncak"
           latitude: 38.87656
@@ -3596,9 +3620,9 @@
           latitude: 39.1465
           longitude: 42.53536
         -
-          name: "Merkez"
-          latitude: 38.83793
-          longitude: 41.48332
+          name: "Muş"
+          latitude: 38.73163
+          longitude: 41.48482
         -
           name: "Varto"
           latitude: 39.17375
@@ -3638,9 +3662,9 @@
           latitude: 39.23204
           longitude: 34.85585
         -
-          name: "Merkez"
-          latitude: 38.60039
-          longitude: 34.68537
+          name: "Nevşehir"
+          latitude: 38.625
+          longitude: 34.71222222
         -
           name: "Ürgüp"
           latitude: 38.57342
@@ -3946,6 +3970,10 @@
       longitude: 35.9683338
       cities:
         -
+          name: "19 Mayıs"
+          latitude: 41.51188
+          longitude: 36.07298
+        -
           name: "Alaçam"
           latitude: 41.61563
           longitude: 35.60632
@@ -3989,10 +4017,6 @@
           name: "Ladik"
           latitude: 40.91056
           longitude: 35.89194
-        -
-          name: "Ondokuzmayıs"
-          latitude: 41.51188
-          longitude: 36.07298
         -
           name: "Salıpazarı"
           latitude: 41.09352
@@ -4041,16 +4065,16 @@
           longitude: 40.05
         -
           name: "Eyyübiye"
-          latitude: 37.21434
-          longitude: 38.79358
+          latitude: 37.1483185
+          longitude: 38.7829952
         -
           name: "Halfeti"
           latitude: 37.24529
           longitude: 37.86874
         -
           name: "Haliliye"
-          latitude: 37.14144
-          longitude: 38.79599
+          latitude: 37.1674869
+          longitude: 38.7955597
         -
           name: "Harran"
           latitude: 36.86
@@ -4061,8 +4085,8 @@
           longitude: 38.95505
         -
           name: "Karaköprü"
-          latitude: 37.18029
-          longitude: 38.81109
+          latitude: 37.20361
+          longitude: 38.79944
         -
           name: "Siverek"
           latitude: 37.75503
@@ -4125,8 +4149,8 @@
       cities:
         -
           name: "Ayancık"
-          latitude: 41.95
-          longitude: 34.583333
+          latitude: 41.94472
+          longitude: 34.58611
         -
           name: "Boyabat"
           latitude: 41.46889
@@ -4145,16 +4169,16 @@
           longitude: 34.91838
         -
           name: "Gerze"
-          latitude: 41.81
-          longitude: 35.19027778
-        -
-          name: "Merkez"
-          latitude: 41.91835
-          longitude: 35.00687
+          latitude: 41.76666667
+          longitude: 35.16666667
         -
           name: "Saraydüzü"
           latitude: 41.33722222
           longitude: 34.85361111
+        -
+          name: "Sinop"
+          latitude: 42.02683
+          longitude: 35.16253
         -
           name: "Türkeli"
           latitude: 41.94777778
@@ -4214,13 +4238,13 @@
           latitude: 40.30184
           longitude: 37.82336
         -
-          name: "Merkez"
-          latitude: 39.71613
-          longitude: 36.97695
-        -
           name: "Şarkışla"
           latitude: 39.35186
           longitude: 36.40976
+        -
+          name: "Sivas"
+          latitude: 39.71613
+          longitude: 36.97695
         -
           name: "Suşehri"
           latitude: 40.16005
@@ -4295,8 +4319,8 @@
           longitude: 27.8
         -
           name: "Ergene"
-          latitude: 40.85953
-          longitude: 27.27081
+          latitude: 41.1877355
+          longitude: 27.7677796
         -
           name: "Hayrabolu"
           latitude: 41.21311
@@ -4329,6 +4353,10 @@
           name: "Süleymanpaşa"
           latitude: 40.9799
           longitude: 27.30377
+        -
+          name: "Tekirdağ"
+          latitude: 40.9781
+          longitude: 27.51101
     -
       name: "Tokat"
       native: "Tokat"
@@ -4447,8 +4475,8 @@
           longitude: 40.25918
         -
           name: "Ortahisar"
-          latitude: 40.88029
-          longitude: 39.88998
+          latitude: 41
+          longitude: 39.7167
         -
           name: "Şalpazarı"
           latitude: 40.93826
@@ -4492,10 +4520,6 @@
           latitude: 39.01783
           longitude: 39.60064
         -
-          name: "Merkez"
-          latitude: 39.17114
-          longitude: 39.5557
-        -
           name: "Nazımiye"
           latitude: 39.17952
           longitude: 39.82805
@@ -4511,6 +4535,10 @@
           name: "Pülümür"
           latitude: 39.48662
           longitude: 39.89874
+        -
+          name: "Tunceli"
+          latitude: 39.09921
+          longitude: 39.54351
     -
       name: "Uşak"
       native: "Uşak"
@@ -4534,10 +4562,6 @@
           latitude: 38.32083
           longitude: 29.53028
         -
-          name: "Merkez"
-          latitude: 38.68463
-          longitude: 29.29455
-        -
           name: "Sivaslı"
           latitude: 38.49944
           longitude: 29.68361
@@ -4545,6 +4569,10 @@
           name: "Ulubey"
           latitude: 38.41987
           longitude: 29.29129
+        -
+          name: "Uşak"
+          latitude: 38.68333333
+          longitude: 29.4
     -
       name: "Van"
       native: "Van"
@@ -4589,8 +4617,8 @@
           longitude: 43.40991
         -
           name: "İpekyolu"
-          latitude: 38.49041
-          longitude: 43.3469
+          latitude: 38.490264
+          longitude: 43.397307
         -
           name: "Muradiye"
           latitude: 38.97889
@@ -4607,6 +4635,10 @@
           name: "Tuşba"
           latitude: 38.521178
           longitude: 43.349093
+        -
+          name: "Van"
+          latitude: 38.49457
+          longitude: 43.38323
     -
       name: "Yalova"
       native: "Yalova"
@@ -4634,13 +4666,13 @@
           latitude: 40.64538
           longitude: 29.1245
         -
-          name: "Merkez"
-          latitude: 40.65501
-          longitude: 29.27693
-        -
           name: "Termal"
           latitude: 40.61381
           longitude: 29.18049
+        -
+          name: "Yalova"
+          latitude: 40.65501
+          longitude: 29.27693
     -
       name: "Yozgat"
       native: "Yozgat"
@@ -4746,6 +4778,6 @@
           latitude: 41.43194
           longitude: 31.74583
         -
-          name: "Merkez"
+          name: "Zonguldak"
           latitude: 41.45139
           longitude: 31.79305

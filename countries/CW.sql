@@ -13,6 +13,6 @@ CREATE TABLE IF NOT EXISTS cities (
 );
 
 INSERT INTO countries (id, name, name_es, iso2, iso3, region, region_es, subregion, subregion_es, capital, currency, latitude, longitude, emoji) VALUES
-(249, 'Curaçao', 'Curaçao', 'CW', 'CUW', 'Americas', 'América', 'Caribbean', 'Caribe', 'Willemstad', 'ANG', 12.116667, -68.933333, '🇨🇼');
+(249, 'Curaçao', 'Curaçao', 'CW', 'CUW', 'Americas', 'América', 'Caribbean', 'Caribe', 'Willemstad', 'XCG', 12.116667, -68.933333, '🇨🇼');
 
 

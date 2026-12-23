@@ -118,9 +118,17 @@
           latitude: 36.7531
           longitude: 10.2294
         -
+          name: "Borj Cedria"
+          latitude: 36.69705
+          longitude: 10.38654
+        -
           name: "Hammam Lif"
           latitude: 36.7203
           longitude: 10.3261
+        -
+          name: "La Mohammedia"
+          latitude: 36.67446
+          longitude: 10.15633
         -
           name: "Mornag"
           latitude: 36.6616
@@ -195,6 +203,61 @@
           name: "Zahānah"
           latitude: 37.03959
           longitude: 10.03876
+    -
+      name: "District 1"
+      native: "الإقليم الأول"
+      code: "D1"
+      iso3166_2: null
+      type: "district"
+      type_es: "distrito"
+      latitude: 36.55276369
+      longitude: 9.05155388
+      cities:
+        []
+    -
+      name: "District 2"
+      native: "الإقليم الثاني"
+      code: "D2"
+      iso3166_2: null
+      type: "district"
+      type_es: "distrito"
+      latitude: 36.5889531
+      longitude: 10.26679026
+      cities:
+        []
+    -
+      name: "District 3"
+      native: "الإقليم الثالث"
+      code: "D3"
+      iso3166_2: null
+      type: "district"
+      type_es: "distrito"
+      latitude: 35.5631339
+      longitude: 9.57999559
+      cities:
+        []
+    -
+      name: "District 4"
+      native: "الإقليم الرابع"
+      code: "D4"
+      iso3166_2: null
+      type: "district"
+      type_es: "distrito"
+      latitude: 34.51837112
+      longitude: 9.20438457
+      cities:
+        []
+    -
+      name: "District 5"
+      native: "الإقليم الخامس"
+      code: "D5"
+      iso3166_2: null
+      type: "district"
+      type_es: "distrito"
+      latitude: 32.6714339
+      longitude: 9.73771575
+      cities:
+        []
     -
       name: "Gabès"
       native: "قابس"
@@ -484,7 +547,7 @@
           latitude: 33.82063
           longitude: 10.85394
         -
-          name: "Houmt El Souk"
+          name: "Houmt Souk"
           latitude: 33.87576
           longitude: 10.85745
         -
@@ -675,10 +738,6 @@
           name: "Zaouiet Djedidi"
           latitude: 36.65
           longitude: 10.6
-        -
-          name: "Zriba"
-          latitude: 36.35585
-          longitude: 10.206034
     -
       name: "Sfax"
       native: "صفاقس"
@@ -691,8 +750,8 @@
       cities:
         -
           name: "Agareb"
-          latitude: 34.74406
-          longitude: 10.4611
+          latitude: 34.74059
+          longitude: 10.52527
         -
           name: "Bir Ali Ben Khalifa"
           latitude: 34.73592
@@ -878,10 +937,6 @@
       longitude: 10.2127219
       cities:
         -
-          name: "Al Marsá"
-          latitude: 36.87818
-          longitude: 10.32466
-        -
           name: "Carthage"
           latitude: 36.85961
           longitude: 10.32978
@@ -890,11 +945,11 @@
           latitude: 36.81825
           longitude: 10.3052
         -
-          name: "La Mohammedia"
-          latitude: 36.67446
-          longitude: 10.15633
+          name: "La Marsa"
+          latitude: 36.87818
+          longitude: 10.32466
         -
-          name: "Sidi Bou Saïd"
+          name: "Sidi Bou Said"
           latitude: 36.8687
           longitude: 10.34174
         -
@@ -919,3 +974,7 @@
           name: "Zaghouan"
           latitude: 36.40291
           longitude: 10.14292
+        -
+          name: "Zriba"
+          latitude: 36.35585
+          longitude: 10.206034

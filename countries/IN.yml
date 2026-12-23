@@ -34,17 +34,21 @@
           latitude: 11.7
           longitude: 92.71667
         -
+          name: "Diglipur"
+          latitude: 13.26667
+          longitude: 93
+        -
           name: "Nicobar"
           latitude: 7.03002
           longitude: 93.79028
         -
-          name: "Port Blair"
-          latitude: 11.66613
-          longitude: 92.74635
-        -
           name: "South Andaman"
           latitude: 10.75776
           longitude: 92.52136
+        -
+          name: "Sri Vijaya Puram"
+          latitude: 11.66613
+          longitude: 92.74635
     -
       name: "Andhra Pradesh"
       native: "आंध्र प्रदेश"
@@ -79,6 +83,10 @@
           name: "Amalapuram"
           latitude: 16.57868
           longitude: 82.00609
+        -
+          name: "Amaravati"
+          latitude: 16.514
+          longitude: 80.516
         -
           name: "Amudalavalasa"
           latitude: 18.41025
@@ -161,8 +169,8 @@
           longitude: 80.35219
         -
           name: "Chittoor"
-          latitude: 13.41667
-          longitude: 79
+          latitude: 13.2
+          longitude: 79.11666667
         -
           name: "Chodavaram"
           latitude: 17.82884
@@ -192,15 +200,11 @@
           latitude: 15.39507
           longitude: 78.8293
         -
-          name: "East Godavari"
-          latitude: 17.83333
-          longitude: 81.83333
-        -
           name: "Elamanchili"
           latitude: 17.54907
           longitude: 82.85749
         -
-          name: "Ellore"
+          name: "Eluru"
           latitude: 16.71311
           longitude: 81.10437
         -
@@ -236,6 +240,10 @@
           latitude: 17.25823
           longitude: 81.84985
         -
+          name: "Gooty"
+          latitude: 15.11836
+          longitude: 77.63776
+        -
           name: "Gorantla"
           latitude: 13.98411
           longitude: 77.77224
@@ -256,7 +264,7 @@
           latitude: 14.15093
           longitude: 79.8521
         -
-          name: "Guntakal Junction"
+          name: "Guntakal"
           latitude: 15.17112
           longitude: 77.36244
         -
@@ -316,6 +324,10 @@
           latitude: 16.28584
           longitude: 81.25464
         -
+          name: "Kasibugga"
+          latitude: 18.75927
+          longitude: 84.41613
+        -
           name: "Kavali"
           latitude: 14.9163
           longitude: 79.99449
@@ -340,17 +352,13 @@
           latitude: 17.0162
           longitude: 81.72934
         -
-          name: "Krishna"
-          latitude: 16.66667
-          longitude: 81
-        -
           name: "Kuppam"
           latitude: 12.74931
           longitude: 78.34189
         -
           name: "Kurnool"
-          latitude: 15.58333
-          longitude: 78.33333
+          latitude: 15.82222222
+          longitude: 78.035
         -
           name: "Macherla"
           latitude: 16.47635
@@ -432,6 +440,10 @@
           latitude: 13.90742
           longitude: 79.89465
         -
+          name: "Nellimarla"
+          latitude: 18.15619
+          longitude: 83.44727
+        -
           name: "Nellore"
           latitude: 14.08333
           longitude: 79.58333
@@ -484,6 +496,10 @@
           latitude: 15.85292
           longitude: 80.16468
         -
+          name: "Payakaraopeta"
+          latitude: 17.36784
+          longitude: 82.56826
+        -
           name: "Pedana"
           latitude: 16.25582
           longitude: 81.14378
@@ -508,6 +524,14 @@
           latitude: 16.29078
           longitude: 80.26233
         -
+          name: "Piduguralla"
+          latitude: 16.47926
+          longitude: 79.88632
+        -
+          name: "Pileru"
+          latitude: 13.65584
+          longitude: 78.93854
+        -
           name: "Pippara"
           latitude: 16.71667
           longitude: 81.55
@@ -515,6 +539,10 @@
           name: "Pithapuram"
           latitude: 17.1168
           longitude: 82.25284
+        -
+          name: "Podili"
+          latitude: 15.60639
+          longitude: 79.61489
         -
           name: "Polavaram"
           latitude: 17.24754
@@ -524,13 +552,9 @@
           latitude: 16.07114
           longitude: 80.54944
         -
-          name: "Ponnuru"
-          latitude: 16.06547
-          longitude: 80.55203
-        -
-          name: "Prakasam"
-          latitude: 15.5
-          longitude: 79.5
+          name: "Poranki"
+          latitude: 16.47771
+          longitude: 80.70755
         -
           name: "Proddatur"
           latitude: 14.7502
@@ -616,6 +640,14 @@
           latitude: 15.23046
           longitude: 80.02794
         -
+          name: "Sivala East Godavari"
+          latitude: 16.75722222
+          longitude: 82.08861111
+        -
+          name: "Somandepalle"
+          latitude: 14.00774
+          longitude: 77.60846
+        -
           name: "Sompeta"
           latitude: 18.94419
           longitude: 84.58449
@@ -623,6 +655,10 @@
           name: "Srikakulam"
           latitude: 18.2989
           longitude: 83.89751
+        -
+          name: "Srikalahasti"
+          latitude: 13.75514
+          longitude: 79.70143
         -
           name: "Srisailain"
           latitude: 16.07217
@@ -651,6 +687,10 @@
           name: "Tekkali"
           latitude: 18.6057
           longitude: 84.23546
+        -
+          name: "Thenali"
+          latitude: 16.24253
+          longitude: 80.63982
         -
           name: "Tirumala"
           latitude: 13.68333
@@ -704,17 +744,9 @@
           latitude: 18.11692
           longitude: 83.41148
         -
-          name: "Vizianagaram District"
-          latitude: 18.41102
-          longitude: 83.37677
-        -
           name: "Vuyyuru"
           latitude: 16.36307
           longitude: 80.84406
-        -
-          name: "West Godavari"
-          latitude: 17
-          longitude: 81.16667
         -
           name: "Yanam"
           latitude: 16.73308
@@ -758,17 +790,21 @@
           latitude: 27.36265
           longitude: 96.34518
         -
+          name: "Daporijo"
+          latitude: 27.98611111
+          longitude: 94.22166667
+        -
           name: "Dibang Valley"
           latitude: 28.7
           longitude: 95.7
         -
-          name: "East Kameng"
-          latitude: 27.3
-          longitude: 93.05
-        -
           name: "East Siang"
           latitude: 28.12379
           longitude: 95.16339
+        -
+          name: "Hawai"
+          latitude: 27.88677
+          longitude: 96.8017
         -
           name: "Hayuliang"
           latitude: 28.07301
@@ -786,29 +822,29 @@
           latitude: 27.99983
           longitude: 93.3924
         -
-          name: "Lohit"
-          latitude: 27.84012
-          longitude: 96.19521
-        -
-          name: "Lower Dibang Valley"
-          latitude: 28.37258
-          longitude: 95.8804
-        -
-          name: "Lower Subansiri"
-          latitude: 27.62554
-          longitude: 93.93908
-        -
-          name: "Margherita"
-          latitude: 27.28482
-          longitude: 95.66796
-        -
           name: "Naharlagun"
           latitude: 27.10467
           longitude: 93.69518
         -
+          name: "Namsai"
+          latitude: 27.66904
+          longitude: 95.86395
+        -
+          name: "Pangin"
+          latitude: 28.21022
+          longitude: 94.98873
+        -
           name: "Pasighat"
           latitude: 28.06631
           longitude: 95.32678
+        -
+          name: "Roing"
+          latitude: 28.14277778
+          longitude: 95.84277778
+        -
+          name: "Seppa"
+          latitude: 27.35
+          longitude: 93.04555556
         -
           name: "Tawang"
           latitude: 27.57417
@@ -818,25 +854,9 @@
           latitude: 27.91256
           longitude: 96.12882
         -
-          name: "Tirap"
-          latitude: 27.01917
-          longitude: 95.51788
-        -
           name: "Upper Siang"
           latitude: 28.83355
           longitude: 94.91806
-        -
-          name: "Upper Subansiri"
-          latitude: 28.3
-          longitude: 94
-        -
-          name: "West Kameng"
-          latitude: 27.4
-          longitude: 92.35
-        -
-          name: "West Siang"
-          latitude: 28.4
-          longitude: 94.55
         -
           name: "Ziro"
           latitude: 27.59497
@@ -896,6 +916,10 @@
           latitude: 26.23285
           longitude: 90.2341
         -
+          name: "Biswanath Chariali"
+          latitude: 26.72577
+          longitude: 93.14659
+        -
           name: "Bokajan"
           latitude: 26.02131
           longitude: 93.77945
@@ -905,12 +929,8 @@
           longitude: 93.60052
         -
           name: "Bongaigaon"
-          latitude: 26.4603
-          longitude: 90.6464
-        -
-          name: "Cachar"
-          latitude: 24.78213
-          longitude: 92.85771
+          latitude: 26.48
+          longitude: 90.56
         -
           name: "Chabua"
           latitude: 27.48253
@@ -937,8 +957,8 @@
           longitude: 92.47808
         -
           name: "Dhemaji"
-          latitude: 27.6091
-          longitude: 94.7942
+          latitude: 27.48
+          longitude: 94.58
         -
           name: "Dhing"
           latitude: 26.46793
@@ -955,10 +975,6 @@
           name: "Digboi"
           latitude: 27.39321
           longitude: 95.61839
-        -
-          name: "Dima Hasao"
-          latitude: 25.5
-          longitude: 93
         -
           name: "Diphu"
           latitude: 25.84341
@@ -981,8 +997,8 @@
           longitude: 89.96118
         -
           name: "Goalpara"
-          latitude: 26.12791
-          longitude: 90.60974
+          latitude: 26.17
+          longitude: 90.62
         -
           name: "Gohpur"
           latitude: 26.88184
@@ -1009,8 +1025,8 @@
           longitude: 93.01744
         -
           name: "Hailakandi"
-          latitude: 24.5017
-          longitude: 92.60069
+          latitude: 24.68
+          longitude: 92.57
         -
           name: "Hajo"
           latitude: 26.2452
@@ -1029,8 +1045,8 @@
           longitude: 90.57247
         -
           name: "Jorhat"
-          latitude: 26.8
-          longitude: 94.26
+          latitude: 26.75751
+          longitude: 94.20306
         -
           name: "Kamrup"
           latitude: 26.22322
@@ -1053,12 +1069,8 @@
           longitude: 92.14722
         -
           name: "Kokrajhar"
-          latitude: 26.6
-          longitude: 90.2
-        -
-          name: "Lakhimpur"
-          latitude: 27.35
-          longitude: 94.25
+          latitude: 26.40107
+          longitude: 90.27286
         -
           name: "Lakhipur"
           latitude: 24.79281
@@ -1088,6 +1100,14 @@
           latitude: 26.44212
           longitude: 92.03047
         -
+          name: "Mankachar"
+          latitude: 25.53347
+          longitude: 89.86373
+        -
+          name: "Margherita"
+          latitude: 27.28482
+          longitude: 95.66796
+        -
           name: "Mariani"
           latitude: 26.65725
           longitude: 94.31529
@@ -1101,16 +1121,16 @@
           longitude: 92.34238
         -
           name: "Nagaon"
-          latitude: 26.35037
-          longitude: 92.69225
+          latitude: 26.34916667
+          longitude: 92.68611111
         -
           name: "Nahorkatiya"
           latitude: 27.28912
           longitude: 95.3418
         -
           name: "Nalbari"
-          latitude: 26.5
-          longitude: 91.4
+          latitude: 26.42
+          longitude: 91.43
         -
           name: "Namrup"
           latitude: 27.19395
@@ -1184,13 +1204,17 @@
           latitude: 26.48612
           longitude: 90.8859
         -
+          name: "Tangla"
+          latitude: 26.65693
+          longitude: 91.91381
+        -
           name: "Tezpur"
           latitude: 26.63333
           longitude: 92.8
         -
           name: "Tinsukia"
-          latitude: 27.6
-          longitude: 95.6
+          latitude: 27.48916667
+          longitude: 95.36
         -
           name: "Titabar"
           latitude: 26.6014
@@ -1215,16 +1239,20 @@
           longitude: 86.90247
         -
           name: "Araria"
-          latitude: 26.2
-          longitude: 87.4
+          latitude: 26.1346459
+          longitude: 87.4654062
+        -
+          name: "Areraj"
+          latitude: 26.5503
+          longitude: 84.6801
         -
           name: "Arrah"
           latitude: 25.55629
           longitude: 84.66335
         -
           name: "Arwal"
-          latitude: 25.16158
-          longitude: 84.6904
+          latitude: 25.25
+          longitude: 84.68
         -
           name: "Asarganj"
           latitude: 25.15046
@@ -1259,8 +1287,8 @@
           longitude: 86.51152
         -
           name: "Banka"
-          latitude: 24.89214
-          longitude: 86.98425
+          latitude: 24.88091
+          longitude: 86.92257
         -
           name: "Banmankhi"
           latitude: 25.88857
@@ -1330,6 +1358,10 @@
           latitude: 25.73415
           longitude: 86.98837
         -
+          name: "Bihta"
+          latitude: 25.55885
+          longitude: 84.87141
+        -
           name: "Bikramganj"
           latitude: 25.21073
           longitude: 84.25508
@@ -1343,8 +1375,8 @@
           longitude: 84.9869
         -
           name: "Buxar"
-          latitude: 25.5
-          longitude: 84.1
+          latitude: 25.56049
+          longitude: 83.98054
         -
           name: "Chakia"
           latitude: 26.41598
@@ -1367,8 +1399,8 @@
           longitude: 85.83636
         -
           name: "Darbhanga"
-          latitude: 26
-          longitude: 86
+          latitude: 26.156999
+          longitude: 85.8995065
         -
           name: "Daudnagar"
           latitude: 25.03473
@@ -1414,9 +1446,13 @@
           latitude: 25.21738
           longitude: 87.1571
         -
+          name: "Gogri Jamalpur"
+          latitude: 25.41117
+          longitude: 86.65925
+        -
           name: "Gopalganj"
-          latitude: 26.5
-          longitude: 84.33333
+          latitude: 26.47
+          longitude: 84.43
         -
           name: "Hajipur"
           latitude: 25.68544
@@ -1442,23 +1478,19 @@
           latitude: 25.21368
           longitude: 84.9871
         -
+          name: "Jainagar"
+          latitude: 26.59048
+          longitude: 86.13791
+        -
           name: "Jamalpur"
           latitude: 25.31258
           longitude: 86.48888
         -
           name: "Jamui"
-          latitude: 24.92082
-          longitude: 86.17538
+          latitude: 24.92
+          longitude: 86.22
         -
-          name: "Jaynagar"
-          latitude: 26.59048
-          longitude: 86.13791
-        -
-          name: "Jehanabad"
-          latitude: 25.20701
-          longitude: 84.99573
-        -
-          name: "Jha-Jha"
+          name: "Jhajha"
           latitude: 24.77107
           longitude: 86.37888
         -
@@ -1473,6 +1505,10 @@
           name: "Kaimur"
           latitude: 25.05077
           longitude: 83.58261
+        -
+          name: "Kantai"
+          latitude: 26.21421
+          longitude: 85.29749
         -
           name: "Kasba"
           latitude: 25.85643
@@ -1510,10 +1546,6 @@
           latitude: 25.58055
           longitude: 84.79751
         -
-          name: "Lakhisarai"
-          latitude: 25.2
-          longitude: 86.2
-        -
           name: "Lalganj"
           latitude: 25.86894
           longitude: 85.17394
@@ -1523,8 +1555,8 @@
           longitude: 86.0947
         -
           name: "Madhepura"
-          latitude: 25.8
-          longitude: 87
+          latitude: 25.91443889
+          longitude: 86.78265
         -
           name: "Madhubani"
           latitude: 26.35367
@@ -1534,9 +1566,17 @@
           latitude: 26.11017
           longitude: 84.50365
         -
+          name: "Mahnar Bazar"
+          latitude: 25.60962
+          longitude: 85.48076
+        -
           name: "Mairwa"
           latitude: 26.23218
           longitude: 84.16349
+        -
+          name: "Makhdumpur"
+          latitude: 25.06567
+          longitude: 84.97247
         -
           name: "Maner"
           latitude: 25.64602
@@ -1554,7 +1594,11 @@
           latitude: 25.35417
           longitude: 85.03195
         -
-          name: "Mohiuddi nagar"
+          name: "Mirganj"
+          latitude: 26.37345
+          longitude: 84.33489
+        -
+          name: "Mohiuddinagar"
           latitude: 25.57374
           longitude: 85.66944
         -
@@ -1562,13 +1606,13 @@
           latitude: 25.39662
           longitude: 85.9219
         -
-          name: "Monghyr"
-          latitude: 25.37459
-          longitude: 86.47455
-        -
           name: "Mothihari"
           latitude: 26.64862
           longitude: 84.91656
+        -
+          name: "Munger"
+          latitude: 25.37459
+          longitude: 86.47455
         -
           name: "Munger"
           latitude: 25.36099
@@ -1579,8 +1623,8 @@
           longitude: 86.99577
         -
           name: "Muzaffarpur"
-          latitude: 26.16667
-          longitude: 85.41667
+          latitude: 26.12
+          longitude: 85.38333333
         -
           name: "Nabinagar"
           latitude: 24.60681
@@ -1590,9 +1634,17 @@
           latitude: 25.25
           longitude: 85.58333
         -
+          name: "Narkatiaganj"
+          latitude: 27.10383
+          longitude: 84.46185
+        -
           name: "Nasriganj"
           latitude: 25.0514
           longitude: 84.32839
+        -
+          name: "Naubatpur"
+          latitude: 25.49856
+          longitude: 84.96084
         -
           name: "Naugachhia"
           latitude: 25.38807
@@ -1606,13 +1658,21 @@
           latitude: 26.31397
           longitude: 86.58537
         -
+          name: "Nohsa"
+          latitude: 25.56528
+          longitude: 85.05599
+        -
+          name: "Nokha"
+          latitude: 25.10479
+          longitude: 84.1162
+        -
           name: "Pashchim Champaran"
           latitude: 27
           longitude: 84.5
         -
           name: "Patna"
-          latitude: 25.41667
-          longitude: 85.16667
+          latitude: 25.61
+          longitude: 85.14138889
         -
           name: "Piro"
           latitude: 25.33218
@@ -1654,10 +1714,6 @@
           latitude: 25.78976
           longitude: 84.63596
         -
-          name: "Rohtas"
-          latitude: 24.97941
-          longitude: 84.02774
-        -
           name: "Rusera"
           latitude: 25.75355
           longitude: 86.02597
@@ -1674,9 +1730,9 @@
           latitude: 25.75
           longitude: 85.91667
         -
-          name: "Saran"
-          latitude: 25.91667
-          longitude: 84.75
+          name: "Sasaram"
+          latitude: 24.94942
+          longitude: 84.01645
         -
           name: "Shahbazpur"
           latitude: 26.30511
@@ -1711,8 +1767,8 @@
           longitude: 84.35609
         -
           name: "Supaul"
-          latitude: 26.25
-          longitude: 86.8
+          latitude: 26.11527
+          longitude: 86.59509
         -
           name: "Teghra"
           latitude: 25.49043
@@ -1751,12 +1807,16 @@
       name: "Chhattisgarh"
       native: "छत्तीसगढ"
       code: "CT"
-      iso3166_2: "IN-CT"
+      iso3166_2: "IN-CG"
       type: "state"
       type_es: "estado"
       latitude: 21.6637359
       longitude: 81.8406351
       cities:
+        -
+          name: "Ahiwara"
+          latitude: 21.35799
+          longitude: 81.41794
         -
           name: "Akaltara"
           latitude: 22.02463
@@ -1794,10 +1854,6 @@
           latitude: 21.27885
           longitude: 82.8267
         -
-          name: "Bastar"
-          latitude: 19.26794
-          longitude: 81.73828
-        -
           name: "Bemetara"
           latitude: 21.71556
           longitude: 81.53423
@@ -1819,8 +1875,8 @@
           longitude: 81.4285
         -
           name: "Bijapur"
-          latitude: 18.84322
-          longitude: 80.7761
+          latitude: 18.79166667
+          longitude: 80.81666667
         -
           name: "Bilaspur"
           latitude: 22.38333
@@ -1833,6 +1889,10 @@
           name: "Chhuikhadan"
           latitude: 21.52316
           longitude: 80.99788
+        -
+          name: "Dalli Rajhara"
+          latitude: 20.58573
+          longitude: 81.07501
         -
           name: "Dantewada"
           latitude: 18.899848
@@ -1882,13 +1942,17 @@
           latitude: 19.08136
           longitude: 82.02131
         -
+          name: "Jamul"
+          latitude: 21.25
+          longitude: 81.4
+        -
+          name: "Janjgir"
+          latitude: 22.0167
+          longitude: 82.5667
+        -
           name: "Janjgir"
           latitude: 22.00922
           longitude: 82.5778
-        -
-          name: "Janjgir-Champa"
-          latitude: 21.9
-          longitude: 82.7
         -
           name: "Jashpur"
           latitude: 22.78495
@@ -1897,14 +1961,6 @@
           name: "Jashpurnagar"
           latitude: 22.88783
           longitude: 84.13864
-        -
-          name: "Junagarh"
-          latitude: 19.85993
-          longitude: 82.93385
-        -
-          name: "Kabeerdham"
-          latitude: 22.1
-          longitude: 81.2
         -
           name: "Kanker"
           latitude: 20.27193
@@ -1971,16 +2027,20 @@
           longitude: 81.70181
         -
           name: "Mahasamund"
-          latitude: 21.2
-          longitude: 82.5
+          latitude: 21.1
+          longitude: 82.1
+        -
+          name: "Manendragarh"
+          latitude: 23.21337
+          longitude: 82.20232
         -
           name: "Mungeli"
           latitude: 22.06566
           longitude: 81.68543
         -
           name: "Narayanpur"
-          latitude: 19.60426
-          longitude: 81.08119
+          latitude: 19.7167
+          longitude: 81.25
         -
           name: "Narharpur"
           latitude: 20.44892
@@ -2015,12 +2075,12 @@
           longitude: 82.51707
         -
           name: "Raigarh"
-          latitude: 22.08582
-          longitude: 83.30603
+          latitude: 21.89764
+          longitude: 83.3966
         -
           name: "Raipur"
-          latitude: 21.25621
-          longitude: 81.69022
+          latitude: 21.2379468
+          longitude: 81.6336833
         -
           name: "Raj Nandgaon"
           latitude: 21.16667
@@ -2062,10 +2122,6 @@
           latitude: 22.12915
           longitude: 81.86959
         -
-          name: "Umarkot"
-          latitude: 19.66529
-          longitude: 82.20629
-        -
           name: "Uttar Bastar Kanker"
           latitude: 20.2
           longitude: 81.1
@@ -2097,8 +2153,8 @@
           longitude: 72.83236
         -
           name: "Diu"
-          latitude: 20.72081
-          longitude: 70.93989
+          latitude: 20.71499722
+          longitude: 70.98435833
         -
           name: "Silvassa"
           latitude: 20.27386
@@ -2122,6 +2178,10 @@
           latitude: 28.7982
           longitude: 77.03431
         -
+          name: "Burari"
+          latitude: 28.7557
+          longitude: 77.19941
+        -
           name: "Central Delhi"
           latitude: 28.64857
           longitude: 77.21895
@@ -2129,6 +2189,10 @@
           name: "Delhi"
           latitude: 28.65195
           longitude: 77.23149
+        -
+          name: "Delhi Cantonment"
+          latitude: 28.6
+          longitude: 77.13333
         -
           name: "Deoli"
           latitude: 28.50254
@@ -2138,9 +2202,21 @@
           latitude: 28.66242
           longitude: 77.29122
         -
+          name: "Jharoda Kalan"
+          latitude: 28.65264
+          longitude: 76.95208
+        -
           name: "Karol Bagh"
           latitude: 28.65136
           longitude: 77.19072
+        -
+          name: "Kondli"
+          latitude: 28.61167
+          longitude: 77.32667
+        -
+          name: "Mundka"
+          latitude: 28.68012
+          longitude: 77.02975
         -
           name: "Najafgarh"
           latitude: 28.60922
@@ -2186,6 +2262,10 @@
           latitude: 28.5806
           longitude: 77.0672
         -
+          name: "Tigri"
+          latitude: 28.51083333
+          longitude: 77.23888889
+        -
           name: "West Delhi"
           latitude: 28.65655
           longitude: 77.10068
@@ -2224,9 +2304,17 @@
           latitude: 15.26435
           longitude: 73.92812
         -
+          name: "Bicholim"
+          latitude: 15.59319
+          longitude: 73.94571
+        -
           name: "Calangute"
           latitude: 15.5439
           longitude: 73.7553
+        -
+          name: "Canacona"
+          latitude: 14.9959
+          longitude: 74.05056
         -
           name: "Candolim"
           latitude: 15.51807
@@ -2276,10 +2364,6 @@
           latitude: 15.27221
           longitude: 73.99242
         -
-          name: "Dicholi"
-          latitude: 15.59319
-          longitude: 73.94571
-        -
           name: "Goa Velha"
           latitude: 15.44384
           longitude: 73.88572
@@ -2300,7 +2384,7 @@
           latitude: 15.27501
           longitude: 73.95786
         -
-          name: "Mapuca"
+          name: "Mapusa"
           latitude: 15.59154
           longitude: 73.80898
         -
@@ -2376,10 +2460,6 @@
           latitude: 15.61521
           longitude: 73.7674
         -
-          name: "South Goa"
-          latitude: 15.20425
-          longitude: 74.16733
-        -
           name: "Taleigao"
           latitude: 15.46915
           longitude: 73.83285
@@ -2388,7 +2468,7 @@
           latitude: 15.59766
           longitude: 73.74496
         -
-          name: "Valpoy"
+          name: "Valpoi"
           latitude: 15.53239
           longitude: 74.13671
         -
@@ -2454,6 +2534,10 @@
           latitude: 23.11316
           longitude: 70.02671
         -
+          name: "Anklav"
+          latitude: 22.37738
+          longitude: 73.00072
+        -
           name: "Ankleshwar"
           latitude: 21.63236
           longitude: 72.99001
@@ -2461,10 +2545,6 @@
           name: "Babra"
           latitude: 21.84577
           longitude: 71.30544
-        -
-          name: "Bagasara"
-          latitude: 21.48333333
-          longitude: 70.95
         -
           name: "Bagasra"
           latitude: 21.48719
@@ -2505,6 +2585,10 @@
           name: "Bardoli"
           latitude: 21.12297
           longitude: 73.11151
+        -
+          name: "Bareja"
+          latitude: 22.84863
+          longitude: 72.59137
         -
           name: "Bavla"
           latitude: 22.83672406
@@ -2566,6 +2650,10 @@
           latitude: 21.4415
           longitude: 70.60063
         -
+          name: "Boriavi"
+          latitude: 22.61124
+          longitude: 72.93283
+        -
           name: "Borsad"
           latitude: 22.40788
           longitude: 72.89817
@@ -2585,6 +2673,10 @@
           name: "Chaloda"
           latitude: 22.8
           longitude: 72.45
+        -
+          name: "Chalthan"
+          latitude: 21.15421
+          longitude: 72.96141
         -
           name: "Champaner"
           latitude: 22.4859
@@ -2649,6 +2741,10 @@
           name: "Dayapar"
           latitude: 23.63371
           longitude: 68.90192
+        -
+          name: "Deesa"
+          latitude: 24.25612
+          longitude: 72.17928
         -
           name: "Delvada"
           latitude: 20.77544
@@ -2725,10 +2821,6 @@
           name: "Dhuwaran"
           latitude: 22.23779
           longitude: 72.7591
-        -
-          name: "Disa"
-          latitude: 24.25612
-          longitude: 72.17928
         -
           name: "Dohad"
           latitude: 22.9
@@ -2890,13 +2982,13 @@
           latitude: 21.88
           longitude: 70.03
         -
+          name: "Jodiya Bandar"
+          latitude: 22.71667
+          longitude: 70.28333
+        -
           name: "Junagadh"
           latitude: 21.25
           longitude: 70.33333
-        -
-          name: "Kachchh"
-          latitude: 23.58333
-          longitude: 70
         -
           name: "Kachholi"
           latitude: 20.83333333
@@ -2909,6 +3001,10 @@
           name: "Kadod"
           latitude: 21.21717
           longitude: 73.21972
+        -
+          name: "Kadodara"
+          latitude: 21.1616
+          longitude: 72.9623
         -
           name: "Kalavad"
           latitude: 22.20789
@@ -2983,8 +3079,8 @@
           longitude: 69.72
         -
           name: "Kheda"
-          latitude: 22.75
-          longitude: 72.83333
+          latitude: 22.75218
+          longitude: 72.68533
         -
           name: "Khedbrahma"
           latitude: 24.0299
@@ -3001,6 +3097,10 @@
           name: "Kheralu"
           latitude: 23.88534
           longitude: 72.61869
+        -
+          name: "Kim"
+          latitude: 21.40081
+          longitude: 72.92682
         -
           name: "Kodinar"
           latitude: 20.79393
@@ -3074,6 +3174,10 @@
           latitude: 23.12841
           longitude: 73.61043
         -
+          name: "Madhapar"
+          latitude: 23.23756
+          longitude: 69.69946
+        -
           name: "Madhavpur Ghed"
           latitude: 21.29929167
           longitude: 70.02513889
@@ -3085,10 +3189,6 @@
           name: "Mahemdavad"
           latitude: 22.82359
           longitude: 72.75551
-        -
-          name: "Mahesana"
-          latitude: 23.66667
-          longitude: 72.5
         -
           name: "Mahisa"
           latitude: 22.85
@@ -3254,10 +3354,6 @@
           latitude: 21.08
           longitude: 72.98
         -
-          name: "Panch Mahals"
-          latitude: 23
-          longitude: 74
-        -
           name: "Panchmahal"
           latitude: 22.6978098
           longitude: 73.5980682
@@ -3273,6 +3369,10 @@
           name: "Patan"
           latitude: 23.7
           longitude: 71.8
+        -
+          name: "Patdi"
+          latitude: 23.19602
+          longitude: 71.79171
         -
           name: "Pavi Jetpur"
           latitude: 22.34472
@@ -3442,21 +3542,21 @@
           latitude: 21.3527
           longitude: 72.03524
         -
+          name: "Talod"
+          latitude: 23.3514
+          longitude: 72.94999
+        -
           name: "Tankara"
           latitude: 22.65622
           longitude: 70.74945
-        -
-          name: "Tapi"
-          latitude: 21.12
-          longitude: 73.4
         -
           name: "Than"
           latitude: 22.57422
           longitude: 71.19942
         -
-          name: "Thangadh"
-          latitude: 22.56666667
-          longitude: 71.18333333
+          name: "Thara"
+          latitude: 23.97345
+          longitude: 71.81922
         -
           name: "Tharad"
           latitude: 24.39597
@@ -3501,6 +3601,10 @@
           name: "Utran"
           latitude: 21.23333
           longitude: 72.86667
+        -
+          name: "Vadali"
+          latitude: 23.94232
+          longitude: 73.03784
         -
           name: "Vadgam"
           latitude: 24.08333333
@@ -3633,8 +3737,8 @@
       cities:
         -
           name: "Ambala"
-          latitude: 30.32854
-          longitude: 76.9422
+          latitude: 30.37861111
+          longitude: 76.7725
         -
           name: "Asandh"
           latitude: 29.52119
@@ -3659,6 +3763,10 @@
           name: "Bawal"
           latitude: 28.07184
           longitude: 76.58312
+        -
+          name: "Bawani Khera"
+          latitude: 28.94919
+          longitude: 76.03108
         -
           name: "Beri Khas"
           latitude: 28.70146
@@ -3725,8 +3833,8 @@
           longitude: 75.67206
         -
           name: "Gurugram"
-          latitude: 28.43891
-          longitude: 77.00592
+          latitude: 28.46666667
+          longitude: 77.03333333
         -
           name: "Hansi"
           latitude: 29.10239
@@ -3780,13 +3888,21 @@
           latitude: 29.83573
           longitude: 74.9717
         -
+          name: "Kalayat"
+          latitude: 29.67665
+          longitude: 76.25561
+        -
+          name: "Kalka"
+          latitude: 30.83982
+          longitude: 76.94065
+        -
           name: "Kanina Khas"
           latitude: 28.33093
           longitude: 76.31099
         -
           name: "Karnal"
-          latitude: 29.66667
-          longitude: 76.83333
+          latitude: 29.69
+          longitude: 76.98833333
         -
           name: "Kharkhauda"
           latitude: 28.8787
@@ -3812,10 +3928,6 @@
           latitude: 28.96912
           longitude: 76.29495
         -
-          name: "Mahendragarh"
-          latitude: 28.25
-          longitude: 76.16667
-        -
           name: "Mandholi Kalan"
           latitude: 28.7085
           longitude: 75.68296
@@ -3824,7 +3936,7 @@
           latitude: 30.2022
           longitude: 77.14873
         -
-          name: "Narayangarh"
+          name: "Naraingarh"
           latitude: 30.47798
           longitude: 77.12804
         -
@@ -3853,12 +3965,12 @@
           longitude: 77.32546
         -
           name: "Panchkula"
-          latitude: 30.72883
-          longitude: 76.94716
+          latitude: 30.69444444
+          longitude: 76.85027778
         -
           name: "Panipat"
-          latitude: 29.33259
-          longitude: 76.92634
+          latitude: 29.3875
+          longitude: 76.97
         -
           name: "Pataudi"
           latitude: 28.32547
@@ -3897,8 +4009,8 @@
           longitude: 76.6183
         -
           name: "Rohtak"
-          latitude: 28.83333
-          longitude: 76.66667
+          latitude: 28.9
+          longitude: 76.56666667
         -
           name: "Safidon"
           latitude: 29.40596
@@ -3920,13 +4032,17 @@
           latitude: 29.53489
           longitude: 75.02898
         -
+          name: "Siwani"
+          latitude: 28.90909
+          longitude: 75.61469
+        -
           name: "Sohna"
           latitude: 28.24737
           longitude: 77.06544
         -
           name: "Sonipat"
-          latitude: 29
-          longitude: 76.91667
+          latitude: 28.99583333
+          longitude: 77.01138889
         -
           name: "Taoru"
           latitude: 28.21173
@@ -3935,6 +4051,10 @@
           name: "Thanesar"
           latitude: 29.97323
           longitude: 76.83214
+        -
+          name: "Tilpat"
+          latitude: 28.46513
+          longitude: 77.33285
         -
           name: "Tohana"
           latitude: 29.71332
@@ -3949,8 +4069,8 @@
           longitude: 75.87823
         -
           name: "Yamunanagar"
-          latitude: 30.23644
-          longitude: 77.30498
+          latitude: 30.12888889
+          longitude: 77.28027778
     -
       name: "Himachal Pradesh"
       native: "हिमाचल प्रदेश"
@@ -3979,8 +4099,8 @@
           longitude: 76.75663
         -
           name: "Chamba"
-          latitude: 32.57147
-          longitude: 76.10229
+          latitude: 32.55611111
+          longitude: 76.125
         -
           name: "Chaupal"
           latitude: 30.94647
@@ -3989,10 +4109,6 @@
           name: "Chowari"
           latitude: 32.4319
           longitude: 76.012
-        -
-          name: "Chuari Khas"
-          latitude: 32.43058
-          longitude: 76.01428
         -
           name: "Dagshai"
           latitude: 30.88431
@@ -4023,8 +4139,8 @@
           longitude: 76.71509
         -
           name: "Hamirpur"
-          latitude: 31.75
-          longitude: 76.5
+          latitude: 31.68
+          longitude: 76.52
         -
           name: "Jawala Mukhi"
           latitude: 31.87456
@@ -4042,17 +4158,9 @@
           latitude: 31.1
           longitude: 77.11667
         -
-          name: "Kalka"
-          latitude: 30.83982
-          longitude: 76.94065
-        -
           name: "Kangar"
           latitude: 32.09135
           longitude: 76.26267
-        -
-          name: "Kangra"
-          latitude: 32.16667
-          longitude: 76.25
         -
           name: "Kasauli"
           latitude: 30.89856
@@ -4159,16 +4267,12 @@
           longitude: 77.12362
         -
           name: "Shimla"
-          latitude: 31.16667
-          longitude: 77.58333
-        -
-          name: "Sirmaur"
-          latitude: 30.75
-          longitude: 77.5
+          latitude: 31.10333333
+          longitude: 77.17222222
         -
           name: "Solan"
-          latitude: 31.08333
-          longitude: 76.83333
+          latitude: 30.92
+          longitude: 77.12
         -
           name: "Sundarnagar"
           latitude: 31.53523
@@ -4244,13 +4348,17 @@
           latitude: 32.6106
           longitude: 74.85557
         -
+          name: "Bunjwah"
+          latitude: 33.14584
+          longitude: 75.9479
+        -
           name: "Doda"
           latitude: 33.14916
           longitude: 75.54746
         -
           name: "Ganderbal"
-          latitude: 34.29467
-          longitude: 75.19996
+          latitude: 34.23
+          longitude: 74.78
         -
           name: "Gho Brahmanan de"
           latitude: 32.5559
@@ -4285,8 +4393,8 @@
           longitude: 74.80918
         -
           name: "Kishtwar"
-          latitude: 33.52958
-          longitude: 76.01462
+          latitude: 33.32
+          longitude: 75.77
         -
           name: "Kud"
           latitude: 33.07246
@@ -4297,12 +4405,8 @@
           longitude: 75.01923
         -
           name: "Kupwara"
-          latitude: 34.53193
-          longitude: 74.26605
-        -
-          name: "Ladakh"
-          latitude: 34.33333
-          longitude: 77.41667
+          latitude: 34.54111111
+          longitude: 74.2425
         -
           name: "Magam"
           latitude: 34.09256
@@ -4316,13 +4420,13 @@
           latitude: 32.52095
           longitude: 74.79845
         -
-          name: "Padam"
-          latitude: 33.46659
-          longitude: 76.88488
-        -
           name: "Pahlgam"
           latitude: 34.01592
           longitude: 75.31899
+        -
+          name: "Pampur"
+          latitude: 34.01515
+          longitude: 74.91895
         -
           name: "Parol"
           latitude: 32.34598
@@ -4353,8 +4457,8 @@
           longitude: 74.25
         -
           name: "Ramban"
-          latitude: 33.32301
-          longitude: 75.1861
+          latitude: 33.25
+          longitude: 75.25
         -
           name: "Ramgarh"
           latitude: 33.40379
@@ -4369,8 +4473,8 @@
           longitude: 74.83242
         -
           name: "Samba"
-          latitude: 32.57523
-          longitude: 75.10929
+          latitude: 32.57
+          longitude: 75.12
         -
           name: "Shupiyan"
           latitude: 33.73067
@@ -4426,6 +4530,10 @@
       longitude: 85.2557301
       cities:
         -
+          name: "Bagbera"
+          latitude: 22.75948
+          longitude: 86.19049
+        -
           name: "Bagra"
           latitude: 23.73333
           longitude: 86.31667
@@ -4441,6 +4549,10 @@
           name: "Barwadih"
           latitude: 23.8478
           longitude: 84.11049
+        -
+          name: "Bermo"
+          latitude: 23.78781
+          longitude: 85.93526
         -
           name: "Bhojudih"
           latitude: 23.63962
@@ -4470,6 +4582,10 @@
           latitude: 22.95745
           longitude: 86.05331
         -
+          name: "Chandrapura"
+          latitude: 23.74877
+          longitude: 86.11955
+        -
           name: "Chas"
           latitude: 23.63556
           longitude: 86.16712
@@ -4482,9 +4598,17 @@
           latitude: 22.31093
           longitude: 85.27601
         -
-          name: "Daltonganj"
-          latitude: 24.03971
-          longitude: 84.0658
+          name: "Chirkunda"
+          latitude: 23.74771
+          longitude: 86.78804
+        -
+          name: "Chitarpur"
+          latitude: 23.57283
+          longitude: 85.65355
+        -
+          name: "Churi"
+          latitude: 23.65491
+          longitude: 85.01281
         -
           name: "Deogarh"
           latitude: 24.44382
@@ -4507,6 +4631,10 @@
           longitude: 87.25
         -
           name: "Garhwa"
+          latitude: 24.18
+          longitude: 83.82
+        -
+          name: "Garhwa"
           latitude: 24.07494
           longitude: 83.71023
         -
@@ -4523,8 +4651,8 @@
           longitude: 86.07162
         -
           name: "Godda"
-          latitude: 24.83333
-          longitude: 87.21667
+          latitude: 24.83
+          longitude: 87.22
         -
           name: "Gomoh"
           latitude: 23.87355
@@ -4543,8 +4671,8 @@
           longitude: 85.82523
         -
           name: "Gumla"
-          latitude: 23.08055
-          longitude: 84.53834
+          latitude: 23.04444444
+          longitude: 84.54166667
         -
           name: "Hazaribag"
           latitude: 24
@@ -4575,8 +4703,8 @@
           longitude: 86.18545
         -
           name: "Jamtara"
-          latitude: 24
-          longitude: 86.85
+          latitude: 23.95
+          longitude: 86.8
         -
           name: "Jasidih"
           latitude: 24.51379
@@ -4586,13 +4714,13 @@
           latitude: 23.74079
           longitude: 86.41456
         -
+          name: "Jhumri Tilaiya"
+          latitude: 24.4349
+          longitude: 85.52951
+        -
           name: "Jugsalai"
           latitude: 22.77668
           longitude: 86.18351
-        -
-          name: "Jumri Tilaiya"
-          latitude: 24.4349
-          longitude: 85.52951
         -
           name: "Kalikapur"
           latitude: 22.61662
@@ -4632,15 +4760,19 @@
         -
           name: "Latehar"
           latitude: 23.75
-          longitude: 84.4
+          longitude: 84.5
         -
           name: "Lohardaga"
-          latitude: 23.5
-          longitude: 84.6
+          latitude: 23.43
+          longitude: 84.68
         -
           name: "Madhupur"
           latitude: 24.27419
           longitude: 86.63929
+        -
+          name: "Maithon"
+          latitude: 23.78
+          longitude: 86.81
         -
           name: "Malkera"
           latitude: 23.78213
@@ -4650,9 +4782,17 @@
           latitude: 22.37456
           longitude: 85.19234
         -
+          name: "Medininagar"
+          latitude: 24.03971
+          longitude: 84.0658
+        -
           name: "Mugma"
           latitude: 23.77015
           longitude: 86.72746
+        -
+          name: "Muri"
+          latitude: 23.37
+          longitude: 85.86
         -
           name: "Mushabani"
           latitude: 22.51135
@@ -4690,9 +4830,21 @@
           latitude: 23.6658
           longitude: 86.43166
         -
+          name: "Patratu"
+          latitude: 23.66505
+          longitude: 85.30353
+        -
+          name: "Phusro"
+          latitude: 23.75644
+          longitude: 86.0051
+        -
           name: "Purba Singhbhum"
           latitude: 22.59238
           longitude: 86.48341
+        -
+          name: "Rajmahal"
+          latitude: 25.05
+          longitude: 87.84
         -
           name: "Ramgarh"
           latitude: 23.63073
@@ -4717,6 +4869,10 @@
           name: "Sarubera"
           latitude: 23.81813
           longitude: 85.99628
+        -
+          name: "Saunda"
+          latitude: 23.66453
+          longitude: 85.32694
         -
           name: "Sijua"
           latitude: 23.77617
@@ -4752,6 +4908,10 @@
           latitude: 13.72794
           longitude: 76.0068
         -
+          name: "Aknapur"
+          latitude: 18.38576389
+          longitude: 77.27225278
+        -
           name: "Aland"
           latitude: 17.56425
           longitude: 76.56854
@@ -4784,7 +4944,7 @@
           latitude: 13.31446
           longitude: 76.25704
         -
-          name: "Athni"
+          name: "Athani"
           latitude: 16.72613
           longitude: 75.06421
         -
@@ -4803,6 +4963,10 @@
           name: "Bagepalli"
           latitude: 13.78338
           longitude: 77.79667
+        -
+          name: "Bagewadi"
+          latitude: 16.29
+          longitude: 74.6
         -
           name: "Bail-Hongal"
           latitude: 15.8137
@@ -4837,8 +5001,8 @@
           longitude: 75.97252
         -
           name: "Belagavi"
-          latitude: 16.33333
-          longitude: 74.75
+          latitude: 15.85694444
+          longitude: 74.50444444
         -
           name: "Belluru"
           latitude: 12.9814
@@ -4877,8 +5041,12 @@
           longitude: 74.55531
         -
           name: "Bidar"
-          latitude: 18.08333
-          longitude: 77.33333
+          latitude: 17.9
+          longitude: 77.55
+        -
+          name: "Bijur"
+          latitude: 13.84388889
+          longitude: 74.63972222
         -
           name: "Bilgi"
           latitude: 16.34714
@@ -4895,10 +5063,6 @@
           name: "Byndoor"
           latitude: 13.86667
           longitude: 74.63333
-        -
-          name: "Canacona"
-          latitude: 14.9959
-          longitude: 74.05056
         -
           name: "Challakere"
           latitude: 14.318
@@ -4960,14 +5124,6 @@
           latitude: 12.72181
           longitude: 77.28149
         -
-          name: "Coondapoor"
-          latitude: 13.63126
-          longitude: 74.6902
-        -
-          name: "Dakshina Kannada"
-          latitude: 12.84
-          longitude: 75.29
-        -
           name: "Dandeli"
           latitude: 15.26667
           longitude: 74.61667
@@ -4976,15 +5132,15 @@
           latitude: 14.43
           longitude: 75.9
         -
-          name: "Devanhalli"
+          name: "Devanahalli"
           latitude: 13.24655
           longitude: 77.71183
         -
           name: "Dharwad"
-          latitude: 15.37
-          longitude: 75.14
+          latitude: 15.458981
+          longitude: 75.00779
         -
-          name: "Dod Ballapur"
+          name: "Doddaballapura"
           latitude: 13.29452
           longitude: 77.53777
         -
@@ -5012,6 +5168,10 @@
           latitude: 13.65024
           longitude: 74.67072
         -
+          name: "Gauribidanur"
+          latitude: 13.61072
+          longitude: 77.51738
+        -
           name: "Gokak"
           latitude: 16.16901
           longitude: 74.82393
@@ -5019,10 +5179,6 @@
           name: "Gokarna"
           latitude: 14.55
           longitude: 74.31667
-        -
-          name: "Goribidnur"
-          latitude: 13.61072
-          longitude: 77.51738
         -
           name: "Gorur"
           latitude: 12.82297
@@ -5076,9 +5232,17 @@
           latitude: 12.95
           longitude: 76.08333
         -
+          name: "Hatti"
+          latitude: 16.19836
+          longitude: 76.66037
+        -
           name: "Haveri"
-          latitude: 14.73732
-          longitude: 75.41062
+          latitude: 14.8
+          longitude: 75.4
+        -
+          name: "Hebbagodi"
+          latitude: 12.82632
+          longitude: 77.68085
         -
           name: "Heggadadevankote"
           latitude: 12.08809
@@ -5104,13 +5268,17 @@
           latitude: 17.77074
           longitude: 77.12519
         -
-          name: "Honavar"
-          latitude: 14.28088
-          longitude: 74.44497
-        -
           name: "Honnali"
           latitude: 14.23976
           longitude: 75.64507
+        -
+          name: "Honnavar"
+          latitude: 14.28088
+          longitude: 74.44497
+        -
+          name: "Hosadurga"
+          latitude: 13.79631
+          longitude: 76.28408
         -
           name: "Hosanagara"
           latitude: 13.91387
@@ -5120,17 +5288,13 @@
           latitude: 13.69756
           longitude: 74.95427
         -
-          name: "Hosdurga"
-          latitude: 13.79631
-          longitude: 76.28408
+          name: "Hosapete"
+          latitude: 15.26954
+          longitude: 76.3871
         -
           name: "Hoskote"
           latitude: 13.0707
           longitude: 77.79814
-        -
-          name: "Hospet"
-          latitude: 15.26954
-          longitude: 76.3871
         -
           name: "Hubballi"
           latitude: 15.34776
@@ -5147,6 +5311,10 @@
           name: "Hunsur"
           latitude: 12.30359
           longitude: 76.29275
+        -
+          name: "Hutagalli"
+          latitude: 12.34172
+          longitude: 76.58629
         -
           name: "Ilkal"
           latitude: 15.95923
@@ -5180,17 +5348,25 @@
           latitude: 15.18315
           longitude: 74.97099
         -
+          name: "Kamalapuram"
+          latitude: 15.30442
+          longitude: 76.47649
+        -
+          name: "Kamatgi"
+          latitude: 16.119
+          longitude: 75.8482
+        -
           name: "Kampli"
           latitude: 15.40626
           longitude: 76.60013
         -
-          name: "Kanakpura"
-          latitude: 12.5454089
-          longitude: 77.4132286
-        -
-          name: "Kankanhalli"
+          name: "Kanakapura"
           latitude: 12.54654
           longitude: 77.42005
+        -
+          name: "Kanakapura"
+          latitude: 12.5454089
+          longitude: 77.4132286
         -
           name: "Karkala"
           latitude: 13.21428
@@ -5225,8 +5401,8 @@
           longitude: 75.88662
         -
           name: "Kolar"
-          latitude: 13.13
-          longitude: 78.23
+          latitude: 13.13333333
+          longitude: 78.13333333
         -
           name: "Kollegal"
           latitude: 12.15449
@@ -5245,16 +5421,24 @@
           longitude: 75.36329
         -
           name: "Koppal"
-          latitude: 15.5
-          longitude: 76.2
+          latitude: 15.35
+          longitude: 76.15
         -
           name: "Koratagere"
           latitude: 13.522
           longitude: 77.2373
         -
+          name: "Kotekara"
+          latitude: 12.7929
+          longitude: 74.87217
+        -
           name: "Kotturu"
           latitude: 14.82442
           longitude: 76.22005
+        -
+          name: "Krishnarajasagara"
+          latitude: 12.43976
+          longitude: 76.38276
         -
           name: "Krishnarajpet"
           latitude: 12.66621
@@ -5275,6 +5459,10 @@
           name: "Kumta"
           latitude: 14.42853
           longitude: 74.4189
+        -
+          name: "Kundapura"
+          latitude: 13.63126
+          longitude: 74.6902
         -
           name: "Kundgol"
           latitude: 15.25612
@@ -5308,13 +5496,13 @@
           latitude: 15.46907
           longitude: 74.51906
         -
-          name: "Maddagiri"
-          latitude: 13.66035
-          longitude: 77.21239
-        -
           name: "Maddur"
           latitude: 12.58283
           longitude: 77.04294
+        -
+          name: "Madhugiri"
+          latitude: 13.66035
+          longitude: 77.21239
         -
           name: "Madikeri"
           latitude: 12.42602
@@ -5363,6 +5551,10 @@
           name: "Melukote"
           latitude: 12.66258
           longitude: 76.64861
+        -
+          name: "Mudalgi"
+          latitude: 16.33685
+          longitude: 74.96768
         -
           name: "Mudbidri"
           latitude: 13.06653
@@ -5413,8 +5605,8 @@
           longitude: 74.4845
         -
           name: "Mysuru"
-          latitude: 12.23
-          longitude: 76.42
+          latitude: 12.30861111
+          longitude: 76.65305556
         -
           name: "Nagamangala"
           latitude: 12.81939
@@ -5443,6 +5635,10 @@
           name: "Nelamangala"
           latitude: 13.09978
           longitude: 77.39364
+        -
+          name: "Nipani"
+          latitude: 16.399
+          longitude: 74.38285
         -
           name: "Nyamti"
           latitude: 14.14869
@@ -5473,14 +5669,14 @@
           longitude: 75.1106
         -
           name: "Raichur"
-          latitude: 16.16
-          longitude: 76.91
+          latitude: 16.2
+          longitude: 77.35055556
         -
           name: "Ramanagara"
           latitude: 12.65
           longitude: 77.35
         -
-          name: "Ranibennur"
+          name: "Ranebennur"
           latitude: 14.62239
           longitude: 75.62951
         -
@@ -5532,7 +5728,7 @@
           latitude: 14.97335
           longitude: 75.33724
         -
-          name: "Seram"
+          name: "Sedam"
           latitude: 17.17859
           longitude: 77.28998
         -
@@ -5543,6 +5739,10 @@
           name: "Shahpur"
           latitude: 16.69605
           longitude: 76.8422
+        -
+          name: "Shedbal"
+          latitude: 16.68916667
+          longitude: 74.75425556
         -
           name: "Shiggaon"
           latitude: 14.99053
@@ -5555,6 +5755,10 @@
           name: "Shimoga"
           latitude: 14.05
           longitude: 75.16
+        -
+          name: "Shiraguppi"
+          latitude: 16.61875
+          longitude: 74.70907
         -
           name: "Shirhatti"
           latitude: 15.23352
@@ -5657,8 +5861,8 @@
           longitude: 76.9018
         -
           name: "Tumakuru"
-          latitude: 13.5
-          longitude: 77
+          latitude: 13.34222222
+          longitude: 77.10166667
         -
           name: "Turuvekere"
           latitude: 13.16374
@@ -5676,7 +5880,7 @@
           latitude: 14.88333
           longitude: 74.58333
         -
-          name: "Vadigenhalli"
+          name: "Vijayapura"
           latitude: 13.29724
           longitude: 77.80184
         -
@@ -5684,17 +5888,21 @@
           latitude: 16.82442
           longitude: 75.71537
         -
-          name: "Virarajendrapet"
+          name: "Virajpet"
           latitude: 12.19644
           longitude: 75.80512
+        -
+          name: "Vittal"
+          latitude: 12.76325
+          longitude: 75.09896
         -
           name: "Wadi"
           latitude: 17.05183
           longitude: 76.99048
         -
           name: "Yadgir"
-          latitude: 16.73
-          longitude: 76.94
+          latitude: 16.76666667
+          longitude: 77.13333333
         -
           name: "Yelahanka"
           latitude: 13.10073
@@ -5726,6 +5934,10 @@
           latitude: 9.15595
           longitude: 76.73192
         -
+          name: "Alangad"
+          latitude: 10.10192
+          longitude: 76.29104
+        -
           name: "Alappuzha"
           latitude: 9.49004
           longitude: 76.3264
@@ -5733,10 +5945,6 @@
           name: "Aluva"
           latitude: 10.10764
           longitude: 76.35158
-        -
-          name: "Alwaye"
-          latitude: 10.10649
-          longitude: 76.35484
         -
           name: "Angamali"
           latitude: 10.19055
@@ -5758,6 +5966,14 @@
           latitude: 10.60826
           longitude: 76.1762
         -
+          name: "Ayancheri"
+          latitude: 11.62609
+          longitude: 75.67427
+        -
+          name: "Aymanam"
+          latitude: 9.60684
+          longitude: 76.50055
+        -
           name: "Azhikkal"
           latitude: 11.91524
           longitude: 75.34761
@@ -5770,13 +5986,37 @@
           latitude: 9.44203
           longitude: 76.53604
         -
+          name: "Chavara"
+          latitude: 8.96727
+          longitude: 76.54188
+        -
           name: "Chelakara"
           latitude: 10.69289
           longitude: 76.34387
         -
+          name: "Chelora"
+          latitude: 11.89494
+          longitude: 75.43959
+        -
+          name: "Chendamangalam"
+          latitude: 10.16322
+          longitude: 76.23456
+        -
+          name: "Chengamanad"
+          latitude: 10.15409
+          longitude: 76.34159
+        -
           name: "Chengannur"
           latitude: 9.31575
           longitude: 76.61513
+        -
+          name: "Cheppad"
+          latitude: 9.23458
+          longitude: 76.47326
+        -
+          name: "Cheriyamundam"
+          latitude: 10.94764
+          longitude: 75.95643
         -
           name: "Cherpulassery"
           latitude: 10.87655
@@ -5786,25 +6026,41 @@
           latitude: 9.68444
           longitude: 76.33558
         -
+          name: "Cherukunnu"
+          latitude: 11.99564
+          longitude: 75.28717
+        -
           name: "Chetwayi"
           latitude: 10.52885
           longitude: 76.04793
+        -
+          name: "Chirakkal"
+          latitude: 11.91257
+          longitude: 75.36102
         -
           name: "Chittur"
           latitude: 10.69967
           longitude: 76.7471
         -
-          name: "Cochin"
-          latitude: 9.93988
-          longitude: 76.26022
-        -
           name: "Dharmadom"
           latitude: 11.77538
           longitude: 75.46459
         -
+          name: "Edakkazhiyur"
+          latitude: 10.62276
+          longitude: 75.99651
+        -
           name: "Edakkulam"
           latitude: 10.6102
           longitude: 76.18352
+        -
+          name: "Edavilangu"
+          latitude: 10.24026
+          longitude: 76.171
+        -
+          name: "Elamkunnapuzha"
+          latitude: 10.02674
+          longitude: 76.22229
         -
           name: "Elur"
           latitude: 10.06667
@@ -5814,9 +6070,21 @@
           latitude: 9.68747
           longitude: 76.77891
         -
+          name: "Eravattur"
+          latitude: 11.58006
+          longitude: 75.73841
+        -
           name: "Ernakulam"
           latitude: 10
           longitude: 76.5
+        -
+          name: "Eruvatti"
+          latitude: 11.80621
+          longitude: 75.53023
+        -
+          name: "Ettumanoor"
+          latitude: 9.67
+          longitude: 76.57
         -
           name: "Ferokh"
           latitude: 11.17989
@@ -5825,6 +6093,10 @@
           name: "Guruvayur"
           latitude: 10.5943
           longitude: 76.0411
+        -
+          name: "Haripad"
+          latitude: 9.28358
+          longitude: 76.45519
         -
           name: "Idukki"
           latitude: 10
@@ -5838,9 +6110,21 @@
           latitude: 10.34238
           longitude: 76.21124
         -
+          name: "Iriveri"
+          latitude: 11.85586
+          longitude: 75.47362
+        -
+          name: "Iroopara"
+          latitude: 8.60747
+          longitude: 76.91494
+        -
           name: "Kadakkavoor"
           latitude: 8.67921
           longitude: 76.76714
+        -
+          name: "Kadikkad"
+          latitude: 10.67052
+          longitude: 75.97975
         -
           name: "Kalamassery"
           latitude: 10.0614
@@ -5858,13 +6142,21 @@
           latitude: 12.30814
           longitude: 75.10632
         -
+          name: "Kannapuram"
+          latitude: 11.98434
+          longitude: 75.30414
+        -
           name: "Kannavam"
           latitude: 11.8445
           longitude: 75.66266
         -
           name: "Kannur"
-          latitude: 12.16667
-          longitude: 75.33333
+          latitude: 11.86888889
+          longitude: 75.35555556
+        -
+          name: "Karthikappally"
+          latitude: 9.2568
+          longitude: 76.44871
         -
           name: "Kasaragod"
           latitude: 12.49838
@@ -5874,13 +6166,21 @@
           latitude: 9.17614
           longitude: 76.56325
         -
-          name: "Kayankulam"
+          name: "Kattipparutti"
+          latitude: 10.87385
+          longitude: 76.05348
+        -
+          name: "Kayamkulam"
           latitude: 9.18173
           longitude: 76.50093
         -
           name: "Kizhake Chalakudi"
           latitude: 10.30067
           longitude: 76.33763
+        -
+          name: "Kochi"
+          latitude: 9.93988
+          longitude: 76.26022
         -
           name: "Kodungallur"
           latitude: 10.23263
@@ -5890,21 +6190,41 @@
           latitude: 8.88113
           longitude: 76.58469
         -
+          name: "Kondotty"
+          latitude: 11.1423
+          longitude: 75.9657
+        -
+          name: "Koovappady"
+          latitude: 10.15525
+          longitude: 76.48544
+        -
           name: "Kotamangalam"
           latitude: 10.06435
           longitude: 76.62843
         -
+          name: "Kottakkal"
+          latitude: 11.00089
+          longitude: 76.00618
+        -
           name: "Kottayam"
-          latitude: 9.66667
-          longitude: 76.66667
+          latitude: 9.59166667
+          longitude: 76.52222222
         -
           name: "Kovalam"
           latitude: 8.36667
           longitude: 76.99667
         -
+          name: "Koyilandy"
+          latitude: 11.4381
+          longitude: 75.69306
+        -
           name: "Kozhikode"
-          latitude: 11.5
-          longitude: 76
+          latitude: 11.24777778
+          longitude: 75.78027778
+        -
+          name: "Kudlu"
+          latitude: 12.52979
+          longitude: 74.97881
         -
           name: "Kumbalam"
           latitude: 9.9063
@@ -5930,6 +6250,10 @@
           latitude: 10.15033
           longitude: 76.73544
         -
+          name: "Kuttippuram"
+          latitude: 10.84246
+          longitude: 76.03077
+        -
           name: "Lalam"
           latitude: 9.71667
           longitude: 76.7
@@ -5939,8 +6263,8 @@
           longitude: 75.53474
         -
           name: "Malappuram"
-          latitude: 11
-          longitude: 76.16667
+          latitude: 11.04166667
+          longitude: 76.07944444
         -
           name: "Manjeri"
           latitude: 11.12018
@@ -5970,6 +6294,14 @@
           latitude: 11.26667
           longitude: 75.91667
         -
+          name: "Mayyanad"
+          latitude: 8.83726
+          longitude: 76.64505
+        -
+          name: "Moothakunnam"
+          latitude: 10.18995
+          longitude: 76.20079
+        -
           name: "Muluppilagadu"
           latitude: 11.79788
           longitude: 75.45111
@@ -5998,15 +6330,23 @@
           latitude: 8.60267
           longitude: 77.00139
         -
+          name: "Nedumpana"
+          latitude: 8.90796
+          longitude: 76.69298
+        -
           name: "Neyyattinkara"
           latitude: 8.39854
           longitude: 77.08586
+        -
+          name: "Nilambur"
+          latitude: 11.27271
+          longitude: 76.22571
         -
           name: "Nileshwar"
           latitude: 12.25953
           longitude: 75.1352
         -
-          name: "Ottappalam"
+          name: "Ottapalam"
           latitude: 10.7735
           longitude: 76.37758
         -
@@ -6015,16 +6355,20 @@
           longitude: 76.6294
         -
           name: "Palakkad"
-          latitude: 10.775
-          longitude: 76.651
-        -
-          name: "Palghat"
           latitude: 10.77319
           longitude: 76.65366
+        -
+          name: "Pallikunnu"
+          latitude: 11.88993
+          longitude: 75.35652
         -
           name: "Panamaram"
           latitude: 11.74014
           longitude: 76.07369
+        -
+          name: "Panniyannur"
+          latitude: 11.74859
+          longitude: 75.57558
         -
           name: "Pappinissheri"
           latitude: 11.95655
@@ -6062,9 +6406,17 @@
           latitude: 10.11544
           longitude: 76.47611
         -
+          name: "Peruvallur"
+          latitude: 11.10483
+          longitude: 75.93269
+        -
           name: "Perya"
           latitude: 11.83334
           longitude: 75.85408
+        -
+          name: "Pinarayi"
+          latitude: 11.8049
+          longitude: 75.481
         -
           name: "Piravam"
           latitude: 9.86667
@@ -6082,9 +6434,21 @@
           latitude: 9.01956
           longitude: 76.92261
         -
+          name: "Punnayur"
+          latitude: 10.65207
+          longitude: 75.99512
+        -
+          name: "Puthencruz"
+          latitude: 9.97734
+          longitude: 76.41047
+        -
           name: "Ramamangalam"
           latitude: 9.93333
           longitude: 76.5
+        -
+          name: "Ramanattukara"
+          latitude: 11.17802
+          longitude: 75.86892
         -
           name: "Shertallai"
           latitude: 9.68581
@@ -6098,17 +6462,41 @@
           latitude: 12.04161
           longitude: 75.35927
         -
+          name: "Tanalur"
+          latitude: 10.95154
+          longitude: 75.90961
+        -
+          name: "Tennala"
+          latitude: 10.99342
+          longitude: 75.93504
+        -
+          name: "Thaikkattussery"
+          latitude: 9.77147
+          longitude: 76.34385
+        -
           name: "Thalassery"
           latitude: 11.74811
           longitude: 75.4929
+        -
+          name: "Thanneermukkom"
+          latitude: 9.66337
+          longitude: 76.38073
         -
           name: "Thanniyam"
           latitude: 10.41667
           longitude: 76.13333
         -
           name: "Thiruvananthapuram"
-          latitude: 8.60399
-          longitude: 76.98574
+          latitude: 8.4875
+          longitude: 76.9525
+        -
+          name: "Thodupuzha"
+          latitude: 9.89394
+          longitude: 76.72216
+        -
+          name: "Thottada"
+          latitude: 11.83851
+          longitude: 75.4208
         -
           name: "Thrissur"
           latitude: 10.51667
@@ -6117,6 +6505,10 @@
           name: "Tirur"
           latitude: 10.91368
           longitude: 75.92118
+        -
+          name: "Tirurangadi"
+          latitude: 11.04316
+          longitude: 75.92337
         -
           name: "Tiruvalla"
           latitude: 9.3816
@@ -6141,10 +6533,6 @@
           name: "Vettur"
           latitude: 8.71742
           longitude: 76.72582
-        -
-          name: "Wayanad"
-          latitude: 11.605
-          longitude: 76.083
     -
       name: "Ladakh"
       native: "लद्दाख"
@@ -6163,6 +6551,10 @@
           name: "Leh"
           latitude: 34.16504
           longitude: 77.58402
+        -
+          name: "Padam"
+          latitude: 33.46659
+          longitude: 76.88488
     -
       name: "Lakshadweep"
       native: "लक्षद्वीप"
@@ -6209,8 +6601,8 @@
           longitude: 78.79697
         -
           name: "Alirajpur"
-          latitude: 22.31384
-          longitude: 74.36452
+          latitude: 22.30393
+          longitude: 74.35568
         -
           name: "Alot"
           latitude: 23.76336
@@ -6249,28 +6641,32 @@
           longitude: 78.21027
         -
           name: "Anuppur"
-          latitude: 23.05674
-          longitude: 81.68399
+          latitude: 23.1
+          longitude: 81.68
         -
           name: "Aron"
           latitude: 24.38109
           longitude: 77.41739
         -
           name: "Ashoknagar"
-          latitude: 24.58
-          longitude: 77.73
+          latitude: 24.57578
+          longitude: 77.73123
         -
           name: "Ashta"
           latitude: 23.01754
           longitude: 76.72208
         -
-          name: "Babai"
-          latitude: 22.70256
-          longitude: 77.93494
+          name: "Bada Malhera"
+          latitude: 24.56412
+          longitude: 79.30712
         -
           name: "Badarwas"
           latitude: 24.97516
           longitude: 77.5649
+        -
+          name: "Badi"
+          latitude: 23.03667
+          longitude: 78.08417
         -
           name: "Badnawar"
           latitude: 23.02181
@@ -6336,6 +6732,14 @@
           latitude: 23.90326
           longitude: 80.81516
         -
+          name: "Barnagar"
+          latitude: 23.0489
+          longitude: 75.37804
+        -
+          name: "Barwah"
+          latitude: 22.25394
+          longitude: 76.03853
+        -
           name: "Barwani"
           latitude: 22.02485
           longitude: 74.91805
@@ -6384,10 +6788,6 @@
           latitude: 24.513
           longitude: 75.7469
         -
-          name: "Bhawaniganj"
-          latitude: 24.41582
-          longitude: 75.83552
-        -
           name: "Bhikangaon"
           latitude: 21.86764
           longitude: 75.96391
@@ -6420,9 +6820,13 @@
           latitude: 23.16524
           longitude: 81.43262
         -
+          name: "Budhni"
+          latitude: 22.78659
+          longitude: 77.68109
+        -
           name: "Burhanpur"
-          latitude: 21.31
-          longitude: 76.23
+          latitude: 21.3
+          longitude: 76.226667
         -
           name: "Burhar"
           latitude: 23.21494
@@ -6441,8 +6845,8 @@
           longitude: 80.19294
         -
           name: "Chhatarpur"
-          latitude: 24.75
-          longitude: 79.75
+          latitude: 24.9177
+          longitude: 79.58871
         -
           name: "Chhindwara"
           latitude: 22.05697
@@ -6452,7 +6856,7 @@
           latitude: 22.83363
           longitude: 78.82611
         -
-          name: "Chorhat"
+          name: "Churhat"
           latitude: 24.42743
           longitude: 81.66948
         -
@@ -6468,6 +6872,10 @@
           latitude: 23.75
           longitude: 79.58333
         -
+          name: "Damua"
+          latitude: 22.19291
+          longitude: 78.46703
+        -
           name: "Datia"
           latitude: 25.75
           longitude: 78.5
@@ -6481,8 +6889,8 @@
           longitude: 75.54224
         -
           name: "Dewas"
-          latitude: 23
-          longitude: 76.16667
+          latitude: 22.96666667
+          longitude: 76.06666667
         -
           name: "Dhamnod"
           latitude: 22.20928
@@ -6501,8 +6909,8 @@
           longitude: 75.34439
         -
           name: "Dindori"
-          latitude: 22.8
-          longitude: 81.1
+          latitude: 22.941415
+          longitude: 81.079749
         -
           name: "Etawa"
           latitude: 24.18351
@@ -6512,6 +6920,10 @@
           latitude: 22.9235
           longitude: 78.7849
         -
+          name: "Gairtganj"
+          latitude: 23.41022
+          longitude: 78.22082
+        -
           name: "Garha Brahman"
           latitude: 23.86873
           longitude: 77.35731
@@ -6519,6 +6931,10 @@
           name: "Garhakota"
           latitude: 23.7791
           longitude: 79.14321
+        -
+          name: "Garot"
+          latitude: 24.32342
+          longitude: 75.65204
         -
           name: "Gautampura"
           latitude: 22.98664
@@ -6532,17 +6948,21 @@
           latitude: 23.55746
           longitude: 75.51665
         -
-          name: "Gohadi"
+          name: "Gohad"
           latitude: 26.43278
           longitude: 78.44205
+        -
+          name: "Gormi"
+          latitude: 26.60029
+          longitude: 78.51188
         -
           name: "Govindgarh"
           latitude: 24.37845
           longitude: 81.29644
         -
           name: "Guna"
-          latitude: 24.55464
-          longitude: 77.20082
+          latitude: 24.65
+          longitude: 77.31666667
         -
           name: "Gurh"
           latitude: 24.50265
@@ -6553,8 +6973,8 @@
           longitude: 78.17337
         -
           name: "Harda"
-          latitude: 22.23406
-          longitude: 76.96431
+          latitude: 22.33
+          longitude: 77.1
         -
           name: "Harda Khas"
           latitude: 22.34414
@@ -6601,8 +7021,8 @@
           longitude: 76.39044
         -
           name: "Indore"
-          latitude: 22.66667
-          longitude: 75.75
+          latitude: 22.71861111
+          longitude: 75.855
         -
           name: "Isagarh"
           latitude: 24.83906
@@ -6648,6 +7068,10 @@
           latitude: 24.30871
           longitude: 74.89087
         -
+          name: "Jirapur"
+          latitude: 24.0214
+          longitude: 76.3764
+        -
           name: "Jobat"
           latitude: 22.41599
           longitude: 74.56828
@@ -6692,10 +7116,6 @@
           latitude: 23.42322
           longitude: 75.28185
         -
-          name: "Khailar"
-          latitude: 25.34127
-          longitude: 78.53133
-        -
           name: "Khajuraho Group of Monuments"
           latitude: 24.84809
           longitude: 79.93351
@@ -6720,11 +7140,15 @@
           latitude: 22.59573
           longitude: 76.9133
         -
+          name: "Khetia"
+          latitude: 21.67124
+          longitude: 74.58535
+        -
           name: "Khilchipur"
           latitude: 24.03943
           longitude: 76.578
         -
-          name: "Khirkiyan"
+          name: "Khirkiya"
           latitude: 22.16732
           longitude: 76.86137
         -
@@ -6808,6 +7232,14 @@
           latitude: 23.50114
           longitude: 79.92396
         -
+          name: "Makhan Nagar"
+          latitude: 22.70256
+          longitude: 77.93494
+        -
+          name: "Makronia"
+          latitude: 23.84765
+          longitude: 78.79903
+        -
           name: "Maksi"
           latitude: 23.25999
           longitude: 76.14567
@@ -6829,16 +7261,16 @@
           longitude: 77.53328
         -
           name: "Mandla"
-          latitude: 22.64041
-          longitude: 80.51344
+          latitude: 22.6
+          longitude: 80.38
         -
           name: "Mandleshwar"
           latitude: 22.17598
           longitude: 75.65995
         -
           name: "Mandsaur"
-          latitude: 24.33333
-          longitude: 75.25
+          latitude: 24.03
+          longitude: 75.08
         -
           name: "Mangawan"
           latitude: 24.66754
@@ -6869,8 +7301,8 @@
           longitude: 78.22482
         -
           name: "Morena"
-          latitude: 26.16667
-          longitude: 77.5
+          latitude: 26.5
+          longitude: 78
         -
           name: "Multai"
           latitude: 21.77463
@@ -6904,13 +7336,13 @@
           latitude: 22.42996
           longitude: 80.10561
         -
+          name: "Nal Khera"
+          latitude: 23.83602
+          longitude: 76.24316
+        -
           name: "Namli"
           latitude: 23.46115
           longitude: 75.06036
-        -
-          name: "Naraini"
-          latitude: 25.19033
-          longitude: 80.475
         -
           name: "Narayangarh"
           latitude: 24.27083
@@ -6940,6 +7372,10 @@
           latitude: 21.4538
           longitude: 76.39335
         -
+          name: "Nowgong"
+          latitude: 25.06136
+          longitude: 79.44125
+        -
           name: "Orchha"
           latitude: 25.35192
           longitude: 78.64033
@@ -6947,6 +7383,10 @@
           name: "Pachmarhi"
           latitude: 22.46791
           longitude: 78.43312
+        -
+          name: "Palda"
+          latitude: 22.68004
+          longitude: 75.89391
         -
           name: "Palera"
           latitude: 25.02013
@@ -7036,10 +7476,6 @@
           latitude: 24.88929
           longitude: 79.91178
         -
-          name: "Rajpur"
-          latitude: 22.30393
-          longitude: 74.35568
-        -
           name: "Rampura"
           latitude: 24.467
           longitude: 75.43996
@@ -7097,8 +7533,8 @@
           longitude: 76.47306
         -
           name: "Satna"
-          latitude: 24.5
-          longitude: 81
+          latitude: 24.59835119
+          longitude: 80.82812528
         -
           name: "Satwas"
           latitude: 22.53628
@@ -7157,8 +7593,8 @@
           longitude: 75.63903
         -
           name: "Sheopur"
-          latitude: 25.8
-          longitude: 77
+          latitude: 25.67
+          longitude: 76.7
         -
           name: "Shivpuri"
           latitude: 25.42378
@@ -7169,8 +7605,8 @@
           longitude: 76.7098
         -
           name: "Sidhi"
-          latitude: 24.25
-          longitude: 82
+          latitude: 24.42
+          longitude: 81.88
         -
           name: "Sihora"
           latitude: 23.4871
@@ -7207,6 +7643,10 @@
           name: "Sohagpur"
           latitude: 22.70055
           longitude: 78.19522
+        -
+          name: "Sonkach"
+          latitude: 22.97166
+          longitude: 76.34667
         -
           name: "Sultanpur"
           latitude: 23.13812
@@ -7257,8 +7697,8 @@
           longitude: 78.51108
         -
           name: "Ujjain"
-          latitude: 23.41667
-          longitude: 75.5
+          latitude: 23.18277778
+          longitude: 75.77722222
         -
           name: "Ukwa"
           latitude: 21.97102
@@ -7277,8 +7717,8 @@
           longitude: 75.55931
         -
           name: "Vidisha"
-          latitude: 23.91667
-          longitude: 78
+          latitude: 23.5239
+          longitude: 77.8061
         -
           name: "Waraseoni"
           latitude: 21.76184
@@ -7310,13 +7750,13 @@
           latitude: 19.41166667
           longitude: 80.00388889
         -
+          name: "Ahilyanagar"
+          latitude: 19.08333333
+          longitude: 74.73333333
+        -
           name: "Ahmadpur"
           latitude: 18.70622
           longitude: 76.93731
-        -
-          name: "Ahmednagar"
-          latitude: 19.08333333
-          longitude: 74.73333333
         -
           name: "Airoli"
           latitude: 19.15096
@@ -7374,10 +7814,6 @@
           latitude: 21.03983
           longitude: 75.05887
         -
-          name: "Amarnath"
-          latitude: 19.2
-          longitude: 73.16667
-        -
           name: "Ambad"
           latitude: 19.61301
           longitude: 75.78906
@@ -7386,13 +7822,13 @@
           latitude: 18.73312
           longitude: 76.38616
         -
+          name: "Ambarnath"
+          latitude: 19.2
+          longitude: 73.16667
+        -
           name: "Ambegaon"
           latitude: 19.11666667
           longitude: 73.73333333
-        -
-          name: "Ambernath"
-          latitude: 19.209
-          longitude: 73.186
         -
           name: "Amgaon"
           latitude: 20.65
@@ -7490,13 +7926,9 @@
           latitude: 20.85463056
           longitude: 77.72931111
         -
-          name: "Bagewadi"
-          latitude: 16.29
-          longitude: 74.6
-        -
           name: "Balapur"
-          latitude: 20.7326962
-          longitude: 76.8363281
+          latitude: 20.66612
+          longitude: 76.77386
         -
           name: "Ballalpur"
           latitude: 19.84696
@@ -7530,7 +7962,7 @@
           latitude: 18.15174
           longitude: 74.57767
         -
-          name: "Barsi"
+          name: "Barshi"
           latitude: 18.23454
           longitude: 75.69275
         -
@@ -7555,8 +7987,8 @@
           longitude: 75.23333333
         -
           name: "Bhandara"
-          latitude: 21.18333
-          longitude: 80
+          latitude: 21.16817
+          longitude: 79.64885
         -
           name: "Bhandardara"
           latitude: 19.52916667
@@ -7606,13 +8038,9 @@
           latitude: 18.501284
           longitude: 73.750161
         -
-          name: "Bhusaval"
+          name: "Bhusawal"
           latitude: 21.04365
           longitude: 75.78506
-        -
-          name: "Bijur"
-          latitude: 13.84388889
-          longitude: 74.63972222
         -
           name: "Bilashi"
           latitude: 16.98333
@@ -7634,7 +8062,7 @@
           latitude: 19.23
           longitude: 72.86
         -
-          name: "Brahmapuri"
+          name: "Bramhapuri"
           latitude: 20.6084
           longitude: 79.8559
         -
@@ -7662,10 +8090,6 @@
           latitude: 20.45781
           longitude: 75.01596
         -
-          name: "Chanda"
-          latitude: 19.95076
-          longitude: 79.29523
-        -
           name: "Chandgad"
           latitude: 15
           longitude: 74
@@ -7675,8 +8099,8 @@
           longitude: 74.24467
         -
           name: "Chandrapur"
-          latitude: 20.11793
-          longitude: 79.44377
+          latitude: 19.95076
+          longitude: 79.29523
         -
           name: "Chandur"
           latitude: 19.73444
@@ -7702,7 +8126,7 @@
           latitude: 19
           longitude: 74.91666667
         -
-          name: "Chikhli (Buldhana)"
+          name: "Chikhli"
           latitude: 20.35046
           longitude: 76.25774
         -
@@ -7779,8 +8203,8 @@
           longitude: 73.8406
         -
           name: "Deglur"
-          latitude: 18.54777778
-          longitude: 77.57722222
+          latitude: 18.54829
+          longitude: 77.57695
         -
           name: "Dehu"
           latitude: 18.71851
@@ -7801,6 +8225,10 @@
           name: "Deoni"
           latitude: 18.26388889
           longitude: 77.08222222
+        -
+          name: "Desaiganj"
+          latitude: 20.62354
+          longitude: 79.96454
         -
           name: "Deulgaon Raja"
           latitude: 20.01757
@@ -7831,20 +8259,12 @@
           longitude: 74.51666667
         -
           name: "Dhule"
-          latitude: 21.06852
-          longitude: 74.58837
-        -
-          name: "Dhulia"
           latitude: 20.9013
           longitude: 74.77737
         -
           name: "Dighori"
           latitude: 20.8862
           longitude: 79.9342
-        -
-          name: "Diglur"
-          latitude: 18.54829
-          longitude: 77.57695
         -
           name: "Digras"
           latitude: 20.1035
@@ -7878,9 +8298,9 @@
           latitude: 20.0054
           longitude: 79.30273
         -
-          name: "Durgapur Chandrapur"
-          latitude: 20
-          longitude: 79.3
+          name: "Dyane"
+          latitude: 20.56743
+          longitude: 74.52845
         -
           name: "Erandol"
           latitude: 20.92206
@@ -8014,10 +8434,6 @@
           latitude: 18.3
           longitude: 73.25
         -
-          name: "Jaisingpur"
-          latitude: 16.77639
-          longitude: 74.55361
-        -
           name: "Jaitapur"
           latitude: 16.59
           longitude: 73.35
@@ -8071,8 +8487,8 @@
           longitude: 73.22679
         -
           name: "Jaysingpur"
-          latitude: 16.78350556
-          longitude: 74.56644167
+          latitude: 16.77639
+          longitude: 74.55361
         -
           name: "Jejuri"
           latitude: 18.27658
@@ -8158,25 +8574,25 @@
           latitude: 20.61666667
           longitude: 77.5
         -
-          name: "Kamatgi"
-          latitude: 16.119
-          longitude: 75.8482
-        -
           name: "Kamptee"
           latitude: 21.2333
           longitude: 79.2
+        -
+          name: "Kandari"
+          latitude: 21.06076
+          longitude: 75.8098
         -
           name: "Kandri"
           latitude: 21.4203
           longitude: 79.27663
         -
+          name: "Kanhan"
+          latitude: 21.22899
+          longitude: 79.2398
+        -
           name: "Kankauli"
           latitude: 16.26609
           longitude: 73.71217
-        -
-          name: "Kankavli"
-          latitude: 16.28551111
-          longitude: 73.68446111
         -
           name: "Kannad"
           latitude: 20.25684
@@ -8193,10 +8609,6 @@
           name: "Karanja"
           latitude: 20.48273
           longitude: 77.48857
-        -
-          name: "Karanja Lad"
-          latitude: 20.4833
-          longitude: 77.4833
         -
           name: "Karjat"
           latitude: 18.9107
@@ -8281,10 +8693,6 @@
           name: "Khed"
           latitude: 17.71888
           longitude: 73.39693
-        -
-          name: "Khetia"
-          latitude: 21.67124
-          longitude: 74.58535
         -
           name: "Khoni"
           latitude: 19.3113
@@ -8379,16 +8787,24 @@
           longitude: 74.23946
         -
           name: "Latur"
-          latitude: 18.4
-          longitude: 76.8
+          latitude: 18.39721
+          longitude: 76.56784
         -
           name: "Lavasa"
           latitude: 18.40528056
           longitude: 73.50626944
         -
+          name: "Loha"
+          latitude: 18.94484
+          longitude: 77.11553
+        -
           name: "Lohogaon"
           latitude: 18.59921
           longitude: 73.92701
+        -
+          name: "Lonand"
+          latitude: 18.04041
+          longitude: 74.18719
         -
           name: "Lonar"
           latitude: 19.98533
@@ -8470,10 +8886,6 @@
           latitude: 20.31379
           longitude: 77.34178
         -
-          name: "Manjlegaon"
-          latitude: 19.15
-          longitude: 76.23
-        -
           name: "Mankeshwar"
           latitude: 18.35416667
           longitude: 75.63916667
@@ -8494,7 +8906,7 @@
           latitude: 21.39602
           longitude: 79.2635
         -
-          name: "Manwat"
+          name: "Manwath"
           latitude: 19.30133
           longitude: 76.49735
         -
@@ -8522,23 +8934,19 @@
           latitude: 18.97
           longitude: 72.85
         -
-          name: "Mehekar"
-          latitude: 20.1505
-          longitude: 76.56841
-        -
           name: "Mehergaon"
           latitude: 20.96666667
           longitude: 74.63333333
         -
           name: "Mehkar"
-          latitude: 20.15
-          longitude: 76.575
+          latitude: 20.1505
+          longitude: 76.56841
         -
           name: "Mhasla"
           latitude: 18.1334
           longitude: 73.11162
         -
-          name: "Mhasvad"
+          name: "Mhaswad"
           latitude: 17.63359
           longitude: 74.78773
         -
@@ -8625,10 +9033,6 @@
           name: "Murud (Ratnagiri)"
           latitude: 17.77494444
           longitude: 73.11815
-        -
-          name: "Murum"
-          latitude: 17.78777778
-          longitude: 76.47
         -
           name: "Nadgaon"
           latitude: 20.90101389
@@ -8742,9 +9146,9 @@
           latitude: 18.11675
           longitude: 76.75279
         -
-          name: "Nipani"
-          latitude: 16.399
-          longitude: 74.38285
+          name: "Nildoh"
+          latitude: 21.11075
+          longitude: 78.98915
         -
           name: "Niphad"
           latitude: 20.0833
@@ -8810,9 +9214,13 @@
           latitude: 18.98878
           longitude: 73.11013
         -
+          name: "Paranda"
+          latitude: 18.26321
+          longitude: 75.46316
+        -
           name: "Parbhani"
-          latitude: 19.5
-          longitude: 76.75
+          latitude: 19.26855
+          longitude: 76.77081
         -
           name: "Parel"
           latitude: 18.99
@@ -8863,10 +9271,6 @@
           longitude: 73.61583333
         -
           name: "Pauni"
-          latitude: 20.78
-          longitude: 79.63
-        -
-          name: "Pawni"
           latitude: 20.79229
           longitude: 79.63644
         -
@@ -9007,8 +9411,8 @@
           longitude: 79.32725
         -
           name: "Ratnagiri"
-          latitude: 17
-          longitude: 73.5
+          latitude: 16.99154
+          longitude: 73.31022
         -
           name: "Raver"
           latitude: 21.24757
@@ -9025,10 +9429,6 @@
           name: "Revadanda"
           latitude: 18.55363
           longitude: 72.92559
-        -
-          name: "Revdanda"
-          latitude: 18.55
-          longitude: 72.93333333
         -
           name: "Risod"
           latitude: 19.97671
@@ -9146,13 +9546,13 @@
           latitude: 19.45231
           longitude: 73.32572
         -
-          name: "Shedbal"
-          latitude: 16.68916667
-          longitude: 74.75425556
-        -
           name: "Shegaon"
           latitude: 20.7932
           longitude: 76.69921
+        -
+          name: "Shendurjana"
+          latitude: 21.52488
+          longitude: 78.2835
         -
           name: "Shevgaon"
           latitude: 19.35
@@ -9161,10 +9561,6 @@
           name: "Shikrapur"
           latitude: 18.69361111
           longitude: 74.13805556
-        -
-          name: "Shiraguppi"
-          latitude: 16.61875
-          longitude: 74.70907
         -
           name: "Shirala"
           latitude: 16.98401111
@@ -9202,6 +9598,10 @@
           latitude: 18.61527
           longitude: 74.69895
         -
+          name: "Shrirampur"
+          latitude: 19.62201
+          longitude: 74.65699
+        -
           name: "Sillod"
           latitude: 20.30303
           longitude: 75.65284
@@ -9217,6 +9617,10 @@
           name: "Sindi"
           latitude: 20.80509
           longitude: 78.88752
+        -
+          name: "Sindkhed Raja"
+          latitude: 19.95363
+          longitude: 76.12637
         -
           name: "Sindkheda"
           latitude: 21.26666667
@@ -9238,13 +9642,9 @@
           latitude: 18.8276
           longitude: 74.37475
         -
-          name: "Sivala East Godavari"
-          latitude: 16.75722222
-          longitude: 82.08861111
-        -
           name: "Solapur"
-          latitude: 17.75
-          longitude: 75.5
+          latitude: 17.67152
+          longitude: 75.91044
         -
           name: "Sonala"
           latitude: 21.11666667
@@ -9370,10 +9770,6 @@
           latitude: 19.65347
           longitude: 73.14811
         -
-          name: "Vadgaon"
-          latitude: 18.7486
-          longitude: 73.641
-        -
           name: "Vadner"
           latitude: 20.25
           longitude: 74.0333
@@ -9441,10 +9837,6 @@
           name: "Virar"
           latitude: 19.45591
           longitude: 72.81136
-        -
-          name: "Vita Maharashtra"
-          latitude: 17.2711
-          longitude: 74.5378
         -
           name: "Vite"
           latitude: 17.27343
@@ -9515,8 +9907,8 @@
           longitude: 75.69762
         -
           name: "Yavatmal"
-          latitude: 20.15
-          longitude: 78.35
+          latitude: 20.39324
+          longitude: 78.13201
         -
           name: "Yeola"
           latitude: 20.0424
@@ -9553,8 +9945,8 @@
           longitude: 93.88873
         -
           name: "Jiribam"
-          latitude: 24.7941004
-          longitude: 93.1170986
+          latitude: 24.8075
+          longitude: 93.11388889
         -
           name: "Kakching"
           latitude: 24.4982
@@ -9567,6 +9959,18 @@
           name: "Kangpokpi"
           latitude: 24.0895
           longitude: 93.9901
+        -
+          name: "Mayang Imphal"
+          latitude: 24.60998
+          longitude: 93.88873
+        -
+          name: "Moirang"
+          latitude: 24.4975
+          longitude: 93.77791
+        -
+          name: "Nambol"
+          latitude: 24.69557
+          longitude: 93.81974
         -
           name: "Noney"
           latitude: 24.8491131
@@ -9606,29 +10010,29 @@
       longitude: 91.2999102
       cities:
         -
+          name: "Ampati"
+          latitude: 25.4623
+          longitude: 89.93325
+        -
+          name: "Baghmara"
+          latitude: 25.19349167
+          longitude: 90.63463056
+        -
           name: "Cherrapunji"
           latitude: 25.30089
           longitude: 91.69619
         -
-          name: "East Garo Hills"
-          latitude: 25.61372
-          longitude: 90.62426
+          name: "Jowai"
+          latitude: 25.43596
+          longitude: 92.19132
         -
-          name: "East Jaintia Hills"
-          latitude: 25.35976
-          longitude: 92.3668
-        -
-          name: "East Khasi Hills"
-          latitude: 25.3805
-          longitude: 91.78905
+          name: "Khliehriat"
+          latitude: 25.35776
+          longitude: 92.36643
         -
           name: "Mairang"
           latitude: 25.56165
           longitude: 91.63602
-        -
-          name: "Mankachar"
-          latitude: 25.53347
-          longitude: 89.86373
         -
           name: "Nongpoh"
           latitude: 25.9023
@@ -9638,9 +10042,13 @@
           latitude: 25.51704
           longitude: 91.26484
         -
-          name: "North Garo Hills"
-          latitude: 25.89682
-          longitude: 90.61602
+          name: "Nongthymmai"
+          latitude: 25.5637
+          longitude: 91.9064
+        -
+          name: "Resubelpara"
+          latitude: 25.90404
+          longitude: 90.60747
         -
           name: "Ri-Bhoi"
           latitude: 25.88997
@@ -9649,10 +10057,6 @@
           name: "Shillong"
           latitude: 25.56892
           longitude: 91.88313
-        -
-          name: "South Garo Hills"
-          latitude: 25.30162
-          longitude: 90.5853
         -
           name: "South West Garo Hills"
           latitude: 25.47245
@@ -9670,13 +10074,9 @@
           latitude: 25.56794
           longitude: 90.22447
         -
-          name: "West Jaintia Hills"
-          latitude: 25.5
-          longitude: 92.25
-        -
-          name: "West Khasi Hills"
-          latitude: 25.54776
-          longitude: 91.26957
+          name: "Williamnagar"
+          latitude: 25.4955
+          longitude: 90.6168
     -
       name: "Mizoram"
       native: "मिजोरम"
@@ -9689,8 +10089,8 @@
       cities:
         -
           name: "Aizawl"
-          latitude: 23.8
-          longitude: 92.9
+          latitude: 23.73333333
+          longitude: 92.71666667
         -
           name: "Champhai"
           latitude: 23.47444
@@ -9703,6 +10103,10 @@
           name: "Khawhai"
           latitude: 23.37807
           longitude: 93.12797
+        -
+          name: "Khawzawl"
+          latitude: 23.51771
+          longitude: 93.18886
         -
           name: "Kolasib"
           latitude: 24.22388
@@ -9717,8 +10121,8 @@
           longitude: 92.75
         -
           name: "Mamit"
-          latitude: 23.78492
-          longitude: 92.46939
+          latitude: 23.9160087
+          longitude: 92.4935815
         -
           name: "North Vanlaiphai"
           latitude: 23.13227
@@ -9737,8 +10141,8 @@
           longitude: 92.57454
         -
           name: "Serchhip"
-          latitude: 23.28172
-          longitude: 92.90039
+          latitude: 23.3
+          longitude: 92.83
         -
           name: "Thenzawl"
           latitude: 23.31667
@@ -9755,8 +10159,8 @@
       cities:
         -
           name: "Dimapur"
-          latitude: 25.77852
-          longitude: 93.78508
+          latitude: 25.9125
+          longitude: 93.74166667
         -
           name: "Kohima"
           latitude: 25.67467
@@ -9775,16 +10179,12 @@
           longitude: 93.73716
         -
           name: "Phek"
-          latitude: 25.75
+          latitude: 25.6667
           longitude: 94.5
         -
           name: "Tuensang"
           latitude: 26.26704
           longitude: 94.82415
-        -
-          name: "Tuensang District"
-          latitude: 26.25
-          longitude: 94.75
         -
           name: "Wokha"
           latitude: 26.16667
@@ -9797,7 +10197,7 @@
       name: "Odisha"
       native: "ओडिशा"
       code: "OR"
-      iso3166_2: "IN-OR"
+      iso3166_2: "IN-OD"
       type: "state"
       type_es: "estado"
       latitude: 20.5431241
@@ -9808,10 +10208,6 @@
           latitude: 20.84089
           longitude: 85.10192
         -
-          name: "Angul District"
-          latitude: 20.84903
-          longitude: 85.06079
-        -
           name: "Asika"
           latitude: 19.61114
           longitude: 84.65998
@@ -9819,6 +10215,10 @@
           name: "Athagarh"
           latitude: 20.51999
           longitude: 85.62965
+        -
+          name: "Athmallik"
+          latitude: 20.72115
+          longitude: 84.53514
         -
           name: "Bada Barabil"
           latitude: 22.11186
@@ -9832,9 +10232,9 @@
           latitude: 21.49266
           longitude: 86.93348
         -
-          name: "Baleshwar"
-          latitude: 21.5
-          longitude: 86.75
+          name: "Baliguda"
+          latitude: 20.19966
+          longitude: 83.90938
         -
           name: "Balimila"
           latitude: 18.25167
@@ -9856,17 +10256,21 @@
           latitude: 22.24834
           longitude: 84.81044
         -
-          name: "Baragarh"
-          latitude: 21.33333
-          longitude: 83.61667
-        -
           name: "Barbil"
           latitude: 22.10194
           longitude: 85.37752
         -
           name: "Bargarh"
+          latitude: 21.33333
+          longitude: 83.61667
+        -
+          name: "Bargarh"
           latitude: 21.33348
           longitude: 83.61905
+        -
+          name: "Baripada"
+          latitude: 21.935
+          longitude: 86.72138889
         -
           name: "Barpali"
           latitude: 21.19005
@@ -9888,11 +10292,11 @@
           latitude: 19.88249
           longitude: 84.63801
         -
-          name: "Bhadrak"
-          latitude: 21
-          longitude: 86.6
+          name: "Belpahar"
+          latitude: 21.8218
+          longitude: 83.8458
         -
-          name: "Bhadrakh"
+          name: "Bhadrak"
           latitude: 21.05447
           longitude: 86.5156
         -
@@ -9912,7 +10316,7 @@
           latitude: 20.27241
           longitude: 85.83385
         -
-          name: "Binka"
+          name: "Binika"
           latitude: 21.02626
           longitude: 83.81197
         -
@@ -9948,17 +10352,25 @@
           latitude: 20.77519
           longitude: 86.74139
         -
-          name: "Chatrapur"
+          name: "Chandili"
+          latitude: 19.24665
+          longitude: 83.40577
+        -
+          name: "Chhatrapur"
           latitude: 19.35574
           longitude: 84.98359
         -
-          name: "Chikitigarh"
+          name: "Chikiti"
           latitude: 19.20233
           longitude: 84.6145
         -
           name: "Chittarkonda"
           latitude: 18.12533
           longitude: 82.1089
+        -
+          name: "Choudwar"
+          latitude: 20.53917
+          longitude: 85.91512
         -
           name: "Cuttack"
           latitude: 20.5
@@ -9972,17 +10384,17 @@
           latitude: 21.53827
           longitude: 84.73337
         -
+          name: "Dhamanagar"
+          latitude: 20.9167
+          longitude: 86.45
+        -
           name: "Dhenkanal"
-          latitude: 20.75
-          longitude: 85.5
+          latitude: 20.66666667
+          longitude: 85.6
         -
           name: "Digapahandi"
           latitude: 19.37275
           longitude: 84.57184
-        -
-          name: "Gajapati"
-          latitude: 18.91
-          longitude: 84.2
         -
           name: "Ganjam"
           latitude: 19.38705
@@ -10000,7 +10412,7 @@
           latitude: 19.0804
           longitude: 83.80879
         -
-          name: "Hinjilikatu"
+          name: "Hinjilicut"
           latitude: 19.48166
           longitude: 84.74489
         -
@@ -10013,8 +10425,12 @@
           longitude: 86.3
         -
           name: "Jajpur"
-          latitude: 20.84149
-          longitude: 86.31237
+          latitude: 20.85
+          longitude: 86.33333333
+        -
+          name: "Jalda"
+          latitude: 22.1872
+          longitude: 84.84359
         -
           name: "Jaleshwar"
           latitude: 21.80176
@@ -10032,17 +10448,9 @@
           latitude: 21.85531
           longitude: 84.00698
         -
-          name: "Jharsuguda District"
-          latitude: 21.85
-          longitude: 84
-        -
-          name: "Kaintragarh"
-          latitude: 20.72115
-          longitude: 84.53514
-        -
-          name: "Kalahandi"
-          latitude: 19.75
-          longitude: 83
+          name: "Junagarh"
+          latitude: 19.85993
+          longitude: 82.93385
         -
           name: "Kamakhyanagar"
           latitude: 20.93385
@@ -10059,6 +10467,10 @@
           name: "Kantilo"
           latitude: 20.36152
           longitude: 85.19212
+        -
+          name: "Karanjia"
+          latitude: 21.76259
+          longitude: 85.97319
         -
           name: "Kendrapara"
           latitude: 20.5
@@ -10081,10 +10493,6 @@
           longitude: 82.7606
         -
           name: "Khordha"
-          latitude: 20.2
-          longitude: 85.6
-        -
-          name: "Khurda"
           latitude: 20.18268
           longitude: 85.61629
         -
@@ -10101,28 +10509,16 @@
           longitude: 86.11413
         -
           name: "Koraput"
-          latitude: 19
-          longitude: 83
-        -
-          name: "Kuchaiburi"
-          latitude: 22.26675
-          longitude: 86.17385
+          latitude: 18.81666667
+          longitude: 82.71666667
         -
           name: "Kuchinda"
           latitude: 21.74356
           longitude: 84.34848
         -
           name: "Malkangiri"
-          latitude: 18.25
-          longitude: 81.95
-        -
-          name: "Mayurbhanj"
-          latitude: 21.75
-          longitude: 86.5
-        -
-          name: "Nabarangpur"
-          latitude: 19.2333
-          longitude: 82.55
+          latitude: 18.35
+          longitude: 81.9
         -
           name: "Nayagarh"
           latitude: 20.12882
@@ -10132,7 +10528,7 @@
           latitude: 20.13
           longitude: 85.1
         -
-          name: "Nilgiri"
+          name: "Nilagiri"
           latitude: 21.46235
           longitude: 86.76794
         -
@@ -10156,6 +10552,10 @@
           latitude: 20.31641
           longitude: 86.6085
         -
+          name: "Paralakhemundi"
+          latitude: 18.78333333
+          longitude: 84.1
+        -
           name: "Patamundai"
           latitude: 20.57806
           longitude: 86.56063
@@ -10177,24 +10577,28 @@
           longitude: 84.81401
         -
           name: "Puri"
-          latitude: 19.9
-          longitude: 85.6
+          latitude: 19.8
+          longitude: 85.81666667
         -
           name: "Purushottampur"
           latitude: 19.52024
           longitude: 84.88514
         -
+          name: "Rairangpur"
+          latitude: 22.26675
+          longitude: 86.17385
+        -
+          name: "Rajgangpur"
+          latitude: 22.2
+          longitude: 84.583
+        -
           name: "Rambha"
           latitude: 19.51667
           longitude: 85.1
         -
-          name: "Raurkela"
-          latitude: 22.22496
-          longitude: 84.86414
-        -
           name: "Rayagada"
-          latitude: 19.4
-          longitude: 83.5
+          latitude: 19.16666667
+          longitude: 83.41666667
         -
           name: "Remuna"
           latitude: 21.52798
@@ -10204,9 +10608,13 @@
           latitude: 21.64602
           longitude: 84.05311
         -
+          name: "Rourkela"
+          latitude: 22.22496
+          longitude: 84.86414
+        -
           name: "Sambalpur"
-          latitude: 21.4
-          longitude: 83.88333
+          latitude: 21.45
+          longitude: 83.96666667
         -
           name: "Sonepur"
           latitude: 20.83333
@@ -10223,6 +10631,10 @@
           name: "Subarnapur"
           latitude: 20.93154
           longitude: 83.82486
+        -
+          name: "Sunabeda"
+          latitude: 18.7284
+          longitude: 82.82932
         -
           name: "Sundargarh"
           latitude: 22.25
@@ -10243,6 +10655,10 @@
           name: "Udayagiri"
           latitude: 20.12416
           longitude: 84.36869
+        -
+          name: "Umarkot"
+          latitude: 19.66529
+          longitude: 82.20629
     -
       name: "Puducherry"
       native: "पुदुचेरी"
@@ -10254,9 +10670,13 @@
       longitude: 79.8306447
       cities:
         -
+          name: "Ariyankuppam"
+          latitude: 11.89532
+          longitude: 79.80709
+        -
           name: "Karaikal"
-          latitude: 10.92209
-          longitude: 79.83353
+          latitude: 10.93277778
+          longitude: 79.83194444
         -
           name: "Mahe"
           latitude: 11.7
@@ -10265,6 +10685,10 @@
           name: "Puducherry"
           latitude: 11.93381
           longitude: 79.82979
+        -
+          name: "Villianur"
+          latitude: 11.91393
+          longitude: 79.75568
         -
           name: "Yanam"
           latitude: 16.73463
@@ -10309,8 +10733,8 @@
           longitude: 76.23199
         -
           name: "Amritsar"
-          latitude: 31.67
-          longitude: 74.84
+          latitude: 31.626917
+          longitude: 74.87704
         -
           name: "Anandpur Sahib"
           latitude: 31.23926
@@ -10343,6 +10767,10 @@
           name: "Barnala"
           latitude: 30.37451
           longitude: 75.5487
+        -
+          name: "Basi"
+          latitude: 30.6885
+          longitude: 76.40111
         -
           name: "Batala"
           latitude: 31.80921
@@ -10448,10 +10876,6 @@
           latitude: 30.92574
           longitude: 74.61311
         -
-          name: "Firozpur District"
-          latitude: 30.89
-          longitude: 74.56
-        -
           name: "Gardhiwala"
           latitude: 31.74147
           longitude: 75.75567
@@ -10468,9 +10892,13 @@
           latitude: 30.19953
           longitude: 74.66627
         -
+          name: "Goraya"
+          latitude: 31.12411
+          longitude: 75.7724
+        -
           name: "Gurdaspur"
-          latitude: 31.92
-          longitude: 75.27
+          latitude: 32.0333
+          longitude: 75.4
         -
           name: "Guru Har Sahai"
           latitude: 30.70862
@@ -10505,8 +10933,8 @@
           longitude: 74.25727
         -
           name: "Jalandhar"
-          latitude: 31.41667
-          longitude: 75.61667
+          latitude: 31.32555556
+          longitude: 75.57916667
         -
           name: "Jandiala"
           latitude: 31.1593
@@ -10515,6 +10943,10 @@
           name: "Jandiala Guru"
           latitude: 31.56198
           longitude: 75.0277
+        -
+          name: "Jugial"
+          latitude: 32.36839
+          longitude: 75.67819
         -
           name: "Kalanaur"
           latitude: 32.01227
@@ -10552,9 +10984,21 @@
           latitude: 30.5819
           longitude: 74.83298
         -
+          name: "Kurali"
+          latitude: 30.83424
+          longitude: 76.57677
+        -
+          name: "Lalru"
+          latitude: 30.4917
+          longitude: 76.79869
+        -
           name: "Laungowal"
           latitude: 30.19393
           longitude: 75.68089
+        -
+          name: "Lehragaga"
+          latitude: 29.94265
+          longitude: 75.80144
         -
           name: "Ludhiana"
           latitude: 30.91204
@@ -10572,13 +11016,13 @@
           latitude: 31.10335
           longitude: 74.99631
         -
-          name: "Malaut"
-          latitude: 30.21121
-          longitude: 74.4818
-        -
           name: "Malerkotla"
           latitude: 30.5309
           longitude: 75.87949
+        -
+          name: "Malout"
+          latitude: 30.21121
+          longitude: 74.4818
         -
           name: "Mansa"
           latitude: 29.98844
@@ -10589,12 +11033,16 @@
           longitude: 75.25
         -
           name: "Moga"
-          latitude: 30.80376
-          longitude: 75.14938
+          latitude: 30.81666667
+          longitude: 75.17
         -
           name: "Mohali"
           latitude: 30.67995
           longitude: 76.72211
+        -
+          name: "Moonak"
+          latitude: 29.82529
+          longitude: 75.89055
         -
           name: "Morinda"
           latitude: 30.79014
@@ -10627,6 +11075,10 @@
           name: "Nurpur Kalan"
           latitude: 31.16667
           longitude: 76.48333
+        -
+          name: "Paras Rampur"
+          latitude: 31.32388889
+          longitude: 75.67472222
         -
           name: "Pathankot"
           latitude: 32.27484
@@ -10716,6 +11168,10 @@
           latitude: 30.47426
           longitude: 74.5166
         -
+          name: "Sujanpur"
+          latitude: 32.31625
+          longitude: 75.60741
+        -
           name: "Sultanpur Lodhi"
           latitude: 31.21468
           longitude: 75.19602
@@ -10735,6 +11191,10 @@
           name: "Tarn Taran Sahib"
           latitude: 31.45191
           longitude: 74.92777
+        -
+          name: "Zerakpur"
+          latitude: 30.65622
+          longitude: 76.82093
         -
           name: "Zira"
           latitude: 30.96853
@@ -10763,8 +11223,8 @@
           longitude: 72.78186
         -
           name: "Ajmer"
-          latitude: 26.25
-          longitude: 74.66667
+          latitude: 26.468
+          longitude: 74.639
         -
           name: "Aklera"
           latitude: 24.41288
@@ -10827,8 +11287,8 @@
           longitude: 74.47331
         -
           name: "Barmer"
-          latitude: 25.75
-          longitude: 71.5
+          latitude: 25.74572
+          longitude: 71.39211
         -
           name: "Basi"
           latitude: 26.8315
@@ -10870,13 +11330,13 @@
           latitude: 27.21
           longitude: 77.29
         -
-          name: "Bhasawar"
-          latitude: 27.03895
-          longitude: 77.04849
+          name: "Bhawani Mandi"
+          latitude: 24.41582
+          longitude: 75.83552
         -
           name: "Bhilwara"
-          latitude: 25.5
-          longitude: 74.75
+          latitude: 25.34707
+          longitude: 74.64081
         -
           name: "Bhindar"
           latitude: 24.50235
@@ -10893,6 +11353,14 @@
           name: "Bhuma"
           latitude: 27.78333
           longitude: 74.93333
+        -
+          name: "Bhusawar"
+          latitude: 27.03895
+          longitude: 77.04849
+        -
+          name: "Bidasar"
+          latitude: 27.83598
+          longitude: 74.31776
         -
           name: "Bikaner"
           latitude: 28.01762
@@ -10917,6 +11385,10 @@
           name: "Chaksu"
           latitude: 26.6051
           longitude: 75.94814
+        -
+          name: "Chaumu"
+          latitude: 27.16955
+          longitude: 75.72226
         -
           name: "Chechat"
           latitude: 24.76667
@@ -10951,8 +11423,8 @@
           longitude: 74.1342
         -
           name: "Dausa"
-          latitude: 26.88269
-          longitude: 76.57053
+          latitude: 26.89
+          longitude: 76.33583333
         -
           name: "Deoli"
           latitude: 25.75728
@@ -10990,10 +11462,6 @@
           latitude: 23.51995
           longitude: 74.02028
         -
-          name: "Ganganagar"
-          latitude: 29.92009
-          longitude: 73.87496
-        -
           name: "Gangapur"
           latitude: 26.47249
           longitude: 76.71744
@@ -11023,8 +11491,8 @@
           longitude: 76
         -
           name: "Jaisalmer"
-          latitude: 26.99382
-          longitude: 71.00889
+          latitude: 26.91666667
+          longitude: 70.91666667
         -
           name: "Jaitaran"
           latitude: 26.20446
@@ -11037,6 +11505,10 @@
           name: "Jalore"
           latitude: 25.08
           longitude: 72.29
+        -
+          name: "Jhajhar"
+          latitude: 27.86
+          longitude: 75.28
         -
           name: "Jhalawar"
           latitude: 24.59633
@@ -11055,8 +11527,12 @@
           longitude: 75.38752
         -
           name: "Jodhpur"
-          latitude: 26.75
-          longitude: 72.75
+          latitude: 26.29444444
+          longitude: 73.02777778
+        -
+          name: "Kaithoon"
+          latitude: 25.12407
+          longitude: 75.97218
         -
           name: "Kaman"
           latitude: 27.65791
@@ -11065,6 +11541,10 @@
           name: "Kanor"
           latitude: 24.43437
           longitude: 74.26546
+        -
+          name: "Kapasan"
+          latitude: 24.8894
+          longitude: 74.31667
         -
           name: "Kapren"
           latitude: 25.40529
@@ -11075,8 +11555,8 @@
           longitude: 73.45519
         -
           name: "Karauli"
-          latitude: 26.58
-          longitude: 77.1
+          latitude: 26.5
+          longitude: 77.01666667
         -
           name: "Kekri"
           latitude: 25.97132
@@ -11103,8 +11583,8 @@
           longitude: 74.85397
         -
           name: "Kota"
-          latitude: 25.17512
-          longitude: 75.84412
+          latitude: 25.18
+          longitude: 75.83
         -
           name: "Kotputli"
           latitude: 27.70207
@@ -11146,7 +11626,7 @@
           latitude: 27.4
           longitude: 74.91667
         -
-          name: "Mahwah"
+          name: "Mahwa"
           latitude: 27.04594
           longitude: 76.93152
         -
@@ -11307,8 +11787,8 @@
           longitude: 71.91631
         -
           name: "Pratapgarh"
-          latitude: 24.03
-          longitude: 74.78
+          latitude: 24.03166667
+          longitude: 74.77972222
         -
           name: "Pushkar"
           latitude: 26.49022
@@ -11335,8 +11815,8 @@
           longitude: 76.62243
         -
           name: "Rajsamand"
-          latitude: 25.23822
-          longitude: 73.93503
+          latitude: 25.05861111
+          longitude: 73.88861111
         -
           name: "Ramganj Mandi"
           latitude: 24.64648
@@ -11362,13 +11842,17 @@
           latitude: 29.26724
           longitude: 74.40288
         -
-          name: "Ringas"
+          name: "Reengus"
           latitude: 27.3636
           longitude: 75.56838
         -
           name: "Sadri"
           latitude: 25.18555
           longitude: 73.45288
+        -
+          name: "Sagwara"
+          latitude: 23.67951
+          longitude: 74.02013
         -
           name: "Salumbar"
           latitude: 24.13524
@@ -11402,6 +11886,10 @@
           latitude: 26.06272
           longitude: 75.01104
         -
+          name: "Satalkheri"
+          latitude: 24.65218
+          longitude: 75.99826
+        -
           name: "Sawai Madhopur"
           latitude: 26.02301
           longitude: 76.34408
@@ -11419,8 +11907,8 @@
           longitude: 75.13996
         -
           name: "Sirohi"
-          latitude: 24.83333
-          longitude: 72.75
+          latitude: 24.88333333
+          longitude: 72.86666667
         -
           name: "Siwana"
           latitude: 25.65154
@@ -11433,6 +11921,10 @@
           name: "Sri Dungargarh"
           latitude: 28.09617
           longitude: 74.00868
+        -
+          name: "Sri Ganganagar"
+          latitude: 29.92009
+          longitude: 73.87496
         -
           name: "Sri Madhopur"
           latitude: 27.46599
@@ -11479,12 +11971,12 @@
           longitude: 75.48182
         -
           name: "Tonk"
-          latitude: 26.16667
-          longitude: 75.58333
+          latitude: 26.16666667
+          longitude: 75.78333333
         -
           name: "Udaipur"
-          latitude: 24.33
-          longitude: 73.77
+          latitude: 24.58333333
+          longitude: 73.68333333
         -
           name: "Udpura"
           latitude: 24.73355
@@ -11494,7 +11986,11 @@
           latitude: 26.15336
           longitude: 75.21523
         -
-          name: "Wer"
+          name: "Viratnagar"
+          latitude: 27.43538
+          longitude: 76.18297
+        -
+          name: "Weir"
           latitude: 27.0186
           longitude: 77.17636
     -
@@ -11606,6 +12102,10 @@
           latitude: 11.59895
           longitude: 79.71893
         -
+          name: "Alur"
+          latitude: 8.19311
+          longitude: 77.36428
+        -
           name: "Alwa Tirunagari"
           latitude: 8.60635
           longitude: 77.93983
@@ -11626,9 +12126,17 @@
           latitude: 10.79476
           longitude: 79.31986
         -
+          name: "Anaiyur"
+          latitude: 9.96152
+          longitude: 78.1118
+        -
           name: "Anamalais"
           latitude: 10.58303
           longitude: 76.93441
+        -
+          name: "Andipalayam"
+          latitude: 11.09246
+          longitude: 77.31225
         -
           name: "Andippatti"
           latitude: 9.99797
@@ -11667,12 +12175,16 @@
           longitude: 78.88403
         -
           name: "Ariyalur"
-          latitude: 11.15
-          longitude: 79.25
+          latitude: 11.13333333
+          longitude: 79.08333333
         -
           name: "Arni"
           latitude: 12.66771
           longitude: 79.28529
+        -
+          name: "Arumanai"
+          latitude: 8.36696
+          longitude: 77.24333
         -
           name: "Arumbavur"
           latitude: 11.38096
@@ -11690,7 +12202,7 @@
           latitude: 11.36315
           longitude: 76.7579
         -
-          name: "Attayyampatti"
+          name: "Attayampatti"
           latitude: 11.53272
           longitude: 78.05363
         -
@@ -11714,9 +12226,17 @@
           latitude: 10.44992
           longitude: 77.55198
         -
+          name: "Ayyalur"
+          latitude: 10.48185
+          longitude: 78.15639
+        -
           name: "Ayyampettai"
           latitude: 10.90141
           longitude: 79.17984
+        -
+          name: "Bargur"
+          latitude: 12.54288
+          longitude: 78.35735
         -
           name: "Belur"
           latitude: 11.70752
@@ -11729,6 +12249,14 @@
           name: "Bodinayakkanur"
           latitude: 10.01171
           longitude: 77.34976
+        -
+          name: "Boothapandi"
+          latitude: 8.26586
+          longitude: 77.44606
+        -
+          name: "Chengalpattu"
+          latitude: 12.69184
+          longitude: 79.97661
         -
           name: "Chengam"
           latitude: 12.30889
@@ -11762,13 +12290,13 @@
           latitude: 11.39933
           longitude: 79.69144
         -
-          name: "Chingleput"
-          latitude: 12.69184
-          longitude: 79.97661
-        -
           name: "Chinna Salem"
           latitude: 11.63422
           longitude: 78.87412
+        -
+          name: "Chinnalapatti"
+          latitude: 10.28481
+          longitude: 77.92332
         -
           name: "Chinnamanur"
           latitude: 9.83999
@@ -11783,20 +12311,28 @@
           longitude: 77.56839
         -
           name: "Coimbatore"
-          latitude: 10.8
-          longitude: 77.09
+          latitude: 11.00083333
+          longitude: 76.96333333
         -
           name: "Colachel"
           latitude: 8.17938
           longitude: 77.25818
         -
+          name: "Coonoor"
+          latitude: 11.34979
+          longitude: 76.79375
+        -
           name: "Cuddalore"
-          latitude: 11.52
-          longitude: 79.51
+          latitude: 11.75
+          longitude: 79.75
         -
           name: "Cumbum"
           latitude: 9.73647
           longitude: 77.2847
+        -
+          name: "Darasuram"
+          latitude: 10.9499
+          longitude: 79.35607
         -
           name: "Denkanikota"
           latitude: 12.5301
@@ -11806,13 +12342,17 @@
           latitude: 12.43727
           longitude: 79.48145
         -
-          name: "Devadanappatti"
+          name: "Devadanapatti"
           latitude: 10.14673
           longitude: 77.6439
         -
           name: "Devakottai"
           latitude: 9.94704
           longitude: 78.8233
+        -
+          name: "Devarshola"
+          latitude: 11.54366
+          longitude: 76.44037
         -
           name: "Dhali"
           latitude: 10.51049
@@ -11827,12 +12367,16 @@
           longitude: 78.15794
         -
           name: "Dindigul"
-          latitude: 10.4
-          longitude: 77.8
+          latitude: 10.362
+          longitude: 77.97361111
         -
           name: "Dusi"
           latitude: 12.77574
           longitude: 79.67892
+        -
+          name: "Elandakuttai"
+          latitude: 11.40598
+          longitude: 77.77501
         -
           name: "Elayirampannai"
           latitude: 9.27033
@@ -11934,6 +12478,10 @@
           latitude: 12.57025
           longitude: 78.57318
         -
+          name: "Jambai"
+          latitude: 11.46775
+          longitude: 77.64339
+        -
           name: "Jayamkondacholapuram"
           latitude: 11.21266
           longitude: 79.36369
@@ -11941,6 +12489,10 @@
           name: "Kadambur"
           latitude: 8.99739
           longitude: 77.86191
+        -
+          name: "Kadayal"
+          latitude: 8.40834
+          longitude: 77.26575
         -
           name: "Kadayanallur"
           latitude: 9.07277
@@ -11978,10 +12530,6 @@
           latitude: 10.17209
           longitude: 78.77935
         -
-          name: "Kancheepuram"
-          latitude: 12.67
-          longitude: 79.99
-        -
           name: "Kanchipuram"
           latitude: 12.83515
           longitude: 79.70006
@@ -11989,10 +12537,6 @@
           name: "Kangayam"
           latitude: 11.00599
           longitude: 77.5609
-        -
-          name: "Kanniyakumari"
-          latitude: 8.32
-          longitude: 77.34
         -
           name: "Karaikkudi"
           latitude: 10.06615
@@ -12026,6 +12570,10 @@
           latitude: 13.21667
           longitude: 80.31667
         -
+          name: "Kattumannarkoil"
+          latitude: 11.27631
+          longitude: 79.55784
+        -
           name: "Kattupputtur"
           latitude: 10.99385
           longitude: 78.21929
@@ -12042,10 +12590,6 @@
           latitude: 8.94834
           longitude: 77.77424
         -
-          name: "Keelakarai"
-          latitude: 9.23183
-          longitude: 78.78545
-        -
           name: "Kelamangalam"
           latitude: 12.60307
           longitude: 77.85193
@@ -12053,6 +12597,10 @@
           name: "Kil Bhuvanagiri"
           latitude: 11.44216
           longitude: 79.64763
+        -
+          name: "Kilakarai"
+          latitude: 9.23183
+          longitude: 78.78545
         -
           name: "Kilvelur"
           latitude: 10.76721
@@ -12073,6 +12621,10 @@
           name: "Kombai"
           latitude: 9.84745
           longitude: 77.29603
+        -
+          name: "Kondalampatti"
+          latitude: 11.63453
+          longitude: 78.12369
         -
           name: "Konganapuram"
           latitude: 11.57105
@@ -12098,13 +12650,17 @@
           latitude: 10.10956
           longitude: 78.7956
         -
+          name: "Kottur"
+          latitude: 10.53646
+          longitude: 76.98034
+        -
           name: "Kovilpatti"
           latitude: 9.17167
           longitude: 77.86989
         -
           name: "Krishnagiri"
-          latitude: 12.58
-          longitude: 77.96
+          latitude: 12.53333333
+          longitude: 78.23333333
         -
           name: "Kulattur"
           latitude: 9.0032
@@ -12117,6 +12673,10 @@
           name: "Kumaralingam"
           latitude: 10.48936
           longitude: 77.3499
+        -
+          name: "Kumarapalayam"
+          latitude: 11.44495
+          longitude: 77.71102
         -
           name: "Kumbakonam"
           latitude: 10.96209
@@ -12159,8 +12719,8 @@
           longitude: 79.39939
         -
           name: "Madurai"
-          latitude: 9.89
-          longitude: 78.03
+          latitude: 9.91966111
+          longitude: 78.11939444
         -
           name: "Madurantakam"
           latitude: 12.51167
@@ -12222,6 +12782,10 @@
           latitude: 12.38826
           longitude: 78.00316
         -
+          name: "Marthandam"
+          latitude: 8.30812
+          longitude: 77.22144
+        -
           name: "Masinigudi"
           latitude: 11.56831
           longitude: 76.64087
@@ -12233,6 +12797,10 @@
           name: "Mayiladuthurai"
           latitude: 11.10354
           longitude: 79.655
+        -
+          name: "Mechcheri"
+          latitude: 11.83412
+          longitude: 77.94387
         -
           name: "Melur"
           latitude: 10.03241
@@ -12254,7 +12822,7 @@
           latitude: 11.05936
           longitude: 78.13965
         -
-          name: "Mudukulattur"
+          name: "Mudukulathur"
           latitude: 9.34169
           longitude: 78.51388
         -
@@ -12266,17 +12834,21 @@
           latitude: 10.95299
           longitude: 78.44427
         -
-          name: "Muttupet"
+          name: "Muthupet"
           latitude: 10.39505
           longitude: 79.49353
+        -
+          name: "Muttayyapuram"
+          latitude: 8.7498
+          longitude: 78.13112
         -
           name: "Naduvattam"
           latitude: 11.48075
           longitude: 76.54365
         -
           name: "Nagapattinam"
-          latitude: 10.85
-          longitude: 79.74
+          latitude: 10.76377
+          longitude: 79.84313
         -
           name: "Nagercoil"
           latitude: 8.17899
@@ -12287,8 +12859,8 @@
           longitude: 78.26818
         -
           name: "Namakkal"
-          latitude: 11.3
-          longitude: 78.13
+          latitude: 11.23333333
+          longitude: 78.16666667
         -
           name: "Nambiyur"
           latitude: 11.35811
@@ -12306,6 +12878,10 @@
           latitude: 11.76189
           longitude: 77.89093
         -
+          name: "Nangavaram"
+          latitude: 10.86924
+          longitude: 78.53924
+        -
           name: "Nangilickondan"
           latitude: 12.25539
           longitude: 79.47508
@@ -12318,11 +12894,19 @@
           latitude: 10.87933
           longitude: 79.61062
         -
+          name: "Narasimhanaickenpalayam"
+          latitude: 11.11732
+          longitude: 76.93631
+        -
+          name: "Narasingapuram"
+          latitude: 11.60379
+          longitude: 78.57782
+        -
           name: "Naravarikuppam"
           latitude: 13.19133
           longitude: 80.18473
         -
-          name: "Nattam"
+          name: "Natham"
           latitude: 10.22776
           longitude: 78.22969
         -
@@ -12338,13 +12922,13 @@
           latitude: 12.9495
           longitude: 80.2592
         -
-          name: "Negapatam"
-          latitude: 10.76377
-          longitude: 79.84313
-        -
           name: "Nellikkuppam"
           latitude: 11.77554
           longitude: 79.67016
+        -
+          name: "Nerkunram"
+          latitude: 13.06194
+          longitude: 80.20944
         -
           name: "Nilakottai"
           latitude: 10.165
@@ -12402,9 +12986,13 @@
           latitude: 12.96796
           longitude: 80.15025
         -
-          name: "Pallikondai"
+          name: "Pallikonda"
           latitude: 12.90518
           longitude: 78.9427
+        -
+          name: "Pallipalayam"
+          latitude: 11.36523
+          longitude: 77.76235
         -
           name: "Pallipattu"
           latitude: 13.3386
@@ -12413,6 +13001,10 @@
           name: "Pallippatti"
           latitude: 11.9399
           longitude: 78.40161
+        -
+          name: "Pamban"
+          latitude: 9.27904
+          longitude: 79.21086
         -
           name: "Panruti"
           latitude: 11.77662
@@ -12426,13 +13018,21 @@
           latitude: 11.91774
           longitude: 78.36865
         -
-          name: "Papparappatti"
+          name: "Papparapatti"
           latitude: 12.22086
           longitude: 78.0592
         -
           name: "Paramagudi"
           latitude: 9.54633
           longitude: 78.5907
+        -
+          name: "Parangipettai"
+          latitude: 11.49117
+          longitude: 79.76053
+        -
+          name: "Paravai"
+          latitude: 9.96453
+          longitude: 78.0667
         -
           name: "Pattukkottai"
           latitude: 10.42358
@@ -12455,8 +13055,8 @@
           longitude: 77.78955
         -
           name: "Perambalur"
-          latitude: 11.272
-          longitude: 78.8738
+          latitude: 11.2342
+          longitude: 78.8807
         -
           name: "Peranamallur"
           latitude: 12.57052
@@ -12558,7 +13158,7 @@
           latitude: 11.35163
           longitude: 77.16671
         -
-          name: "Rajapalaiyam"
+          name: "Rajapalayam"
           latitude: 9.45296
           longitude: 77.55335
         -
@@ -12571,8 +13171,8 @@
           longitude: 79.31271
         -
           name: "Ranipet"
-          latitude: 12.9534749
-          longitude: 79.2815916
+          latitude: 12.92471
+          longitude: 79.33331
         -
           name: "Rasipuram"
           latitude: 11.46009
@@ -12583,8 +13183,12 @@
           longitude: 80.19614
         -
           name: "Salem"
-          latitude: 11.6537012
-          longitude: 77.9982106
+          latitude: 11.65
+          longitude: 78.16666667
+        -
+          name: "Samalapuram"
+          latitude: 11.07238
+          longitude: 77.19796
         -
           name: "Sathankulam"
           latitude: 8.44164
@@ -12598,17 +13202,37 @@
           latitude: 9.35592
           longitude: 77.92457
         -
-          name: "Sayalkudi"
+          name: "Sayalgudi"
           latitude: 9.16925
           longitude: 78.44702
+        -
+          name: "Sendamangalam"
+          latitude: 11.28111
+          longitude: 78.23416
+        -
+          name: "Settur"
+          latitude: 9.40564
+          longitude: 77.47841
         -
           name: "Seven Pagodas"
           latitude: 12.62091
           longitude: 80.19331
         -
+          name: "Sevilimedu"
+          latitude: 12.80826
+          longitude: 79.68636
+        -
+          name: "Sholavandan"
+          latitude: 10.0216
+          longitude: 77.96087
+        -
           name: "Sholinghur"
           latitude: 13.1181
           longitude: 79.42025
+        -
+          name: "Singampunari"
+          latitude: 10.1862
+          longitude: 78.415
         -
           name: "Singanallur"
           latitude: 10.99898
@@ -12625,6 +13249,10 @@
           name: "Sirumugai"
           latitude: 11.32137
           longitude: 77.00521
+        -
+          name: "Sithurajapuram"
+          latitude: 9.42137
+          longitude: 77.78732
         -
           name: "Sivaganga"
           latitude: 9.92762
@@ -12662,6 +13290,10 @@
           latitude: 11.02427
           longitude: 77.12565
         -
+          name: "Surampatti"
+          latitude: 11.32726
+          longitude: 77.71122
+        -
           name: "Surandai"
           latitude: 8.97574
           longitude: 77.41923
@@ -12674,10 +13306,6 @@
           latitude: 12.9246
           longitude: 80.12707
         -
-          name: "Tanjore"
-          latitude: 10.78523
-          longitude: 79.13909
-        -
           name: "Taramangalam"
           latitude: 11.69403
           longitude: 77.97035
@@ -12686,9 +13314,13 @@
           latitude: 11.12417
           longitude: 78.44916
         -
+          name: "Tevaram"
+          latitude: 9.89666
+          longitude: 77.28092
+        -
           name: "Thanjavur"
-          latitude: 10.64
-          longitude: 79.22
+          latitude: 10.78523
+          longitude: 79.13909
         -
           name: "Tharangambadi"
           latitude: 11.02764
@@ -12709,6 +13341,10 @@
           name: "Thiruthani"
           latitude: 13.17594
           longitude: 79.61637
+        -
+          name: "Thiruthuraipoondi"
+          latitude: 10.52819
+          longitude: 79.63268
         -
           name: "Thiruvaiyaru"
           latitude: 10.88405
@@ -12747,8 +13383,8 @@
           longitude: 77.89444
         -
           name: "Tiruchirappalli"
-          latitude: 10.97
-          longitude: 78.65
+          latitude: 10.82694444
+          longitude: 78.69277778
         -
           name: "Tirukkoyilur"
           latitude: 11.9662
@@ -12786,9 +13422,13 @@
           latitude: 9.48333
           longitude: 77.83333
         -
+          name: "Tiruvankod"
+          latitude: 8.24521
+          longitude: 77.301
+        -
           name: "Tiruvannamalai"
-          latitude: 12.51
-          longitude: 79.09
+          latitude: 12.25
+          longitude: 79.08333333
         -
           name: "Tiruvottiyur"
           latitude: 13.15823
@@ -12838,6 +13478,10 @@
           latitude: 10.31549
           longitude: 78.15141
         -
+          name: "Vadakkanandal"
+          latitude: 11.7817
+          longitude: 78.8354
+        -
           name: "Vadakku Valliyur"
           latitude: 8.38286
           longitude: 77.61221
@@ -12850,7 +13494,7 @@
           latitude: 10.44081
           longitude: 78.09784
         -
-          name: "Vadippatti"
+          name: "Vadipatti"
           latitude: 10.08481
           longitude: 77.96113
         -
@@ -12878,6 +13522,10 @@
           latitude: 12.50429
           longitude: 79.60556
         -
+          name: "Vandiyur"
+          latitude: 9.90917
+          longitude: 78.16088
+        -
           name: "Vaniyambadi"
           latitude: 12.68162
           longitude: 78.62014
@@ -12901,6 +13549,10 @@
           name: "Velankanni"
           latitude: 10.68333
           longitude: 79.83333
+        -
+          name: "Vellalur"
+          latitude: 10.97747
+          longitude: 77.02601
         -
           name: "Vellanur"
           latitude: 13.15804
@@ -12934,33 +13586,45 @@
           latitude: 12.0369
           longitude: 79.54595
         -
+          name: "Vilangudi"
+          latitude: 9.94578
+          longitude: 78.09352
+        -
+          name: "Vilankurichi"
+          latitude: 11.07147
+          longitude: 77.01729
+        -
           name: "Vilattikulam"
           latitude: 9.13227
           longitude: 78.16635
         -
+          name: "Villukuri"
+          latitude: 8.2226
+          longitude: 77.37323
+        -
           name: "Villupuram"
-          latitude: 11.99
-          longitude: 79.37
+          latitude: 11.93333333
+          longitude: 79.48333333
         -
           name: "Viraganur"
           latitude: 11.47613
           longitude: 78.73553
         -
           name: "Virudhunagar"
-          latitude: 9.45
-          longitude: 77.92
+          latitude: 9.6
+          longitude: 77.96666667
         -
           name: "Vriddhachalam"
           latitude: 11.5183
           longitude: 79.32411
         -
+          name: "Walajabad"
+          latitude: 12.79041
+          longitude: 79.82358
+        -
           name: "Walajapet"
           latitude: 12.9251
           longitude: 79.36626
-        -
-          name: "Wallajahbad"
-          latitude: 12.79041
-          longitude: 79.82358
         -
           name: "Wellington"
           latitude: 11.36552
@@ -12969,7 +13633,7 @@
       name: "Telangana"
       native: "तेलंगाना"
       code: "TG"
-      iso3166_2: "IN-TG"
+      iso3166_2: "IN-TS"
       type: "state"
       type_es: "estado"
       latitude: 17.8495919
@@ -12977,8 +13641,8 @@
       cities:
         -
           name: "Adilabad"
-          latitude: 19.5
-          longitude: 78.5
+          latitude: 19.669
+          longitude: 78.53548
         -
           name: "Alampur"
           latitude: 15.87987
@@ -13084,6 +13748,10 @@
           latitude: 18.19678
           longitude: 79.93976
         -
+          name: "Jogipet"
+          latitude: 17.83564
+          longitude: 78.06811
+        -
           name: "Jogulamba Gadwal"
           latitude: 16.23401
           longitude: 77.80564
@@ -13101,12 +13769,12 @@
           longitude: 78.33416
         -
           name: "Karimnagar"
-          latitude: 18.33844
-          longitude: 79.22938
+          latitude: 18.43554
+          longitude: 79.13371
         -
           name: "Khammam"
-          latitude: 17.5
-          longitude: 80.33333
+          latitude: 17.25
+          longitude: 80.15
         -
           name: "Kodar"
           latitude: 16.9985
@@ -13115,6 +13783,10 @@
           name: "Koratla"
           latitude: 18.82154
           longitude: 78.71186
+        -
+          name: "Kothakota"
+          latitude: 16.38002
+          longitude: 77.94004
         -
           name: "Kothapet"
           latitude: 19.35176
@@ -13156,7 +13828,7 @@
           latitude: 17.44781
           longitude: 78.52633
         -
-          name: "Mancheral"
+          name: "Mancherial"
           latitude: 18.87074
           longitude: 79.42863
         -
@@ -13173,8 +13845,8 @@
           longitude: 80.7547
         -
           name: "Medak"
-          latitude: 17.75
-          longitude: 78.25
+          latitude: 18.04531
+          longitude: 78.26078
         -
           name: "Medchal"
           latitude: 17.62972
@@ -13184,7 +13856,11 @@
           latitude: 17.60644
           longitude: 78.54007
         -
-          name: "Mirialguda"
+          name: "Metpalle"
+          latitude: 18.84724
+          longitude: 78.62563
+        -
+          name: "Miryalaguda"
           latitude: 16.8722
           longitude: 79.56247
         -
@@ -13192,13 +13868,21 @@
           latitude: 16.4821
           longitude: 78.32471
         -
+          name: "Nakrekal"
+          latitude: 17.16259
+          longitude: 79.42754
+        -
           name: "Nalgonda"
-          latitude: 17.16667
-          longitude: 79.5
+          latitude: 17.05
+          longitude: 79.27
         -
           name: "Narayanpet"
           latitude: 16.74799
           longitude: 77.4954
+        -
+          name: "Narsampet"
+          latitude: 17.92786
+          longitude: 79.89227
         -
           name: "Narsingi"
           latitude: 18.04468
@@ -13213,8 +13897,8 @@
           longitude: 78.34407
         -
           name: "Nizamabad"
-          latitude: 18.75
-          longitude: 78.25
+          latitude: 18.67199722
+          longitude: 78.094
         -
           name: "Paloncha"
           latitude: 17.60184
@@ -13252,13 +13936,17 @@
           latitude: 17.27883
           longitude: 78.16844
         -
-          name: "Sadaseopet"
+          name: "Sadasivpet"
           latitude: 17.61925
           longitude: 77.95263
         -
           name: "Sangareddi"
           latitude: 17.62477
           longitude: 78.08669
+        -
+          name: "Sarapaka"
+          latitude: 17.69129
+          longitude: 80.86998
         -
           name: "Sathupalli"
           latitude: 17.24968
@@ -13307,6 +13995,10 @@
           name: "Vemalwada"
           latitude: 18.46523
           longitude: 78.86894
+        -
+          name: "Vijayapuri North"
+          latitude: 16.58534
+          longitude: 79.32046
         -
           name: "Vikarabad"
           latitude: 17.3381
@@ -13449,6 +14141,10 @@
           longitude: 79.43333333
         -
           name: "Akbarpur"
+          latitude: 26.379
+          longitude: 79.951
+        -
+          name: "Akbarpur"
           latitude: 26.42953
           longitude: 82.53431
         -
@@ -13463,10 +14159,6 @@
           name: "Aligarh"
           latitude: 27.83333
           longitude: 78.16667
-        -
-          name: "Allahabad"
-          latitude: 25.45
-          longitude: 81.85
         -
           name: "Allahganj"
           latitude: 27.5454
@@ -13533,8 +14225,8 @@
           longitude: 82.94727
         -
           name: "Auraiya"
-          latitude: 26.64692
-          longitude: 79.42858
+          latitude: 26.46517
+          longitude: 79.50918
         -
           name: "Auras"
           latitude: 26.91414
@@ -13597,10 +14289,6 @@
           longitude: 78.62659
         -
           name: "Bahraich"
-          latitude: 27.80021
-          longitude: 81.51855
-        -
-          name: "Bahraigh"
           latitude: 27.57429
           longitude: 81.59474
         -
@@ -13628,10 +14316,6 @@
           latitude: 27.16666667
           longitude: 80.35
         -
-          name: "Baldeo"
-          latitude: 27.41666667
-          longitude: 77.81666667
-        -
           name: "Baldev"
           latitude: 27.40684
           longitude: 77.82214
@@ -13641,16 +14325,16 @@
           longitude: 84.16667
         -
           name: "Balrampur"
-          latitude: 27.43449
-          longitude: 82.40281
+          latitude: 27.42949
+          longitude: 82.18545
         -
           name: "Banat"
           latitude: 29.46355
           longitude: 77.35478
         -
           name: "Banda"
-          latitude: 25.5
-          longitude: 80.5
+          latitude: 25.47758
+          longitude: 80.33491
         -
           name: "Bangarmau"
           latitude: 26.8912
@@ -13688,15 +14372,7 @@
           latitude: 28.41667
           longitude: 79.38333
         -
-          name: "Barhalganj"
-          latitude: 26.28333333
-          longitude: 83.5
-        -
           name: "Barkhera"
-          latitude: 28.45
-          longitude: 79.8
-        -
-          name: "Barkhera Kalan"
           latitude: 28.45209
           longitude: 79.80655
         -
@@ -13772,10 +14448,6 @@
           latitude: 26.91666667
           longitude: 79.21666667
         -
-          name: "Bhimtal"
-          latitude: 29.34444444
-          longitude: 79.56305556
-        -
           name: "Bhinga"
           latitude: 27.70283
           longitude: 81.9343
@@ -13796,17 +14468,13 @@
           latitude: 26.80172
           longitude: 79.50829
         -
-          name: "Bighapur"
-          latitude: 26.35
-          longitude: 80.68
-        -
           name: "Bighapur Khurd"
           latitude: 26.34734
           longitude: 80.65698
         -
           name: "Bijnor"
-          latitude: 29.41667
-          longitude: 78.51667
+          latitude: 29.373
+          longitude: 78.13636
         -
           name: "Bikapur"
           latitude: 26.59534
@@ -13860,17 +14528,9 @@
           latitude: 27.3833
           longitude: 83.1167
         -
-          name: "Birpur"
-          latitude: 26.53
-          longitude: 86.25
-        -
           name: "Bisalpur"
           latitude: 28.29253
           longitude: 79.80472
-        -
-          name: "Bisanda Buzurg"
-          latitude: 25.41666667
-          longitude: 80.61666667
         -
           name: "Bisauli"
           latitude: 28.30772
@@ -13904,10 +14564,6 @@
           latitude: 28.41667
           longitude: 77.83333
         -
-          name: "Captainganj"
-          latitude: 26.9264
-          longitude: 83.71334
-        -
           name: "Chail"
           latitude: 25.42654
           longitude: 81.63198
@@ -13925,16 +14581,12 @@
           longitude: 83.26408
         -
           name: "Chandausi"
-          latitude: 28.45
-          longitude: 78.77
+          latitude: 28.45178
+          longitude: 78.78277
         -
           name: "Chandpur"
           latitude: 29.13489
           longitude: 78.27187
-        -
-          name: "Chanduasi"
-          latitude: 28.45178
-          longitude: 78.78277
         -
           name: "Charkhari"
           latitude: 25.40304
@@ -14049,8 +14701,8 @@
           longitude: 79.47648
         -
           name: "Deoria"
-          latitude: 26.66667
-          longitude: 83.75
+          latitude: 26.50167
+          longitude: 83.77936
         -
           name: "Derapur"
           latitude: 26.41666667
@@ -14113,12 +14765,12 @@
           longitude: 79.25
         -
           name: "Etmadpur"
-          latitude: 27.23971944
-          longitude: 78.2
+          latitude: 27.23541
+          longitude: 78.19829
         -
           name: "Faizabad"
-          latitude: 26.75
-          longitude: 82
+          latitude: 26.77549
+          longitude: 82.15018
         -
           name: "Farah"
           latitude: 27.32081
@@ -14133,8 +14785,8 @@
           longitude: 79.54149
         -
           name: "Farrukhabad"
-          latitude: 27.5
-          longitude: 79.5
+          latitude: 27.39134
+          longitude: 79.5793
         -
           name: "Fatehabad"
           latitude: 27.02645
@@ -14168,10 +14820,6 @@
           latitude: 27.20072
           longitude: 78.42867
         -
-          name: "Fyzabad"
-          latitude: 26.77549
-          longitude: 82.15018
-        -
           name: "Gahlon"
           latitude: 26.53333333
           longitude: 79.96666667
@@ -14192,10 +14840,6 @@
           latitude: 29.78004
           longitude: 77.26346
         -
-          name: "Ganj Dundawara"
-          latitude: 27.73277778
-          longitude: 78.94166667
-        -
           name: "Ganj Dundwara"
           latitude: 27.73308
           longitude: 78.94119
@@ -14215,10 +14859,6 @@
           name: "Garhmuktesar"
           latitude: 28.78732
           longitude: 78.10214
-        -
-          name: "Garhwa"
-          latitude: 24.18
-          longitude: 83.82
         -
           name: "Gauriganj"
           latitude: 26.206
@@ -14281,8 +14921,8 @@
           longitude: 80.28507
         -
           name: "Gorakhpur"
-          latitude: 26.91667
-          longitude: 83.25
+          latitude: 26.76628
+          longitude: 83.36889
         -
           name: "Gosainganj"
           latitude: 26.77
@@ -14349,8 +14989,8 @@
           longitude: 81.17
         -
           name: "Hardoi"
-          latitude: 27.41667
-          longitude: 80.25
+          latitude: 27.39491
+          longitude: 80.13165
         -
           name: "Harduaganj"
           latitude: 27.94361
@@ -14367,10 +15007,6 @@
           name: "Hata"
           latitude: 26.7412
           longitude: 83.74526
-        -
-          name: "Hata (India)"
-          latitude: 26.75
-          longitude: 83.74
         -
           name: "Hathras"
           latitude: 27.59551
@@ -14404,17 +15040,9 @@
           latitude: 28.32896
           longitude: 78.72524
         -
-          name: "Islamnagar (Badaun)"
-          latitude: 28.33
-          longitude: 78.72
-        -
           name: "Itaunja"
           latitude: 27.08347
           longitude: 80.89672
-        -
-          name: "Itimadpur"
-          latitude: 27.23541
-          longitude: 78.19829
         -
           name: "Jagdishpur"
           latitude: 26.74967
@@ -14461,8 +15089,8 @@
           longitude: 82.73859
         -
           name: "Jalaun"
-          latitude: 26
-          longitude: 79.5
+          latitude: 26.1451
+          longitude: 79.3366
         -
           name: "Jalesar"
           latitude: 27.47315
@@ -14500,10 +15128,6 @@
           latitude: 28.122
           longitude: 77.55734
         -
-          name: "Jhajhar"
-          latitude: 27.86
-          longitude: 75.28
-        -
           name: "Jhalu"
           latitude: 29.33609
           longitude: 78.22608
@@ -14523,10 +15147,6 @@
           name: "Jhusi"
           latitude: 25.43745
           longitude: 81.9055
-        -
-          name: "Jiyanpur"
-          latitude: 26.15
-          longitude: 83.33
         -
           name: "Jyotiba Phule Nagar"
           latitude: 28.7716
@@ -14593,16 +15213,12 @@
           longitude: 77.27101
         -
           name: "Kannauj"
-          latitude: 27.0177
-          longitude: 79.67846
+          latitude: 27.05524
+          longitude: 79.9188
         -
           name: "Kanpur"
           latitude: 26.46523
           longitude: 80.34975
-        -
-          name: "Kanpur Dehat"
-          latitude: 26.41506
-          longitude: 79.98957
         -
           name: "Kant"
           latitude: 27.81049
@@ -14613,8 +15229,8 @@
           longitude: 78.62951
         -
           name: "Kaptanganj"
-          latitude: 26.93
-          longitude: 83.72
+          latitude: 26.9264
+          longitude: 83.71334
         -
           name: "Kara"
           latitude: 25.7
@@ -14665,8 +15281,8 @@
           longitude: 81.10393
         -
           name: "Khailar"
-          latitude: 25.35
-          longitude: 78.53
+          latitude: 25.34127
+          longitude: 78.53133
         -
           name: "Khair"
           latitude: 27.94195
@@ -14675,6 +15291,10 @@
           name: "Khairabad"
           latitude: 27.52698
           longitude: 80.75461
+        -
+          name: "Khairagarh"
+          latitude: 26.94352
+          longitude: 77.81816
         -
           name: "Khalilabad"
           latitude: 26.77268
@@ -14705,8 +15325,8 @@
           longitude: 77.2841
         -
           name: "Kheri"
-          latitude: 28.11667
-          longitude: 80.71667
+          latitude: 27.90354
+          longitude: 80.79754
         -
           name: "Khudaganj"
           latitude: 28.14607
@@ -14788,10 +15408,6 @@
           latitude: 28.68304
           longitude: 78.78559
         -
-          name: "Kundarki"
-          latitude: 28.683
-          longitude: 78.785
-        -
           name: "Kurara"
           latitude: 25.98046
           longitude: 79.98984
@@ -14829,8 +15445,8 @@
           longitude: 81.70478
         -
           name: "Lalitpur"
-          latitude: 24.5
-          longitude: 78.5
+          latitude: 24.69007
+          longitude: 78.41915
         -
           name: "Lambhua"
           latitude: 26.15
@@ -14839,10 +15455,6 @@
           name: "Lar"
           latitude: 26.20394
           longitude: 83.96906
-        -
-          name: "Lawar"
-          latitude: 29.11666667
-          longitude: 77.76666667
         -
           name: "Lawar Khas"
           latitude: 29.11091
@@ -14859,10 +15471,6 @@
           name: "Lucknow District"
           latitude: 26.75
           longitude: 81
-        -
-          name: "Machhali Shahar"
-          latitude: 25.68
-          longitude: 82.42
         -
           name: "Machhlishahr"
           latitude: 25.68564
@@ -14921,8 +15529,8 @@
           longitude: 80.3438
         -
           name: "Mainpuri"
-          latitude: 27.16667
-          longitude: 79
+          latitude: 27.22857
+          longitude: 79.02882
         -
           name: "Majhupur"
           latitude: 27.03333333
@@ -14980,10 +15588,6 @@
           latitude: 26.0294
           longitude: 83.50756
         -
-          name: "Mau Aima"
-          latitude: 25.7
-          longitude: 81.91666667
-        -
           name: "Mau Aimma"
           latitude: 25.69515
           longitude: 81.92336
@@ -15007,10 +15611,6 @@
           name: "Meerut"
           latitude: 28.91667
           longitude: 77.68333
-        -
-          name: "Mehdawal"
-          latitude: 26.98333333
-          longitude: 83.11666667
         -
           name: "Mehnagar"
           latitude: 25.87889
@@ -15056,10 +15656,6 @@
           latitude: 28.25261
           longitude: 80.24498
         -
-          name: "Moradabad"
-          latitude: 28.8525
-          longitude: 78.79703
-        -
           name: "Moth"
           latitude: 25.72595
           longitude: 78.95029
@@ -15067,10 +15663,6 @@
           name: "Mubarakpur"
           latitude: 26.08866
           longitude: 83.29088
-        -
-          name: "Mughal Sarai"
-          latitude: 25.28307
-          longitude: 83.11968
         -
           name: "Muhammadabad"
           latitude: 25.61907
@@ -15109,8 +15701,8 @@
           longitude: 81.8
         -
           name: "Muzaffarnagar"
-          latitude: 29.45
-          longitude: 77.58333
+          latitude: 29.47091
+          longitude: 77.70332
         -
           name: "Nadigaon"
           latitude: 26.10784
@@ -15148,6 +15740,10 @@
           latitude: 27.86459
           longitude: 81.50036
         -
+          name: "Naraini"
+          latitude: 25.19033
+          longitude: 80.475
+        -
           name: "Narauli"
           latitude: 28.48547
           longitude: 78.71484
@@ -15155,10 +15751,6 @@
           name: "Naraura"
           latitude: 28.20147
           longitude: 78.38723
-        -
-          name: "Narora"
-          latitude: 28.19666667
-          longitude: 78.38138889
         -
           name: "Naugama"
           latitude: 27.7
@@ -15252,9 +15844,9 @@
           latitude: 28.43205
           longitude: 80.58137
         -
-          name: "Paras Rampur"
-          latitude: 31.32388889
-          longitude: 75.67472222
+          name: "Pandit Deen Dayal Upadhyaya Nagar"
+          latitude: 25.28307
+          longitude: 83.11968
         -
           name: "Parichha"
           latitude: 25.50789
@@ -15328,10 +15920,6 @@
           latitude: 28.71271
           longitude: 77.656
         -
-          name: "Pilkhuwa"
-          latitude: 28.71196944
-          longitude: 77.65445556
-        -
           name: "Pinahat"
           latitude: 26.88487
           longitude: 78.37647
@@ -15347,6 +15935,10 @@
           name: "Pratapgarh"
           latitude: 25.75
           longitude: 81.75
+        -
+          name: "Prayagraj"
+          latitude: 25.45
+          longitude: 81.85
         -
           name: "Prayagraj (Allahabad)"
           latitude: 25.42012
@@ -15432,10 +16024,6 @@
           latitude: 29.36666667
           longitude: 78.76666667
         -
-          name: "Renukoot"
-          latitude: 24.2
-          longitude: 83.03
-        -
           name: "Renukut"
           latitude: 24.21641
           longitude: 83.0358
@@ -15489,8 +16077,8 @@
           longitude: 80.3435
         -
           name: "Saharanpur"
-          latitude: 29.9
-          longitude: 77.68333
+          latitude: 29.9679
+          longitude: 77.54522
         -
           name: "Sahaspur"
           latitude: 29.12125
@@ -15547,10 +16135,6 @@
           name: "Sandila"
           latitude: 27.06989
           longitude: 80.51497
-        -
-          name: "Sant Kabir Nagar"
-          latitude: 26.79016
-          longitude: 83.03481
         -
           name: "Sant Ravi Das Nagar"
           latitude: 25.35792
@@ -15617,8 +16201,8 @@
           longitude: 79.31761
         -
           name: "Shahjahanpur"
-          latitude: 28
-          longitude: 79.83333
+          latitude: 27.88165
+          longitude: 79.90918
         -
           name: "Shahpur"
           latitude: 29.3501
@@ -15652,10 +16236,6 @@
           latitude: 28.28072
           longitude: 78.01411
         -
-          name: "Shikarpur (Bulandshahr)"
-          latitude: 28.28
-          longitude: 78.02
-        -
           name: "Shikohabad"
           latitude: 27.108
           longitude: 78.58661
@@ -15667,10 +16247,6 @@
           name: "Shivrajpur"
           latitude: 26.85722222
           longitude: 79.115
-        -
-          name: "Shrawasti"
-          latitude: 27.50746
-          longitude: 82.0047
         -
           name: "Siddharthnagar"
           latitude: 27.25797
@@ -15704,10 +16280,6 @@
           latitude: 27.68859
           longitude: 78.37985
         -
-          name: "Sikandrabad"
-          latitude: 28.449525
-          longitude: 77.69415278
-        -
           name: "Sirathu"
           latitude: 25.64292
           longitude: 81.31855
@@ -15733,12 +16305,8 @@
           longitude: 83.75803
         -
           name: "Sitapur"
-          latitude: 27.5
-          longitude: 80.91667
-        -
-          name: "Sonbhadra"
-          latitude: 24.40212
-          longitude: 83.05352
+          latitude: 27.56192
+          longitude: 80.68265
         -
           name: "Soron"
           latitude: 27.89055
@@ -15749,8 +16317,8 @@
           longitude: 79.05654
         -
           name: "Sultanpur"
-          latitude: 26.25
-          longitude: 82
+          latitude: 26.26166667
+          longitude: 82.07166667
         -
           name: "Surianwan"
           latitude: 25.46387
@@ -15783,10 +16351,6 @@
           name: "Thana Bhawan"
           latitude: 29.58605
           longitude: 77.41811
-        -
-          name: "Tigri"
-          latitude: 28.51083333
-          longitude: 77.23888889
         -
           name: "Tikaitnagar"
           latitude: 26.94612
@@ -15841,8 +16405,8 @@
           longitude: 77.2554
         -
           name: "Unnao"
-          latitude: 26.5
-          longitude: 80.5
+          latitude: 26.54706
+          longitude: 80.48781
         -
           name: "Usawan"
           latitude: 27.81583333
@@ -15929,6 +16493,10 @@
           name: "Bhim Tal"
           latitude: 29.34447
           longitude: 79.56336
+        -
+          name: "Bhimtal"
+          latitude: 29.34444444
+          longitude: 79.56305556
         -
           name: "Bhowali"
           latitude: 29.38985
@@ -16091,8 +16659,12 @@
           longitude: 77.89118
         -
           name: "Rudraprayag"
-          latitude: 30.60872
-          longitude: 79.06517
+          latitude: 30.28467
+          longitude: 78.98354
+        -
+          name: "Rudrapur"
+          latitude: 28.98
+          longitude: 79.4
         -
           name: "Sitarganj"
           latitude: 28.9293
@@ -16148,9 +16720,9 @@
           latitude: 23.83009
           longitude: 87.68661
         -
-          name: "Aknapur"
-          latitude: 18.38576389
-          longitude: 77.27225278
+          name: "Aistala"
+          latitude: 23.18
+          longitude: 88.58
         -
           name: "Alipurduar"
           latitude: 26.49136
@@ -16332,10 +16904,6 @@
           latitude: 22.86666667
           longitude: 88.41666667
         -
-          name: "Birbhum"
-          latitude: 24
-          longitude: 87.58333
-        -
           name: "Birpara"
           latitude: 26.5
           longitude: 89.5
@@ -16403,10 +16971,6 @@
           name: "Cossimbazar"
           latitude: 24.12
           longitude: 88.28
-        -
-          name: "Dakshin Dinajpur"
-          latitude: 25.22
-          longitude: 88.76
         -
           name: "Dalkola"
           latitude: 25.87577
@@ -16724,7 +17288,7 @@
           latitude: 25.42
           longitude: 88.07
         -
-          name: "Khardaha"
+          name: "Khardah"
           latitude: 22.72
           longitude: 88.38
         -
@@ -16848,10 +17412,6 @@
           latitude: 23.53631
           longitude: 88.39425
         -
-          name: "Muri"
-          latitude: 23.37
-          longitude: 85.86
-        -
           name: "Murshidabad"
           latitude: 24.18
           longitude: 88.27
@@ -16863,10 +17423,6 @@
           name: "Nabagram"
           latitude: 22.29
           longitude: 88.51
-        -
-          name: "Nadia"
-          latitude: 23.4847374
-          longitude: 88.5567067
         -
           name: "Nagarukhra"
           latitude: 22.94099
@@ -16948,10 +17504,6 @@
           latitude: 22.6625
           longitude: 88.22222
         -
-          name: "Paschim Medinipur"
-          latitude: 22.3600118
-          longitude: 87.4111505
-        -
           name: "Patiram"
           latitude: 25.31666667
           longitude: 88.75
@@ -16972,10 +17524,6 @@
           latitude: 23.123
           longitude: 86.653
         -
-          name: "Purba Medinipur"
-          latitude: 22.0648451
-          longitude: 87.8377586
-        -
           name: "Purulia"
           latitude: 23.33333333
           longitude: 86.36666667
@@ -16992,13 +17540,13 @@
           latitude: 25.61666667
           longitude: 88.11666667
         -
-          name: "Rajmahal"
-          latitude: 25.05
-          longitude: 87.84
-        -
           name: "Rajnagar community development block"
           latitude: 23.9472
           longitude: 87.3625
+        -
+          name: "Rajpur Sonarpur"
+          latitude: 22.4382
+          longitude: 88.43205
         -
           name: "Ramchandrapur"
           latitude: 22.9
@@ -17167,10 +17715,6 @@
           name: "Uluberia"
           latitude: 22.47
           longitude: 88.11
-        -
-          name: "Uttar Dinajpur"
-          latitude: 25.62
-          longitude: 88.12
         -
           name: "Uttarpara Kotrung"
           latitude: 22.67

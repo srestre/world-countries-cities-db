@@ -1,11 +1,13 @@
 country_iso2,country_name,country_name_es,region,region_es,subregion,subregion_es,state_code,state_name,state_type,state_type_es,city_name,latitude,longitude
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Ambriz,-7.8574,13.1251
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Bula Atumba,-7.3117,14.3147
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Canacassala,-8.16263,14.11663
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Caxito,-8.57848,13.66425
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Dande,-8.1133,13.7652
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Muxima,-9.5879,13.5251
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Nambuangongo,-8.5656,13.6572
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Pango Aluquém,-8.5544,13.5815
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Piri,-8.53412,14.43555
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Úcua,-8.6724,13.6829
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Baía Farta,-12.5766,13.4776
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Balombo,-12.9046,13.5959
@@ -17,19 +19,26 @@ AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,provi
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Cubal,-12.5885,14.4267
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Ganda,-12.6825,14.4233
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Lobito,-12.3644,13.53601
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Sumbe,-11.2061,13.8448
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BIE,Bié,province,provincia,Camacupa,-12.01667,17.48333
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BIE,Bié,province,provincia,Catabola,-12.15,17.28333
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BIE,Bié,province,provincia,Chissamba,-12.16667,17.33333
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BIE,Bié,province,provincia,Cuito,-12.38333,16.93333
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CAB,Cabinda,province,provincia,Buco Zau,-4.76667,12.55
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,CAB,Cabinda,province,provincia,Cabinda,-5.55,12.2
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,CCU,Cuando Cubango,province,provincia,Menongue,-14.6585,17.69099
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza,province,provincia,Quibala,-10.73366,14.97995
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza,province,provincia,Sumbe,-11.20605,13.84371
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza,province,provincia,Uacu Cungo,-11.35669,15.11719
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CAB,Cabinda,province,provincia,Cacongo,-5.23864,12.14428
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUB,Cuando,province,provincia,,,
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,CNO,Cuanza Norte,province,provincia,Camabatela,-8.18812,15.37495
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CNO,Cuanza Norte,province,provincia,Dondo,-9.68456,14.42788
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,CNO,Cuanza Norte,province,provincia,N’dalatando,-9.29782,14.91162
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Gabela,-10.85147,14.37993
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Porto Amboim,-10.73251,13.76844
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Quibala,-10.73366,14.97995
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Sumbe,-11.20605,13.84371
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Sumbe,-11.2061,13.8448
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Uacu Cungo,-11.35669,15.11719
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CBG,Cubango,province,provincia,Menongue,-14.6585,17.69099
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,CNN,Cunene,province,provincia,Ondjiva,-17.06667,15.73333
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CNN,Cunene,province,provincia,Xangongo,-16.7444,14.97494
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,HUA,Huambo,province,provincia,Caála,-12.8525,15.56056
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,HUA,Huambo,province,provincia,Chela,-12.30261,15.43358
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,HUA,Huambo,province,provincia,Huambo,-12.77611,15.73917
@@ -54,7 +63,10 @@ AO,Angola,Angola,Africa,África,Middle Africa,África Central,LUA,Luanda,provinc
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LUA,Luanda,province,provincia,Luanda,-8.83682,13.23432
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LUA,Luanda,province,provincia,Talatona,-8.8957,13.1943
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LUA,Luanda,province,provincia,Viana,-8.9021,13.2861
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,LNO,Lunda Norte,province,provincia,Cafunfo,-8.7672,17.99572
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,LNO,Lunda Norte,province,provincia,Dundo,-7.36643,20.81557
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LNO,Lunda Norte,province,provincia,Lucapa,-8.68337,20.27045
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,LNO,Lunda Norte,province,provincia,Nzaji,-7.68896,21.36201
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LSU,Lunda Sul,province,provincia,Cazaji,-11.06715,20.70148
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LSU,Lunda Sul,province,provincia,Saurimo,-9.66078,20.39155
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,MAL,Malanje,province,provincia,Malanje,-9.54015,16.34096
@@ -70,7 +82,7 @@ AO,Angola,Angola,Africa,África,Middle Africa,África Central,NAM,Namibe,provinc
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,UIG,Uíge,province,provincia,Uíge,-7.60874,15.06131
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,ZAI,Zaire,province,provincia,Mbanza Congo,-6.26703,14.2401
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,ZAI,Zaire,province,provincia,N'zeto,-7.23116,12.8666
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,ZAI,Zaire,province,provincia,Soio,-6.1349,12.36894
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,ZAI,Zaire,province,provincia,Soyo,-6.1349,12.36894
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,AD,Adamawa,region,región,Bankim,6.08303,11.4905
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,AD,Adamawa,region,región,Banyo,6.75,11.81667
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,AD,Adamawa,region,región,Bélel,7.05,14.43333
@@ -145,6 +157,7 @@ CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,LT,Littoral,re
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,LT,Littoral,region,región,Mouanko,3.63972,9.77694
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,LT,Littoral,region,región,Ndom,4.4978,9.5628
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,LT,Littoral,region,región,Ngambé,4.23343,10.61532
+CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,LT,Littoral,region,región,Njombé,4.58056,9.66472
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,LT,Littoral,region,región,Nkongsamba,4.9547,9.9404
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,LT,Littoral,region,región,Penja,4.63911,9.67987
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,LT,Littoral,region,región,Yabassi,4.45697,9.96822
@@ -158,6 +171,7 @@ CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,NO,North,regio
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,NO,North,region,región,Poli,8.4756,13.24097
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,NO,North,region,región,Rey Bouba,8.6724,14.1786
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,NO,North,region,región,Tcholliré,8.4022,14.1698
+CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,NO,North,region,región,Touboro,7.7708,15.3568
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,NW,Northwest,region,región,Babanki,6.11667,10.25
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,NW,Northwest,region,región,Bali,5.88737,10.01176
 CM,Cameroon,Camerún,Africa,África,Middle Africa,África Central,NW,Northwest,region,región,Bamenda,5.9597,10.14597
@@ -220,7 +234,9 @@ CF,Central African Republic,República Centroafricana,Africa,África,Middle Afri
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,HM,Haut-Mbomou,prefecture,prefectura,Zemio,5.03144,25.13614
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,HK,Haute-Kotto,prefecture,prefectura,Bria,6.54233,21.98633
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,HK,Haute-Kotto,prefecture,prefectura,Ouadda,8.07771,22.40075
+CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,KG,Kémo,prefecture,prefectura,Dekoa,6.32229,19.07922
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,KG,Kémo,prefecture,prefectura,Sibut,5.71801,19.07389
+CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,LB,Lobaye,prefecture,prefectura,Bobangui,4.05,18.11667
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,LB,Lobaye,prefecture,prefectura,Boda,4.31887,17.46953
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,LB,Lobaye,prefecture,prefectura,Boganangone,4.73558,17.14047
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,LB,Lobaye,prefecture,prefectura,Mbaiki,3.97145,17.93352
@@ -232,12 +248,14 @@ CF,Central African Republic,República Centroafricana,Africa,África,Middle Afri
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,MB,Mbomou,prefecture,prefectura,Gambo,4.64816,22.26331
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,MB,Mbomou,prefecture,prefectura,Ouango,4.31325,22.55524
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,MB,Mbomou,prefecture,prefectura,Rafai,5.81012,24.20305
-CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,KB,Nana-Grébizi,economic prefecture,prefectura económica,Kaga Bandoro,6.98961,19.18744
+CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,KB,Nana-Grébizi,economic prefecture,prefectura económica,Kaga-Bandoro,6.98961,19.18744
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,NM,Nana-Mambéré,prefecture,prefectura,Baoro,5.66667,15.96667
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,NM,Nana-Mambéré,prefecture,prefectura,Bouar,5.93404,15.59599
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,MP,Ombella-M'Poko,prefecture,prefectura,Bimbo,4.25671,18.41583
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,MP,Ombella-M'Poko,prefecture,prefectura,Boali,4.80048,18.12747
+CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,MP,Ombella-M'Poko,prefecture,prefectura,Bossembélé,5.26667,17.65
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,MP,Ombella-M'Poko,prefecture,prefectura,Damara,4.96075,18.7035
+CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,MP,Ombella-M'Poko,prefecture,prefectura,Yaloké,5.31953,17.10114
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,UK,Ouaka,prefecture,prefectura,Bambari,5.76795,20.67565
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,UK,Ouaka,prefecture,prefectura,Grimari,5.73549,19.91209
 CF,Central African Republic,República Centroafricana,Africa,África,Middle Africa,África Central,UK,Ouaka,prefecture,prefectura,Ippy,6.26793,21.22468
@@ -284,6 +302,7 @@ TD,Chad,Chad,Africa,África,Middle Africa,África Central,MA,Mandoul,province,pr
 TD,Chad,Chad,Africa,África,Middle Africa,África Central,MA,Mandoul,province,provincia,Koumra,8.91256,17.55392
 TD,Chad,Chad,Africa,África,Middle Africa,África Central,MA,Mandoul,province,provincia,Moïssala,8.3404,17.7663
 TD,Chad,Chad,Africa,África,Middle Africa,África Central,ME,Mayo-Kebbi Est,province,provincia,Bongor,10.28056,15.37222
+TD,Chad,Chad,Africa,África,Middle Africa,África Central,ME,Mayo-Kebbi Est,province,provincia,Fianga,9.9146,15.1399
 TD,Chad,Chad,Africa,África,Middle Africa,África Central,ME,Mayo-Kebbi Est,province,provincia,Gounou Gaya,9.6294,15.5132
 TD,Chad,Chad,Africa,África,Middle Africa,África Central,ME,Mayo-Kebbi Est,province,provincia,Guelendeng,10.91762,15.55011
 TD,Chad,Chad,Africa,África,Middle Africa,África Central,MO,Mayo-Kebbi Ouest,province,provincia,Mboursou Léré,9.7639,14.1539
@@ -300,16 +319,23 @@ TD,Chad,Chad,Africa,África,Middle Africa,África Central,TA,Tandjilé,province,
 TD,Chad,Chad,Africa,África,Middle Africa,África Central,TA,Tandjilé,province,provincia,Kelo,9.30859,15.80658
 TD,Chad,Chad,Africa,África,Middle Africa,África Central,TA,Tandjilé,province,provincia,Laï,9.3972,16.30066
 TD,Chad,Chad,Africa,África,Middle Africa,África Central,TI,Tibesti,province,provincia,Aozou,21.8375,17.4275
+TD,Chad,Chad,Africa,África,Middle Africa,África Central,TI,Tibesti,province,provincia,Bardaï,21.35468,17.00158
 TD,Chad,Chad,Africa,África,Middle Africa,África Central,WF,Wadi Fira,province,provincia,Biltine,14.52791,20.92749
 TD,Chad,Chad,Africa,África,Middle Africa,África Central,WF,Wadi Fira,province,provincia,Iriba,15.11667,22.25
+CG,Congo,Congo,Africa,África,Middle Africa,África Central,11,Bouenza,department,departamento,Bouansa,-4.21861,13.76167
 CG,Congo,Congo,Africa,África,Middle Africa,África Central,11,Bouenza,department,departamento,Kayes,-4.20493,13.28608
+CG,Congo,Congo,Africa,África,Middle Africa,África Central,11,Bouenza,department,departamento,Loutété,-4.29611,13.85083
 CG,Congo,Congo,Africa,África,Middle Africa,África Central,11,Bouenza,department,departamento,Madingou,-4.15361,13.55
+CG,Congo,Congo,Africa,África,Middle Africa,África Central,11,Bouenza,department,departamento,Mouyondzi,-3.99437,13.92719
+CG,Congo,Congo,Africa,África,Middle Africa,África Central,11,Bouenza,department,departamento,Nkayi,-4.18396,13.2859
 CG,Congo,Congo,Africa,África,Middle Africa,África Central,BZV,Brazzaville,department,departamento,Brazzaville,-4.26613,15.28318
 CG,Congo,Congo,Africa,África,Middle Africa,África Central,8,Cuvette,department,departamento,Makoua,0.00694,15.63333
 CG,Congo,Congo,Africa,África,Middle Africa,África Central,8,Cuvette,department,departamento,Owando,-0.48193,15.89988
+CG,Congo,Congo,Africa,África,Middle Africa,África Central,8,Cuvette,department,departamento,Oyo,-1.165,15.97
 CG,Congo,Congo,Africa,África,Middle Africa,África Central,15,Cuvette-Ouest,department,departamento,Ewo,-0.8725,14.82056
-CG,Congo,Congo,Africa,África,Middle Africa,África Central,5,Kouilou,department,departamento,,,
+CG,Congo,Congo,Africa,África,Middle Africa,África Central,5,Kouilou,department,departamento,Loango,-4.65602,11.81032
 CG,Congo,Congo,Africa,África,Middle Africa,África Central,2,Lékoumou,department,departamento,Sibiti,-3.68192,13.34985
+CG,Congo,Congo,Africa,África,Middle Africa,África Central,7,Likouala,department,departamento,Bétou,3.055,18.51722
 CG,Congo,Congo,Africa,África,Middle Africa,África Central,7,Likouala,department,departamento,Impfondo,1.61804,18.05981
 CG,Congo,Congo,Africa,África,Middle Africa,África Central,9,Niari,department,departamento,Dolisie,-4.19834,12.66664
 CG,Congo,Congo,Africa,África,Middle Africa,África Central,9,Niari,department,departamento,Mossendjo,-2.94968,12.70423
@@ -323,14 +349,17 @@ CG,Congo,Congo,Africa,África,Middle Africa,África Central,13,Sangha,department
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,BU,Bas-Uélé,province,provincia,Aketi,2.73877,23.78326
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,BU,Bas-Uélé,province,provincia,Bondo,3.81461,23.68665
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,BU,Bas-Uélé,province,provincia,Buta,2.78582,24.72997
-CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,EQ,Équateur,province,provincia,Gemena,3.25651,19.77234
-CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,EQ,Équateur,province,provincia,Lisala,2.15127,21.51672
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,EQ,Équateur,province,provincia,Basankusu,1.22095,19.80205
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,EQ,Équateur,province,provincia,Lukolela,-1.06046,17.1821
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,EQ,Équateur,province,provincia,Mbandaka,0.04865,18.26034
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,HK,Haut-Katanga,province,provincia,Kambove,-10.87352,26.59746
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,HK,Haut-Katanga,province,provincia,Kipushi,-11.76097,27.25135
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,HK,Haut-Katanga,province,provincia,Likasi,-10.98303,26.7384
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,HK,Haut-Katanga,province,provincia,Lubumbashi,-11.66089,27.47938
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,HK,Haut-Katanga,province,provincia,Pweto,-8.46604,28.90079
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,HL,Haut-Lomami,province,provincia,Bukama,-9.20443,25.85475
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,HL,Haut-Lomami,province,provincia,Kamina,-8.73508,24.99798
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,HL,Haut-Lomami,province,provincia,Mulongo,-7.83486,26.99852
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,HU,Haut-Uélé,province,provincia,Isiro,2.77391,27.61603
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,HU,Haut-Uélé,province,provincia,Wamba,2.14838,27.99466
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,HU,Haut-Uélé,province,provincia,Watsa,3.03716,29.53551
@@ -339,13 +368,13 @@ CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Afri
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KS,Kasaï,province,provincia,Luebo,-5.35218,21.42192
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KS,Kasaï,province,provincia,Mweka,-4.85187,21.5595
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KS,Kasaï,province,provincia,Tshikapa,-6.41621,20.79995
-CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KC,Kasaï Central,province,provincia,,,
-CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KE,Kasaï Oriental,province,provincia,Gandajika,-6.74504,23.95328
-CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KE,Kasaï Oriental,province,provincia,Kabinda,-6.13791,24.48179
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KC,Kasaï Central,province,provincia,Kananga,-5.89624,22.41659
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KE,Kasaï Oriental,province,provincia,Mbuji-Mayi,-6.13603,23.58979
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KE,Kasaï Oriental,province,provincia,Miabi,-6.22149,23.39254
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KN,Kinshasa,city,ciudad,Kinshasa,-4.32758,15.31357
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,BC,Kongo Central,province,provincia,Boma,-5.85098,13.05364
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,BC,Kongo Central,province,provincia,Kasangulu,-4.5833,15.16554
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,BC,Kongo Central,province,provincia,Kimpese,-5.5615,14.43159
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,BC,Kongo Central,province,provincia,Matadi,-5.83861,13.46306
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,BC,Kongo Central,province,provincia,Mbanza-Ngungu,-5.25837,14.85838
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,BC,Kongo Central,province,provincia,Moanda,-5.92753,12.37148
@@ -353,10 +382,15 @@ CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Afri
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KG,Kwango,province,provincia,Kasongo-Lunda,-6.47833,16.81735
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KL,Kwilu,province,provincia,Bandundu,-3.31687,17.38063
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KL,Kwilu,province,provincia,Bulungu,-4.54437,18.60364
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KL,Kwilu,province,provincia,Dibaya-Lubwe,-4.15869,19.8619
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KL,Kwilu,province,provincia,Idiofa,-4.96589,19.59151
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KL,Kwilu,province,provincia,Kikwit,-5.04098,18.81619
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,KL,Kwilu,province,provincia,Mangai,-4.02328,19.53385
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,LO,Lomami,province,provincia,Gandajika,-6.74504,23.95328
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,LO,Lomami,province,provincia,Kabinda,-6.13791,24.48179
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,LO,Lomami,province,provincia,Lubao,-5.38771,25.74885
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,LO,Lomami,province,provincia,Mwene-Ditu,-7.00906,23.45278
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,LU,Lualaba,province,provincia,Fungurume,-10.61771,26.32107
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,LU,Lualaba,province,provincia,Kasaji,-10.38342,23.44987
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,LU,Lualaba,province,provincia,Kolwezi,-10.716667,25.466667
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,MN,Mai-Ndombe,province,provincia,Bolobo,-2.158,16.23249
@@ -366,10 +400,14 @@ CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Afri
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,MA,Maniema,province,provincia,Kampene,-3.59678,26.66715
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,MA,Maniema,province,provincia,Kasongo,-4.42741,26.66656
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,MA,Maniema,province,provincia,Kindu,-2.94373,25.92237
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,MO,Mongala,province,provincia,Binga,2.37351,20.49769
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,MO,Mongala,province,provincia,Bumba,2.18771,22.46827
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,MO,Mongala,province,provincia,Lisala,2.15127,21.51672
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,NK,Nord-Kivu,province,provincia,Beni,0.49113,29.47306
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,NK,Nord-Kivu,province,provincia,Butembo,0.14164,29.29117
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,NK,Nord-Kivu,province,provincia,Goma,-1.67409,29.22845
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,NK,Nord-Kivu,province,provincia,Kanyobagonga,-0.69978,29.17181
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,NK,Nord-Kivu,province,provincia,Rutshuru,-1.18666,29.44669
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,NK,Nord-Kivu,province,provincia,Sake,-1.57386,29.04339
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,NU,Nord-Ubangi,province,provincia,Bosobolo,4.1898,19.8833
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,NU,Nord-Ubangi,province,provincia,Businga,3.33863,20.88577
@@ -380,10 +418,13 @@ CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Afri
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,SK,Sud-Kivu,province,provincia,Kabare,-2.49682,28.79081
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,SK,Sud-Kivu,province,provincia,Uvira,-3.39534,29.13779
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,SU,Sud-Ubangi,province,provincia,Bongandanga,1.50695,21.0726
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,SU,Sud-Ubangi,province,provincia,Gemena,3.25651,19.77234
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,SU,Sud-Ubangi,province,provincia,Libenge,3.65332,18.63566
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,TA,Tanganyika,province,provincia,Kabalo,-6.05255,26.9143
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,TA,Tanganyika,province,provincia,Kalemie,-5.94749,29.19471
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,TA,Tanganyika,province,provincia,Kongolo,-5.38532,27.00029
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,TA,Tanganyika,province,provincia,Manono,-7.29862,27.39894
+CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,TA,Tanganyika,province,provincia,Nyunzu,-5.95609,28.01649
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,TO,Tshopo,province,provincia,Basoko,1.23909,23.61598
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,TO,Tshopo,province,provincia,Kisangani,0.51528,25.19099
 CD,Democratic Republic of the Congo,Congo (Rep. Dem.),Africa,África,Middle Africa,África Central,TO,Tshopo,province,provincia,Yangambi,0.76755,24.43973
@@ -419,6 +460,7 @@ GQ,Equatorial Guinea,Guinea Ecuatorial,Africa,África,Middle Africa,África Cent
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,1,Estuaire,province,provincia,Cocobeach,1.00019,9.58229
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,1,Estuaire,province,provincia,Libreville,0.39241,9.45356
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,1,Estuaire,province,provincia,Ntoum,0.39051,9.76096
+GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,1,Estuaire,province,provincia,Owendo,0.29123,9.50465
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,2,Haut-Ogooué,province,provincia,Franceville,-1.63333,13.58357
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,2,Haut-Ogooué,province,provincia,Lékoni,-1.58431,14.25905
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,2,Haut-Ogooué,province,provincia,Moanda,-1.56652,13.1987
@@ -426,6 +468,7 @@ GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,2,Haut-Ogooué,prov
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,2,Haut-Ogooué,province,provincia,Okondja,-0.65487,13.67533
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,3,Moyen-Ogooué,province,provincia,Lambaréné,-0.7001,10.24055
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,3,Moyen-Ogooué,province,provincia,Ndjolé,-0.17827,10.76488
+GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,3,Moyen-Ogooué,province,provincia,Oyam,-0.2,10.68333
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,4,Ngounié,province,provincia,Fougamou,-1.21544,10.58378
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,4,Ngounié,province,provincia,Mbigou,-1.90046,11.906
 GA,Gabon,Gabón,Africa,África,Middle Africa,África Central,4,Ngounié,province,provincia,Mimongo,-1.61952,11.60675
@@ -451,13 +494,19 @@ ST,Sao Tome and Principe,Santo Tomé y Príncipe,Africa,África,Middle Africa,Á
 ST,Sao Tome and Principe,Santo Tomé y Príncipe,Africa,África,Middle Africa,África Central,05,Lobata,district,distrito,Guadalupe,0.38333,6.61667
 ST,Sao Tome and Principe,Santo Tomé y Príncipe,Africa,África,Middle Africa,África Central,06,Mé-Zóchi,district,distrito,Trindade,0.29667,6.68139
 ST,Sao Tome and Principe,Santo Tomé y Príncipe,Africa,África,Middle Africa,África Central,P,Príncipe,autonomous region,región autónoma,Santo António,1.63943,7.41951
-SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,EC,Central Equatoria,state,estado,,,
-SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,EE,Eastern Equatoria,state,estado,,,
-SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,JG,Jonglei State,state,estado,,,
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,EC,Central Equatoria,state,estado,Juba,4.85165,31.58247
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,EC,Central Equatoria,state,estado,Yei,4.09444,30.67639
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,EE,Eastern Equatoria,state,estado,Pajok,3.86512,32.48212
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,EE,Eastern Equatoria,state,estado,Torit,4.41177,32.57046
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,JG,Jonglei State,state,estado,Bor,6.20889,31.55861
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,LK,Lakes,state,estado,Rumbek,6.80619,29.67742
 SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,LK,Lakes,state,estado,Yirol,6.5525,30.49806
-SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,BN,Northern Bahr el Ghazal,state,estado,,,
-SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,UY,Unity,state,estado,,,
-SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,NU,Upper Nile,state,estado,,,
-SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,WR,Warrap,state,estado,,,
-SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,BW,Western Bahr el Ghazal,state,estado,,,
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,BN,Northern Bahr el Ghazal,state,estado,Aweil,8.76194,27.39194
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,UY,Unity,state,estado,Bentiu,9.25722,29.79833
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,UY,Unity,state,estado,Leer,8.30306,30.14056
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,NU,Upper Nile,state,estado,Malakal,9.53342,31.66049
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,WR,Warrap,state,estado,Gogrial,8.53324,28.10037
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,WR,Warrap,state,estado,Kuacjok,8.30278,27.98
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,WR,Warrap,state,estado,Tonj,7.27389,28.6775
+SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,BW,Western Bahr el Ghazal,state,estado,Wau,7.70111,27.98972
 SS,South Sudan,Sudán del Sur,Africa,África,Middle Africa,África Central,EW,Western Equatoria,state,estado,,,

@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS cities (
 );
 
 INSERT INTO countries (id, name, name_es, iso2, iso3, region, region_es, subregion, subregion_es, capital, currency, latitude, longitude, emoji) VALUES
-(247, 'Zimbabwe', 'Zimbabue', 'ZW', 'ZWE', 'Africa', 'África', 'Eastern Africa', 'África Oriental', 'Harare', 'ZWL', -20, 30, '🇿🇼');
+(247, 'Zimbabwe', 'Zimbabue', 'ZW', 'ZWE', 'Africa', 'África', 'Eastern Africa', 'África Oriental', 'Harare', 'ZWG', -20, 30, '🇿🇼');
 
 INSERT INTO states (id, name, native, country_id, country_code, state_code, type, type_es, latitude, longitude) VALUES
 (1956, 'Bulawayo', 'Bulawayo', 247, 'ZW', 'BU', 'province', 'provincia', -20.1111148, 28.5356781),
@@ -70,8 +70,8 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (131466, 'Marondera', 1951, 247, -18.18527, 31.55193),
 (131467, 'Marondera District', 1951, 247, -18.29214, 31.51252),
 (131477, 'Mudzi', 1951, 247, -17.04711, 32.65279),
-(131478, 'Murehwa', 1951, 247, -17.64322, 31.784),
 (131479, 'Murehwa District', 1951, 247, -17.80057, 31.83083),
+(131478, 'Murewa', 1951, 247, -17.64322, 31.784),
 (131483, 'Mutoko', 1951, 247, -17.39699, 32.22677),
 (131499, 'Ruwa', 1951, 247, -17.88972, 31.24472),
 (131400, 'Banket', 1953, 247, -17.38333, 30.4),
@@ -99,7 +99,6 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (131469, 'Masvingo', 1960, 247, -20.06373, 30.82766),
 (131470, 'Masvingo District', 1960, 247, -20.31481, 30.90008),
 (131486, 'Mwenezi', 1960, 247, -21.35838, 30.70668),
-(131507, 'Zvishavane', 1960, 247, -20.32674, 30.06648),
 (131407, 'Binga', 1954, 247, -17.62027, 27.34139),
 (131408, 'Binga District', 1954, 247, -17.8046, 27.70088),
 (131409, 'Bubi', 1954, 247, -19.52508, 28.67998),
@@ -136,4 +135,5 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (131502, 'Shangani', 1957, 247, -19.78333, 29.36667),
 (131503, 'Shurugwi', 1957, 247, -19.67016, 30.00589),
 (131504, 'Shurugwi District', 1957, 247, -19.75, 30.16667),
+(131507, 'Zvishavane', 1957, 247, -20.32674, 30.06648),
 (131508, 'Zvishavane', 1957, 247, -20.30345, 30.07514);

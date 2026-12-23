@@ -34,6 +34,14 @@
           latitude: 5.10658
           longitude: 7.36667
         -
+          name: "Aba North"
+          latitude: 5.108
+          longitude: 7.342
+        -
+          name: "Aba South"
+          latitude: 5.084
+          longitude: 7.349
+        -
           name: "Amaigbo"
           latitude: 5.78917
           longitude: 7.83829
@@ -46,13 +54,65 @@
           latitude: 5.55874
           longitude: 7.63359
         -
+          name: "Ikwuano"
+          latitude: 5.409
+          longitude: 7.573
+        -
+          name: "Isiala-Ngwa North"
+          latitude: 5.28
+          longitude: 7.392
+        -
+          name: "Isiala-Ngwa South"
+          latitude: 5.38
+          longitude: 7.415
+        -
+          name: "Isuikwuato"
+          latitude: 5.8
+          longitude: 7.471
+        -
+          name: "Obi Ngwa"
+          latitude: 5.152
+          longitude: 7.448
+        -
+          name: "Ohafia"
+          latitude: 5.663
+          longitude: 7.832
+        -
           name: "Ohafia-Ifigh"
           latitude: 5.61455
           longitude: 7.81191
         -
+          name: "Osisioma Ngwa"
+          latitude: 5.173
+          longitude: 7.324
+        -
+          name: "Ugwunagbo"
+          latitude: 5.025
+          longitude: 7.355
+        -
+          name: "Ukwa East"
+          latitude: 4.937
+          longitude: 7.403
+        -
+          name: "Ukwa West"
+          latitude: 4.979
+          longitude: 7.251
+        -
+          name: "Umu-Nneochi"
+          latitude: 5.972
+          longitude: 7.405
+        -
           name: "Umuahia"
           latitude: 5.52491
           longitude: 7.49461
+        -
+          name: "Umuahia North"
+          latitude: 5.605
+          longitude: 7.477
+        -
+          name: "Umuahia South"
+          latitude: 5.499
+          longitude: 7.436
     -
       name: "Abuja Federal Capital Territory"
       native: "Abuja Federal Capital Territory"
@@ -64,9 +124,17 @@
       longitude: 7.1724673
       cities:
         -
+          name: "Abaji"
+          latitude: 8.84
+          longitude: 6.819
+        -
           name: "Abuja"
           latitude: 9.05785
           longitude: 7.49508
+        -
+          name: "Abuja Municipal"
+          latitude: 8.882
+          longitude: 7.418
         -
           name: "Asokoro"
           latitude: 9.0479
@@ -142,33 +210,77 @@
       longitude: 12.3881887
       cities:
         -
+          name: "Demsa"
+          latitude: 9.421
+          longitude: 12.062
+        -
+          name: "Fufore"
+          latitude: 9.247
+          longitude: 12.755
+        -
           name: "Ganye"
           latitude: 8.43497
           longitude: 12.05107
+        -
+          name: "Girei"
+          latitude: 9.42
+          longitude: 12.46
         -
           name: "Gombi"
           latitude: 10.16756
           longitude: 12.73684
         -
+          name: "Guyuk"
+          latitude: 9.849
+          longitude: 11.919
+        -
           name: "Holma"
           latitude: 9.89863
           longitude: 13.0545
+        -
+          name: "Hong"
+          latitude: 10.271
+          longitude: 13
+        -
+          name: "Jada"
+          latitude: 8.7
+          longitude: 12.327
         -
           name: "Jimeta"
           latitude: 9.27949
           longitude: 12.45819
         -
+          name: "Lamurde"
+          latitude: 9.554
+          longitude: 11.701
+        -
           name: "Madagali"
           latitude: 10.88942
           longitude: 13.62832
+        -
+          name: "Maiha"
+          latitude: 9.874
+          longitude: 13.141
         -
           name: "Mayo-Belwa"
           latitude: 9.05421
           longitude: 12.05794
         -
+          name: "Michika"
+          latitude: 10.579
+          longitude: 13.384
+        -
           name: "Mubi"
           latitude: 10.26858
           longitude: 13.26701
+        -
+          name: "Mubi North"
+          latitude: 10.359
+          longitude: 13.366
+        -
+          name: "Mubi South"
+          latitude: 10.171
+          longitude: 13.312
         -
           name: "Ngurore"
           latitude: 9.28871
@@ -178,6 +290,14 @@
           latitude: 9.46374
           longitude: 12.03062
         -
+          name: "Shelleng"
+          latitude: 9.903
+          longitude: 12.106
+        -
+          name: "Song"
+          latitude: 9.841
+          longitude: 12.621
+        -
           name: "Toungo"
           latitude: 8.11733
           longitude: 12.04611
@@ -185,6 +305,14 @@
           name: "Yola"
           latitude: 9.20839
           longitude: 12.48146
+        -
+          name: "Yola North"
+          latitude: 9.258
+          longitude: 12.44
+        -
+          name: "Yola South"
+          latitude: 9.272
+          longitude: 12.261
     -
       name: "Akwa Ibom"
       native: "Immoral"
@@ -334,9 +462,29 @@
       longitude: 6.9531842
       cities:
         -
+          name: "Abagana"
+          latitude: 6.19031
+          longitude: 6.99357
+        -
+          name: "Aguata"
+          latitude: 5.983
+          longitude: 7.093
+        -
           name: "Agulu"
           latitude: 6.10045
           longitude: 7.061
+        -
+          name: "Anambra East"
+          latitude: 6.313
+          longitude: 6.9
+        -
+          name: "Anambra West"
+          latitude: 6.493
+          longitude: 6.777
+        -
+          name: "Anaocha"
+          latitude: 6.091
+          longitude: 7.026
         -
           name: "Atani"
           latitude: 6.01277
@@ -346,9 +494,37 @@
           latitude: 6.21269
           longitude: 7.07199
         -
+          name: "Awka North"
+          latitude: 6.34
+          longitude: 7.06
+        -
+          name: "Awka South"
+          latitude: 6.193
+          longitude: 7.093
+        -
+          name: "Ayamelum"
+          latitude: 6.535
+          longitude: 6.975
+        -
+          name: "Dunukofia"
+          latitude: 6.279
+          longitude: 6.98
+        -
+          name: "Ekwusigo"
+          latitude: 5.994
+          longitude: 6.839
+        -
           name: "Enugu-Ukwu"
           latitude: 6.17146
           longitude: 7.00525
+        -
+          name: "Idemili North"
+          latitude: 6.137
+          longitude: 6.893
+        -
+          name: "Idemili South"
+          latitude: 6.061
+          longitude: 6.829
         -
           name: "Igbo-Ukwu"
           latitude: 6.01798
@@ -358,6 +534,10 @@
           latitude: 5.85475
           longitude: 6.85944
         -
+          name: "Njikoka"
+          latitude: 6.19
+          longitude: 7.008
+        -
           name: "Nkpor"
           latitude: 6.15038
           longitude: 6.83042
@@ -366,9 +546,41 @@
           latitude: 6.01962
           longitude: 6.91729
         -
+          name: "Nnewi North"
+          latitude: 6.019
+          longitude: 6.915
+        -
+          name: "Nnewi South"
+          latitude: 5.958
+          longitude: 6.977
+        -
+          name: "Ogbaru"
+          latitude: 5.912
+          longitude: 6.751
+        -
           name: "Onitsha"
           latitude: 6.14978
           longitude: 6.78569
+        -
+          name: "Onitsha North"
+          latitude: 6.164
+          longitude: 6.797
+        -
+          name: "Onitsha South"
+          latitude: 6.14
+          longitude: 6.773
+        -
+          name: "Orumba North"
+          latitude: 6.115
+          longitude: 7.16
+        -
+          name: "Orumba South"
+          latitude: 5.99
+          longitude: 7.205
+        -
+          name: "Oyi"
+          latitude: 6.227
+          longitude: 6.9
         -
           name: "Ozubulu"
           latitude: 5.95753
@@ -377,6 +589,10 @@
           name: "Uga"
           latitude: 5.93576
           longitude: 7.0793
+        -
+          name: "Umunze"
+          latitude: 5.96694
+          longitude: 7.23664
         -
           name: "Uruobo-Okija"
           latitude: 5.90016
@@ -392,6 +608,10 @@
       longitude: 10.0287754
       cities:
         -
+          name: "Alkaleri"
+          latitude: 9.896
+          longitude: 10.445
+        -
           name: "Azare"
           latitude: 11.67478
           longitude: 10.19069
@@ -400,6 +620,10 @@
           latitude: 10.31032
           longitude: 9.84388
         -
+          name: "Bogoro"
+          latitude: 9.625
+          longitude: 9.628
+        -
           name: "Boi"
           latitude: 9.56109
           longitude: 9.50154
@@ -407,6 +631,10 @@
           name: "Bununu"
           latitude: 9.88224
           longitude: 9.68058
+        -
+          name: "Damban"
+          latitude: 11.629
+          longitude: 10.762
         -
           name: "Darazo"
           latitude: 10.9992
@@ -428,13 +656,41 @@
           latitude: 11.1093
           longitude: 10.4441
         -
+          name: "Gamawa"
+          latitude: 12.029
+          longitude: 10.608
+        -
+          name: "Ganjuwa"
+          latitude: 10.747
+          longitude: 10.043
+        -
+          name: "Giade"
+          latitude: 11.408
+          longitude: 10.242
+        -
           name: "Gwaram"
           latitude: 10.23295
           longitude: 10.28572
         -
+          name: "Itas/Gadau"
+          latitude: 11.879
+          longitude: 10.11
+        -
+          name: "Jama'are"
+          latitude: 11.667
+          longitude: 9.944
+        -
           name: "Kari"
           latitude: 11.2471
           longitude: 10.561
+        -
+          name: "Katagum"
+          latitude: 11.66
+          longitude: 10.345
+        -
+          name: "Kirfi"
+          latitude: 10.442
+          longitude: 10.525
         -
           name: "Lame"
           latitude: 10.44154
@@ -448,9 +704,29 @@
           latitude: 11.3137
           longitude: 10.46664
         -
+          name: "Ningi"
+          latitude: 11.063
+          longitude: 9.207
+        -
           name: "Sade"
           latitude: 11.3595
           longitude: 10.6732
+        -
+          name: "Shira"
+          latitude: 11.462
+          longitude: 10.043
+        -
+          name: "Tafawa-Balewa"
+          latitude: 9.858
+          longitude: 9.61
+        -
+          name: "Toro"
+          latitude: 10.368
+          longitude: 9.252
+        -
+          name: "Warji"
+          latitude: 11.164
+          longitude: 9.744
         -
           name: "Yamrat"
           latitude: 10.11161
@@ -467,6 +743,10 @@
           name: "Zadawa"
           latitude: 11.4496
           longitude: 10.3672
+        -
+          name: "Zaki"
+          latitude: 12.212
+          longitude: 10.241
         -
           name: "Zalanga"
           latitude: 10.61432
@@ -486,6 +766,34 @@
           latitude: 4.97032
           longitude: 6.10915
         -
+          name: "Brass"
+          latitude: 4.417
+          longitude: 6.106
+        -
+          name: "Ekeremor"
+          latitude: 4.941
+          longitude: 5.715
+        -
+          name: "Kolokuma/Opokuma"
+          latitude: 5.068
+          longitude: 6.241
+        -
+          name: "Nembe"
+          latitude: 4.544
+          longitude: 6.381
+        -
+          name: "Ogbia"
+          latitude: 4.796
+          longitude: 6.314
+        -
+          name: "Sagbama"
+          latitude: 5.096
+          longitude: 6.124
+        -
+          name: "Southern Ijaw"
+          latitude: 4.716
+          longitude: 5.881
+        -
           name: "Twon-Brass"
           latitude: 4.31231
           longitude: 6.24091
@@ -504,41 +812,125 @@
       longitude: 8.7772877
       cities:
         -
+          name: "Ado"
+          latitude: 6.78
+          longitude: 8.061
+        -
+          name: "Agatu"
+          latitude: 7.876
+          longitude: 7.895
+        -
           name: "Aliade"
           latitude: 7.29627
           longitude: 8.48278
+        -
+          name: "Apa"
+          latitude: 7.632
+          longitude: 7.905
         -
           name: "Boju"
           latitude: 7.35572
           longitude: 7.89303
         -
+          name: "Buruku"
+          latitude: 7.386
+          longitude: 9.272
+        -
           name: "Gboko"
           latitude: 7.3315953
           longitude: 8.9760068
+        -
+          name: "Guma"
+          latitude: 7.868
+          longitude: 8.829
+        -
+          name: "Gwer East"
+          latitude: 7.376
+          longitude: 8.383
+        -
+          name: "Gwer West"
+          latitude: 7.613
+          longitude: 8.265
         -
           name: "Igbor"
           latitude: 7.45123
           longitude: 8.60805
         -
+          name: "Katsina-Ala"
+          latitude: 7.359
+          longitude: 9.59
+        -
+          name: "Konshisha"
+          latitude: 7.109
+          longitude: 8.621
+        -
+          name: "Kwande"
+          latitude: 6.778
+          longitude: 9.413
+        -
+          name: "Logo"
+          latitude: 7.671
+          longitude: 9.24
+        -
           name: "Makurdi"
           latitude: 7.73375
           longitude: 8.52139
+        -
+          name: "Obi"
+          latitude: 7.021
+          longitude: 8.272
         -
           name: "Ochobo"
           latitude: 7.18045
           longitude: 7.9824
         -
+          name: "Ogbadibo"
+          latitude: 7.021
+          longitude: 7.639
+        -
+          name: "Ohimini"
+          latitude: 7.26
+          longitude: 7.958
+        -
+          name: "Oju"
+          latitude: 6.87
+          longitude: 8.364
+        -
+          name: "Okpokwu"
+          latitude: 7.044
+          longitude: 7.893
+        -
           name: "Otukpa"
           latitude: 7.10168
           longitude: 7.65945
+        -
+          name: "Otukpo"
+          latitude: 7.32
+          longitude: 8.087
         -
           name: "Takum"
           latitude: 7.26667
           longitude: 9.98333
         -
+          name: "Tarka"
+          latitude: 7.605
+          longitude: 8.859
+        -
           name: "Ugbokpo"
           latitude: 7.65321
           longitude: 7.8841
+        -
+          name: "Ukum"
+          latitude: 7.65
+          longitude: 9.677
+        -
+          name: "Ushongo"
+          latitude: 7.082
+          longitude: 9.007
+        -
+          name: "Vandeikya"
+          latitude: 6.844
+          longitude: 9.079
         -
           name: "Yandev"
           latitude: 7.36308
@@ -558,9 +950,21 @@
       longitude: 13.3080034
       cities:
         -
+          name: "Abadam"
+          latitude: 13.395
+          longitude: 13.274
+        -
+          name: "Askira/Uba"
+          latitude: 10.637
+          longitude: 12.846
+        -
           name: "Bama"
           latitude: 11.52134
           longitude: 13.68952
+        -
+          name: "Bayo"
+          latitude: 10.447
+          longitude: 11.705
         -
           name: "Benisheikh"
           latitude: 11.80919
@@ -573,6 +977,10 @@
           name: "Bornu Yassu"
           latitude: 12.27503
           longitude: 12.56856
+        -
+          name: "Chibok"
+          latitude: 10.856
+          longitude: 12.823
         -
           name: "Damasak"
           latitude: 13.10518
@@ -590,13 +998,49 @@
           latitude: 12.37299
           longitude: 14.2069
         -
+          name: "Gubio"
+          latitude: 12.709
+          longitude: 12.76
+        -
+          name: "Guzamala"
+          latitude: 12.836
+          longitude: 13.319
+        -
           name: "Gwoza"
           latitude: 11.08313
           longitude: 13.69595
         -
+          name: "Hawul"
+          latitude: 10.457
+          longitude: 12.295
+        -
+          name: "Jere"
+          latitude: 11.927
+          longitude: 13.187
+        -
+          name: "Kaga"
+          latitude: 11.588
+          longitude: 12.486
+        -
+          name: "Kala/Balge"
+          latitude: 12.058
+          longitude: 14.486
+        -
+          name: "Konduga"
+          latitude: 11.687
+          longitude: 13.183
+        -
           name: "Kukawa"
           latitude: 12.92475
           longitude: 13.56617
+        -
+          name: "Kwaya Kusar"
+          latitude: 10.431
+          longitude: 11.906
+        -
+          name: "Mafa"
+          latitude: 12.046
+          longitude: 13.541
         -
           name: "Magumeri"
           latitude: 12.11451
@@ -614,6 +1058,10 @@
           latitude: 10.73115
           longitude: 12.14626
         -
+          name: "Mobbar"
+          latitude: 13.055
+          longitude: 12.627
+        -
           name: "Monguno"
           latitude: 12.67059
           longitude: 13.61224
@@ -621,6 +1069,10 @@
           name: "Ngala"
           latitude: 12.34053
           longitude: 14.1867
+        -
+          name: "Nganzai"
+          latitude: 12.459
+          longitude: 13.107
         -
           name: "Shaffa"
           latitude: 10.50673
@@ -656,13 +1108,53 @@
       longitude: 8.5204774
       cities:
         -
+          name: "Abi"
+          latitude: 5.883
+          longitude: 8.029
+        -
+          name: "Akamkpa"
+          latitude: 5.388
+          longitude: 8.528
+        -
           name: "Akankpa"
           latitude: 5.1264
           longitude: 8.1898
         -
+          name: "Akpabuyo"
+          latitude: 4.901
+          longitude: 8.482
+        -
+          name: "Bakassi"
+          latitude: 4.807
+          longitude: 8.562
+        -
+          name: "Bekwarra"
+          latitude: 6.705
+          longitude: 8.894
+        -
+          name: "Biase"
+          latitude: 5.547
+          longitude: 8.052
+        -
+          name: "Boki"
+          latitude: 6.271
+          longitude: 9.043
+        -
           name: "Calabar"
           latitude: 4.95893
           longitude: 8.32695
+        -
+          name: "Calabar South"
+          latitude: 4.878
+          longitude: 8.312
+        -
+          name: "Calabar-Municipal"
+          latitude: 5.019
+          longitude: 8.347
+        -
+          name: "Etung"
+          latitude: 5.878
+          longitude: 8.809
         -
           name: "Gakem"
           latitude: 6.76963
@@ -672,9 +1164,41 @@
           latitude: 4.78978
           longitude: 8.5316
         -
+          name: "Ikom"
+          latitude: 6.061
+          longitude: 8.668
+        -
+          name: "Obanliku"
+          latitude: 6.494
+          longitude: 9.354
+        -
+          name: "Obubra"
+          latitude: 6.015
+          longitude: 8.415
+        -
+          name: "Obudu"
+          latitude: 6.56
+          longitude: 9.08
+        -
+          name: "Odukpani"
+          latitude: 5.179
+          longitude: 8.205
+        -
+          name: "Ogoja"
+          latitude: 6.527
+          longitude: 8.689
+        -
           name: "Ugep"
           latitude: 5.80865
           longitude: 8.08098
+        -
+          name: "Yakurr"
+          latitude: 5.818
+          longitude: 8.178
+        -
+          name: "Yala"
+          latitude: 6.587
+          longitude: 8.512
     -
       name: "Delta"
       native: "Delta"
@@ -686,6 +1210,10 @@
       longitude: 6.1784167
       cities:
         -
+          name: "Aboh"
+          latitude: 5.54781
+          longitude: 6.52588
+        -
           name: "Abraka"
           latitude: 5.79023
           longitude: 6.10473
@@ -693,6 +1221,14 @@
           name: "Agbor"
           latitude: 6.25375
           longitude: 6.1942
+        -
+          name: "Aniocha North"
+          latitude: 6.368
+          longitude: 6.47
+        -
+          name: "Aniocha South"
+          latitude: 6.145
+          longitude: 6.474
         -
           name: "Asaba"
           latitude: 6.19824
@@ -706,9 +1242,45 @@
           latitude: 5.35328
           longitude: 5.50826
         -
+          name: "Ethiope East"
+          latitude: 5.667
+          longitude: 5.972
+        -
+          name: "Ethiope West"
+          latitude: 5.911
+          longitude: 5.776
+        -
+          name: "Ika North East"
+          latitude: 6.237
+          longitude: 6.321
+        -
+          name: "Ika South"
+          latitude: 6.187
+          longitude: 6.134
+        -
+          name: "Isoko North"
+          latitude: 5.514
+          longitude: 6.126
+        -
+          name: "Isoko South"
+          latitude: 5.397
+          longitude: 6.214
+        -
+          name: "Issele-Uku"
+          latitude: 6.31584
+          longitude: 6.47599
+        -
           name: "Kwale"
           latitude: 5.70773
           longitude: 6.43402
+        -
+          name: "Ndokwa East"
+          latitude: 5.663
+          longitude: 6.503
+        -
+          name: "Ndokwa West"
+          latitude: 5.826
+          longitude: 6.416
         -
           name: "Obiaruku"
           latitude: 5.84672
@@ -718,9 +1290,29 @@
           latitude: 6.17811
           longitude: 6.52461
         -
+          name: "Okpe"
+          latitude: 5.7
+          longitude: 5.743
+        -
           name: "Orerokpe"
           latitude: 5.63747
           longitude: 5.89013
+        -
+          name: "Oshimili North"
+          latitude: 6.304
+          longitude: 6.645
+        -
+          name: "Oshimili South"
+          latitude: 6.13
+          longitude: 6.731
+        -
+          name: "Otor-Udu"
+          latitude: 5.45341
+          longitude: 5.8693
+        -
+          name: "Ozoro"
+          latitude: 5.54692
+          longitude: 6.22649
         -
           name: "Patani"
           latitude: 5.22885
@@ -730,17 +1322,49 @@
           latitude: 5.89405
           longitude: 5.67666
         -
+          name: "Udu"
+          latitude: 5.477
+          longitude: 5.812
+        -
           name: "Ughelli"
           latitude: 5.48956
           longitude: 6.00407
+        -
+          name: "Ughelli North"
+          latitude: 5.487
+          longitude: 6.011
+        -
+          name: "Ughelli South"
+          latitude: 5.36
+          longitude: 5.968
+        -
+          name: "Ukwuani"
+          latitude: 5.849
+          longitude: 6.252
         -
           name: "Umunede"
           latitude: 6.26549
           longitude: 6.30962
         -
+          name: "Uvwie"
+          latitude: 5.568
+          longitude: 5.78
+        -
           name: "Warri"
           latitude: 5.51737
           longitude: 5.75006
+        -
+          name: "Warri North"
+          latitude: 5.931
+          longitude: 5.137
+        -
+          name: "Warri South"
+          latitude: 5.667
+          longitude: 5.603
+        -
+          name: "Warri South West"
+          latitude: 5.606
+          longitude: 5.332
     -
       name: "Ebonyi"
       native: "Ebonyi"
@@ -760,17 +1384,69 @@
           latitude: 5.89258
           longitude: 7.93534
         -
+          name: "Afikpo"
+          latitude: 5.858
+          longitude: 7.923
+        -
+          name: "Ebonyi"
+          latitude: 6.558
+          longitude: 8.112
+        -
+          name: "Edda"
+          latitude: 5.827
+          longitude: 7.784
+        -
           name: "Effium"
           latitude: 6.63105
           longitude: 8.05814
+        -
+          name: "Ezza North"
+          latitude: 6.264
+          longitude: 7.979
+        -
+          name: "Ezza South"
+          latitude: 6.126
+          longitude: 7.998
         -
           name: "Ezza-Ohu"
           latitude: 6.44094
           longitude: 8.08432
         -
+          name: "Ikwo"
+          latitude: 6.081
+          longitude: 8.179
+        -
+          name: "Ishielu"
+          latitude: 6.41
+          longitude: 7.844
+        -
           name: "Isieke"
           latitude: 6.38186
           longitude: 8.03736
+        -
+          name: "Ivo"
+          latitude: 5.914
+          longitude: 7.641
+        -
+          name: "Izzi"
+          latitude: 6.525
+          longitude: 8.275
+        -
+          name: "Ohaozara"
+          latitude: 6.002
+          longitude: 7.788
+        -
+          name: "Ohaukwu"
+          latitude: 6.539
+          longitude: 8.008
+        -
+          name: "Onicha"
+          latitude: 6.119
+          longitude: 7.817
+        -
+          name: "Onueke"
+          latitude: 6.15537
+          longitude: 8.03735
     -
       name: "Edo"
       native: "Or"
@@ -786,6 +1462,10 @@
           latitude: 7.10512
           longitude: 6.69381
         -
+          name: "Akoko-Edo"
+          latitude: 7.352
+          longitude: 6.125
+        -
           name: "Auchi"
           latitude: 7.06756
           longitude: 6.2636
@@ -794,17 +1474,81 @@
           latitude: 6.33815
           longitude: 5.62575
         -
+          name: "Egor"
+          latitude: 6.357
+          longitude: 5.587
+        -
           name: "Ekpoma"
           latitude: 6.743
           longitude: 6.14029
+        -
+          name: "Esan Central"
+          latitude: 6.705
+          longitude: 6.208
+        -
+          name: "Esan North East"
+          latitude: 6.78
+          longitude: 6.422
+        -
+          name: "Esan South East"
+          latitude: 6.577
+          longitude: 6.486
+        -
+          name: "Esan West"
+          latitude: 6.655
+          longitude: 6.14
+        -
+          name: "Etsako Central"
+          latitude: 6.976
+          longitude: 6.516
+        -
+          name: "Etsako East"
+          latitude: 7.188
+          longitude: 6.516
+        -
+          name: "Etsako West"
+          latitude: 7.001
+          longitude: 6.302
         -
           name: "Igarra"
           latitude: 7.29366
           longitude: 6.10432
         -
+          name: "Igueben"
+          latitude: 6.509
+          longitude: 6.247
+        -
+          name: "Ikpoba-Okha"
+          latitude: 6.2
+          longitude: 5.662
+        -
           name: "Illushi"
           latitude: 6.67033
           longitude: 6.62907
+        -
+          name: "Oredo"
+          latitude: 6.233
+          longitude: 5.564
+        -
+          name: "Orhionmwon"
+          latitude: 6.088
+          longitude: 5.948
+        -
+          name: "Ovia North East"
+          latitude: 6.397
+          longitude: 5.503
+        -
+          name: "Ovia South West"
+          latitude: 6.471
+          longitude: 5.299
+        -
+          name: "Owan East"
+          latitude: 7.029
+          longitude: 6.106
+        -
+          name: "Owan West"
+          latitude: 6.934
+          longitude: 5.887
         -
           name: "Siluko"
           latitude: 6.53589
@@ -813,6 +1557,10 @@
           name: "Ubiaja"
           latitude: 6.65581
           longitude: 6.38494
+        -
+          name: "Uhunmwonde"
+          latitude: 6.526
+          longitude: 5.9
         -
           name: "Uromi"
           latitude: 6.7
@@ -832,17 +1580,45 @@
           latitude: 7.62329
           longitude: 5.22087
         -
+          name: "Aiyekire (Gbonyin)"
+          latitude: 7.602
+          longitude: 5.512
+        -
           name: "Aramoko-Ekiti"
           latitude: 7.70483
           longitude: 5.04054
+        -
+          name: "Efon"
+          latitude: 7.681
+          longitude: 4.931
         -
           name: "Efon-Alaaye"
           latitude: 7.65649
           longitude: 4.92235
         -
+          name: "Ekiti East"
+          latitude: 7.725
+          longitude: 5.664
+        -
+          name: "Ekiti South West"
+          latitude: 7.523
+          longitude: 5.033
+        -
+          name: "Ekiti West"
+          latitude: 7.719
+          longitude: 5.045
+        -
+          name: "Emure"
+          latitude: 7.416
+          longitude: 5.509
+        -
           name: "Emure-Ekiti"
           latitude: 7.43636
           longitude: 5.45925
+        -
+          name: "Ido-Osi"
+          latitude: 7.863
+          longitude: 5.197
         -
           name: "Ifaki"
           latitude: 7.78942
@@ -856,25 +1632,53 @@
           latitude: 7.6685
           longitude: 5.12627
         -
+          name: "Ijero"
+          latitude: 7.832
+          longitude: 5.058
+        -
           name: "Ijero-Ekiti"
           latitude: 7.81514
           longitude: 5.06716
+        -
+          name: "Ikere"
+          latitude: 7.494
+          longitude: 5.209
         -
           name: "Ikere-Ekiti"
           latitude: 7.49748
           longitude: 5.23041
         -
+          name: "Ikole"
+          latitude: 7.883
+          longitude: 5.516
+        -
           name: "Ilawe-Ekiti"
           latitude: 7.5949427
           longitude: 5.10340682
+        -
+          name: "Ilejemeje"
+          latitude: 7.96
+          longitude: 5.231
         -
           name: "Ipoti"
           latitude: 7.87377
           longitude: 5.07691
         -
+          name: "Irepodun/Ifelodun"
+          latitude: 7.706
+          longitude: 5.339
+        -
           name: "Ise-Ekiti"
           latitude: 7.46478
           longitude: 5.42333
+        -
+          name: "Ise/Orun"
+          latitude: 7.415
+          longitude: 5.387
+        -
+          name: "Moba"
+          latitude: 7.993
+          longitude: 5.131
         -
           name: "Oke Ila"
           latitude: 7.95
@@ -883,6 +1687,10 @@
           name: "Omuo-Ekiti"
           latitude: 7.75833
           longitude: 5.72227
+        -
+          name: "Oye"
+          latitude: 7.881
+          longitude: 5.338
         -
           name: "Oye-Ekiti"
           latitude: 7.79803574
@@ -902,6 +1710,10 @@
           latitude: 6.73971
           longitude: 7.01117
         -
+          name: "Agbani"
+          latitude: 6.30669
+          longitude: 7.54862
+        -
           name: "Ake-Eze"
           latitude: 5.91677
           longitude: 7.67615
@@ -913,6 +1725,10 @@
           name: "Amagunze"
           latitude: 6.33063
           longitude: 7.65247
+        -
+          name: "Aninri"
+          latitude: 6.068
+          longitude: 7.597
         -
           name: "Awgu"
           latitude: 6.07278
@@ -926,6 +1742,18 @@
           latitude: 6.44132
           longitude: 7.49883
         -
+          name: "Enugu East"
+          latitude: 6.559
+          longitude: 7.557
+        -
+          name: "Enugu North"
+          latitude: 6.441
+          longitude: 7.538
+        -
+          name: "Enugu South"
+          latitude: 6.393
+          longitude: 7.516
+        -
           name: "Enugu-Ezike"
           latitude: 6.9827
           longitude: 7.45534
@@ -934,13 +1762,41 @@
           latitude: 7.08956
           longitude: 7.45341
         -
+          name: "Ezeagu"
+          latitude: 6.417
+          longitude: 7.238
+        -
+          name: "Igbo-Etiti"
+          latitude: 6.69
+          longitude: 7.392
+        -
+          name: "Igbo-Eze North"
+          latitude: 7.018
+          longitude: 7.468
+        -
+          name: "Igbo-Eze South"
+          latitude: 6.956
+          longitude: 7.362
+        -
           name: "Ikem"
           latitude: 6.77993
           longitude: 7.71484
         -
+          name: "Isi-Uzo"
+          latitude: 6.739
+          longitude: 7.707
+        -
           name: "Mberubu"
           latitude: 6.1731
           longitude: 7.63017
+        -
+          name: "Nkanu East"
+          latitude: 6.335
+          longitude: 7.673
+        -
+          name: "Nkanu West"
+          latitude: 6.328
+          longitude: 7.534
         -
           name: "Nsukka"
           latitude: 6.85783
@@ -950,13 +1806,29 @@
           latitude: 6.88333
           longitude: 7.63333
         -
+          name: "Oji-River"
+          latitude: 6.165
+          longitude: 7.303
+        -
           name: "Opi"
           latitude: 6.78223
           longitude: 7.43319
         -
+          name: "Udenu"
+          latitude: 6.898
+          longitude: 7.561
+        -
           name: "Udi"
           latitude: 6.31592
           longitude: 7.42086
+        -
+          name: "Umulona"
+          latitude: 6.50789
+          longitude: 7.09743
+        -
+          name: "Uzo-Uwani"
+          latitude: 6.689
+          longitude: 7.158
     -
       name: "Gombe"
       native: "Gombe"
@@ -971,6 +1843,14 @@
           name: "Akko"
           latitude: 10.28899
           longitude: 10.9732
+        -
+          name: "Bajoga"
+          latitude: 10.85152
+          longitude: 11.43169
+        -
+          name: "Balanga"
+          latitude: 9.816
+          longitude: 11.716
         -
           name: "Bara"
           latitude: 10.37444
@@ -991,6 +1871,10 @@
           name: "Dukku"
           latitude: 10.82379
           longitude: 10.77221
+        -
+          name: "Funakaye"
+          latitude: 10.814
+          longitude: 11.444
         -
           name: "Garko"
           latitude: 10.17506
@@ -1016,6 +1900,10 @@
           latitude: 10.04807
           longitude: 11.21055
         -
+          name: "Kwami"
+          latitude: 10.495
+          longitude: 11.184
+        -
           name: "Nafada"
           latitude: 11.09596
           longitude: 11.33261
@@ -1023,6 +1911,14 @@
           name: "Pindiga"
           latitude: 9.98433
           longitude: 10.95229
+        -
+          name: "Shongom"
+          latitude: 9.75
+          longitude: 11.247
+        -
+          name: "Yamaltu/Deba"
+          latitude: 10.315
+          longitude: 11.372
     -
       name: "Imo"
       native: "Imo"
@@ -1034,17 +1930,93 @@
       longitude: 7.0669651
       cities:
         -
+          name: "Aboh-Mbaise"
+          latitude: 5.419
+          longitude: 7.259
+        -
+          name: "Ahiazu-Mbaise"
+          latitude: 5.563
+          longitude: 7.264
+        -
+          name: "Dikenafai"
+          latitude: 5.77015
+          longitude: 7.15473
+        -
+          name: "Ehime-Mbano"
+          latitude: 5.688
+          longitude: 7.296
+        -
+          name: "Ezinihitte"
+          latitude: 5.473
+          longitude: 7.322
+        -
+          name: "Ideato North"
+          latitude: 5.869
+          longitude: 7.206
+        -
+          name: "Ideato South"
+          latitude: 5.816
+          longitude: 7.123
+        -
+          name: "Ihitte/Uboma"
+          latitude: 5.647
+          longitude: 7.382
+        -
           name: "Iho"
           latitude: 5.58225
           longitude: 7.09896
+        -
+          name: "Ikeduru"
+          latitude: 5.563
+          longitude: 7.151
+        -
+          name: "Isiala Mbano"
+          latitude: 5.681
+          longitude: 7.197
+        -
+          name: "Isu"
+          latitude: 5.688
+          longitude: 7.053
+        -
+          name: "Mbaitoli"
+          latitude: 5.598
+          longitude: 7.016
+        -
+          name: "Ngor-Okpala"
+          latitude: 5.327
+          longitude: 7.158
+        -
+          name: "Njaba"
+          latitude: 5.701
+          longitude: 7.001
+        -
+          name: "Nkwerre"
+          latitude: 5.75
+          longitude: 7.1
+        -
+          name: "Nwangele"
+          latitude: 5.709
+          longitude: 7.12
+        -
+          name: "Obowo"
+          latitude: 5.56
+          longitude: 7.361
         -
           name: "Oguta"
           latitude: 5.71044
           longitude: 6.80936
         -
+          name: "Ohaji/Egbema"
+          latitude: 5.426
+          longitude: 6.848
+        -
           name: "Okigwe"
           latitude: 5.82917
           longitude: 7.35056
+        -
+          name: "Onuimo"
+          latitude: 5.797
+          longitude: 7.225
         -
           name: "Orlu"
           latitude: 5.79565
@@ -1054,9 +2026,37 @@
           latitude: 5.61667
           longitude: 7.03333
         -
+          name: "Orsu"
+          latitude: 5.846
+          longitude: 6.967
+        -
+          name: "Oru East"
+          latitude: 5.729
+          longitude: 6.947
+        -
+          name: "Oru West"
+          latitude: 5.759
+          longitude: 6.906
+        -
           name: "Owerri"
           latitude: 5.48363
           longitude: 7.03325
+        -
+          name: "Owerri North"
+          latitude: 5.432
+          longitude: 7.108
+        -
+          name: "Owerri West"
+          latitude: 5.407
+          longitude: 6.985
+        -
+          name: "Owerri-Municipal"
+          latitude: 5.48
+          longitude: 7.022
+        -
+          name: "Umundugba"
+          latitude: 5.67597
+          longitude: 7.07184
     -
       name: "Jigawa"
       native: "Jigawa"
@@ -1067,6 +2067,10 @@
       latitude: 12.3252362
       longitude: 9.5103296
       cities:
+        -
+          name: "Auyo"
+          latitude: 12.338
+          longitude: 9.919
         -
           name: "Babura"
           latitude: 12.77256
@@ -1080,6 +2084,10 @@
           latitude: 12.7907
           longitude: 10.23614
         -
+          name: "Buji"
+          latitude: 11.548
+          longitude: 9.715
+        -
           name: "Dutse"
           latitude: 11.75618
           longitude: 9.33896
@@ -1088,37 +2096,93 @@
           latitude: 12.40848
           longitude: 9.52881
         -
+          name: "Garki"
+          latitude: 12.409
+          longitude: 9.108
+        -
           name: "Gumel"
           latitude: 12.6269
           longitude: 9.38807
+        -
+          name: "Guri"
+          latitude: 12.645
+          longitude: 10.481
+        -
+          name: "Gwaram"
+          latitude: 11.209
+          longitude: 10.071
+        -
+          name: "Gwiwa"
+          latitude: 12.744
+          longitude: 8.282
         -
           name: "Hadejia"
           latitude: 12.45347
           longitude: 10.04115
         -
+          name: "Jahun"
+          latitude: 12.065
+          longitude: 9.561
+        -
           name: "Kafin Hausa"
           latitude: 12.23933
           longitude: 9.91105
+        -
+          name: "Kaugama"
+          latitude: 12.559
+          longitude: 9.767
         -
           name: "Kazaure"
           latitude: 12.64846
           longitude: 8.41178
         -
+          name: "Kiri Kasamma"
+          latitude: 12.6
+          longitude: 10.258
+        -
           name: "Kiyawa"
           latitude: 11.78442
           longitude: 9.6069
+        -
+          name: "Maigatari"
+          latitude: 12.686
+          longitude: 9.617
+        -
+          name: "Malam Madori"
+          latitude: 12.533
+          longitude: 9.953
         -
           name: "Mallammaduri"
           latitude: 12.56427
           longitude: 9.95727
         -
+          name: "Miga"
+          latitude: 12.225
+          longitude: 9.678
+        -
           name: "Ringim"
           latitude: 12.15143
           longitude: 9.16216
         -
+          name: "Roni"
+          latitude: 12.572
+          longitude: 8.382
+        -
           name: "Samamiya"
           latitude: 11.34873
           longitude: 9.63989
+        -
+          name: "Sule-Tankarkar"
+          latitude: 12.634
+          longitude: 9.175
+        -
+          name: "Taura"
+          latitude: 12.279
+          longitude: 9.353
+        -
+          name: "Yankwashi"
+          latitude: 12.743
+          longitude: 8.503
     -
       name: "Kaduna"
       native: "Kaduna"
@@ -1134,17 +2198,45 @@
           latitude: 10.96245
           longitude: 8.39233
         -
+          name: "Birnin-Gwari"
+          latitude: 10.882
+          longitude: 6.654
+        -
           name: "Burumburum"
           latitude: 11.39106
           longitude: 8.72341
+        -
+          name: "Chikun"
+          latitude: 10.411
+          longitude: 7.304
         -
           name: "Dutsen Wai"
           latitude: 10.85009
           longitude: 8.199
         -
+          name: "Giwa"
+          latitude: 11.119
+          longitude: 7.41
+        -
           name: "Hunkuyi"
           latitude: 11.2668
           longitude: 7.64916
+        -
+          name: "Igabi"
+          latitude: 10.743
+          longitude: 7.484
+        -
+          name: "Ikara"
+          latitude: 11.314
+          longitude: 8.147
+        -
+          name: "Jaba"
+          latitude: 9.476
+          longitude: 8.024
+        -
+          name: "Jema'a"
+          latitude: 9.399
+          longitude: 8.262
         -
           name: "Kachia"
           latitude: 9.87342
@@ -1154,9 +2246,21 @@
           latitude: 10.52641
           longitude: 7.43879
         -
+          name: "Kaduna North"
+          latitude: 10.545
+          longitude: 7.45
+        -
+          name: "Kaduna South"
+          latitude: 10.511
+          longitude: 7.4
+        -
           name: "Kafanchan"
           latitude: 9.58126
           longitude: 8.2926
+        -
+          name: "Kagarko"
+          latitude: 9.494
+          longitude: 7.585
         -
           name: "Kagoro"
           latitude: 9.60776
@@ -1166,6 +2270,22 @@
           latitude: 10.32281
           longitude: 7.68462
         -
+          name: "Kaura"
+          latitude: 9.62
+          longitude: 8.444
+        -
+          name: "Kauru"
+          latitude: 10.22
+          longitude: 8.318
+        -
+          name: "Kubau"
+          latitude: 10.857
+          longitude: 8.374
+        -
+          name: "Kudan"
+          latitude: 11.268
+          longitude: 7.719
+        -
           name: "Kujama"
           latitude: 10.45767
           longitude: 7.63808
@@ -1174,13 +2294,25 @@
           latitude: 10.38584
           longitude: 8.57286
         -
+          name: "Makarfi"
+          latitude: 11.327
+          longitude: 7.956
+        -
           name: "Mando"
           latitude: 10.71667
           longitude: 6.56667
         -
+          name: "Sabon-Gari"
+          latitude: 11.179
+          longitude: 7.676
+        -
           name: "Saminaka"
           latitude: 10.41227
           longitude: 8.68748
+        -
+          name: "Sanga"
+          latitude: 9.251
+          longitude: 8.437
         -
           name: "Soba"
           latitude: 10.98133
@@ -1189,6 +2321,10 @@
           name: "Sofo-Birnin-Gwari"
           latitude: 11.01537
           longitude: 6.78036
+        -
+          name: "Zango-Kataf"
+          latitude: 9.839
+          longitude: 8.278
         -
           name: "Zaria"
           latitude: 11.11128
@@ -1204,17 +2340,189 @@
       longitude: 8.5364136
       cities:
         -
+          name: "Ajingi"
+          latitude: 11.992
+          longitude: 9.075
+        -
+          name: "Albasu"
+          latitude: 11.627
+          longitude: 9.029
+        -
+          name: "Bagwai"
+          latitude: 12.098
+          longitude: 8.125
+        -
+          name: "Bebeji"
+          latitude: 11.526
+          longitude: 8.328
+        -
+          name: "Bichi"
+          latitude: 12.288
+          longitude: 8.301
+        -
+          name: "Bunkure"
+          latitude: 11.672
+          longitude: 8.553
+        -
+          name: "Dala"
+          latitude: 12.027
+          longitude: 8.494
+        -
+          name: "Dambatta"
+          latitude: 12.425
+          longitude: 8.642
+        -
           name: "Dan Gora"
           latitude: 11.53485
           longitude: 8.15224
+        -
+          name: "Dawakin Kudu"
+          latitude: 11.795
+          longitude: 8.708
+        -
+          name: "Dawakin Tofa"
+          latitude: 12.147
+          longitude: 8.382
+        -
+          name: "Doguwa"
+          latitude: 10.89
+          longitude: 8.67
+        -
+          name: "Fagge"
+          latitude: 12.027
+          longitude: 8.524
+        -
+          name: "Gabasawa"
+          latitude: 12.137
+          longitude: 8.866
+        -
+          name: "Garko"
+          latitude: 11.551
+          longitude: 8.842
+        -
+          name: "Garum Mallam"
+          latitude: 11.66
+          longitude: 8.393
         -
           name: "Gaya"
           latitude: 11.86064
           longitude: 9.0027
         -
+          name: "Gezawa"
+          latitude: 12.057
+          longitude: 8.741
+        -
+          name: "Ghari"
+          latitude: 12.468
+          longitude: 8.267
+        -
+          name: "Gwale"
+          latitude: 11.978
+          longitude: 8.484
+        -
+          name: "Gwarzo"
+          latitude: 11.903
+          longitude: 7.984
+        -
+          name: "Kabo"
+          latitude: 11.898
+          longitude: 8.197
+        -
           name: "Kano"
           latitude: 12.00012
           longitude: 8.51672
+        -
+          name: "Kano Municipal"
+          latitude: 11.98
+          longitude: 8.516
+        -
+          name: "Karaye"
+          latitude: 11.75
+          longitude: 7.986
+        -
+          name: "Kibiya"
+          latitude: 11.493
+          longitude: 8.683
+        -
+          name: "Kiru"
+          latitude: 11.553
+          longitude: 8.114
+        -
+          name: "Kumbotso"
+          latitude: 11.921
+          longitude: 8.52
+        -
+          name: "Kura"
+          latitude: 11.775
+          longitude: 8.478
+        -
+          name: "Madobi"
+          latitude: 11.813
+          longitude: 8.37
+        -
+          name: "Makoda"
+          latitude: 12.422
+          longitude: 8.442
+        -
+          name: "Minjibir"
+          latitude: 12.193
+          longitude: 8.621
+        -
+          name: "Nasarawa"
+          latitude: 12.004
+          longitude: 8.585
+        -
+          name: "Rano"
+          latitude: 11.484
+          longitude: 8.51
+        -
+          name: "Rimin Gado"
+          latitude: 11.927
+          longitude: 8.324
+        -
+          name: "Rogo"
+          latitude: 11.509
+          longitude: 7.863
+        -
+          name: "Shanono"
+          latitude: 12.087
+          longitude: 7.929
+        -
+          name: "Sumaila"
+          latitude: 11.325
+          longitude: 8.961
+        -
+          name: "Takai"
+          latitude: 11.487
+          longitude: 9.139
+        -
+          name: "Tarauni"
+          latitude: 11.964
+          longitude: 8.556
+        -
+          name: "Tofa"
+          latitude: 12.015
+          longitude: 8.341
+        -
+          name: "Tsanyawa"
+          latitude: 12.278
+          longitude: 8.002
+        -
+          name: "Tudun Wada"
+          latitude: 11.209
+          longitude: 8.512
+        -
+          name: "Ungogo"
+          latitude: 12.042
+          longitude: 8.606
+        -
+          name: "Warawa"
+          latitude: 11.899
+          longitude: 8.765
+        -
+          name: "Wudil"
+          latitude: 11.759
+          longitude: 8.851
     -
       name: "Katsina"
       native: "Katsina"
@@ -1225,6 +2533,38 @@
       latitude: 12.5630825
       longitude: 7.6207063
       cities:
+        -
+          name: "Bakori"
+          latitude: 11.646
+          longitude: 7.429
+        -
+          name: "Batagarawa"
+          latitude: 12.879
+          longitude: 7.531
+        -
+          name: "Batsari"
+          latitude: 12.827
+          longitude: 7.258
+        -
+          name: "Baure"
+          latitude: 12.794
+          longitude: 8.782
+        -
+          name: "Bindawa"
+          latitude: 12.709
+          longitude: 7.878
+        -
+          name: "Charanchi"
+          latitude: 12.555
+          longitude: 7.677
+        -
+          name: "Dan Musa"
+          latitude: 12.216
+          longitude: 7.352
+        -
+          name: "Dandume"
+          latitude: 11.414
+          longitude: 7.206
         -
           name: "Danja"
           latitude: 11.3771
@@ -1238,9 +2578,17 @@
           latitude: 13.03299
           longitude: 8.32351
         -
+          name: "Dutsi"
+          latitude: 12.916
+          longitude: 8.157
+        -
           name: "Dutsin-Ma"
           latitude: 12.45392
           longitude: 7.49723
+        -
+          name: "Faskari"
+          latitude: 11.655
+          longitude: 7.094
         -
           name: "Funtua"
           latitude: 11.47196
@@ -1250,6 +2598,10 @@
           latitude: 11.91294
           longitude: 7.66531
         -
+          name: "Ingawa"
+          latitude: 12.608
+          longitude: 8.145
+        -
           name: "Jibia"
           latitude: 13.09378
           longitude: 7.22624
@@ -1258,17 +2610,61 @@
           latitude: 12.17328
           longitude: 7.77424
         -
+          name: "Kafur"
+          latitude: 11.636
+          longitude: 7.719
+        -
+          name: "Kaita"
+          latitude: 13.179
+          longitude: 7.782
+        -
           name: "Kankara"
           latitude: 11.93114
           longitude: 7.41115
+        -
+          name: "Kankia"
+          latitude: 12.438
+          longitude: 7.792
         -
           name: "Katsina"
           latitude: 12.99082
           longitude: 7.60177
         -
+          name: "Kurfi"
+          latitude: 12.687
+          longitude: 7.487
+        -
+          name: "Kusada"
+          latitude: 12.457
+          longitude: 7.974
+        -
+          name: "Mai'adua"
+          latitude: 13.153
+          longitude: 8.209
+        -
+          name: "Malumfashi"
+          latitude: 11.845
+          longitude: 7.679
+        -
+          name: "Mani"
+          latitude: 12.909
+          longitude: 7.939
+        -
           name: "Mashi"
           latitude: 12.98044
           longitude: 7.94703
+        -
+          name: "Matazu"
+          latitude: 12.24
+          longitude: 7.651
+        -
+          name: "Musawa"
+          latitude: 12.106
+          longitude: 7.678
+        -
+          name: "Rimi"
+          latitude: 12.898
+          longitude: 7.719
         -
           name: "Ruma"
           latitude: 12.8626
@@ -1278,9 +2674,25 @@
           latitude: 12.44788
           longitude: 7.30918
         -
+          name: "Sabuwa"
+          latitude: 11.336
+          longitude: 7.097
+        -
+          name: "Safana"
+          latitude: 12.501
+          longitude: 7.228
+        -
+          name: "Sandamu"
+          latitude: 12.92
+          longitude: 8.382
+        -
           name: "Wagini"
           latitude: 12.68781
           longitude: 7.19579
+        -
+          name: "Zango"
+          latitude: 12.951
+          longitude: 8.547
     -
       name: "Kebbi"
       native: "Kebbi"
@@ -1292,9 +2704,21 @@
       longitude: 4.1074545
       cities:
         -
+          name: "Aliero"
+          latitude: 12.32
+          longitude: 4.457
+        -
+          name: "Arewa-Dandi"
+          latitude: 12.685
+          longitude: 4.016
+        -
           name: "Argungu"
           latitude: 12.74482
           longitude: 4.52514
+        -
+          name: "Augie"
+          latitude: 12.942
+          longitude: 4.554
         -
           name: "Bagudo"
           latitude: 11.40351
@@ -1312,6 +2736,10 @@
           latitude: 12.45389
           longitude: 4.1975
         -
+          name: "Bunza"
+          latitude: 12.193
+          longitude: 3.938
+        -
           name: "Dabai"
           latitude: 11.47651
           longitude: 5.20625
@@ -1319,6 +2747,14 @@
           name: "Dakingari"
           latitude: 11.64809
           longitude: 4.06177
+        -
+          name: "Dandi"
+          latitude: 11.861
+          longitude: 3.801
+        -
+          name: "Fakai"
+          latitude: 11.475
+          longitude: 4.925
         -
           name: "Gulma"
           latitude: 12.64231
@@ -1332,6 +2768,10 @@
           latitude: 12.22336
           longitude: 4.37971
         -
+          name: "Kalgo"
+          latitude: 12.386
+          longitude: 4.058
+        -
           name: "Kamba"
           latitude: 11.85172
           longitude: 3.65478
@@ -1344,6 +2784,10 @@
           latitude: 11.51966
           longitude: 4.2603
         -
+          name: "Koko/Besse"
+          latitude: 11.445
+          longitude: 4.477
+        -
           name: "Mahuta"
           latitude: 11.55338
           longitude: 4.98138
@@ -1352,13 +2796,33 @@
           latitude: 12.08225
           longitude: 4.36907
         -
+          name: "Ngaski"
+          latitude: 10.585
+          longitude: 4.721
+        -
+          name: "Sakaba"
+          latitude: 11.175
+          longitude: 5.595
+        -
           name: "Shanga"
           latitude: 11.21374
           longitude: 4.57941
         -
+          name: "Suru"
+          latitude: 11.784
+          longitude: 4.133
+        -
           name: "Wasagu"
           latitude: 11.3764
           longitude: 5.79536
+        -
+          name: "Wasagu/Danko"
+          latitude: 11.423
+          longitude: 5.731
+        -
+          name: "Yauri"
+          latitude: 10.755
+          longitude: 4.726
         -
           name: "Zuru"
           latitude: 11.43522
@@ -1378,13 +2842,25 @@
           latitude: 7.5677
           longitude: 6.9863
         -
+          name: "Adavi"
+          latitude: 7.684
+          longitude: 6.467
+        -
           name: "Adoru"
           latitude: 6.97694
           longitude: 7.16262
         -
+          name: "Ajaokuta"
+          latitude: 7.56229
+          longitude: 6.65497
+        -
           name: "Ankpa"
           latitude: 7.40249
           longitude: 7.63196
+        -
+          name: "Bassa"
+          latitude: 7.747
+          longitude: 6.961
         -
           name: "Bugana"
           latitude: 7.99917
@@ -1398,6 +2874,10 @@
           latitude: 8.21667
           longitude: 5.51667
         -
+          name: "Ibaji"
+          latitude: 6.779
+          longitude: 6.758
+        -
           name: "Icheu"
           latitude: 7.7067
           longitude: 6.7718
@@ -1405,6 +2885,14 @@
           name: "Idah"
           latitude: 7.11345
           longitude: 6.73866
+        -
+          name: "Igalamela-Odolu"
+          latitude: 7.038
+          longitude: 7.072
+        -
+          name: "Ijumu"
+          latitude: 7.838
+          longitude: 5.894
         -
           name: "Isanlu-Itedoijowa"
           latitude: 8.27445
@@ -1414,6 +2902,14 @@
           latitude: 7.82719
           longitude: 6.07502
         -
+          name: "Kabba/Bunu"
+          latitude: 8.072
+          longitude: 6.141
+        -
+          name: "Kogi"
+          latitude: 8.127
+          longitude: 6.856
+        -
           name: "Koton-Karfe"
           latitude: 8.0912
           longitude: 6.79782
@@ -1422,17 +2918,49 @@
           latitude: 7.79688
           longitude: 6.74048
         -
+          name: "Mopa-Muro"
+          latitude: 8.14
+          longitude: 5.903
+        -
+          name: "Ofu"
+          latitude: 7.329
+          longitude: 7.069
+        -
           name: "Ogaminana"
           latitude: 7.59383
           longitude: 6.21798
+        -
+          name: "Ogori/Magongo"
+          latitude: 7.479
+          longitude: 6.156
         -
           name: "Ogurugu"
           latitude: 6.78636
           longitude: 6.95017
         -
+          name: "Okehi"
+          latitude: 7.724
+          longitude: 6.336
+        -
           name: "Okene"
           latitude: 7.55122
           longitude: 6.23589
+        -
+          name: "Olamaboro"
+          latitude: 7.178
+          longitude: 7.482
+        -
+          name: "Omala"
+          latitude: 7.778
+          longitude: 7.566
+        -
+          name: "Yagba East"
+          latitude: 8.136
+          longitude: 5.719
+        -
+          name: "Yagba West"
+          latitude: 8.277
+          longitude: 5.552
     -
       name: "Kwara"
       native: "Kwara"
@@ -1448,17 +2976,57 @@
           latitude: 8.23333
           longitude: 4.81667
         -
+          name: "Asa"
+          latitude: 8.469
+          longitude: 4.382
+        -
+          name: "Baruten"
+          latitude: 9.38
+          longitude: 3.481
+        -
           name: "Bode Saadu"
           latitude: 8.939
           longitude: 4.78227
+        -
+          name: "Edu"
+          latitude: 8.845
+          longitude: 5.212
+        -
+          name: "Ekiti"
+          latitude: 8.107
+          longitude: 5.324
         -
           name: "Gwasero"
           latitude: 9.48333
           longitude: 3.5
         -
+          name: "Ifelodun"
+          latitude: 8.633
+          longitude: 5.179
+        -
           name: "Ilorin"
           latitude: 8.49664
           longitude: 4.54214
+        -
+          name: "Ilorin East"
+          latitude: 8.629
+          longitude: 4.823
+        -
+          name: "Ilorin South"
+          latitude: 8.479
+          longitude: 4.655
+        -
+          name: "Ilorin West"
+          latitude: 8.49
+          longitude: 4.498
+        -
+          name: "Irepodun"
+          latitude: 8.194
+          longitude: 4.858
+        -
+          name: "Isin"
+          latitude: 8.258
+          longitude: 5.039
         -
           name: "Jebba"
           latitude: 9.11972
@@ -1472,9 +3040,17 @@
           latitude: 8.85299
           longitude: 5.41641
         -
+          name: "Moro"
+          latitude: 8.838
+          longitude: 4.514
+        -
           name: "Offa"
           latitude: 8.14911
           longitude: 4.72074
+        -
+          name: "Oke-Ero"
+          latitude: 8.18
+          longitude: 5.296
         -
           name: "Okuta"
           latitude: 9.21667
@@ -1483,6 +3059,10 @@
           name: "Omu-Aran"
           latitude: 8.13857
           longitude: 5.1026
+        -
+          name: "Oyun"
+          latitude: 8.2
+          longitude: 4.632
         -
           name: "Patigi"
           latitude: 8.72851
@@ -1513,6 +3093,10 @@
           name: "Agege"
           latitude: 6.6152236
           longitude: 3.300297
+        -
+          name: "Ajeromi-Ifelodun"
+          latitude: 6.456
+          longitude: 3.337
         -
           name: "Alimosho"
           latitude: 6.5889
@@ -1590,9 +3174,17 @@
           latitude: 6.609832
           longitude: 3.2229994
         -
+          name: "Irewe"
+          latitude: 6.41692
+          longitude: 3.14058
+        -
           name: "Isheri-Olofin"
           latitude: 6.5809203
           longitude: 3.2741728
+        -
+          name: "Kosofe"
+          latitude: 6.584
+          longitude: 3.417
         -
           name: "Lagos"
           latitude: 6.45407
@@ -1601,6 +3193,10 @@
           name: "Lagos Island"
           latitude: 6.4499982
           longitude: 3.3999984
+        -
+          name: "Lagos Mainland"
+          latitude: 6.495
+          longitude: 3.386
         -
           name: "Lekki"
           latitude: 6.5114813
@@ -1660,6 +3256,14 @@
       longitude: 8.2382849
       cities:
         -
+          name: "Akwanga"
+          latitude: 9.028
+          longitude: 8.344
+        -
+          name: "Awe"
+          latitude: 8.213
+          longitude: 9.165
+        -
           name: "Buga"
           latitude: 8.49056
           longitude: 7.34139
@@ -1668,9 +3272,21 @@
           latitude: 8.39307
           longitude: 8.35544
         -
+          name: "Karu"
+          latitude: 9.037
+          longitude: 7.761
+        -
+          name: "Keana"
+          latitude: 8.205
+          longitude: 8.717
+        -
           name: "Keffi"
           latitude: 8.84651
           longitude: 7.87354
+        -
+          name: "Kokona"
+          latitude: 8.756
+          longitude: 8.087
         -
           name: "Lafia"
           latitude: 8.4939
@@ -1679,6 +3295,18 @@
           name: "Nasarawa"
           latitude: 8.53895
           longitude: 7.70821
+        -
+          name: "Nasarawa-Eggon"
+          latitude: 8.746
+          longitude: 8.474
+        -
+          name: "Obi"
+          latitude: 8.37
+          longitude: 8.736
+        -
+          name: "Toto"
+          latitude: 8.262
+          longitude: 7.197
         -
           name: "Wamba"
           latitude: 8.94153
@@ -1693,6 +3321,14 @@
       latitude: 9.9326083
       longitude: 5.6511088
       cities:
+        -
+          name: "Agaie"
+          latitude: 8.934
+          longitude: 6.43
+        -
+          name: "Agwara"
+          latitude: 10.733
+          longitude: 4.539
         -
           name: "Auna"
           latitude: 10.18805
@@ -1710,17 +3346,49 @@
           latitude: 8.61565
           longitude: 6.4185
         -
+          name: "Bida"
+          latitude: 9.099
+          longitude: 6.016
+        -
           name: "Bokani"
           latitude: 9.43333
           longitude: 5.2
+        -
+          name: "Borgu"
+          latitude: 10.241
+          longitude: 4.083
+        -
+          name: "Bosso"
+          latitude: 9.598
+          longitude: 6.345
+        -
+          name: "Chanchaga"
+          latitude: 9.62
+          longitude: 6.545
         -
           name: "Duku"
           latitude: 11.2361
           longitude: 4.90727
         -
+          name: "Edati"
+          latitude: 9.047
+          longitude: 5.638
+        -
+          name: "Gbako"
+          latitude: 9.279
+          longitude: 5.997
+        -
+          name: "Gurara"
+          latitude: 9.306
+          longitude: 7.037
+        -
           name: "Ibeto"
           latitude: 10.48536
           longitude: 5.14501
+        -
+          name: "Katcha"
+          latitude: 9.119
+          longitude: 6.244
         -
           name: "Konkwesso"
           latitude: 10.84686
@@ -1742,17 +3410,65 @@
           latitude: 9.04439
           longitude: 6.57089
         -
+          name: "Lavun"
+          latitude: 9.428
+          longitude: 5.652
+        -
+          name: "Magama"
+          latitude: 10.295
+          longitude: 5.015
+        -
+          name: "Mariga"
+          latitude: 10.61
+          longitude: 5.863
+        -
+          name: "Mashegu"
+          latitude: 9.82
+          longitude: 5.249
+        -
           name: "Minna"
           latitude: 9.61524
           longitude: 6.54776
+        -
+          name: "Mokwa"
+          latitude: 9.121
+          longitude: 5.324
+        -
+          name: "Munya"
+          latitude: 9.797
+          longitude: 7.079
+        -
+          name: "New Bussa"
+          latitude: 9.88644
+          longitude: 4.50854
         -
           name: "New Shagunnu"
           latitude: 10.33957
           longitude: 4.4688
         -
+          name: "Paikoro"
+          latitude: 9.493
+          longitude: 6.838
+        -
+          name: "Rafi"
+          latitude: 10.215
+          longitude: 6.221
+        -
+          name: "Rijau"
+          latitude: 11.043
+          longitude: 5.227
+        -
+          name: "Shiroro"
+          latitude: 10.084
+          longitude: 6.698
+        -
           name: "Suleja"
           latitude: 9.18059
           longitude: 7.17939
+        -
+          name: "Tafa"
+          latitude: 9.248
+          longitude: 7.263
         -
           name: "Tegina"
           latitude: 10.0706
@@ -1765,6 +3481,10 @@
           name: "Wawa"
           latitude: 9.90222
           longitude: 4.41917
+        -
+          name: "Wushishi"
+          latitude: 9.71
+          longitude: 5.912
         -
           name: "Zungeru"
           latitude: 9.80726
@@ -1784,9 +3504,25 @@
           latitude: 7.15571
           longitude: 3.34509
         -
+          name: "Abeokuta North"
+          latitude: 7.243
+          longitude: 3.173
+        -
+          name: "Abeokuta South"
+          latitude: 7.156
+          longitude: 3.367
+        -
           name: "Ado Odo"
           latitude: 6.6
           longitude: 2.93333
+        -
+          name: "Ado-Odo/Ota"
+          latitude: 6.63
+          longitude: 3.08
+        -
+          name: "Ewekoro"
+          latitude: 6.974
+          longitude: 3.187
         -
           name: "Idi Iroko"
           latitude: 6.63333
@@ -1795,6 +3531,18 @@
           name: "Ifo"
           latitude: 6.81491
           longitude: 3.19518
+        -
+          name: "Ijebu East"
+          latitude: 6.818
+          longitude: 4.251
+        -
+          name: "Ijebu North"
+          latitude: 7.032
+          longitude: 3.991
+        -
+          name: "Ijebu North East"
+          latitude: 6.871
+          longitude: 4.026
         -
           name: "Ijebu-Ife"
           latitude: 6.77837
@@ -1808,6 +3556,14 @@
           latitude: 6.81944
           longitude: 3.91731
         -
+          name: "Ijoko"
+          latitude: 6.74241
+          longitude: 3.26217
+        -
+          name: "Ikenne"
+          latitude: 6.901
+          longitude: 3.698
+        -
           name: "Ilaro"
           latitude: 6.88901
           longitude: 3.01416
@@ -1816,17 +3572,57 @@
           latitude: 7.44888
           longitude: 2.84289
         -
+          name: "Imeko-Afon"
+          latitude: 7.633
+          longitude: 2.858
+        -
           name: "Iperu"
           latitude: 6.91002
           longitude: 3.66557
+        -
+          name: "Ipokia"
+          latitude: 6.653
+          longitude: 2.793
         -
           name: "Isara"
           latitude: 6.99345
           longitude: 3.68148
         -
+          name: "Obafemi-Owode"
+          latitude: 6.961
+          longitude: 3.47
+        -
+          name: "Odeda"
+          latitude: 7.317
+          longitude: 3.52
+        -
+          name: "Odogbolu"
+          latitude: 6.808
+          longitude: 3.814
+        -
+          name: "Ogun waterside"
+          latitude: 6.474
+          longitude: 4.368
+        -
           name: "Owode"
           latitude: 6.94851
           longitude: 3.50561
+        -
+          name: "Remo North"
+          latitude: 6.995
+          longitude: 3.718
+        -
+          name: "Shagamu"
+          latitude: 6.808
+          longitude: 3.589
+        -
+          name: "Yewa North"
+          latitude: 7.113
+          longitude: 2.934
+        -
+          name: "Yewa South"
+          latitude: 6.767
+          longitude: 2.955
     -
       name: "Ondo"
       native: "Ondo"
@@ -1842,33 +3638,97 @@
           latitude: 6.58862
           longitude: 4.8343
         -
+          name: "Akoko North East"
+          latitude: 7.563
+          longitude: 5.932
+        -
+          name: "Akoko North West"
+          latitude: 7.634
+          longitude: 5.805
+        -
+          name: "Akoko South East"
+          latitude: 7.422
+          longitude: 5.905
+        -
+          name: "Akoko South West"
+          latitude: 7.403
+          longitude: 5.706
+        -
           name: "Akure"
           latitude: 7.25256
           longitude: 5.19312
+        -
+          name: "Akure North"
+          latitude: 7.256
+          longitude: 5.322
+        -
+          name: "Akure South"
+          latitude: 7.212
+          longitude: 5.179
+        -
+          name: "Ese-Odo"
+          latitude: 6.184
+          longitude: 4.991
         -
           name: "Idanre"
           latitude: 7.1127
           longitude: 5.1159
         -
+          name: "Ifedore"
+          latitude: 7.355
+          longitude: 5.105
+        -
           name: "Ifon"
           latitude: 6.92973
           longitude: 5.77368
+        -
+          name: "Ilaje"
+          latitude: 6.199
+          longitude: 4.753
         -
           name: "Ilare"
           latitude: 7.35067
           longitude: 5.11333
         -
+          name: "Ile-Oluji-Okeigbo"
+          latitude: 7.234
+          longitude: 4.884
+        -
+          name: "Irele"
+          latitude: 6.479
+          longitude: 4.983
+        -
           name: "Ode"
           latitude: 7.7899
           longitude: 5.7117
+        -
+          name: "Odigbo"
+          latitude: 6.732
+          longitude: 4.885
+        -
+          name: "Okitipupa"
+          latitude: 6.565
+          longitude: 4.708
         -
           name: "Ondo"
           latitude: 7.09316
           longitude: 4.83528
         -
+          name: "Ondo East"
+          latitude: 7.159
+          longitude: 4.885
+        -
+          name: "Ondo West"
+          latitude: 6.992
+          longitude: 4.759
+        -
           name: "Ore"
           latitude: 6.74716
           longitude: 4.8761
+        -
+          name: "Ose"
+          latitude: 7.054
+          longitude: 5.754
         -
           name: "Owo"
           latitude: 7.1962
@@ -1884,9 +3744,45 @@
       longitude: 4.4978307
       cities:
         -
+          name: "Aiyedade"
+          latitude: 7.329
+          longitude: 4.34
+        -
+          name: "Aiyedire"
+          latitude: 7.571
+          longitude: 4.232
+        -
           name: "Apomu"
           latitude: 7.35156
           longitude: 4.18335
+        -
+          name: "Atakumosa East"
+          latitude: 7.41
+          longitude: 4.752
+        -
+          name: "Atakumosa West"
+          latitude: 7.571
+          longitude: 4.642
+        -
+          name: "Boluwaduro"
+          latitude: 7.946
+          longitude: 4.811
+        -
+          name: "Boripe"
+          latitude: 7.862
+          longitude: 4.67
+        -
+          name: "Ede North"
+          latitude: 7.732
+          longitude: 4.467
+        -
+          name: "Ede South"
+          latitude: 7.659
+          longitude: 4.464
+        -
+          name: "Egbedore"
+          latitude: 7.783
+          longitude: 4.436
         -
           name: "Ejigbo"
           latitude: 7.90292
@@ -1895,6 +3791,34 @@
           name: "Gbongan"
           latitude: 7.47734
           longitude: 4.35351
+        -
+          name: "Ibokun"
+          latitude: 7.78737
+          longitude: 4.72958
+        -
+          name: "Ife Central"
+          latitude: 7.546
+          longitude: 4.528
+        -
+          name: "Ife East"
+          latitude: 7.405
+          longitude: 4.57
+        -
+          name: "Ife North"
+          latitude: 7.298
+          longitude: 4.45
+        -
+          name: "Ife South"
+          latitude: 7.239
+          longitude: 4.614
+        -
+          name: "Ifedayo"
+          latitude: 7.962
+          longitude: 4.985
+        -
+          name: "Ifelodun"
+          latitude: 7.909
+          longitude: 4.638
         -
           name: "Ijebu-Jesa"
           latitude: 7.68287
@@ -1908,6 +3832,10 @@
           latitude: 7.91283
           longitude: 4.66741
         -
+          name: "Ila"
+          latitude: 7.97
+          longitude: 4.895
+        -
           name: "Ila Orangun"
           latitude: 8.01714
           longitude: 4.90421
@@ -1920,6 +3848,14 @@
           latitude: 7.62789
           longitude: 4.74161
         -
+          name: "Ilesha East"
+          latitude: 7.608
+          longitude: 4.761
+        -
+          name: "Ilesha West"
+          latitude: 7.638
+          longitude: 4.726
+        -
           name: "Ilobu"
           latitude: 7.84036
           longitude: 4.48557
@@ -1928,21 +3864,61 @@
           latitude: 7.85
           longitude: 4.33333
         -
+          name: "Ipetumodu"
+          latitude: 7.52152
+          longitude: 4.44477
+        -
+          name: "Irepodun"
+          latitude: 7.845
+          longitude: 4.497
+        -
+          name: "Irewole"
+          latitude: 7.416
+          longitude: 4.219
+        -
+          name: "Isokan"
+          latitude: 7.249
+          longitude: 4.2
+        -
           name: "Iwo"
           latitude: 7.63527
           longitude: 4.18156
         -
           name: "Modakeke"
-          latitude: 7.38299
-          longitude: 4.26031
+          latitude: 7.47931667
+          longitude: 4.53130167
+        -
+          name: "Obokun"
+          latitude: 7.774
+          longitude: 4.771
+        -
+          name: "Odo-Otin"
+          latitude: 8.007
+          longitude: 4.679
         -
           name: "Oke Mesi"
           latitude: 7.81667
           longitude: 4.91667
         -
+          name: "Ola-oluwa"
+          latitude: 7.746
+          longitude: 4.199
+        -
+          name: "Olorunda"
+          latitude: 7.875
+          longitude: 4.572
+        -
           name: "Olupona"
           latitude: 7.6
           longitude: 4.18333
+        -
+          name: "Oriade"
+          latitude: 7.553
+          longitude: 4.867
+        -
+          name: "Orolu"
+          latitude: 7.902
+          longitude: 4.491
         -
           name: "Osogbo"
           latitude: 7.77104
@@ -1966,13 +3942,33 @@
       longitude: 3.5642897
       cities:
         -
+          name: "Afijio"
+          latitude: 7.749
+          longitude: 3.857
+        -
           name: "Ago Are"
           latitude: 8.5
           longitude: 3.41667
         -
+          name: "Akinyele"
+          latitude: 7.569
+          longitude: 3.89
+        -
           name: "Alapa"
           latitude: 8.61667
           longitude: 4.38333
+        -
+          name: "Atiba"
+          latitude: 8.227
+          longitude: 3.867
+        -
+          name: "Atisbo"
+          latitude: 8.406
+          longitude: 3.247
+        -
+          name: "Egbeda"
+          latitude: 7.411
+          longitude: 4.044
         -
           name: "Fiditi"
           latitude: 7.71361
@@ -1981,6 +3977,46 @@
           name: "Ibadan"
           latitude: 7.37756
           longitude: 3.90591
+        -
+          name: "Ibadan North"
+          latitude: 7.418
+          longitude: 3.906
+        -
+          name: "Ibadan North East"
+          latitude: 7.397
+          longitude: 3.931
+        -
+          name: "Ibadan North West"
+          latitude: 7.403
+          longitude: 3.873
+        -
+          name: "Ibadan South East"
+          latitude: 7.357
+          longitude: 3.905
+        -
+          name: "Ibadan South West"
+          latitude: 7.374
+          longitude: 3.856
+        -
+          name: "Ibarapa Central"
+          latitude: 7.455
+          longitude: 3.234
+        -
+          name: "Ibarapa East"
+          latitude: 7.588
+          longitude: 3.461
+        -
+          name: "Ibarapa North"
+          latitude: 7.675
+          longitude: 3.156
+        -
+          name: "Ido"
+          latitude: 7.514
+          longitude: 3.706
+        -
+          name: "Igangan"
+          latitude: 7.6807
+          longitude: 3.18413
         -
           name: "Igbeti"
           latitude: 8.74921
@@ -1994,21 +4030,77 @@
           latitude: 8.83784
           longitude: 3.75628
         -
+          name: "Irepo"
+          latitude: 9.025
+          longitude: 3.885
+        -
+          name: "Iseyin"
+          latitude: 7.97022
+          longitude: 3.59626
+        -
+          name: "Itesiwaju"
+          latitude: 8.208
+          longitude: 3.485
+        -
+          name: "Iwajowa"
+          latitude: 7.986
+          longitude: 2.987
+        -
+          name: "Kajola"
+          latitude: 8.029
+          longitude: 3.359
+        -
           name: "Kisi"
           latitude: 9.08297
           longitude: 3.85196
+        -
+          name: "Lagelu"
+          latitude: 7.513
+          longitude: 4.074
         -
           name: "Lalupon"
           latitude: 7.46791
           longitude: 4.06594
         -
+          name: "Ogbomosho North"
+          latitude: 8.15
+          longitude: 4.249
+        -
+          name: "Ogbomosho South"
+          latitude: 8.108
+          longitude: 4.2
+        -
           name: "Ogbomoso"
           latitude: 8.13373
           longitude: 4.24014
         -
+          name: "Ogo Oluwa"
+          latitude: 7.975
+          longitude: 4.194
+        -
           name: "Okeho"
           latitude: 8.03386
           longitude: 3.34759
+        -
+          name: "Olorunsogo"
+          latitude: 8.796
+          longitude: 4.056
+        -
+          name: "Oluyole"
+          latitude: 7.217
+          longitude: 3.88
+        -
+          name: "Ona-Ara"
+          latitude: 7.253
+          longitude: 4.054
+        -
+          name: "Orelope"
+          latitude: 8.794
+          longitude: 3.802
+        -
+          name: "Ori Ire"
+          latitude: 8.312
+          longitude: 4.189
         -
           name: "Orita Eruwa"
           latitude: 7.55
@@ -2018,9 +4110,29 @@
           latitude: 7.85257
           longitude: 3.93125
         -
+          name: "Oyo East"
+          latitude: 7.828
+          longitude: 4.033
+        -
+          name: "Oyo West"
+          latitude: 7.878
+          longitude: 3.825
+        -
           name: "Saki"
           latitude: 8.66762
           longitude: 3.39393
+        -
+          name: "Saki East"
+          latitude: 8.707
+          longitude: 3.637
+        -
+          name: "Saki West"
+          latitude: 8.645
+          longitude: 3.216
+        -
+          name: "Surulere"
+          latitude: 8.088
+          longitude: 4.398
     -
       name: "Plateau"
       native: "Plateau"
@@ -2036,6 +4148,18 @@
           latitude: 9.35509
           longitude: 9.70121
         -
+          name: "Barikin Ladi"
+          latitude: 9.574
+          longitude: 8.971
+        -
+          name: "Bassa"
+          latitude: 10.064
+          longitude: 8.809
+        -
+          name: "Bokkos"
+          latitude: 9.23
+          longitude: 8.89
+        -
           name: "Bukuru"
           latitude: 9.79399
           longitude: 8.86397
@@ -2048,6 +4172,26 @@
           latitude: 9.92849
           longitude: 8.89212
         -
+          name: "Jos East"
+          latitude: 9.876
+          longitude: 9.129
+        -
+          name: "Jos North"
+          latitude: 9.944
+          longitude: 8.895
+        -
+          name: "Jos South"
+          latitude: 9.761
+          longitude: 8.846
+        -
+          name: "Kanam"
+          latitude: 9.491
+          longitude: 10.155
+        -
+          name: "Kanke"
+          latitude: 9.363
+          longitude: 9.655
+        -
           name: "Kwolla"
           latitude: 8.90361
           longitude: 9.29086
@@ -2055,6 +4199,22 @@
           name: "Langtang"
           latitude: 9.14164
           longitude: 9.79101
+        -
+          name: "Langtang North"
+          latitude: 9.049
+          longitude: 9.827
+        -
+          name: "Langtang South"
+          latitude: 8.626
+          longitude: 9.824
+        -
+          name: "Mangu"
+          latitude: 9.362
+          longitude: 9.185
+        -
+          name: "Mikang"
+          latitude: 9.012
+          longitude: 9.576
         -
           name: "Pankshin"
           latitude: 9.32541
@@ -2064,9 +4224,25 @@
           latitude: 9.40756
           longitude: 9.21481
         -
+          name: "Qua'an Pan"
+          latitude: 8.778
+          longitude: 9.129
+        -
+          name: "Riyom"
+          latitude: 9.556
+          longitude: 8.705
+        -
+          name: "Shendam"
+          latitude: 8.748
+          longitude: 9.523
+        -
           name: "Vom"
           latitude: 9.7291
           longitude: 8.79138
+        -
+          name: "Wase"
+          latitude: 9.004
+          longitude: 10.244
         -
           name: "Yelwa"
           latitude: 8.83333
@@ -2090,9 +4266,37 @@
           latitude: 4.7231169
           longitude: 6.7788461
         -
+          name: "Abua/Odual"
+          latitude: 4.847
+          longitude: 6.56
+        -
           name: "Ahoada"
           latitude: 5.08333333
           longitude: 6.65
+        -
+          name: "Ahoada East"
+          latitude: 5.052
+          longitude: 6.642
+        -
+          name: "Ahoada West"
+          latitude: 5.047
+          longitude: 6.515
+        -
+          name: "Akuku Toru"
+          latitude: 4.537
+          longitude: 6.705
+        -
+          name: "Andoni"
+          latitude: 4.51
+          longitude: 7.407
+        -
+          name: "Asari-Toru"
+          latitude: 4.755
+          longitude: 6.828
+        -
+          name: "Bonny"
+          latitude: 4.51
+          longitude: 7.2
         -
           name: "Bori"
           latitude: 4.67277778
@@ -2106,17 +4310,69 @@
           latitude: 4.990833
           longitude: 7.054444
         -
+          name: "Degema"
+          latitude: 4.596
+          longitude: 6.943
+        -
+          name: "Degema Hulk"
+          latitude: 4.76145
+          longitude: 6.74957
+        -
           name: "Elele"
           latitude: 5.10184167
           longitude: 6.81902222
+        -
+          name: "Eleme"
+          latitude: 4.785
+          longitude: 7.149
+        -
+          name: "Emohua"
+          latitude: 5.032
+          longitude: 6.764
+        -
+          name: "Etche"
+          latitude: 5.077
+          longitude: 7.093
+        -
+          name: "Gokana"
+          latitude: 4.66
+          longitude: 7.292
+        -
+          name: "Ikwerre"
+          latitude: 5.071
+          longitude: 6.882
+        -
+          name: "Khana"
+          latitude: 4.672
+          longitude: 7.432
+        -
+          name: "Obio/Akpor"
+          latitude: 4.862
+          longitude: 7.022
         -
           name: "Obonoma"
           latitude: 4.71138889
           longitude: 6.79083333
         -
+          name: "Ogba/Egbema/Ndoni"
+          latitude: 5.444
+          longitude: 6.637
+        -
+          name: "Ogu/Bolo"
+          latitude: 4.651
+          longitude: 7.196
+        -
+          name: "Okrika"
+          latitude: 4.681
+          longitude: 7.081
+        -
           name: "Omoku"
           latitude: 5.342
           longitude: 6.656
+        -
+          name: "Omuma"
+          latitude: 5.098
+          longitude: 7.238
         -
           name: "Onne"
           latitude: 4.74444444
@@ -2126,6 +4382,14 @@
           latitude: 4.51138889
           longitude: 7.54
         -
+          name: "Opobo/Nkoro"
+          latitude: 4.512
+          longitude: 7.519
+        -
+          name: "Oyigbo"
+          latitude: 4.847
+          longitude: 7.302
+        -
           name: "Port Harcourt"
           latitude: 4.75
           longitude: 7
@@ -2133,6 +4397,10 @@
           name: "Rumuokoro"
           latitude: 4.86666667
           longitude: 6.98333333
+        -
+          name: "Tai"
+          latitude: 4.77
+          longitude: 7.262
     -
       name: "Sokoto"
       native: "Sokoto"
@@ -2148,9 +4416,21 @@
           latitude: 13.22294
           longitude: 4.90888
         -
+          name: "Bodinga"
+          latitude: 12.799
+          longitude: 5.179
+        -
           name: "Dange"
           latitude: 12.85313
           longitude: 5.34572
+        -
+          name: "Dange-Shuni"
+          latitude: 12.833
+          longitude: 5.424
+        -
+          name: "Gada"
+          latitude: 13.679
+          longitude: 5.738
         -
           name: "Gandi"
           latitude: 12.96358
@@ -2160,6 +4440,10 @@
           latitude: 13.44226
           longitude: 5.67234
         -
+          name: "Gudu"
+          latitude: 13.459
+          longitude: 4.446
+        -
           name: "Gwadabawa"
           latitude: 13.35819
           longitude: 5.23812
@@ -2168,21 +4452,69 @@
           latitude: 13.73064
           longitude: 5.29777
         -
+          name: "Isa"
+          latitude: 13.205
+          longitude: 6.357
+        -
+          name: "Kebbe"
+          latitude: 11.914
+          longitude: 4.754
+        -
+          name: "Kware"
+          latitude: 13.156
+          longitude: 5.288
+        -
           name: "Rabah"
           latitude: 13.12257
           longitude: 5.50762
+        -
+          name: "Sabon Birni"
+          latitude: 13.494
+          longitude: 6.25
+        -
+          name: "Shagari"
+          latitude: 12.533
+          longitude: 5.067
+        -
+          name: "Silame"
+          latitude: 12.986
+          longitude: 4.799
         -
           name: "Sokoto"
           latitude: 13.06269
           longitude: 5.24322
         -
+          name: "Sokoto North"
+          latitude: 13.076
+          longitude: 5.229
+        -
+          name: "Sokoto South"
+          latitude: 13.038
+          longitude: 5.258
+        -
           name: "Tambuwal"
           latitude: 12.40592
           longitude: 4.64605
         -
+          name: "Tangaza"
+          latitude: 13.471
+          longitude: 4.972
+        -
+          name: "Tureta"
+          latitude: 12.483
+          longitude: 5.512
+        -
+          name: "Wamako"
+          latitude: 13.08
+          longitude: 5.078
+        -
           name: "Wurno"
           latitude: 13.29048
           longitude: 5.42373
+        -
+          name: "Yabo"
+          latitude: 12.796
+          longitude: 4.942
     -
       name: "Taraba"
       native: "Taraba"
@@ -2194,13 +4526,29 @@
       longitude: 10.7376336
       cities:
         -
+          name: "Ardo-Kola"
+          latitude: 8.847
+          longitude: 11.133
+        -
           name: "Baissa"
           latitude: 7.23087
           longitude: 10.62444
         -
+          name: "Bali"
+          latitude: 8.091
+          longitude: 10.952
+        -
           name: "Beli"
           latitude: 7.85868
           longitude: 10.97187
+        -
+          name: "Donga"
+          latitude: 7.665
+          longitude: 10.101
+        -
+          name: "Gashaka"
+          latitude: 7.509
+          longitude: 11.338
         -
           name: "Gassol"
           latitude: 8.53535
@@ -2218,6 +4566,14 @@
           latitude: 8.89367
           longitude: 11.3596
         -
+          name: "Karim-Lamido"
+          latitude: 9.147
+          longitude: 10.858
+        -
+          name: "Kurmi"
+          latitude: 7.266
+          longitude: 10.702
+        -
           name: "Lau"
           latitude: 9.20827
           longitude: 11.27541
@@ -2230,9 +4586,29 @@
           latitude: 7.90844
           longitude: 9.61688
         -
+          name: "Sardauna"
+          latitude: 6.928
+          longitude: 11.231
+        -
+          name: "Takum"
+          latitude: 7.051
+          longitude: 9.796
+        -
+          name: "Ussa"
+          latitude: 7.104
+          longitude: 10.054
+        -
           name: "Wukari"
           latitude: 7.87139
           longitude: 9.77786
+        -
+          name: "Yorro"
+          latitude: 8.88
+          longitude: 11.507
+        -
+          name: "Zing"
+          latitude: 8.859
+          longitude: 11.765
     -
       name: "Yobe"
       native: "Yobe"
@@ -2243,6 +4619,14 @@
       latitude: 12.1233242
       longitude: 11.5065937
       cities:
+        -
+          name: "Bade"
+          latitude: 12.784
+          longitude: 10.677
+        -
+          name: "Bursari"
+          latitude: 12.696
+          longitude: 11.449
         -
           name: "Damaturu"
           latitude: 11.74697
@@ -2256,9 +4640,17 @@
           latitude: 12.49536
           longitude: 11.49977
         -
+          name: "Daura"
+          latitude: 11.5541
+          longitude: 11.406
+        -
           name: "Fika"
           latitude: 11.377
           longitude: 11.23746
+        -
+          name: "Fune"
+          latitude: 11.881
+          longitude: 11.412
         -
           name: "Gashua"
           latitude: 12.87398
@@ -2280,9 +4672,21 @@
           latitude: 11.49959
           longitude: 11.93396
         -
+          name: "Gulani"
+          latitude: 10.892
+          longitude: 11.615
+        -
           name: "Gwio Kura"
           latitude: 12.67479
           longitude: 11.0669
+        -
+          name: "Jakusko"
+          latitude: 12.371
+          longitude: 11.004
+        -
+          name: "Karasuwa"
+          latitude: 12.998
+          longitude: 10.692
         -
           name: "Kumagunnam"
           latitude: 13.15498
@@ -2296,6 +4700,10 @@
           latitude: 13.13639
           longitude: 10.04924
         -
+          name: "Nangere"
+          latitude: 11.808
+          longitude: 11.046
+        -
           name: "Nguru"
           latitude: 12.87695
           longitude: 10.45536
@@ -2303,6 +4711,18 @@
           name: "Potiskum"
           latitude: 11.71391
           longitude: 11.08108
+        -
+          name: "Tarmua"
+          latitude: 12.221
+          longitude: 11.896
+        -
+          name: "Yunusari"
+          latitude: 13.112
+          longitude: 11.724
+        -
+          name: "Yusufari"
+          latitude: 13.16
+          longitude: 10.543
     -
       name: "Zamfara"
       native: "Zamfara"
@@ -2317,6 +4737,22 @@
           name: "Anka"
           latitude: 12.11347
           longitude: 5.92681
+        -
+          name: "Bakura"
+          latitude: 12.555
+          longitude: 5.866
+        -
+          name: "Birnin Magaji"
+          latitude: 12.454
+          longitude: 6.869
+        -
+          name: "Bukkuyum"
+          latitude: 11.951
+          longitude: 5.574
+        -
+          name: "Bungudu"
+          latitude: 12.034
+          longitude: 6.471
         -
           name: "Dan Sadau"
           latitude: 11.29621
@@ -2338,6 +4774,10 @@
           latitude: 12.14082
           longitude: 6.82196
         -
+          name: "Maradun"
+          latitude: 12.715
+          longitude: 6.317
+        -
           name: "Maru"
           latitude: 12.3336
           longitude: 6.40372
@@ -2350,6 +4790,18 @@
           latitude: 11.72655
           longitude: 6.78374
         -
+          name: "Shinkafi"
+          latitude: 13.029
+          longitude: 6.459
+        -
+          name: "Talata Mafara"
+          latitude: 12.396
+          longitude: 6.073
+        -
           name: "Tsafe"
           latitude: 11.95775
           longitude: 6.92083
+        -
+          name: "Zurmi"
+          latitude: 12.863
+          longitude: 6.713

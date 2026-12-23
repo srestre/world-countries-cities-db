@@ -94,7 +94,7 @@
           latitude: 11.7891
           longitude: 34.3592
         -
-          name: "Ar Ruseris"
+          name: "Er Roseires"
           latitude: 11.8659
           longitude: 34.3869
         -
@@ -147,6 +147,10 @@
           name: "Kassala"
           latitude: 15.45099
           longitude: 36.39998
+        -
+          name: "New Halfa"
+          latitude: 15.33021
+          longitude: 35.59854
         -
           name: "Wagar"
           latitude: 16.1525
@@ -251,6 +255,10 @@
           name: "Merowe"
           latitude: 18.47036
           longitude: 31.81126
+        -
+          name: "Wadi Halfa"
+          latitude: 21.79577
+          longitude: 31.37129
     -
       name: "Red Sea"
       native: "البحر الأحمر"
@@ -270,7 +278,11 @@
           latitude: 19.61745
           longitude: 37.21644
         -
-          name: "Sawākin"
+          name: "Sinkat"
+          latitude: 18.8405
+          longitude: 36.8351
+        -
+          name: "Suakin"
           latitude: 19.1059
           longitude: 37.3321
         -
@@ -288,6 +300,10 @@
       longitude: 33.018318
       cities:
         -
+          name: "Ad-Damir"
+          latitude: 17.59898
+          longitude: 33.97205
+        -
           name: "Atbara"
           latitude: 17.70217
           longitude: 33.98638
@@ -295,10 +311,6 @@
           name: "Berber"
           latitude: 18.02158
           longitude: 33.98299
-        -
-          name: "Ed Damer"
-          latitude: 17.59898
-          longitude: 33.97205
         -
           name: "El Bauga"
           latitude: 18.26197
@@ -437,6 +449,10 @@
           name: "An Nuhūd"
           latitude: 12.7
           longitude: 28.43333
+        -
+          name: "Babanūsah"
+          latitude: 11.33333
+          longitude: 27.8
     -
       name: "White Nile"
       native: "النيل الأبيض"

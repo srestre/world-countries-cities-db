@@ -29,7 +29,10 @@
       latitude: -15.0347969
       longitude: 35.0605888
       cities:
-        []
+        -
+          name: "Balaka"
+          latitude: -14.97928
+          longitude: 34.95575
     -
       name: "Blantyre"
       native: "Blantyre"
@@ -52,29 +55,13 @@
       longitude: 33.7056942
       cities:
         -
-          name: "Chipoka"
-          latitude: -13.99329
-          longitude: 34.51566
-        -
-          name: "Dedza"
-          latitude: -14.3779
-          longitude: 34.33322
-        -
           name: "Dedza District"
           latitude: -14.26273
           longitude: 34.18559
         -
-          name: "Dowa"
-          latitude: -13.65399
-          longitude: 33.93754
-        -
           name: "Dowa District"
           latitude: -13.60098
           longitude: 33.82378
-        -
-          name: "Kasungu"
-          latitude: -13.03333
-          longitude: 33.48333
         -
           name: "Kasungu District"
           latitude: -13
@@ -88,29 +75,13 @@
           latitude: -14.01962
           longitude: 33.68407
         -
-          name: "Mchinji"
-          latitude: -13.79841
-          longitude: 32.88019
-        -
           name: "Mchinji District"
           latitude: -13.7623
           longitude: 33.07998
         -
-          name: "Mponela"
-          latitude: -13.53194
-          longitude: 33.74008
-        -
-          name: "Nkhotakota"
-          latitude: -12.92744
-          longitude: 34.29614
-        -
           name: "Nkhotakota District"
           latitude: -12.80417
           longitude: 34.08298
-        -
-          name: "Ntcheu"
-          latitude: -14.82027
-          longitude: 34.63586
         -
           name: "Ntcheu District"
           latitude: -14.75
@@ -123,10 +94,6 @@
           name: "Ntchisi District"
           latitude: -13.29574
           longitude: 33.90798
-        -
-          name: "Salima"
-          latitude: -13.7804
-          longitude: 34.4587
         -
           name: "Salima District"
           latitude: -13.71959
@@ -141,7 +108,10 @@
       latitude: -16.215382
       longitude: 34.7228393
       cities:
-        []
+        -
+          name: "Chikwawa"
+          latitude: -16.03352
+          longitude: 34.80091
     -
       name: "Chiradzulu"
       native: "Shael"
@@ -163,7 +133,10 @@
       latitude: -9.7037655
       longitude: 33.2700253
       cities:
-        []
+        -
+          name: "Chitipa"
+          latitude: -9.70237
+          longitude: 33.26969
     -
       name: "Dedza"
       native: "DEEE"
@@ -174,7 +147,10 @@
       latitude: -14.2374479
       longitude: 34.3196514
       cities:
-        []
+        -
+          name: "Dedza"
+          latitude: -14.3779
+          longitude: 34.33322
     -
       name: "Dowa"
       native: "Dowo"
@@ -185,7 +161,14 @@
       latitude: -13.5387578
       longitude: 33.778108
       cities:
-        []
+        -
+          name: "Dowa"
+          latitude: -13.65399
+          longitude: 33.93754
+        -
+          name: "Mponela"
+          latitude: -13.53194
+          longitude: 33.74008
     -
       name: "Karonga"
       native: "Accessories"
@@ -196,7 +179,10 @@
       latitude: -10.0847469
       longitude: 33.8661918
       cities:
-        []
+        -
+          name: "Karonga"
+          latitude: -9.93333
+          longitude: 33.93333
     -
       name: "Kasungu"
       native: "Sowning"
@@ -207,7 +193,10 @@
       latitude: -12.9921789
       longitude: 33.4724535
       cities:
-        []
+        -
+          name: "Kasungu"
+          latitude: -13.03333
+          longitude: 33.48333
     -
       name: "Likoma"
       native: "Love"
@@ -218,7 +207,10 @@
       latitude: -12.0584005
       longitude: 34.7354031
       cities:
-        []
+        -
+          name: "Likoma"
+          latitude: -12.06065
+          longitude: 34.73608
     -
       name: "Lilongwe"
       native: "Lilongwe"
@@ -251,7 +243,14 @@
       latitude: -14.141111
       longitude: 35.3267495
       cities:
-        []
+        -
+          name: "Mangochi"
+          latitude: -14.47815
+          longitude: 35.26448
+        -
+          name: "Monkey Bay"
+          latitude: -14.08239
+          longitude: 34.91652
     -
       name: "Mchinji"
       native: "Hybpha"
@@ -262,7 +261,10 @@
       latitude: -13.7828897
       longitude: 33.0204739
       cities:
-        []
+        -
+          name: "Mchinji"
+          latitude: -13.79841
+          longitude: 32.88019
     -
       name: "Mulanje"
       native: "Poporary"
@@ -273,7 +275,10 @@
       latitude: -15.91088
       longitude: 35.541255
       cities:
-        []
+        -
+          name: "Mulanje"
+          latitude: -16.03163
+          longitude: 35.5
     -
       name: "Mwanza"
       native: "Mwanza"
@@ -284,7 +289,10 @@
       latitude: -15.6136031
       longitude: 34.5146595
       cities:
-        []
+        -
+          name: "Mwanza"
+          latitude: -15.60262
+          longitude: 34.52479
     -
       name: "Mzimba"
       native: "Immoral"
@@ -295,7 +303,10 @@
       latitude: -11.8458102
       longitude: 33.5578319
       cities:
-        []
+        -
+          name: "Mzimba"
+          latitude: -11.9
+          longitude: 33.6
     -
       name: "Neno"
       native: "The word"
@@ -317,7 +328,10 @@
       latitude: -11.606995
       longitude: 34.2983907
       cities:
-        []
+        -
+          name: "Nkhata Bay"
+          latitude: -11.60659
+          longitude: 34.29073
     -
       name: "Nkhotakota"
       native: "Blast"
@@ -328,7 +342,10 @@
       latitude: -12.8321965
       longitude: 34.0329177
       cities:
-        []
+        -
+          name: "Nkhotakota"
+          latitude: -12.92744
+          longitude: 34.29614
     -
       name: "Northern"
       native: "Northern"
@@ -340,33 +357,17 @@
       longitude: 33.7730261
       cities:
         -
-          name: "Chitipa"
-          latitude: -9.70237
-          longitude: 33.26969
-        -
           name: "Chitipa District"
           latitude: -9.92727
           longitude: 33.42541
-        -
-          name: "Karonga"
-          latitude: -9.93333
-          longitude: 33.93333
         -
           name: "Karonga District"
           latitude: -10.11153
           longitude: 33.88151
         -
-          name: "Likoma"
-          latitude: -12.06065
-          longitude: 34.73608
-        -
           name: "Livingstonia"
           latitude: -10.60602
           longitude: 34.10628
-        -
-          name: "Mzimba"
-          latitude: -11.9
-          longitude: 33.6
         -
           name: "Mzimba District"
           latitude: -11.85428
@@ -376,17 +377,9 @@
           latitude: -11.46556
           longitude: 34.02071
         -
-          name: "Nkhata Bay"
-          latitude: -11.60659
-          longitude: 34.29073
-        -
           name: "Nkhata Bay District"
           latitude: -11.65304
           longitude: 34.05322
-        -
-          name: "Rumphi"
-          latitude: -11.01863
-          longitude: 33.85746
         -
           name: "Rumphi District"
           latitude: -10.80292
@@ -401,7 +394,10 @@
       latitude: -16.7199917
       longitude: 35.1011088
       cities:
-        []
+        -
+          name: "Nsanje"
+          latitude: -16.91995
+          longitude: 35.26199
     -
       name: "Ntcheu"
       native: "Ntcheu"
@@ -412,7 +408,10 @@
       latitude: -14.8227293
       longitude: 34.7687178
       cities:
-        []
+        -
+          name: "Ntcheu"
+          latitude: -14.82027
+          longitude: 34.63586
     -
       name: "Ntchisi"
       native: "Nice"
@@ -434,7 +433,10 @@
       latitude: -15.6922071
       longitude: 35.6650523
       cities:
-        []
+        -
+          name: "Phalombe"
+          latitude: -15.80635
+          longitude: 35.65067
     -
       name: "Rumphi"
       native: "Rumphi"
@@ -445,7 +447,10 @@
       latitude: -10.7909326
       longitude: 33.8507118
       cities:
-        []
+        -
+          name: "Rumphi"
+          latitude: -11.01863
+          longitude: 33.85746
     -
       name: "Salima"
       native: "Salima"
@@ -456,7 +461,14 @@
       latitude: -13.7628984
       longitude: 34.45237
       cities:
-        []
+        -
+          name: "Chipoka"
+          latitude: -13.99329
+          longitude: 34.51566
+        -
+          name: "Salima"
+          latitude: -13.7804
+          longitude: 34.4587
     -
       name: "Southern"
       native: "Southern"
@@ -467,10 +479,6 @@
       latitude: -15.3062901
       longitude: 35.3283174
       cities:
-        -
-          name: "Balaka"
-          latitude: -14.97928
-          longitude: 34.95575
         -
           name: "Balaka District"
           latitude: -15.04839
@@ -483,10 +491,6 @@
           name: "Blantyre District"
           latitude: -15.64732
           longitude: 34.93956
-        -
-          name: "Chikwawa"
-          latitude: -16.03352
-          longitude: 34.80091
         -
           name: "Chikwawa District"
           latitude: -16.16667
@@ -504,10 +508,6 @@
           latitude: -15.06665
           longitude: 35.22543
         -
-          name: "Luchenza"
-          latitude: -16.00693
-          longitude: 35.30947
-        -
           name: "Machinga"
           latitude: -15.16849
           longitude: 35.30002
@@ -516,29 +516,13 @@
           latitude: -14.94583
           longitude: 35.57367
         -
-          name: "Mangochi"
-          latitude: -14.47815
-          longitude: 35.26448
-        -
           name: "Mangochi District"
           latitude: -14.39296
           longitude: 35.34658
         -
-          name: "Monkey Bay"
-          latitude: -14.08239
-          longitude: 34.91652
-        -
-          name: "Mulanje"
-          latitude: -16.03163
-          longitude: 35.5
-        -
           name: "Mulanje District"
           latitude: -15.9344
           longitude: 35.4999
-        -
-          name: "Mwanza"
-          latitude: -15.60262
-          longitude: 34.52479
         -
           name: "Mwanza District"
           latitude: -15.63337
@@ -548,25 +532,13 @@
           latitude: -15.45051
           longitude: 34.70034
         -
-          name: "Nsanje"
-          latitude: -16.91995
-          longitude: 35.26199
-        -
           name: "Nsanje District"
           latitude: -16.75
           longitude: 35.16667
         -
-          name: "Phalombe"
-          latitude: -15.80635
-          longitude: 35.65067
-        -
           name: "Phalombe District"
           latitude: -15.66667
           longitude: 35.66667
-        -
-          name: "Thyolo"
-          latitude: -16.06775
-          longitude: 35.14046
         -
           name: "Thyolo District"
           latitude: -16.10583
@@ -589,7 +561,14 @@
       latitude: -16.1287747
       longitude: 35.1449132
       cities:
-        []
+        -
+          name: "Luchenza"
+          latitude: -16.00693
+          longitude: 35.30947
+        -
+          name: "Thyolo"
+          latitude: -16.06775
+          longitude: 35.14046
     -
       name: "Zomba"
       native: "Abortion"

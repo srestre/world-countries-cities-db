@@ -34,6 +34,10 @@
           latitude: -6.22977
           longitude: 155.56598
         -
+          name: "Buka"
+          latitude: -5.43261
+          longitude: 154.67098
+        -
           name: "Central Bougainville"
           latitude: -6.22806
           longitude: 155.56583
@@ -149,7 +153,10 @@
       latitude: -4.355541
       longitude: 143.2325162
       cities:
-        []
+        -
+          name: "Wewak"
+          latitude: -3.54964
+          longitude: 143.63229
     -
       name: "Eastern Highlands"
       native: "Eastern Highlands"
@@ -238,8 +245,8 @@
       cities:
         -
           name: "Kerema"
-          latitude: -7.796
-          longitude: 146.093
+          latitude: -7.96028
+          longitude: 145.77278
         -
           name: "Kikori"
           latitude: -7.25
@@ -386,8 +393,8 @@
       cities:
         -
           name: "Bulolo"
-          latitude: -7.41667
-          longitude: 146.75
+          latitude: -7.2036
+          longitude: 146.64014
         -
           name: "Finschhafen"
           latitude: -6.41667

@@ -1,6 +1,8 @@
 city_name,latitude,longitude
+Abasolo,20.53,-101.51
 Abasolo,20.44997,-101.53073
 Acámbaro,20.03085,-100.72194
+Acámbaro,20.033333,-100.716667
 Adjuntas del Río,21.11667,-100.86806
 Aguas Buenas,20.97028,-101.3725
 Alcocer,20.86867,-100.70456
@@ -8,9 +10,12 @@ Aldama,20.81641,-101.31467
 Alfaro,21.14941,-101.60611
 Ameche,20.55261,-100.58367
 Apaseo el Alto,20.45798,-100.62081
+Apaseo el Alto,20.42678,-100.56761
+Apaseo el Grande,20.56972222,-100.635
 Apaseo el Grande,20.54495,-100.68462
 Arandas,20.72468,-101.37296
 Atarjea,21.26777,-99.71914
+Atarjea,21.26777778,-99.785
 Bajío de Bonillas,20.94944,-101.49528
 Barretos,20.93933,-101.64282
 Barrio de Guadalupe del Mezquitillo,20.94417,-101.80083
@@ -24,8 +29,8 @@ Cañada de Caracheo,20.37552,-100.94549
 Cañada de Negros,20.92636,-101.92115
 Capulín de Bustos,20.88242,-101.3068
 Cárdenas,20.63012,-101.2204
-Carrizal Grande,20.70634,-101.306
 Celaya,20.52353,-100.8157
+Celaya,20.53681,-100.80678
 Centro Familiar la Soledad,21.135,-101.74972
 Cerano,20.10877,-101.3871
 Cerrito de Gasca,20.61829,-101.062
@@ -55,13 +60,17 @@ Colonia Rafael Corrales Ayala,20.90194,-101.51611
 Colonia San Luis Rey,20.93556,-100.73611
 Comanjilla,21.0651,-101.47303
 Comonfort,20.72278,-100.75946
+Comonfort,20.72008333,-100.7945
+Coroneo,20.20993,-100.37631
 Coroneo,20.20001,-100.36546
 Corral de Piedras de Arriba,20.97577,-100.59474
 Corralejo de Arriba,20.89667,-100.65444
 Cortazar,20.48362,-100.96237
+Cortazar,20.43333333,-100.94166667
 Cuarta Brigada,20.62194,-101.28001
 Cuchicuato,20.66092,-101.46203
 Cuerámaro,20.62546,-101.67242
+Cuerámaro,20.60833333,-101.65833333
 Cuesta de Peñones,21.084,-100.23671
 Cupareo,20.22876,-101.01806
 De Parral,20.45611,-101.00778
@@ -69,7 +78,9 @@ Delgado de Abajo,20.71749,-100.89338
 Delgado de Arriba,20.72222,-100.9008
 Derramadero Segundo (Infiernillo),21.0975,-100.51417
 Doctor Mora,21.14246,-100.31966
-Dolores Hidalgo Cuna de la Independencia Nacional,21.15611,-100.9325
+Doctor Mora,21.1425,-100.3525
+Dolores Hidalgo,21.15611,-100.9325
+Dolores Hidalgo Cuna de la Independencia Nacional,21.1,-100.91666667
 Don Diego,20.69791,-100.90209
 Don Francisco,20.90281,-100.91873
 Duarte,21.08712,-101.52431
@@ -81,6 +92,7 @@ El Capulín,21.04043,-100.3222
 El Caracol,20.56718,-100.9829
 El Carmen,20.64009,-101.37259
 El Carretón,21.63045,-100.98064
+El Carrizal Grande,20.70634,-101.306
 El Carrizalito,20.70371,-101.32439
 El Castillo,20.58072,-100.49297
 El CERESO,21.02222,-101.68917
@@ -142,23 +154,28 @@ Gavia de Rionda,20.83357,-101.61647
 Guadalupe,21.71644,-100.97645
 Guadalupe de Paso Blanco,20.75498,-101.40345
 Guadalupe de Rivera,20.60499,-101.46745
-Guadalupe de Tambula,20.86645,-100.5762
+Guadalupe de Támbula,20.86645,-100.5762
 Guadalupe del Monte,20.55688,-100.64064
 Guanajuato,21.01858,-101.2591
+Guanajuato,21.03333333,-101.24166667
 Hacienda Arriba,21.23366,-101.70393
 Hacienda de la Bolsa,20.37524,-101.10425
 Hacienda de Márquez,20.78037,-101.35979
 Hoya de Cintora (La Hoya de Arriba),20.36444,-101.20833
 Huanímaro,20.36783,-101.49869
+Huanímaro,20.3675,-101.49694444
 Huitzatarito,20.49213,-101.57064
 Ibarrilla,21.18664,-101.64576
 Irámuco,19.96156,-100.92202
 Irapuato,20.67675,-101.35628
+Irapuato,20.68333333,-101.36666667
 Jalpilla,20.73129,-100.7209
 Jamaica,21.14364,-100.7343
 Jaral del Progreso,20.37237,-101.06249
-Jauregui,20.5928,-100.7194
+Jaral del Progreso,20.35833333,-101.05
+Jáuregui,20.5928,-100.7194
 Jerécuaro,20.15467,-100.5086
+Jerécuaro,20.19929,-100.50688
 Jesús del Monte,20.91504,-101.74129
 Jícamas,20.27602,-101.35916
 Jocoqui,20.58201,-100.6987
@@ -169,6 +186,7 @@ La Angostura,20.27733,-101.11005
 La Aurora,20.62667,-100.7575
 La Caja,20.71146,-101.43769
 La Calera,20.80119,-101.33207
+La Calle,20.28628,-101.63679
 La Capilla,20.55655,-101.30019
 La Ciénega,21.3005,-100.48027
 La Cieneguita,20.9463,-100.78966
@@ -262,10 +280,12 @@ Monte del Coecillo,20.979,-101.43542
 Monte Grande,20.99806,-101.86333
 Morales,20.77821,-100.80932
 Moroleón,20.12571,-101.19208
+Moroleón,20.08,-101.24
 Neutla,20.708,-100.83957
 Nigromante,20.96194,-100.78028
 Obrajuelo,20.1082,-100.8495
 Ocampo,21.64653,-101.48012
+Ocampo,21.6475,-101.47972222
 Ojo de Agua de Ballesteros,20.22821,-100.82424
 Ojo de Agua de la Trinidad,20.39356,-100.63255
 Ojo de Agua de Mendoza,20.16585,-100.56909
@@ -281,6 +301,7 @@ Parácuaro,20.14381,-100.76352
 Parangarico,20.19232,-101.1655
 Paso de Pirules,20.95028,-101.29972
 Paxtle,21.05897,-101.4039
+Pénjamo,20.4,-101.8
 Pénjamo,20.43108,-101.72261
 Peñuelas,20.71676,-101.29749
 Peralta,20.4735,-101.40811
@@ -291,6 +312,7 @@ Plan de Ayala,21.07209,-101.72165
 Plan Guanajuato (La Sandía),20.92167,-101.69694
 Plancarte,20.58681,-100.7962
 Potrerillos (Guanajal),21.08154,-101.86986
+Potreros,20.25414,-101.65747
 Pozos,20.62003,-100.8956
 Prados del Rosario,21.02194,-100.3925
 Presa Blanca,20.64146,-100.79241
@@ -298,8 +320,11 @@ Primera Fracción de Crespo,20.49638,-100.8515
 Providencia,20.35439,-101.01895
 Providencia de Nápoles,21.02297,-101.45775
 Pueblo Nuevo,20.52516,-101.37196
+Pueblo Nuevo,20.55,-101.35833333
 Puentecillas,20.93187,-101.27873
 Puerta del Monte,20.25853,-101.02597
+Puerto de Carroza,20.89862,-100.41164
+Puerto de Nieto,20.88975,-100.53814
 Purísima de Bustos,21.0315,-101.87833
 Purísima de Covarrubias,20.61932,-101.4834
 Purísima del Progreso,20.79333,-101.33028
@@ -318,10 +343,13 @@ Rinconadas del Bosque,20.08528,-101.19833
 Río Laja,21.20326,-100.92339
 Rizos de la Joya (Rizos del Saucillo),21.14861,-101.76194
 Romita,20.87127,-101.51683
+Romita,20.80833333,-101.6
 Roque,20.58228,-100.83727
 Salamanca,20.57196,-101.19154
+Salamanca,20.65,-101.18333333
 Salitrillo,21.03629,-101.4565
 Salvatierra,20.21322,-100.88023
+Salvatierra,20.18333333,-100.9
 San Agustín de las Flores,21.00727,-101.4371
 San Andrés Enguaro,20.19472,-101.23639
 San Ángel,20.90193,-101.91895
@@ -345,13 +373,16 @@ San Cristóbal,20.65787,-101.47683
 San Diego,20.88838,-101.40973
 San Diego de Alcalá,20.03062,-100.8635
 San Diego de la Unión,21.46749,-100.8731
+San Diego de la Unión,21.465556,-100.873611
 San Elías,20.63529,-100.8412
 San Felipe,21.47831,-101.21566
+San Felipe,21.48083333,-101.21361111
 San Felipe Quiriceo,20.44303,-101.2896
 San Francisco,21.63387,-101.05884
 San Francisco (Baños de Agua Caliente),21.07389,-101.47278
 San Francisco de Durán,21.00513,-101.6199
 San Francisco del Rincón,21.01843,-101.85515
+San Francisco del Rincón,20.91666667,-101.78333333
 San Gabriel,21.12949,-100.83496
 San Gabriel y San Ignacio,20.44028,-101.60816
 San Gregorio,20.54694,-101.62847
@@ -371,6 +402,7 @@ San José de Bernalejo (El Guayabo),20.64,-101.40139
 San José de Cervera,20.96778,-101.3025
 San José de Durán (Los Troncoso),21.06306,-101.67417
 San José de Guanajuato,20.55601,-100.89277
+San José de Iturbide,21.01722222,-100.39527778
 San José de la Montaña,20.60037,-101.07228
 San José de las Pilas,20.65227,-101.04523
 San José de Llanos,20.85568,-101.30897
@@ -396,6 +428,7 @@ San Lorenzo,20.46687,-100.7197
 San Lucas,20.29341,-100.55238
 San Luis de la Paz,21.29771,-100.51736
 San Miguel de Allende,20.91528,-100.74389
+San Miguel de Allende,20.84638889,-100.82638889
 San Miguel del Arenal,20.99083,-101.48556
 San Miguel Eménguaro,20.16402,-100.88596
 San Miguel Octopan,20.57428,-100.7478
@@ -420,7 +453,7 @@ Santa Ana Pacueco,20.34722,-102.01583
 Santa Anita,20.47028,-100.815
 Santa Bárbara,21.53716,-101.37787
 Santa Catarina,21.15134,-100.06954
-Santa Clara,20.17904,-101.4335
+Santa Catarina,21.14,-100.06805556
 Santa Cruz de Juventino Rosas,20.63658,-100.97956
 Santa Fe de la Purísima,20.49556,-100.89278
 Santa María del Refugio,20.4403,-100.80032
@@ -433,6 +466,7 @@ Santa Teresita de Don Diego,20.88,-100.77861
 Santiago Capitiro,20.30427,-101.01767
 Santiago de Cuenda,20.59956,-100.99405
 Santiago Maravatío,20.17297,-100.99468
+Santiago Maravatío,20.16666667,-100.99166667
 Santo Tomás Huatzindeo,20.22205,-100.92068
 Sarabia,20.52256,-101.06163
 Serrano,20.7783,-101.3954
@@ -443,30 +477,38 @@ Soledad Nueva,21.27942,-100.92249
 Sotelo,20.45773,-101.07766
 Suchitlán,20.5332,-101.0236
 Tamazula,20.44228,-101.5533
+Tarandacuao,20.00305556,-100.51861111
 Tarandacuao,20.00094,-100.51856
 Taretán,20.7788,-101.33526
+Tarimoro,20.28333333,-100.75
 Tarimoro,20.28336,-100.75477
 Tejocote de Calera,20.17918,-101.3971
 Tenango el Nuevo,20.53111,-100.6717
 Tenería del Santuario,20.59955,-100.7979
 Tequisquiapan,21.07996,-100.82067
+Tierra Blanca,21.01777778,-100.15777778
 Tierra Fría,20.46145,-101.03927
 Tomelopitos,20.59463,-101.36846
 Tulillos de Abajo,21.08563,-100.48411
-Tupataro,20.59512,-101.64637
+Tupátaro,20.59512,-101.64637
 Uriangato,20.14085,-101.18251
+Uriangato,20.12222222,-101.16305556
 Urireo,20.21314,-100.84188
 Valencia de Cerro Gordo,20.60133,-101.08173
 Valencianita,20.74701,-101.30223
 Valle de Santiago,20.3914,-101.19222
+Valle de Santiago,20.39,-101.26
 Valtierrilla,20.53244,-101.12761
 Victoria,21.21183,-100.21545
+Victoria,21.35448,-100.22294
 Victoria de Cortazar,20.3346,-101.03173
 Villagrán,20.51452,-100.99745
+Villagrán,20.54166667,-101
 Villas de Irapuato,20.68722,-101.40528
 Xichú,21.34418,-99.9997
 Xoconoxtle el Grande,20.93857,-100.98149
 Yerbabuena,20.96319,-101.27448
+Yuriria,20.18317,-101.22573
 Yuriria,20.21081,-101.13212
 Yustis,20.58233,-100.86392
 Zangarro (Zangarro Nuevo),20.85806,-101.27278

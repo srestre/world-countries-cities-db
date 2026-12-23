@@ -89,6 +89,10 @@
           name: "Maxixe"
           latitude: -23.85972
           longitude: 35.34722
+        -
+          name: "Vilankulo"
+          latitude: -22
+          longitude: 35.31667
     -
       name: "Manica"
       native: "Manga"
@@ -100,9 +104,21 @@
       longitude: 33.4318137
       cities:
         -
+          name: "Catandica"
+          latitude: -18.0575
+          longitude: 33.17361
+        -
           name: "Chimoio"
           latitude: -19.11639
           longitude: 33.48333
+        -
+          name: "Machipanda"
+          latitude: -18.98604
+          longitude: 32.73553
+        -
+          name: "Manica"
+          latitude: -18.93444
+          longitude: 32.87556
     -
       name: "Maputo"
       native: "Maputo"
@@ -182,7 +198,7 @@
       longitude: 39.2707752
       cities:
         -
-          name: "António Enes"
+          name: "Angoche"
           latitude: -16.2325
           longitude: 39.90861
         -
@@ -197,6 +213,10 @@
           name: "Nacala"
           latitude: -14.56257
           longitude: 40.68538
+        -
+          name: "Namialo"
+          latitude: -14.92056
+          longitude: 39.98361
         -
           name: "Nampula"
           latitude: -15.11646
@@ -238,9 +258,21 @@
           latitude: -19.84361
           longitude: 34.83889
         -
+          name: "Caia"
+          latitude: -17.82028
+          longitude: 35.34417
+        -
           name: "Dondo"
           latitude: -19.60944
           longitude: 34.74306
+        -
+          name: "Gorongosa"
+          latitude: -18.67556
+          longitude: 34.07278
+        -
+          name: "Marromeu"
+          latitude: -18.29083
+          longitude: 35.94528
         -
           name: "Nhamatanda"
           latitude: -19.349
@@ -255,6 +287,14 @@
       latitude: -15.5205193
       longitude: 32.7682742
       cities:
+        -
+          name: "Moatize"
+          latitude: -16.11528
+          longitude: 33.72944
+        -
+          name: "Songo"
+          latitude: -15.59583
+          longitude: 32.76472
         -
           name: "Tete"
           latitude: -16.15639
@@ -277,6 +317,18 @@
           name: "Chinde"
           latitude: -18.58111
           longitude: 36.45861
+        -
+          name: "Gurúè"
+          latitude: -15.46694
+          longitude: 36.97778
+        -
+          name: "Mocuba"
+          latitude: -16.8375
+          longitude: 36.98556
+        -
+          name: "Namacurra"
+          latitude: -17.49194
+          longitude: 37.02889
         -
           name: "Quelimane"
           latitude: -17.87861

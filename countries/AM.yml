@@ -34,6 +34,10 @@
           latitude: 40.33069
           longitude: 44.07233
         -
+          name: "Alagyaz"
+          latitude: 40.68082
+          longitude: 44.28797
+        -
           name: "Aparan"
           latitude: 40.59323
           longitude: 44.3589
@@ -41,6 +45,10 @@
           name: "Aragats"
           latitude: 40.48889
           longitude: 44.3529
+        -
+          name: "Arevut"
+          latitude: 40.36394
+          longitude: 43.81025
         -
           name: "Arteni"
           latitude: 40.2973
@@ -74,6 +82,10 @@
           latitude: 40.30011
           longitude: 44.16107
         -
+          name: "Metsadzor"
+          latitude: 40.38036
+          longitude: 44.04591
+        -
           name: "Nor Yerznka"
           latitude: 40.30011
           longitude: 44.38892
@@ -85,6 +97,10 @@
           name: "Sasunik"
           latitude: 40.25012
           longitude: 44.34448
+        -
+          name: "Shamiram"
+          latitude: 40.27654
+          longitude: 44.09846
         -
           name: "Shenavan"
           latitude: 40.48328
@@ -131,6 +147,10 @@
           name: "Ararat"
           latitude: 39.83069
           longitude: 44.70569
+        -
+          name: "Arbat’"
+          latitude: 40.13892
+          longitude: 44.40289
         -
           name: "Arevabuyr"
           latitude: 40.03607
@@ -204,6 +224,10 @@
           latitude: 40.01984
           longitude: 44.58376
         -
+          name: "Geghanist"
+          latitude: 40.14587
+          longitude: 44.43048
+        -
           name: "Getazat"
           latitude: 40.03844
           longitude: 44.56369
@@ -231,6 +255,10 @@
           name: "Jrahovit"
           latitude: 40.0473
           longitude: 44.4751
+        -
+          name: "Jrashen"
+          latitude: 40.05275
+          longitude: 44.51259
         -
           name: "Lusarrat"
           latitude: 39.87403
@@ -370,10 +398,6 @@
           latitude: 40.04169
           longitude: 44.14728
         -
-          name: "Arbat’"
-          latitude: 40.13892
-          longitude: 44.40289
-        -
           name: "Arevashat"
           latitude: 40.14447
           longitude: 44.37512
@@ -422,6 +446,10 @@
           latitude: 40.22229
           longitude: 44.27228
         -
+          name: "Ferik"
+          latitude: 40.1874
+          longitude: 44.20952
+        -
           name: "Gay"
           latitude: 40.08444
           longitude: 44.30528
@@ -429,10 +457,6 @@
           name: "Geghakert"
           latitude: 40.18516
           longitude: 44.24331
-        -
-          name: "Geghanist"
-          latitude: 40.14587
-          longitude: 44.43048
         -
           name: "Getashen"
           latitude: 40.04449
@@ -490,7 +514,7 @@
           latitude: 40.13068
           longitude: 44.08069
         -
-          name: "Musalerr"
+          name: "Musaler"
           latitude: 40.1557
           longitude: 44.37793
         -
@@ -600,7 +624,7 @@
           latitude: 40.31472
           longitude: 45.11139
         -
-          name: "Gavarr"
+          name: "Gavar"
           latitude: 40.35398
           longitude: 45.12386
         -
@@ -692,6 +716,10 @@
           latitude: 40.57549
           longitude: 45.39769
         -
+          name: "Vardadzor"
+          latitude: 40.18701
+          longitude: 45.19212
+        -
           name: "Vardenik"
           latitude: 40.13348
           longitude: 45.44311
@@ -711,6 +739,10 @@
           name: "Yeranos"
           latitude: 40.20428
           longitude: 45.19209
+        -
+          name: "Zovaber"
+          latitude: 40.56671
+          longitude: 44.79028
     -
       name: "Kotayk"
       native: "Կոտայք"
@@ -766,6 +798,10 @@
           latitude: 40.31417
           longitude: 44.59333
         -
+          name: "Charentsavan"
+          latitude: 40.40289
+          longitude: 44.64447
+        -
           name: "Dzoraghbyur"
           latitude: 40.20412
           longitude: 44.6415
@@ -774,7 +810,7 @@
           latitude: 40.39447
           longitude: 44.6861
         -
-          name: "Garrni"
+          name: "Garni"
           latitude: 40.11931
           longitude: 44.73442
         -
@@ -794,7 +830,7 @@
           latitude: 40.27789
           longitude: 44.66388
         -
-          name: "Lerrnanist"
+          name: "Lernanist"
           latitude: 40.46676
           longitude: 44.79249
         -
@@ -818,7 +854,11 @@
           latitude: 40.26672
           longitude: 44.65832
         -
-          name: "Prroshyan"
+          name: "Nor Hachn"
+          latitude: 40.30296
+          longitude: 44.58314
+        -
+          name: "Proshyan"
           latitude: 40.24731
           longitude: 44.41949
         -
@@ -838,17 +878,13 @@
           latitude: 40.32507
           longitude: 44.48608
         -
-          name: "Zarr"
+          name: "Zar"
           latitude: 40.25848
           longitude: 44.73328
         -
           name: "Zoravan"
           latitude: 40.35553
           longitude: 44.52228
-        -
-          name: "Zovaber"
-          latitude: 40.56671
-          longitude: 44.79028
     -
       name: "Lori"
       native: "Լոռի"
@@ -911,6 +947,10 @@
           name: "Jrashen"
           latitude: 40.79028
           longitude: 44.18664
+        -
+          name: "Lermontovo"
+          latitude: 40.75843
+          longitude: 44.63401
         -
           name: "Lerrnants’k’"
           latitude: 40.79532
@@ -1038,6 +1078,10 @@
           latitude: 40.78276
           longitude: 43.80583
         -
+          name: "Artik"
+          latitude: 40.61918
+          longitude: 43.97207
+        -
           name: "Azatan"
           latitude: 40.71959
           longitude: 43.82727
@@ -1156,6 +1200,10 @@
           latitude: 39.46405
           longitude: 45.97047
         -
+          name: "Kajaran"
+          latitude: 39.15091
+          longitude: 46.15673
+        -
           name: "Kapan"
           latitude: 39.20755
           longitude: 46.40576
@@ -1175,6 +1223,10 @@
           name: "Shinuhayr"
           latitude: 39.4367
           longitude: 46.31787
+        -
+          name: "Sisian"
+          latitude: 39.52191
+          longitude: 46.02696
         -
           name: "Tegh"
           latitude: 39.55826
@@ -1300,7 +1352,7 @@
           latitude: 39.74731
           longitude: 45.4057
         -
-          name: "Rrind"
+          name: "Rind"
           latitude: 39.76111
           longitude: 45.17792
         -
@@ -1346,17 +1398,9 @@
           latitude: 40.15289
           longitude: 44.4389
         -
-          name: "Jrashen"
-          latitude: 40.05275
-          longitude: 44.51259
-        -
           name: "K’anak’erravan"
           latitude: 40.24739
           longitude: 44.53511
-        -
-          name: "Vardadzor"
-          latitude: 40.18701
-          longitude: 45.19212
         -
           name: "Yerevan"
           latitude: 40.18111

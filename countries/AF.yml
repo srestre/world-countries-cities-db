@@ -38,6 +38,10 @@
           latitude: 37.11664
           longitude: 70.58002
         -
+          name: "Ghurayd Gharamē"
+          latitude: 36.5222
+          longitude: 70.79063
+        -
           name: "Jurm"
           latitude: 36.86477
           longitude: 70.83421
@@ -46,6 +50,18 @@
           latitude: 36.95127
           longitude: 72.318
         -
+          name: "Kuran wa Munjan"
+          latitude: 36.02866
+          longitude: 70.77258
+        -
+          name: "Māymay"
+          latitude: 38.40856
+          longitude: 71.03839
+        -
+          name: "Nūsay"
+          latitude: 38.4435
+          longitude: 70.80413
+        -
           name: "Rāghistān"
           latitude: 37.66079
           longitude: 70.67346
@@ -53,6 +69,10 @@
           name: "Wākhān"
           latitude: 37.0571
           longitude: 73.34928
+        -
+          name: "Zaybāk"
+          latitude: 36.52947
+          longitude: 71.3441
     -
       name: "Badghis"
       native: "بادغیس"
@@ -64,9 +84,21 @@
       longitude: 63.75
       cities:
         -
+          name: "Bala Murghab"
+          latitude: 35.58408
+          longitude: 63.32886
+        -
           name: "Ghormach"
           latitude: 35.73062
           longitude: 63.78264
+        -
+          name: "Jawand"
+          latitude: 35.06361
+          longitude: 64.14917
+        -
+          name: "Qādis"
+          latitude: 34.8085
+          longitude: 63.43003
         -
           name: "Qala i Naw"
           latitude: 34.98735
@@ -86,9 +118,25 @@
           latitude: 36.13068
           longitude: 68.70829
         -
+          name: "Banū"
+          latitude: 35.63348
+          longitude: 69.26019
+        -
+          name: "Bāzār-e Tālah"
+          latitude: 35.39205
+          longitude: 68.22317
+        -
+          name: "Dōshī"
+          latitude: 35.60918
+          longitude: 68.68473
+        -
           name: "Ḩukūmatī Dahanah-ye Ghōrī"
           latitude: 35.90617
           longitude: 68.48869
+        -
+          name: "Khinjān"
+          latitude: 35.58908
+          longitude: 68.90093
         -
           name: "Nahrīn"
           latitude: 36.0649
@@ -108,9 +156,17 @@
       longitude: 66.8975372
       cities:
         -
+          name: "Āq Kupruk"
+          latitude: 36.08352
+          longitude: 66.84029
+        -
           name: "Balkh"
           latitude: 36.75635
           longitude: 66.8972
+        -
+          name: "Chimtāl"
+          latitude: 36.67818
+          longitude: 66.80325
         -
           name: "Dowlatābād"
           latitude: 36.98821
@@ -145,6 +201,10 @@
           name: "Bāmyān"
           latitude: 34.82156
           longitude: 67.82734
+        -
+          name: "Bulōlah"
+          latitude: 34.87706
+          longitude: 68.0879
         -
           name: "Panjāb"
           latitude: 34.38795
@@ -206,9 +266,25 @@
       longitude: 68.4173972
       cities:
         -
+          name: "‘Alāqahdārī Gēlān"
+          latitude: 32.72692
+          longitude: 67.63696
+        -
           name: "Ghazni"
           latitude: 33.55391
           longitude: 68.42096
+        -
+          name: "Mīray"
+          latitude: 33.32462
+          longitude: 68.44068
+        -
+          name: "Qarah Bāgh"
+          latitude: 33.19801
+          longitude: 68.10798
+        -
+          name: "Rāmak"
+          latitude: 33.52234
+          longitude: 68.6264
     -
       name: "Ghōr"
       native: "جور"
@@ -223,6 +299,10 @@
           name: "Fayrōz Kōh"
           latitude: 34.51952
           longitude: 65.25093
+        -
+          name: "La‘l"
+          latitude: 34.50141
+          longitude: 66.27997
         -
           name: "Shahrak"
           latitude: 34.10737
@@ -246,6 +326,10 @@
           latitude: 31.82089
           longitude: 64.57005
         -
+          name: "Khān Neshīn"
+          latitude: 30.5488
+          longitude: 63.7888
+        -
           name: "Lashkar Gāh"
           latitude: 31.59382
           longitude: 64.37161
@@ -253,6 +337,10 @@
           name: "Markaz-e Ḩukūmat-e Darwēshān"
           latitude: 31.13231
           longitude: 64.1934
+        -
+          name: "Mūsá Qal‘ah"
+          latitude: 32.44565
+          longitude: 64.74486
         -
           name: "Sangīn"
           latitude: 32.07275
@@ -267,6 +355,10 @@
       latitude: 34.3491443
       longitude: 62.2163252
       cities:
+        -
+          name: "Adraskan"
+          latitude: 33.64573
+          longitude: 62.26959
         -
           name: "Chahār Burj"
           latitude: 34.24475
@@ -296,6 +388,10 @@
           latitude: 33.29565
           longitude: 61.95221
         -
+          name: "Ōbêh"
+          latitude: 34.36972
+          longitude: 63.17639
+        -
           name: "Qarah Bāgh"
           latitude: 34.94023
           longitude: 61.77589
@@ -322,13 +418,21 @@
       longitude: 65.9560232
       cities:
         -
-          name: "Āqchah"
+          name: "Aqcha"
           latitude: 36.905
           longitude: 66.18341
         -
           name: "Darzāb"
           latitude: 35.97744
           longitude: 65.37828
+        -
+          name: "Khwājah Dū Kōh"
+          latitude: 36.82881
+          longitude: 65.62432
+        -
+          name: "Mingajik"
+          latitude: 37.0279
+          longitude: 66.12817
         -
           name: "Qarqīn"
           latitude: 37.41853
@@ -347,6 +451,10 @@
       latitude: 34.5266431
       longitude: 69.1849082
       cities:
+        -
+          name: "Istālif"
+          latitude: 34.83268
+          longitude: 69.07756
         -
           name: "Kabul"
           latitude: 34.52813
@@ -373,6 +481,10 @@
           name: "Kandahār"
           latitude: 31.61332
           longitude: 65.71013
+        -
+          name: "Spīn Bōldak"
+          latitude: 31.00575
+          longitude: 66.40001
     -
       name: "Kapisa"
       native: "کیپټن"
@@ -383,6 +495,10 @@
       latitude: 34.905556
       longitude: 69.741667
       cities:
+        -
+          name: "Alah Sāy"
+          latitude: 34.8965
+          longitude: 69.72049
         -
           name: "Sidqābād"
           latitude: 35.02298
@@ -401,6 +517,14 @@
           name: "Khōst"
           latitude: 33.33951
           longitude: 69.92041
+        -
+          name: "Shaykh Amīr Kêlay"
+          latitude: 33.28744
+          longitude: 69.91283
+        -
+          name: "Spērah"
+          latitude: 33.20204
+          longitude: 69.5152
     -
       name: "Kunar"
       native: "دری برابره"
@@ -419,6 +543,10 @@
           name: "Āsmār"
           latitude: 35.03333
           longitude: 71.35809
+        -
+          name: "Nūrgal"
+          latitude: 34.61341
+          longitude: 70.76498
     -
       name: "Kunduz Province"
       native: "کندز ولایت"
@@ -474,6 +602,10 @@
       longitude: 69.160172
       cities:
         -
+          name: "Barakī"
+          latitude: 33.93949
+          longitude: 68.92201
+        -
           name: "Baraki Barak"
           latitude: 33.96744
           longitude: 68.9492
@@ -496,13 +628,17 @@
       longitude: 70.3800314
       cities:
         -
-          name: "Bāsawul"
-          latitude: 34.24749
-          longitude: 70.87218
-        -
           name: "Jalālābād"
           latitude: 34.42647
           longitude: 70.45153
+        -
+          name: "Kaz̲h̲ah"
+          latitude: 34.24088
+          longitude: 70.18274
+        -
+          name: "Muhmand Dara"
+          latitude: 34.24749
+          longitude: 70.87218
     -
       name: "Nimruz"
       native: "نیمروز"
@@ -572,6 +708,10 @@
           latitude: 32.75221
           longitude: 69.04587
         -
+          name: "Yaḩyá Khēl"
+          latitude: 32.93742
+          longitude: 68.64622
+        -
           name: "Zaṟah Sharan"
           latitude: 33.14641
           longitude: 68.79213
@@ -603,6 +743,10 @@
       latitude: 34.9797014
       longitude: 68.9146703
       cities:
+        -
+          name: "Bagrām"
+          latitude: 34.96694
+          longitude: 69.265
         -
           name: "Charikar"
           latitude: 35.01361

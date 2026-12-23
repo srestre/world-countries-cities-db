@@ -180,6 +180,10 @@
           latitude: -9.71667
           longitude: -36.45
         -
+          name: "Cajueiro"
+          latitude: -9.39666667
+          longitude: -36.15361111
+        -
           name: "Campestre"
           latitude: -8.89393
           longitude: -35.53237
@@ -191,6 +195,10 @@
           name: "Campo Grande"
           latitude: -9.94997
           longitude: -36.75593
+        -
+          name: "Campo Grande"
+          latitude: -10.23333333
+          longitude: -36.5
         -
           name: "Canapi"
           latitude: -9.17327
@@ -248,9 +256,17 @@
           latitude: -10.2908
           longitude: -36.35367
         -
+          name: "Feliz Deserto"
+          latitude: -10.291597
+          longitude: -36.305458
+        -
           name: "Flexeiras"
           latitude: -9.20061
           longitude: -35.78
+        -
+          name: "Flexeiras"
+          latitude: -10.33231
+          longitude: -36.31384
         -
           name: "Girau do Ponciano"
           latitude: -9.88417
@@ -311,6 +327,10 @@
           name: "Limoeiro de Anadia"
           latitude: -9.72685
           longitude: -36.45407
+        -
+          name: "Limoeiro de Anadia"
+          latitude: -9.739162
+          longitude: -36.5031
         -
           name: "Maceió"
           latitude: -9.66583
@@ -419,6 +439,10 @@
           name: "Penedo"
           latitude: -10.24448
           longitude: -36.46992
+        -
+          name: "Penedo"
+          latitude: -10.2892
+          longitude: -36.586
         -
           name: "Piaçabuçu"
           latitude: -10.40556
@@ -709,6 +733,10 @@
           longitude: -69.87361
         -
           name: "Envira"
+          latitude: -7.43277778
+          longitude: -70.02277778
+        -
+          name: "Envira"
           latitude: -7.3
           longitude: -70.21667
         -
@@ -719,6 +747,10 @@
           name: "Guajará"
           latitude: -2.96667
           longitude: -57.66667
+        -
+          name: "Guajará"
+          latitude: -7.54583333
+          longitude: -72.58388889
         -
           name: "Humaitá"
           latitude: -7.51651
@@ -775,6 +807,10 @@
           name: "Manicoré"
           latitude: -5.80917
           longitude: -61.30028
+        -
+          name: "Maraã"
+          latitude: -1.85583333
+          longitude: -65.58083333
         -
           name: "Maraã"
           latitude: -1.82403
@@ -1782,6 +1818,10 @@
           latitude: -10.18708
           longitude: -40.97076
         -
+          name: "Laje"
+          latitude: -13.18194444
+          longitude: -39.425
+        -
           name: "Lajedão"
           latitude: -17.57112
           longitude: -40.31123
@@ -1958,13 +1998,17 @@
           latitude: -13.00146
           longitude: -39.10601
         -
-          name: "Muquém de São Francisco"
+          name: "Muquém do São Francisco"
           latitude: -12.19886
           longitude: -43.51311
         -
           name: "Muritiba"
           latitude: -12.91667
           longitude: -39.25
+        -
+          name: "Muritiba"
+          latitude: -12.62583333
+          longitude: -38.99
         -
           name: "Mutuípe"
           latitude: -13.22861
@@ -2282,6 +2326,10 @@
           latitude: -14.46667
           longitude: -41.8
         -
+          name: "Santana"
+          latitude: -12.98277778
+          longitude: -44.05083333
+        -
           name: "Santanópolis"
           latitude: -12.02416
           longitude: -38.88007
@@ -2309,6 +2357,10 @@
           name: "São Felipe"
           latitude: -14.8386
           longitude: -41.39174
+        -
+          name: "São Felipe"
+          latitude: -12.84694444
+          longitude: -39.08888889
         -
           name: "São Félix"
           latitude: -12.67807
@@ -2413,6 +2465,18 @@
           name: "Sobradinho"
           latitude: -12.83333
           longitude: -39.1
+        -
+          name: "Sobradinho"
+          latitude: -9.455
+          longitude: -40.82277778
+        -
+          name: "Sobrado"
+          latitude: -9.29636
+          longitude: -40.81871
+        -
+          name: "Sobrado"
+          latitude: -9.295662
+          longitude: -40.821076
         -
           name: "Souto Soares"
           latitude: -11.94603
@@ -2781,8 +2845,8 @@
           longitude: -40.86795
         -
           name: "Cruz"
-          latitude: -2.89619
-          longitude: -40.33573
+          latitude: -2.9211
+          longitude: -40.17589
         -
           name: "Deputado Irapuan Pinheiro"
           latitude: -5.88737
@@ -2959,6 +3023,10 @@
           name: "Jardim"
           latitude: -7.63821
           longitude: -39.24037
+        -
+          name: "Jardim"
+          latitude: -3.46444
+          longitude: -39.05667
         -
           name: "Jati"
           latitude: -7.7047
@@ -3316,6 +3384,10 @@
           latitude: -5.35
           longitude: -40.38333
         -
+          name: "Várzea Alegre"
+          latitude: -6.78888889
+          longitude: -39.29583333
+        -
           name: "Viçosa do Ceará"
           latitude: -3.56222
           longitude: -41.09222
@@ -3330,13 +3402,133 @@
       longitude: -47.7970891
       cities:
         -
+          name: "Águas Claras"
+          latitude: -15.84027778
+          longitude: -48.02777778
+        -
+          name: "Arapoanga"
+          latitude: -15.64071
+          longitude: -47.6391
+        -
           name: "Brasília"
           latitude: -15.77972
           longitude: -47.92972
         -
+          name: "Brazlândia"
+          latitude: -15.675
+          longitude: -48.20083333
+        -
+          name: "Candangolândia"
+          latitude: -15.85444444
+          longitude: -47.95
+        -
+          name: "Ceilândia"
+          latitude: -15.81916667
+          longitude: -48.10833333
+        -
+          name: "Cruzeiro"
+          latitude: -15.79083333
+          longitude: -47.93722222
+        -
+          name: "Fercal"
+          latitude: -15.60166667
+          longitude: -47.87166667
+        -
+          name: "Gama"
+          latitude: -16.01944444
+          longitude: -48.06694444
+        -
+          name: "Guará"
+          latitude: -15.82555556
+          longitude: -47.98
+        -
+          name: "Itapoã"
+          latitude: -15.74833333
+          longitude: -47.76888889
+        -
+          name: "Jardim Botânico"
+          latitude: -15.86666667
+          longitude: -47.78916667
+        -
+          name: "Lago Norte"
+          latitude: -15.73861111
+          longitude: -47.85944444
+        -
+          name: "Lago Sul"
+          latitude: -15.84277778
+          longitude: -47.87777778
+        -
+          name: "Núcleo Bandeirante"
+          latitude: -15.87
+          longitude: -47.96777778
+        -
+          name: "Paranoá"
+          latitude: -15.76861111
+          longitude: -47.77972222
+        -
+          name: "Park Way"
+          latitude: -15.90694444
+          longitude: -47.96472222
+        -
           name: "Planaltina"
           latitude: -15.61791
           longitude: -47.64874
+        -
+          name: "Recanto das Emas"
+          latitude: -15.90805556
+          longitude: -48.07305556
+        -
+          name: "Riacho Fundo"
+          latitude: -15.88333333
+          longitude: -48.0175
+        -
+          name: "Riacho Fundo II"
+          latitude: -15.89916667
+          longitude: -48.04944444
+        -
+          name: "Samambaia"
+          latitude: -15.87611111
+          longitude: -48.08861111
+        -
+          name: "Santa Maria"
+          latitude: -16.01527778
+          longitude: -48.01305556
+        -
+          name: "São Sebastião"
+          latitude: -15.90055556
+          longitude: -47.77944444
+        -
+          name: "SCIA"
+          latitude: -15.7875
+          longitude: -47.97861111
+        -
+          name: "SIA"
+          latitude: -15.80388889
+          longitude: -47.96
+        -
+          name: "Sobradinho"
+          latitude: -15.65305556
+          longitude: -47.79138889
+        -
+          name: "Sobradinho II"
+          latitude: -15.64361111
+          longitude: -47.82583333
+        -
+          name: "Sudoeste/Octogonal"
+          latitude: -15.80027778
+          longitude: -47.92416667
+        -
+          name: "Taguatinga"
+          latitude: -15.83333333
+          longitude: -48.05638889
+        -
+          name: "Varjão"
+          latitude: -15.70972222
+          longitude: -47.87888889
+        -
+          name: "Vicente Pires"
+          latitude: -15.80333333
+          longitude: -48.03
     -
       name: "Espírito Santo"
       native: "Espírito Santo"
@@ -4780,6 +4972,10 @@
           latitude: -2.75136
           longitude: -42.83432
         -
+          name: "Barreirinhas"
+          latitude: -2.750211
+          longitude: -42.827116
+        -
           name: "Bela Vista do Maranhão"
           latitude: -3.7914
           longitude: -45.29546
@@ -4948,6 +5144,10 @@
           latitude: -5.78333
           longitude: -43.25
         -
+          name: "Estreito"
+          latitude: -6.56083333
+          longitude: -47.45083333
+        -
           name: "Feira Nova do Maranhão"
           latitude: -6.99561
           longitude: -46.64999
@@ -5067,6 +5267,10 @@
           name: "Lago da Pedra"
           latitude: -4.28674
           longitude: -45.23824
+        -
+          name: "Lago da Pedra"
+          latitude: -4.57
+          longitude: -45.13194444
         -
           name: "Lago do Junco"
           latitude: -4.47033
@@ -5240,7 +5444,7 @@
           latitude: -4.44047
           longitude: -44.28178
         -
-          name: "Pindaré Mirim"
+          name: "Pindaré-Mirim"
           latitude: -3.60833
           longitude: -45.34333
         -
@@ -5291,6 +5495,10 @@
           name: "Primeira Cruz"
           latitude: -2.65082
           longitude: -43.32895
+        -
+          name: "Raposa"
+          latitude: -2.42277778
+          longitude: -44.10277778
         -
           name: "Raposa"
           latitude: -6.51667
@@ -5606,6 +5814,10 @@
           latitude: -9.16667
           longitude: -60.63333
         -
+          name: "Aripuanã"
+          latitude: -10.16694444
+          longitude: -59.45888889
+        -
           name: "Barão de Melgaço"
           latitude: -16.19444
           longitude: -55.9675
@@ -5617,6 +5829,10 @@
           name: "Barra do Garças"
           latitude: -15.89
           longitude: -52.25667
+        -
+          name: "Boa Esperança do Norte"
+          latitude: -13.50666667
+          longitude: -55.14861111
         -
           name: "Bom Jesus do Araguaia"
           latitude: -12.27879
@@ -5958,7 +6174,7 @@
           latitude: -15.51966
           longitude: -57.22942
         -
-          name: "Poxoréo"
+          name: "Poxoréu"
           latitude: -15.83722
           longitude: -54.38917
         -
@@ -6180,13 +6396,13 @@
           latitude: -21.7855
           longitude: -52.56542
         -
-          name: "Bataiporã"
-          latitude: -22.29528
-          longitude: -53.27111
-        -
           name: "Batayporã"
           latitude: -22.46496
           longitude: -53.17683
+        -
+          name: "Batayporã"
+          latitude: -22.29528
+          longitude: -53.27111
         -
           name: "Bela Vista"
           latitude: -22.10889
@@ -6578,7 +6794,7 @@
           latitude: -18.79532
           longitude: -43.37002
         -
-          name: "Amparo da Serra"
+          name: "Amparo do Serra"
           latitude: -20.52383
           longitude: -42.79878
         -
@@ -8886,13 +9102,13 @@
           latitude: -19.57287
           longitude: -44.87568
         -
-          name: "Piuí"
-          latitude: -20.46528
-          longitude: -45.95806
-        -
           name: "Piumhi"
           latitude: -20.43261
           longitude: -46.06077
+        -
+          name: "Piumhi"
+          latitude: -20.46528
+          longitude: -45.95806
         -
           name: "Planura"
           latitude: -20.06924
@@ -8989,6 +9205,14 @@
           name: "Queluzito"
           latitude: -20.73147
           longitude: -43.89355
+        -
+          name: "Quem-Quem"
+          latitude: -16.0023
+          longitude: -43.5336
+        -
+          name: "Quem-Quem"
+          latitude: -16.00361
+          longitude: -43.53306
         -
           name: "Raposos"
           latitude: -19.97619
@@ -9534,10 +9758,6 @@
           latitude: -22.21276
           longitude: -45.02049
         -
-          name: "São Thomé das Letras"
-          latitude: -21.73939
-          longitude: -44.96812
-        -
           name: "São Tiago"
           latitude: -20.93607
           longitude: -44.55961
@@ -9545,6 +9765,10 @@
           name: "São Tomás de Aquino"
           latitude: -20.80317
           longitude: -47.13081
+        -
+          name: "São Tomé das Letras"
+          latitude: -21.73939
+          longitude: -44.96812
         -
           name: "São Vicente de Minas"
           latitude: -21.67023
@@ -9936,6 +10160,14 @@
           latitude: -3.20333
           longitude: -52.20639
         -
+          name: "Alter do Chão"
+          latitude: -2.50361
+          longitude: -54.9525
+        -
+          name: "Alter do Chão"
+          latitude: -2.507278
+          longitude: -54.953227
+        -
           name: "Anajás"
           latitude: -0.86015
           longitude: -50.0397
@@ -10047,6 +10279,14 @@
           name: "Castanhal"
           latitude: -1.27231
           longitude: -47.85627
+        -
+          name: "Castelo dos Sonhos"
+          latitude: -8.3168
+          longitude: -55.10001
+        -
+          name: "Castelo dos Sonhos"
+          latitude: -8.316213
+          longitude: -55.09861
         -
           name: "Chaves"
           latitude: -0.06289
@@ -10336,7 +10576,7 @@
           latitude: -0.59603
           longitude: -49.29289
         -
-          name: "Santa Isabel do Pará"
+          name: "Santa Izabel do Pará"
           latitude: -1.37975
           longitude: -48.12221
         -
@@ -10436,7 +10676,7 @@
           latitude: -2.10417
           longitude: -56.48694
         -
-          name: "Tomé Açu"
+          name: "Tomé-Açu"
           latitude: -2.41889
           longitude: -48.15222
         -
@@ -11115,12 +11355,12 @@
           longitude: -37.11783
         -
           name: "Remígio"
-          latitude: -6.94646
-          longitude: -35.78039
+          latitude: -6.90277778
+          longitude: -35.83388889
         -
           name: "Riachão"
-          latitude: -6.55515
-          longitude: -35.62324
+          latitude: -6.55
+          longitude: -35.64583333
         -
           name: "Riachão do Bacamarte"
           latitude: -7.26337
@@ -11290,6 +11530,10 @@
           latitude: -6.53333
           longitude: -38.26667
         -
+          name: "Serra Branca"
+          latitude: -7.48277778
+          longitude: -36.665
+        -
           name: "Serra da Raiz"
           latitude: -6.69703
           longitude: -35.43579
@@ -11412,10 +11656,6 @@
           latitude: -24.81257
           longitude: -52.7074
         -
-          name: "Altãnia"
-          latitude: -23.87444
-          longitude: -53.90167
-        -
           name: "Alto Paraíso"
           latitude: -23.55498
           longitude: -53.8077
@@ -11427,6 +11667,10 @@
           name: "Alto Piquiri"
           latitude: -24.12973
           longitude: -53.34661
+        -
+          name: "Altônia"
+          latitude: -23.87444
+          longitude: -53.90167
         -
           name: "Altônia"
           latitude: -23.88648
@@ -12297,8 +12541,8 @@
           longitude: -54.25786
         -
           name: "Moreira Sales"
-          latitude: -24.06222
-          longitude: -53.00694
+          latitude: -24.06194444
+          longitude: -53.00694444
         -
           name: "Morretes"
           latitude: -25.53075
@@ -12323,6 +12567,10 @@
           name: "Nova Aurora"
           latitude: -22.86667
           longitude: -52.56667
+        -
+          name: "Nova Aurora"
+          latitude: -24.52888889
+          longitude: -53.25583333
         -
           name: "Nova Cantu"
           latitude: -24.65652
@@ -13177,6 +13425,10 @@
           name: "Carnaíba"
           latitude: -8.7
           longitude: -37.66667
+        -
+          name: "Carnaíba"
+          latitude: -7.805
+          longitude: -37.79388889
         -
           name: "Carnaubeira da Penha"
           latitude: -8.42648
@@ -14694,9 +14946,37 @@
       longitude: -43.2093727
       cities:
         -
+          name: "Abolição"
+          latitude: -22.88777778
+          longitude: -43.29916667
+        -
+          name: "Acari"
+          latitude: -22.82166667
+          longitude: -43.34055556
+        -
+          name: "Água Santa"
+          latitude: -22.9122
+          longitude: -43.3103
+        -
+          name: "Alto da Boa Vista"
+          latitude: -22.95888889
+          longitude: -43.25305556
+        -
+          name: "Anchieta"
+          latitude: -22.82418
+          longitude: -43.39539
+        -
+          name: "Andaraí"
+          latitude: -22.93109
+          longitude: -43.25322
+        -
           name: "Angra dos Reis"
           latitude: -23.00667
           longitude: -44.31806
+        -
+          name: "Anil"
+          latitude: -22.95444444
+          longitude: -43.34
         -
           name: "Aperibé"
           latitude: -21.64148
@@ -14718,6 +14998,22 @@
           latitude: -22.95505
           longitude: -42.06098
         -
+          name: "Bancários"
+          latitude: -22.79146
+          longitude: -43.17997
+        -
+          name: "Bangu"
+          latitude: -22.883
+          longitude: -43.467
+        -
+          name: "Barra da Tijuca"
+          latitude: -23
+          longitude: -43.36555556
+        -
+          name: "Barra de Guaratiba"
+          latitude: -23.066667
+          longitude: -43.566667
+        -
           name: "Barra do Piraí"
           latitude: -22.47
           longitude: -43.82556
@@ -14726,9 +15022,21 @@
           latitude: -22.54417
           longitude: -44.17139
         -
+          name: "Barros Filho"
+          latitude: -22.83638889
+          longitude: -43.36555556
+        -
           name: "Belford Roxo"
           latitude: -22.76417
           longitude: -43.39944
+        -
+          name: "Benfica"
+          latitude: -22.8925
+          longitude: -43.24
+        -
+          name: "Bento Ribeiro"
+          latitude: -22.86722222
+          longitude: -43.36083333
         -
           name: "Bom Jardim"
           latitude: -22.17871
@@ -14738,17 +15046,57 @@
           latitude: -21.13389
           longitude: -41.67972
         -
+          name: "Bonsucesso"
+          latitude: -22.86305556
+          longitude: -43.25305556
+        -
+          name: "Botafogo"
+          latitude: -22.95333333
+          longitude: -43.19
+        -
+          name: "Brás de Pina"
+          latitude: -22.82916667
+          longitude: -43.29888889
+        -
           name: "Cabo Frio"
           latitude: -22.88717
           longitude: -42.02622
+        -
+          name: "Cachambi"
+          latitude: -22.89055556
+          longitude: -43.27472222
         -
           name: "Cachoeiras de Macacu"
           latitude: -22.4625
           longitude: -42.65306
         -
+          name: "Cacuia"
+          latitude: -22.82194444
+          longitude: -43.18388889
+        -
+          name: "Caju"
+          latitude: -22.88
+          longitude: -43.22055556
+        -
           name: "Cambuci"
           latitude: -21.57528
           longitude: -41.91111
+        -
+          name: "Camorim"
+          latitude: -22.96583333
+          longitude: -43.43888889
+        -
+          name: "Campinho"
+          latitude: -22.88583333
+          longitude: -43.3475
+        -
+          name: "Campo dos Afonsos"
+          latitude: -22.87583333
+          longitude: -43.38027778
+        -
+          name: "Campo Grande"
+          latitude: -22.8825
+          longitude: -43.5625
         -
           name: "Campos dos Goytacazes"
           latitude: -21.75227
@@ -14770,21 +15118,101 @@
           latitude: -21.89966
           longitude: -42.5376
         -
+          name: "Cascadura"
+          latitude: -22.885329
+          longitude: -43.33188
+        -
           name: "Casimiro de Abreu"
           latitude: -22.48056
           longitude: -42.20417
+        -
+          name: "Catete"
+          latitude: -22.92777778
+          longitude: -43.18055556
+        -
+          name: "Catumbi"
+          latitude: -22.91805556
+          longitude: -43.19694444
+        -
+          name: "Cavalcanti"
+          latitude: -22.87111111
+          longitude: -43.31666667
+        -
+          name: "Centro"
+          latitude: -22.90805556
+          longitude: -43.17666667
+        -
+          name: "Cidade de Deus"
+          latitude: -22.94805556
+          longitude: -43.36305556
+        -
+          name: "Cidade Nova"
+          latitude: -22.91
+          longitude: -43.2025
+        -
+          name: "Cidade Universitária"
+          latitude: -22.85682
+          longitude: -43.22664
+        -
+          name: "Cocotá"
+          latitude: -22.805
+          longitude: -43.18277778
+        -
+          name: "Coelho Neto"
+          latitude: -22.83055556
+          longitude: -43.35055556
+        -
+          name: "Colégio"
+          latitude: -22.83611111
+          longitude: -43.33666667
         -
           name: "Comendador Levy Gasparian"
           latitude: -22.03655
           longitude: -43.25312
         -
+          name: "Complexo do Alemão"
+          latitude: -22.86084
+          longitude: -43.27323
+        -
           name: "Conceição de Macabu"
           latitude: -22.12612
           longitude: -41.85341
         -
+          name: "Copacabana"
+          latitude: -22.96703333
+          longitude: -43.18069722
+        -
           name: "Cordeiro"
           latitude: -22.02861
           longitude: -42.36083
+        -
+          name: "Cordovil"
+          latitude: -22.81833333
+          longitude: -43.29361111
+        -
+          name: "Cosme Velho"
+          latitude: -22.94277778
+          longitude: -43.2
+        -
+          name: "Cosmos"
+          latitude: -22.90888889
+          longitude: -43.61277778
+        -
+          name: "Costa Barros"
+          latitude: -22.82416667
+          longitude: -43.36555556
+        -
+          name: "Curicica"
+          latitude: -22.95
+          longitude: -43.383333
+        -
+          name: "Del Castilho"
+          latitude: -22.87972222
+          longitude: -43.2725
+        -
+          name: "Deodoro"
+          latitude: -22.855
+          longitude: -43.38527778
         -
           name: "Duas Barras"
           latitude: -22.07281
@@ -14794,13 +15222,101 @@
           latitude: -22.78556
           longitude: -43.31167
         -
+          name: "Encantado"
+          latitude: -22.89583333
+          longitude: -43.30222222
+        -
+          name: "Engenheiro Leal"
+          latitude: -22.87444444
+          longitude: -43.325
+        -
           name: "Engenheiro Paulo de Frontin"
           latitude: -22.54807
           longitude: -43.6727
         -
+          name: "Engenho da Rainha"
+          latitude: -22.86305556
+          longitude: -43.29555556
+        -
+          name: "Engenho de Dentro"
+          latitude: -22.90194444
+          longitude: -43.29555556
+        -
+          name: "Engenho Novo"
+          latitude: -22.90805556
+          longitude: -43.26805556
+        -
+          name: "Estácio"
+          latitude: -22.91694444
+          longitude: -43.20305556
+        -
+          name: "Flamengo"
+          latitude: -22.93361111
+          longitude: -43.17444444
+        -
+          name: "Freguesia (Ilha)"
+          latitude: -22.78805556
+          longitude: -43.1725
+        -
+          name: "Freguesia (Jacarepaguá)"
+          latitude: -22.93111111
+          longitude: -43.34444444
+        -
+          name: "Galeão"
+          latitude: -22.807517
+          longitude: -43.238111
+        -
+          name: "Gamboa"
+          latitude: -22.8975
+          longitude: -43.19277778
+        -
+          name: "Gardênia Azul"
+          latitude: -22.95805556
+          longitude: -43.35027778
+        -
+          name: "Gávea"
+          latitude: -22.97979
+          longitude: -43.23466
+        -
+          name: "Gericinó"
+          latitude: -22.85111111
+          longitude: -43.48083333
+        -
+          name: "Glória"
+          latitude: -22.92083333
+          longitude: -43.17333333
+        -
+          name: "Grajaú"
+          latitude: -22.92833333
+          longitude: -43.26027778
+        -
+          name: "Grumari"
+          latitude: -23.04844
+          longitude: -43.527746
+        -
+          name: "Guadalupe"
+          latitude: -22.83722222
+          longitude: -43.37527778
+        -
           name: "Guapimirim"
           latitude: -22.58914
           longitude: -42.9753
+        -
+          name: "Guaratiba"
+          latitude: -22.9933
+          longitude: -43.57302
+        -
+          name: "Higienópolis"
+          latitude: -22.87361111
+          longitude: -43.26277778
+        -
+          name: "Honório Gurgel"
+          latitude: -22.84583333
+          longitude: -43.35722222
+        -
+          name: "Humaitá"
+          latitude: -22.957129
+          longitude: -43.202977
         -
           name: "Iguaba Grande"
           latitude: -22.83917
@@ -14809,6 +15325,22 @@
           name: "Ilha Grande"
           latitude: -23.15236
           longitude: -44.23164
+        -
+          name: "Inhaúma"
+          latitude: -22.87194
+          longitude: -43.28056
+        -
+          name: "Inhoaíba"
+          latitude: -22.91138889
+          longitude: -43.59222222
+        -
+          name: "Ipanema"
+          latitude: -22.98381944
+          longitude: -43.20452778
+        -
+          name: "Irajá"
+          latitude: -22.83444444
+          longitude: -43.32722222
         -
           name: "Itaboraí"
           latitude: -22.74444
@@ -14822,6 +15354,10 @@
           latitude: -21.38401
           longitude: -41.66728
         -
+          name: "Itanhangá"
+          latitude: -22.98694444
+          longitude: -43.305
+        -
           name: "Itaocara"
           latitude: -21.77006
           longitude: -42.07488
@@ -14834,13 +15370,77 @@
           latitude: -22.41099
           longitude: -44.57621
         -
+          name: "Jabour"
+          latitude: -22.88083333
+          longitude: -43.49222222
+        -
+          name: "Jacaré"
+          latitude: -22.89166667
+          longitude: -43.25722222
+        -
+          name: "Jacarepaguá"
+          latitude: -22.96666667
+          longitude: -43.38333333
+        -
+          name: "Jacarezinho"
+          latitude: -22.88694444
+          longitude: -43.26027778
+        -
           name: "Japeri"
           latitude: -22.64306
           longitude: -43.65333
         -
+          name: "Jardim América"
+          latitude: -22.81055556
+          longitude: -43.32333333
+        -
+          name: "Jardim Botânico"
+          latitude: -22.96333333
+          longitude: -43.22222222
+        -
+          name: "Jardim Carioca"
+          latitude: -22.80583333
+          longitude: -43.19361111
+        -
+          name: "Jardim Guanabara"
+          latitude: -22.81166667
+          longitude: -43.20361111
+        -
+          name: "Jardim Sulacap"
+          latitude: -22.89166667
+          longitude: -43.39555556
+        -
+          name: "Joá"
+          latitude: -23.00657
+          longitude: -43.29085
+        -
+          name: "Lagoa"
+          latitude: -22.97027778
+          longitude: -43.21055556
+        -
           name: "Laje do Muriaé"
           latitude: -21.23762
           longitude: -42.13269
+        -
+          name: "Lapa"
+          latitude: -22.91399
+          longitude: -43.18201
+        -
+          name: "Laranjeiras"
+          latitude: -22.93583333
+          longitude: -43.18888889
+        -
+          name: "Leblon"
+          latitude: -22.98333333
+          longitude: -43.22194444
+        -
+          name: "Leme"
+          latitude: -22.96222222
+          longitude: -43.16666667
+        -
+          name: "Lins de Vasconcelos"
+          latitude: -22.91333333
+          longitude: -43.28472222
         -
           name: "Macaé"
           latitude: -22.38484
@@ -14850,6 +15450,14 @@
           latitude: -22.02427
           longitude: -42.27369
         -
+          name: "Madureira"
+          latitude: -22.87083333
+          longitude: -43.33666667
+        -
+          name: "Magalhães Bastos"
+          latitude: -22.87222222
+          longitude: -43.4125
+        -
           name: "Magé"
           latitude: -22.6349
           longitude: -43.12056
@@ -14858,9 +15466,37 @@
           latitude: -22.95972
           longitude: -44.04056
         -
+          name: "Mangueira"
+          latitude: -22.90361111
+          longitude: -43.23888889
+        -
+          name: "Manguinhos"
+          latitude: -22.87888889
+          longitude: -43.24527778
+        -
+          name: "Maracanã"
+          latitude: -22.91388889
+          longitude: -43.22722222
+        -
+          name: "Maré"
+          latitude: -22.86333333
+          longitude: -43.24
+        -
+          name: "Marechal Hermes"
+          latitude: -22.86194444
+          longitude: -43.37083333
+        -
+          name: "Maria da Graça"
+          latitude: -22.88305556
+          longitude: -43.26388889
+        -
           name: "Maricá"
           latitude: -22.9163
           longitude: -42.82203
+        -
+          name: "Méier"
+          latitude: -22.90138889
+          longitude: -43.28222222
         -
           name: "Mendes"
           latitude: -22.54316
@@ -14877,6 +15513,10 @@
           name: "Miracema"
           latitude: -21.37442
           longitude: -42.15048
+        -
+          name: "Moneró"
+          latitude: -22.79666667
+          longitude: -43.19861111
         -
           name: "Natividade"
           latitude: -21.04222
@@ -14898,9 +15538,33 @@
           latitude: -22.75917
           longitude: -43.45111
         -
+          name: "Olaria"
+          latitude: -22.84888889
+          longitude: -43.26666667
+        -
+          name: "Osvaldo Cruz"
+          latitude: -22.87055556
+          longitude: -43.35
+        -
+          name: "Paciência"
+          latitude: -22.90972222
+          longitude: -43.6375
+        -
+          name: "Padre Miguel"
+          latitude: -22.88277778
+          longitude: -43.45083333
+        -
+          name: "Paquetá"
+          latitude: -22.75944444
+          longitude: -43.10805556
+        -
           name: "Paracambi"
           latitude: -22.60829
           longitude: -43.7084
+        -
+          name: "Parada de Lucas"
+          latitude: -22.81784
+          longitude: -43.29541
         -
           name: "Paraíba do Sul"
           latitude: -22.15847
@@ -14910,13 +15574,49 @@
           latitude: -23.21778
           longitude: -44.71306
         -
+          name: "Parque Anchieta"
+          latitude: -22.83611111
+          longitude: -43.415
+        -
+          name: "Parque Colúmbia"
+          latitude: -22.815
+          longitude: -43.34111111
+        -
           name: "Paty do Alferes"
           latitude: -22.42861
           longitude: -43.41861
         -
+          name: "Pavuna"
+          latitude: -22.80934
+          longitude: -43.35638
+        -
+          name: "Pechincha"
+          latitude: -22.93111111
+          longitude: -43.35305556
+        -
+          name: "Pedra de Guaratiba"
+          latitude: -22.99777778
+          longitude: -43.64
+        -
+          name: "Penha"
+          latitude: -22.83694444
+          longitude: -43.27777778
+        -
+          name: "Penha Circular"
+          latitude: -22.83222222
+          longitude: -43.2875
+        -
           name: "Petrópolis"
           latitude: -22.38219
           longitude: -43.15909
+        -
+          name: "Piedade"
+          latitude: -22.89305556
+          longitude: -43.3125
+        -
+          name: "Pilares"
+          latitude: -22.88055556
+          longitude: -43.29527778
         -
           name: "Pinheiral"
           latitude: -22.51278
@@ -14926,6 +15626,10 @@
           latitude: -22.62917
           longitude: -43.89806
         -
+          name: "Pitangueiras"
+          latitude: -22.8175
+          longitude: -43.18027778
+        -
           name: "Porciúncula"
           latitude: -20.96278
           longitude: -42.04083
@@ -14933,6 +15637,22 @@
           name: "Porto Real"
           latitude: -22.41972
           longitude: -44.29028
+        -
+          name: "Portuguesa"
+          latitude: -22.8
+          longitude: -43.20722222
+        -
+          name: "Praça da Bandeira"
+          latitude: -22.91138889
+          longitude: -43.21388889
+        -
+          name: "Praça Seca"
+          latitude: -22.89777778
+          longitude: -43.35222222
+        -
+          name: "Praia da Bandeira"
+          latitude: -22.81166667
+          longitude: -43.17944444
         -
           name: "Quatis"
           latitude: -22.40722
@@ -14942,13 +15662,41 @@
           latitude: -22.71611
           longitude: -43.55528
         -
+          name: "Quintino Bocaiúva"
+          latitude: -22.89527778
+          longitude: -43.32527778
+        -
           name: "Quissamã"
           latitude: -22.09574
           longitude: -41.39137
         -
+          name: "Ramos"
+          latitude: -22.85083333
+          longitude: -43.2575
+        -
+          name: "Realengo"
+          latitude: -22.88083333
+          longitude: -43.4375
+        -
+          name: "Recreio dos Bandeirantes"
+          latitude: -23.01638889
+          longitude: -43.47916667
+        -
           name: "Resende"
           latitude: -22.46889
           longitude: -44.44667
+        -
+          name: "Riachuelo"
+          latitude: -22.90277778
+          longitude: -43.25555556
+        -
+          name: "Ribeira"
+          latitude: -22.82472222
+          longitude: -43.16944444
+        -
+          name: "Ricardo de Albuquerque"
+          latitude: -22.83909
+          longitude: -43.40541
         -
           name: "Rio Bonito"
           latitude: -22.7439
@@ -14957,6 +15705,10 @@
           name: "Rio Claro"
           latitude: -22.77976
           longitude: -44.07721
+        -
+          name: "Rio Comprido"
+          latitude: -22.92328
+          longitude: -43.20447
         -
           name: "Rio das Flores"
           latitude: -22.16104
@@ -14970,13 +15722,49 @@
           latitude: -22.92008
           longitude: -43.33069
         -
+          name: "Rocha"
+          latitude: -22.89861111
+          longitude: -43.24972222
+        -
+          name: "Rocha Miranda"
+          latitude: -22.84833333
+          longitude: -43.34638889
+        -
+          name: "Rocinha"
+          latitude: -22.98861111
+          longitude: -43.24666667
+        -
+          name: "Sampaio"
+          latitude: -22.90083333
+          longitude: -43.26055556
+        -
+          name: "Santa Cruz"
+          latitude: -22.92027778
+          longitude: -43.685
+        -
           name: "Santa Maria Madalena"
           latitude: -21.95791
           longitude: -41.90903
         -
+          name: "Santíssimo"
+          latitude: -22.87944444
+          longitude: -43.52277778
+        -
           name: "Santo Antônio de Pádua"
           latitude: -21.57245
           longitude: -42.2109
+        -
+          name: "Santo Cristo"
+          latitude: -22.89865
+          longitude: -43.20133
+        -
+          name: "São Conrado"
+          latitude: -23
+          longitude: -43.26666667
+        -
+          name: "São Cristóvão"
+          latitude: -22.9
+          longitude: -43.22222222
         -
           name: "São Fidélis"
           latitude: -21.64611
@@ -14985,6 +15773,10 @@
           name: "São Francisco de Itabapoana"
           latitude: -21.38002
           longitude: -41.14905
+        -
+          name: "São Francisco Xavier"
+          latitude: -22.9033
+          longitude: -43.2433
         -
           name: "São Gonçalo"
           latitude: -22.82694
@@ -15026,6 +15818,22 @@
           latitude: -22.92
           longitude: -42.51028
         -
+          name: "Saúde"
+          latitude: -22.89444444
+          longitude: -43.18666667
+        -
+          name: "Senador Camará"
+          latitude: -22.90444444
+          longitude: -43.49166667
+        -
+          name: "Senador Vasconcelos"
+          latitude: -22.89555556
+          longitude: -43.5275
+        -
+          name: "Sepetiba"
+          latitude: -22.98333333
+          longitude: -43.7
+        -
           name: "Seropédica"
           latitude: -22.73876
           longitude: -43.70855
@@ -15042,9 +15850,33 @@
           latitude: -22.79184
           longitude: -42.71941
         -
+          name: "Tanque"
+          latitude: -22.9161
+          longitude: -43.3558
+        -
+          name: "Taquara"
+          latitude: -22.9222
+          longitude: -43.3881
+        -
+          name: "Tauá"
+          latitude: -22.7975
+          longitude: -43.1856
+        -
           name: "Teresópolis"
           latitude: -22.31349
           longitude: -42.87414
+        -
+          name: "Tijuca"
+          latitude: -22.9283
+          longitude: -43.23995
+        -
+          name: "Todos os Santos"
+          latitude: -22.8953
+          longitude: -43.285
+        -
+          name: "Tomás Coelho"
+          latitude: -22.8667
+          longitude: -43.3061
         -
           name: "Trajano de Moraes"
           latitude: -22.15204
@@ -15054,21 +15886,89 @@
           latitude: -22.12121
           longitude: -43.06617
         -
+          name: "Turiaçú"
+          latitude: -22.8614
+          longitude: -43.3439
+        -
+          name: "Urca"
+          latitude: -22.9489
+          longitude: -43.1656
+        -
           name: "Valença"
           latitude: -22.2402
           longitude: -43.87843
+        -
+          name: "Vargem Grande"
+          latitude: -22.9761
+          longitude: -43.4942
+        -
+          name: "Vargem Pequena"
+          latitude: -22.9806
+          longitude: -43.4636
         -
           name: "Varre-Sai"
           latitude: -20.89839
           longitude: -41.81982
         -
+          name: "Vasco da Gama"
+          latitude: -22.89277778
+          longitude: -43.22555556
+        -
           name: "Vassouras"
           latitude: -22.35995
           longitude: -43.59809
         -
+          name: "Vaz Lobo"
+          latitude: -22.8592
+          longitude: -43.3289
+        -
+          name: "Vicente de Carvalho"
+          latitude: -22.8569
+          longitude: -43.3172
+        -
+          name: "Vidigal"
+          latitude: -22.9947
+          longitude: -43.2386
+        -
+          name: "Vigário Geral"
+          latitude: -22.8075
+          longitude: -43.3103
+        -
+          name: "Vila da Penha"
+          latitude: -22.8431
+          longitude: -43.31
+        -
+          name: "Vila Isabel"
+          latitude: -22.9156
+          longitude: -43.2486
+        -
+          name: "Vila Kennedy"
+          latitude: -22.8561
+          longitude: -43.4861
+        -
+          name: "Vila Kosmos"
+          latitude: -22.8536
+          longitude: -43.3036
+        -
+          name: "Vila Militar"
+          latitude: -22.865
+          longitude: -43.4028
+        -
+          name: "Vila Valqueire"
+          latitude: -22.8897
+          longitude: -43.3669
+        -
+          name: "Vista Alegre"
+          latitude: -22.829
+          longitude: -43.314
+        -
           name: "Volta Redonda"
           latitude: -22.52306
           longitude: -44.10417
+        -
+          name: "Zumbi"
+          latitude: -22.82111111
+          longitude: -43.17555556
     -
       name: "Rio Grande do Norte"
       native: "Rio Grande do Norte"
@@ -15091,6 +15991,10 @@
           name: "Afonso Bezerra"
           latitude: -5.43183
           longitude: -36.65619
+        -
+          name: "Agrovila do PA Quilombo dos Palmares"
+          latitude: -5.37405
+          longitude: -35.73825
         -
           name: "Água Nova"
           latitude: -6.21312
@@ -15128,10 +16032,6 @@
           latitude: -6.19444
           longitude: -35.16028
         -
-          name: "Augusto Severo"
-          latitude: -5.90516
-          longitude: -37.30121
-        -
           name: "Baía Formosa"
           latitude: -6.43006
           longitude: -35.0505
@@ -15148,6 +16048,10 @@
           latitude: -5.63426
           longitude: -35.81702
         -
+          name: "Boa Cica"
+          latitude: -5.28132
+          longitude: -35.56673
+        -
           name: "Boa Saúde"
           latitude: -6.15714
           longitude: -35.61758
@@ -15159,6 +16063,10 @@
           name: "Bom Jesus"
           latitude: -6.00882
           longitude: -35.58384
+        -
+          name: "Boqueirão Vila 1"
+          latitude: -5.23783
+          longitude: -35.58586
         -
           name: "Brejinho"
           latitude: -6.19083
@@ -15175,6 +16083,14 @@
           name: "Caicó"
           latitude: -6.45833
           longitude: -37.09778
+        -
+          name: "Cajueiro"
+          latitude: -5.15212
+          longitude: -35.51688
+        -
+          name: "Campo Grande"
+          latitude: -5.90516
+          longitude: -37.30121
         -
           name: "Campo Grande"
           latitude: -5.8972207
@@ -15207,6 +16123,10 @@
           name: "Cerro Corá"
           latitude: -6.04556
           longitude: -36.34583
+        -
+          name: "Colônia Agrícola de Punaú"
+          latitude: -5.35184
+          longitude: -35.42204
         -
           name: "Coronel Ezequiel"
           latitude: -6.31992
@@ -15364,6 +16284,10 @@
           latitude: -6.00816
           longitude: -35.82312
         -
+          name: "Lagoa do Sal"
+          latitude: -5.15052
+          longitude: -35.5397
+        -
           name: "Lagoa Nova"
           latitude: -6.1102
           longitude: -36.54607
@@ -15423,6 +16347,10 @@
           name: "Monte Alegre"
           latitude: -5.88972
           longitude: -36.30139
+        -
+          name: "Monte Alegre"
+          latitude: -6.06777778
+          longitude: -35.33194444
         -
           name: "Monte das Gameleiras"
           latitude: -6.43448
@@ -15552,6 +16480,10 @@
           latitude: -5.38232
           longitude: -35.38379
         -
+          name: "Rio do Fogo"
+          latitude: -5.27485
+          longitude: -35.382392
+        -
           name: "Rodolfo Fernandes"
           latitude: -5.85656
           longitude: -38.09336
@@ -15563,6 +16495,10 @@
           name: "Santa Cruz"
           latitude: -6.22944
           longitude: -36.02278
+        -
+          name: "Santa Luzia"
+          latitude: -5.31093
+          longitude: -35.47519
         -
           name: "Santa Maria"
           latitude: -5.84531
@@ -15619,6 +16555,10 @@
           name: "São Miguel"
           latitude: -5.46667
           longitude: -35.36667
+        -
+          name: "São Miguel"
+          latitude: -6.21194444
+          longitude: -38.49694444
         -
           name: "São Miguel do Gostoso"
           latitude: -5.18658
@@ -15719,6 +16659,10 @@
           name: "Touros"
           latitude: -5.26111
           longitude: -35.60459
+        -
+          name: "Touros"
+          latitude: -5.20016
+          longitude: -35.457325
         -
           name: "Triunfo Potiguar"
           latitude: -5.94356
@@ -16394,6 +17338,10 @@
           latitude: -28.06111
           longitude: -50.93833
         -
+          name: "Estrela"
+          latitude: -29.50194444
+          longitude: -51.96583333
+        -
           name: "Estrela Velha"
           latitude: -29.2236
           longitude: -53.17076
@@ -16811,8 +17759,8 @@
           longitude: -52.63569
         -
           name: "Morro Reuter"
-          latitude: -29.51567
-          longitude: -51.01861
+          latitude: -29.53777778
+          longitude: -51.08083333
         -
           name: "Mostardas"
           latitude: -30.92226
@@ -16830,7 +17778,7 @@
           latitude: -28.31235
           longitude: -51.78652
         -
-          name: "Não Me Toque"
+          name: "Não-Me-Toque"
           latitude: -28.45917
           longitude: -52.82083
         -
@@ -17957,8 +18905,8 @@
           longitude: -63.12648
         -
           name: "São Miguel do Guaporé"
-          latitude: -11.70783
-          longitude: -62.93532
+          latitude: -11.6936
+          longitude: -62.7114
         -
           name: "Seringueiras"
           latitude: -11.92491
@@ -18259,6 +19207,10 @@
           name: "Braço do Norte"
           latitude: -28.275
           longitude: -49.16556
+        -
+          name: "Braço do Norte"
+          latitude: -28.2763
+          longitude: -49.1657
         -
           name: "Braço do Trombudo"
           latitude: -27.37888
@@ -18892,6 +19844,10 @@
           latitude: -27.34845
           longitude: -51.88687
         -
+          name: "Pescaria Brava"
+          latitude: -28.38333333
+          longitude: -48.88333333
+        -
           name: "Petrolândia"
           latitude: -27.53735
           longitude: -49.67274
@@ -19131,6 +20087,10 @@
           name: "São José"
           latitude: -28.21171
           longitude: -49.1632
+        -
+          name: "São José"
+          latitude: -27.615
+          longitude: -48.62777778
         -
           name: "São José do Cedro"
           latitude: -26.48127
@@ -19481,6 +20441,14 @@
           name: "Araras"
           latitude: -22.35694
           longitude: -47.38417
+        -
+          name: "Arcadas"
+          latitude: -22.712785
+          longitude: -46.812639
+        -
+          name: "Arcadas"
+          latitude: -22.72333
+          longitude: -46.84528
         -
           name: "Arco-Íris"
           latitude: -21.74342
@@ -20006,15 +20974,11 @@
           latitude: -20.94301
           longitude: -48.85819
         -
-          name: "Embu"
+          name: "Embu das Artes"
           latitude: -23.64889
           longitude: -46.85222
         -
-          name: "Embu das Artes"
-          latitude: -23.64664
-          longitude: -46.85386
-        -
-          name: "Embu Guaçu"
+          name: "Embu-Guaçu"
           latitude: -23.83222
           longitude: -46.81139
         -
@@ -20490,6 +21454,14 @@
           latitude: -23.56675
           longitude: -46.66439
         -
+          name: "Jardim Presidente Dutra"
+          latitude: -23.451596
+          longitude: -46.440188
+        -
+          name: "Jardim Presidente Dutra"
+          latitude: -23.43111
+          longitude: -46.42639
+        -
           name: "Jardinópolis"
           latitude: -21.01778
           longitude: -47.76389
@@ -20513,6 +21485,14 @@
           name: "João Ramalho"
           latitude: -22.2444
           longitude: -50.78747
+        -
+          name: "Joaquim Egídio"
+          latitude: -22.88778
+          longitude: -46.94306
+        -
+          name: "Joaquim Egídio"
+          latitude: -22.887337
+          longitude: -46.94338
         -
           name: "José Bonifácio"
           latitude: -21.08986
@@ -20706,7 +21686,7 @@
           latitude: -24.28139
           longitude: -47.45972
         -
-          name: "Mirandopólis"
+          name: "Mirandópolis"
           latitude: -21.13361
           longitude: -51.10167
         -
@@ -21686,6 +22666,14 @@
           latitude: -23.50167
           longitude: -47.45806
         -
+          name: "Souzas"
+          latitude: -22.87917
+          longitude: -46.96444
+        -
+          name: "Souzas"
+          latitude: -22.877954
+          longitude: -46.965088
+        -
           name: "Sud Mennucci"
           latitude: -20.6186
           longitude: -50.88011
@@ -22414,7 +23402,7 @@
           latitude: -12.09878
           longitude: -47.27047
         -
-          name: "Couto de Magalhães"
+          name: "Couto Magalhães"
           latitude: -8.50138
           longitude: -49.17287
         -
@@ -22754,7 +23742,7 @@
           latitude: -5.25181
           longitude: -48.34602
         -
-          name: "São Valério da Natividade"
+          name: "São Valério"
           latitude: -11.86029
           longitude: -48.13995
         -

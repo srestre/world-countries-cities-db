@@ -17,10 +17,10 @@ INSERT INTO countries (id, name, name_es, iso2, iso3, region, region_es, subregi
 
 INSERT INTO states (id, name, native, country_id, country_code, state_code, type, type_es, latitude, longitude) VALUES
 (4651, 'Central Singapore', 'Central Singapore', 199, 'SG', '01', 'district', 'distrito', 1.2884, 103.8535),
-(4649, 'North East', 'North East', 199, 'SG', '02', 'district', 'distrito', 5.3341186, 100.2761077),
+(4649, 'North East', 'North East', 199, 'SG', '02', 'district', 'distrito', 1.36944, 103.947),
 (4653, 'North West', 'North West', 199, 'SG', '03', 'district', 'distrito', 1.4509382, 103.7849519),
 (4650, 'South East', 'South East', 199, 'SG', '04', 'district', 'distrito', 1.3352329, 103.9598931),
-(4652, 'South West', 'South West', 199, 'SG', '05', 'district', 'distrito', 5.2883389, 100.2815099);
+(4652, 'South West', 'South West', 199, 'SG', '05', 'district', 'distrito', 1.31666667, 103.71666667);
 
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (153462, 'Bukit Timah', 4651, 199, 1.3294, 103.8021),

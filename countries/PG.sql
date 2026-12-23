@@ -41,6 +41,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (81029, 'Arawa', 4831, 171, -6.22977, 155.56598),
+(165440, 'Buka', 4831, 171, -5.43261, 154.67098),
 (81033, 'Central Bougainville', 4831, 171, -6.22806, 155.56583),
 (81063, 'Kieta', 4831, 171, -6.21462, 155.63251),
 (81091, 'North Bougainville', 4831, 171, -5.42194, 154.67278),
@@ -60,6 +61,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (81069, 'Kokopo', 4834, 171, -4.4, 152.28333),
 (81098, 'Pomio', 4834, 171, -5.5, 151.33333),
 (81102, 'Rabaul', 4834, 171, -4.18333, 152.16667),
+(165439, 'Wewak', 5228, 171, -3.54964, 143.63229),
 (81036, 'Daulo', 4845, 171, -5.98333, 145.23333),
 (81042, 'Goroka', 4845, 171, -6.05, 145.38333),
 (81045, 'Henganofi', 4845, 171, -6.21667, 145.66667),
@@ -74,7 +76,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (81100, 'Porgera', 4848, 171, -5.463, 143.148),
 (81122, 'Wabag', 4848, 171, -5.33333, 143.65),
 (81123, 'Wapenamanda', 4848, 171, -5.66667, 143.91667),
-(81061, 'Kerema', 4839, 171, -7.796, 146.093),
+(81061, 'Kerema', 4839, 171, -7.96028, 145.77278),
 (81064, 'Kikori', 4839, 171, -7.25, 144.33333),
 (81070, 'Komo Margarima', 4833, 171, -6.11667, 143),
 (81072, 'Koroba-Lake Kopiago', 4833, 171, -5.41667, 142.5),
@@ -96,7 +98,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (81066, 'Kiriwina Goodenough', 4849, 171, -8.48333, 151.06667),
 (81105, 'Samarai', 4849, 171, -10.61038, 150.66207),
 (81106, 'Samarai Murua', 4849, 171, -10.49636, 150.54703),
-(81032, 'Bulolo', 4835, 171, -7.41667, 146.75),
+(81032, 'Bulolo', 4835, 171, -7.2036, 146.64014),
 (81039, 'Finschhafen', 4835, 171, -6.41667, 147.5),
 (81046, 'Huon Gulf', 4835, 171, -7.18333, 146.95),
 (81052, 'Kabwum', 4835, 171, -6.08333, 147),

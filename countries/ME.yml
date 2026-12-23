@@ -255,7 +255,10 @@
       latitude: 42.925657
       longitude: 19.9829219
       cities:
-        []
+        -
+          name: "Petnjica"
+          latitude: 42.90966
+          longitude: 19.96364
     -
       name: "Plav"
       native: "Игра"

@@ -26,6 +26,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (130637, 'Lakatoro', 4775, 237, -16.09992, 167.41636),
 (130639, 'Norsup', 4775, 237, -16.06536, 167.39714),
+(165853, 'Saratamata', 4773, 237, -15.28625, 167.99125),
 (130638, 'Luganville', 4776, 237, -15.51989, 167.16235),
 (130640, 'Port-Olry', 4776, 237, -15.04175, 167.07265),
 (130641, 'Port-Vila', 4774, 237, -17.73648, 168.31366),

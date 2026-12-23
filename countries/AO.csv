@@ -1,11 +1,13 @@
 country_iso2,country_name,country_name_es,region,region_es,subregion,subregion_es,state_code,state_name,state_type,state_type_es,city_name,latitude,longitude
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Ambriz,-7.8574,13.1251
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Bula Atumba,-7.3117,14.3147
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Canacassala,-8.16263,14.11663
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Caxito,-8.57848,13.66425
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Dande,-8.1133,13.7652
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Muxima,-9.5879,13.5251
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Nambuangongo,-8.5656,13.6572
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Pango Aluquém,-8.5544,13.5815
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Piri,-8.53412,14.43555
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGO,Bengo,province,provincia,Úcua,-8.6724,13.6829
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Baía Farta,-12.5766,13.4776
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Balombo,-12.9046,13.5959
@@ -17,19 +19,26 @@ AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,provi
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Cubal,-12.5885,14.4267
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Ganda,-12.6825,14.4233
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Lobito,-12.3644,13.53601
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,BGU,Benguela,province,provincia,Sumbe,-11.2061,13.8448
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BIE,Bié,province,provincia,Camacupa,-12.01667,17.48333
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BIE,Bié,province,provincia,Catabola,-12.15,17.28333
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BIE,Bié,province,provincia,Chissamba,-12.16667,17.33333
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,BIE,Bié,province,provincia,Cuito,-12.38333,16.93333
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CAB,Cabinda,province,provincia,Buco Zau,-4.76667,12.55
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,CAB,Cabinda,province,provincia,Cabinda,-5.55,12.2
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,CCU,Cuando Cubango,province,provincia,Menongue,-14.6585,17.69099
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza,province,provincia,Quibala,-10.73366,14.97995
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza,province,provincia,Sumbe,-11.20605,13.84371
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza,province,provincia,Uacu Cungo,-11.35669,15.11719
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CAB,Cabinda,province,provincia,Cacongo,-5.23864,12.14428
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUB,Cuando,province,provincia,,,
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,CNO,Cuanza Norte,province,provincia,Camabatela,-8.18812,15.37495
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CNO,Cuanza Norte,province,provincia,Dondo,-9.68456,14.42788
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,CNO,Cuanza Norte,province,provincia,N’dalatando,-9.29782,14.91162
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Gabela,-10.85147,14.37993
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Porto Amboim,-10.73251,13.76844
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Quibala,-10.73366,14.97995
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Sumbe,-11.20605,13.84371
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Sumbe,-11.2061,13.8448
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CUS,Cuanza Sul,province,provincia,Uacu Cungo,-11.35669,15.11719
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CBG,Cubango,province,provincia,Menongue,-14.6585,17.69099
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,CNN,Cunene,province,provincia,Ondjiva,-17.06667,15.73333
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,CNN,Cunene,province,provincia,Xangongo,-16.7444,14.97494
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,HUA,Huambo,province,provincia,Caála,-12.8525,15.56056
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,HUA,Huambo,province,provincia,Chela,-12.30261,15.43358
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,HUA,Huambo,province,provincia,Huambo,-12.77611,15.73917
@@ -54,7 +63,10 @@ AO,Angola,Angola,Africa,África,Middle Africa,África Central,LUA,Luanda,provinc
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LUA,Luanda,province,provincia,Luanda,-8.83682,13.23432
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LUA,Luanda,province,provincia,Talatona,-8.8957,13.1943
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LUA,Luanda,province,provincia,Viana,-8.9021,13.2861
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,LNO,Lunda Norte,province,provincia,Cafunfo,-8.7672,17.99572
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,LNO,Lunda Norte,province,provincia,Dundo,-7.36643,20.81557
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LNO,Lunda Norte,province,provincia,Lucapa,-8.68337,20.27045
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,LNO,Lunda Norte,province,provincia,Nzaji,-7.68896,21.36201
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LSU,Lunda Sul,province,provincia,Cazaji,-11.06715,20.70148
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,LSU,Lunda Sul,province,provincia,Saurimo,-9.66078,20.39155
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,MAL,Malanje,province,provincia,Malanje,-9.54015,16.34096
@@ -70,4 +82,4 @@ AO,Angola,Angola,Africa,África,Middle Africa,África Central,NAM,Namibe,provinc
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,UIG,Uíge,province,provincia,Uíge,-7.60874,15.06131
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,ZAI,Zaire,province,provincia,Mbanza Congo,-6.26703,14.2401
 AO,Angola,Angola,Africa,África,Middle Africa,África Central,ZAI,Zaire,province,provincia,N'zeto,-7.23116,12.8666
-AO,Angola,Angola,Africa,África,Middle Africa,África Central,ZAI,Zaire,province,provincia,Soio,-6.1349,12.36894
+AO,Angola,Angola,Africa,África,Middle Africa,África Central,ZAI,Zaire,province,provincia,Soyo,-6.1349,12.36894

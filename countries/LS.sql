@@ -30,7 +30,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (66574, 'Teyateyaneng', 3030, 122, -29.14719, 27.74895),
 (66564, 'Butha-Buthe', 3029, 122, -28.76659, 28.24937),
-(66565, 'Leribe', 3026, 122, -28.87185, 28.04501),
+(66565, 'Hlotse', 3026, 122, -28.87185, 28.04501),
 (66567, 'Maputsoe', 3026, 122, -28.8866, 27.89915),
 (66566, 'Mafeteng', 3022, 122, -29.82299, 27.23744),
 (66568, 'Maseru', 3028, 122, -29.31667, 27.48333),

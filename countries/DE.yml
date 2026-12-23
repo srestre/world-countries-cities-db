@@ -258,6 +258,10 @@
           latitude: 47.55371
           longitude: 7.94612
         -
+          name: "Bad Saulgau"
+          latitude: 48.01676
+          longitude: 9.50064
+        -
           name: "Bad Schussenried"
           latitude: 48.00468
           longitude: 9.65741
@@ -2922,10 +2926,6 @@
           latitude: 47.94371
           longitude: 9.10833
         -
-          name: "Saulgau"
-          latitude: 48.01676
-          longitude: 9.50064
-        -
           name: "Schallstadt"
           latitude: 47.95855
           longitude: 7.75755
@@ -3202,7 +3202,7 @@
           latitude: 48.6909
           longitude: 10.06382
         -
-          name: "Steinheim am der Murr"
+          name: "Steinheim an der Murr"
           latitude: 48.96821
           longitude: 9.27708
         -
@@ -4131,6 +4131,10 @@
           name: "Atting"
           latitude: 48.89412
           longitude: 12.48776
+        -
+          name: "Au"
+          latitude: 47.46258
+          longitude: 10.28342
         -
           name: "Au in der Hallertau"
           latitude: 48.55838
@@ -7820,6 +7824,10 @@
           latitude: 48.09322
           longitude: 11.46561
         -
+          name: "Neusäß"
+          latitude: 48.39249
+          longitude: 10.83333
+        -
           name: "Neuschönau"
           latitude: 48.88419
           longitude: 13.47576
@@ -9016,7 +9024,7 @@
           latitude: 50.31673
           longitude: 10.35769
         -
-          name: "Sachsen"
+          name: "Sachsen bei Ansbach"
           latitude: 49.28999
           longitude: 10.65971
         -
@@ -10882,10 +10890,6 @@
           latitude: 52.52437
           longitude: 13.41053
         -
-          name: "Berlin Köpenick"
-          latitude: 52.44254
-          longitude: 13.58228
-        -
           name: "Berlin Treptow"
           latitude: 52.49376
           longitude: 13.44469
@@ -11043,8 +11047,8 @@
           longitude: 13.22758
         -
           name: "Köpenick"
-          latitude: 52.4455
-          longitude: 13.57455
+          latitude: 52.44254
+          longitude: 13.58228
         -
           name: "Kreuzberg"
           latitude: 52.49973
@@ -13214,13 +13218,13 @@
           latitude: 51.01667
           longitude: 9.93333
         -
-          name: "Neu Isenburg"
-          latitude: 50.04832
-          longitude: 8.69406
-        -
           name: "Neu-Anspach"
           latitude: 50.31667
           longitude: 8.5
+        -
+          name: "Neu-Isenburg"
+          latitude: 50.04832
+          longitude: 8.69406
         -
           name: "Neuental"
           latitude: 51
@@ -14040,6 +14044,10 @@
           latitude: 53.33583
           longitude: 9.96154
         -
+          name: "Bensersiel"
+          latitude: 53.672967
+          longitude: 7.576333
+        -
           name: "Berge"
           latitude: 52.62326
           longitude: 7.7455
@@ -14275,6 +14283,10 @@
           name: "Burgdorf"
           latitude: 52.44628
           longitude: 10.0064
+        -
+          name: "Burhave"
+          latitude: 53.5744
+          longitude: 8.3625
         -
           name: "Butjadingen"
           latitude: 53.54722
@@ -17872,6 +17884,10 @@
           latitude: 51.58333
           longitude: 8.16667
         -
+          name: "Bad Wünnenberg"
+          latitude: 51.52002
+          longitude: 8.69934
+        -
           name: "Baesweiler"
           latitude: 50.90964
           longitude: 6.18874
@@ -17932,7 +17948,7 @@
           latitude: 52.03333
           longitude: 8.53333
         -
-          name: "Bilderstoeckchen"
+          name: "Bilderstöckchen"
           latitude: 50.96983
           longitude: 6.92997
         -
@@ -19444,10 +19460,6 @@
           latitude: 51.28195
           longitude: 7.03821
         -
-          name: "Wünnenberg"
-          latitude: 51.52002
-          longitude: 8.69934
-        -
           name: "Wuppertal"
           latitude: 51.25627
           longitude: 7.14816
@@ -19460,7 +19472,7 @@
           latitude: 51.65877
           longitude: 6.45297
         -
-          name: "Zulpich"
+          name: "Zülpich"
           latitude: 50.69447
           longitude: 6.65414
     -
@@ -27880,6 +27892,10 @@
           latitude: 51.41556
           longitude: 10.76454
         -
+          name: "Kleinschmalkalden"
+          latitude: 50.79631
+          longitude: 10.47489
+        -
           name: "Kleinwenden"
           latitude: 51.41611
           longitude: 10.65902
@@ -28159,10 +28175,6 @@
           name: "Oßmanstedt"
           latitude: 51.01815
           longitude: 11.42746
-        -
-          name: "Pappenheim"
-          latitude: 50.79631
-          longitude: 10.47489
         -
           name: "Plaue"
           latitude: 50.77835

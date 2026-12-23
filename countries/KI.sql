@@ -17,7 +17,7 @@ INSERT INTO countries (id, name, name_es, iso2, iso3, region, region_es, subregi
 
 INSERT INTO states (id, name, native, country_id, country_code, state_code, type, type_es, latitude, longitude) VALUES
 (1831, 'Gilbert', 'Gilbert', 114, 'KI', 'G', 'island', 'isla', -1.2394556, 175.2969455),
-(1832, 'Line', 'Line', 114, 'KI', 'L', 'island', 'isla', 1.3589779, 172.9311202),
+(1832, 'Line', 'Line', 114, 'KI', 'L', 'island', 'isla', 1.942, -157.474),
 (1830, 'Phoenix', 'Phoenix', 114, 'KI', 'P', 'island', 'isla', -3.7213444, -170.7117052);
 
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES

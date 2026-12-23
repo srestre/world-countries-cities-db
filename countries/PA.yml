@@ -116,8 +116,8 @@
       iso3166_2: "PA-4"
       type: "province"
       type_es: "provincia"
-      latitude: 9.0287351
-      longitude: -79.6223869
+      latitude: 8.42972222
+      longitude: -82.43
       cities:
         -
           name: "Alanje"
@@ -1756,10 +1756,6 @@
           latitude: 9.08916
           longitude: -79.52809
         -
-          name: "Lídice"
-          latitude: 8.74869
-          longitude: -79.90974
-        -
           name: "Los Lotes"
           latitude: 9.12425
           longitude: -79.28929
@@ -1776,7 +1772,7 @@
           latitude: 9.07937
           longitude: -79.28997
         -
-          name: "Panamá"
+          name: "Panama City"
           latitude: 8.9936
           longitude: -79.51973
         -
@@ -1973,6 +1969,10 @@
           name: "Las Uvas"
           latitude: 8.45937
           longitude: -80.00075
+        -
+          name: "Lídice"
+          latitude: 8.74869
+          longitude: -79.90974
         -
           name: "Los Llanitos"
           latitude: 8.59787
@@ -2336,7 +2336,7 @@
           latitude: 8.14011
           longitude: -81.08663
         -
-          name: "Santa Fé"
+          name: "Santa Fe"
           latitude: 8.51063
           longitude: -81.07802
         -

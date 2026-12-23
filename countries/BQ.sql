@@ -23,9 +23,9 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (150058, 'Boven Bolivia', 5086, 155, 12.1819, -68.2181),
 (150059, 'Dorp Tera Kora', 5086, 155, 12.13333, -68.26667),
-(150060, 'Oranjestad', 5086, 155, 17.48333333, -62.98333333),
 (150061, 'Rincon', 5086, 155, 12.23833333, -68.3325),
 (150062, 'St. Johns', 5086, 155, 17.6210075, -63.2431683),
-(150063, 'The Bottom', 5086, 155, 17.62611111, -63.24916667),
-(150064, 'Windwardside', 5086, 155, 17.62864, -63.23136),
-(150065, 'Zion''s Hill', 5086, 155, 17.643, -63.22649);
+(150065, 'Zion''s Hill', 5086, 155, 17.643, -63.22649),
+(150063, 'The Bottom', 5087, 155, 17.62611111, -63.24916667),
+(150064, 'Windwardside', 5087, 155, 17.62864, -63.23136),
+(150060, 'Oranjestad', 5088, 155, 17.48333333, -62.98333333);

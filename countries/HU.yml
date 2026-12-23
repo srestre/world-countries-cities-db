@@ -46,10 +46,6 @@
           latitude: 46.12648
           longitude: 19.3326
         -
-          name: "Bácsalmási Járás"
-          latitude: 46.10167
-          longitude: 19.33063
-        -
           name: "Bácsbokod"
           latitude: 46.125
           longitude: 19.15621
@@ -57,10 +53,6 @@
           name: "Baja"
           latitude: 46.18299
           longitude: 18.95307
-        -
-          name: "Bajai Járás"
-          latitude: 46.14507
-          longitude: 19.01359
         -
           name: "Ballószög"
           latitude: 46.86216
@@ -146,10 +138,6 @@
           latitude: 46.29861
           longitude: 19.32583
         -
-          name: "Jánoshalmai Járás"
-          latitude: 46.28283
-          longitude: 19.31742
-        -
           name: "Jászszentlászló"
           latitude: 46.56685
           longitude: 19.76065
@@ -158,10 +146,6 @@
           latitude: 46.52981
           longitude: 18.97283
         -
-          name: "Kalocsai Járás"
-          latitude: 46.55646
-          longitude: 19.04211
-        -
           name: "Katymár"
           latitude: 46.03398
           longitude: 19.20935
@@ -169,14 +153,6 @@
           name: "Kecel"
           latitude: 46.52528
           longitude: 19.25194
-        -
-          name: "Kecskemét"
-          latitude: 46.90618
-          longitude: 19.69128
-        -
-          name: "Kecskeméti Járás"
-          latitude: 46.88283
-          longitude: 19.58701
         -
           name: "Kelebia"
           latitude: 46.1968
@@ -190,33 +166,17 @@
           latitude: 46.62139
           longitude: 19.28528
         -
-          name: "Kiskőrösi Járás"
-          latitude: 46.63309
-          longitude: 19.33726
-        -
           name: "Kiskunfélegyháza"
           latitude: 46.71213
           longitude: 19.84458
-        -
-          name: "Kiskunfélegyházi Járás"
-          latitude: 46.65721
-          longitude: 19.77006
         -
           name: "Kiskunhalas"
           latitude: 46.43402
           longitude: 19.48479
         -
-          name: "Kiskunhalasi Járás"
-          latitude: 46.35832
-          longitude: 19.53067
-        -
           name: "Kiskunmajsa"
           latitude: 46.49028
           longitude: 19.74
-        -
-          name: "Kiskunmajsai Járás"
-          latitude: 46.49608
-          longitude: 19.72316
         -
           name: "Kisszállás"
           latitude: 46.28009
@@ -229,10 +189,6 @@
           name: "Kunszentmiklós"
           latitude: 47.02699
           longitude: 19.12575
-        -
-          name: "Kunszentmiklósi Járás"
-          latitude: 46.9481
-          longitude: 19.15563
         -
           name: "Lajosmizse"
           latitude: 47.02133
@@ -314,10 +270,6 @@
           latitude: 46.93261
           longitude: 20.10349
         -
-          name: "Tiszakécskei Járás"
-          latitude: 46.86013
-          longitude: 19.97298
-        -
           name: "Tompa"
           latitude: 46.20605
           longitude: 19.5391
@@ -348,10 +300,6 @@
           latitude: 45.96722
           longitude: 18.51833
         -
-          name: "Bólyi Járás"
-          latitude: 45.98075
-          longitude: 18.48449
-        -
           name: "Bükkösd"
           latitude: 46.10751
           longitude: 17.9882
@@ -364,10 +312,6 @@
           latitude: 45.85002
           longitude: 18.23668
         -
-          name: "Hegyháti Járás"
-          latitude: 46.27247
-          longitude: 18.13758
-        -
           name: "Hidas"
           latitude: 46.2568
           longitude: 18.4954
@@ -379,10 +323,6 @@
           name: "Komló"
           latitude: 46.19278
           longitude: 18.26494
-        -
-          name: "Komlói Járás"
-          latitude: 46.22019
-          longitude: 18.2862
         -
           name: "Kozármisleny"
           latitude: 46.02967
@@ -404,25 +344,9 @@
           latitude: 45.9902
           longitude: 18.68621
         -
-          name: "Mohácsi Járás"
-          latitude: 46.02004
-          longitude: 18.68
-        -
-          name: "Pécs"
-          latitude: 46.08333
-          longitude: 18.23333
-        -
-          name: "Pécsi Járás"
-          latitude: 46.0799
-          longitude: 18.25253
-        -
           name: "Pécsvárad"
           latitude: 46.16033
           longitude: 18.42321
-        -
-          name: "Pécsváradi Járás"
-          latitude: 46.16782
-          longitude: 18.45456
         -
           name: "Pellérd"
           latitude: 46.03438
@@ -436,17 +360,9 @@
           latitude: 45.87247
           longitude: 17.84711
         -
-          name: "Sellyei Járás"
-          latitude: 45.86955
-          longitude: 17.89827
-        -
           name: "Siklós"
           latitude: 45.85499
           longitude: 18.29752
-        -
-          name: "Siklósi Járás"
-          latitude: 45.84981
-          longitude: 18.31052
         -
           name: "Szászvár"
           latitude: 46.27673
@@ -456,17 +372,9 @@
           latitude: 46.04016
           longitude: 17.98719
         -
-          name: "Szentlőrinci Járás"
-          latitude: 46.04694
-          longitude: 18.01528
-        -
           name: "Szigetvár"
           latitude: 46.04865
           longitude: 17.80554
-        -
-          name: "Szigetvári Járás"
-          latitude: 46.07336
-          longitude: 17.80391
         -
           name: "Vajszló"
           latitude: 45.85957
@@ -493,18 +401,6 @@
           name: "Békés"
           latitude: 46.76667
           longitude: 21.13333
-        -
-          name: "Békéscsaba"
-          latitude: 46.68333
-          longitude: 21.1
-        -
-          name: "Békéscsabai Járás"
-          latitude: 46.68133
-          longitude: 21.07413
-        -
-          name: "Békési Járás"
-          latitude: 46.83317
-          longitude: 21.1
         -
           name: "Békéssámson"
           latitude: 46.41667
@@ -554,17 +450,9 @@
           latitude: 46.93333
           longitude: 20.83333
         -
-          name: "Gyomaendrődi Járás"
-          latitude: 46.98216
-          longitude: 20.84851
-        -
           name: "Gyula"
           latitude: 46.65
           longitude: 21.28333
-        -
-          name: "Gyulai Járás"
-          latitude: 46.58626
-          longitude: 21.22454
         -
           name: "Kaszaper"
           latitude: 46.46667
@@ -622,10 +510,6 @@
           latitude: 46.4
           longitude: 20.91667
         -
-          name: "Mezőkovácsházai Járás"
-          latitude: 46.40888
-          longitude: 21.00318
-        -
           name: "Nagyszénás"
           latitude: 46.68333
           longitude: 20.66667
@@ -638,10 +522,6 @@
           latitude: 46.56667
           longitude: 20.66667
         -
-          name: "Orosházi Járás"
-          latitude: 46.56355
-          longitude: 20.73357
-        -
           name: "Pusztaföldvár"
           latitude: 46.53333
           longitude: 20.8
@@ -650,10 +530,6 @@
           latitude: 46.75
           longitude: 21.38333
         -
-          name: "Sarkadi Járás"
-          latitude: 46.86154
-          longitude: 21.44875
-        -
           name: "Szabadkígyós"
           latitude: 46.61667
           longitude: 21.1
@@ -661,14 +537,6 @@
           name: "Szarvas"
           latitude: 46.86667
           longitude: 20.55
-        -
-          name: "Szarvasi Járás"
-          latitude: 46.82891
-          longitude: 20.63707
-        -
-          name: "Szeghalmi Járás"
-          latitude: 47
-          longitude: 21.17
         -
           name: "Szeghalom"
           latitude: 47.03333
@@ -695,7 +563,10 @@
       latitude: 46.6798003
       longitude: 21.0985425
       cities:
-        []
+        -
+          name: "Békéscsaba"
+          latitude: 46.68333
+          longitude: 21.1
     -
       name: "Borsod-Abaúj-Zemplén"
       native: "Borsod-Abaúj-Zemplén"
@@ -751,17 +622,9 @@
           latitude: 48.25561
           longitude: 21.89195
         -
-          name: "Cigándi Járás"
-          latitude: 48.30338
-          longitude: 21.87651
-        -
           name: "Edelény"
           latitude: 48.3
           longitude: 20.73333
-        -
-          name: "Edelényi Járás"
-          latitude: 48.40864
-          longitude: 20.77506
         -
           name: "Emőd"
           latitude: 47.93333
@@ -770,10 +633,6 @@
           name: "Encs"
           latitude: 48.33333
           longitude: 21.13333
-        -
-          name: "Encsi Járás"
-          latitude: 48.39948
-          longitude: 21.08169
         -
           name: "Farkaslyuk"
           latitude: 48.18333
@@ -790,10 +649,6 @@
           name: "Gönc"
           latitude: 48.46667
           longitude: 21.28333
-        -
-          name: "Gönci Járás"
-          latitude: 48.39948
-          longitude: 21.28307
         -
           name: "Halmaj"
           latitude: 48.25
@@ -827,10 +682,6 @@
           latitude: 48.25
           longitude: 20.63333
         -
-          name: "Kazincbarcikai Járás"
-          latitude: 48.26371
-          longitude: 20.57978
-        -
           name: "Mád"
           latitude: 48.19442
           longitude: 21.28208
@@ -847,10 +698,6 @@
           latitude: 47.81667
           longitude: 20.91667
         -
-          name: "Mezőcsáti Járás"
-          latitude: 47.79841
-          longitude: 20.91693
-        -
           name: "Mezőkeresztes"
           latitude: 47.83333
           longitude: 20.7
@@ -859,21 +706,9 @@
           latitude: 47.81667
           longitude: 20.58333
         -
-          name: "Mezőkövesdi Járás"
-          latitude: 47.84876
-          longitude: 20.63623
-        -
           name: "Mezőzombor"
           latitude: 48.15
           longitude: 21.26667
-        -
-          name: "Miskolc"
-          latitude: 48.1
-          longitude: 20.78333
-        -
-          name: "Miskolci Járás"
-          latitude: 48.08675
-          longitude: 20.77353
         -
           name: "Monok"
           latitude: 48.21102
@@ -903,10 +738,6 @@
           latitude: 48.21667
           longitude: 20.3
         -
-          name: "Ózdi Járás"
-          latitude: 48.18133
-          longitude: 20.24874
-        -
           name: "Prügy"
           latitude: 48.08333
           longitude: 21.25
@@ -914,10 +745,6 @@
           name: "Putnok"
           latitude: 48.3
           longitude: 20.43333
-        -
-          name: "Putnoki Járás"
-          latitude: 48.33694
-          longitude: 20.46384
         -
           name: "Ricse"
           latitude: 48.32565
@@ -963,17 +790,9 @@
           latitude: 48.3245
           longitude: 21.57383
         -
-          name: "Sárospataki Járás"
-          latitude: 48.29575
-          longitude: 21.52716
-        -
           name: "Sátoraljaújhely"
           latitude: 48.39492
           longitude: 21.65871
-        -
-          name: "Sátoraljaújhelyi Járás"
-          latitude: 48.45898
-          longitude: 21.54394
         -
           name: "Szendrő"
           latitude: 48.4
@@ -987,17 +806,9 @@
           latitude: 48.15993
           longitude: 21.2097
         -
-          name: "Szerencsi Járás"
-          latitude: 48.14929
-          longitude: 21.16865
-        -
           name: "Szikszó"
           latitude: 48.2
           longitude: 20.93333
-        -
-          name: "Szikszói Járás"
-          latitude: 48.30032
-          longitude: 20.95507
         -
           name: "Szirmabesenyő"
           latitude: 48.15
@@ -1035,17 +846,9 @@
           latitude: 47.93333
           longitude: 21.08333
         -
-          name: "Tiszaújvárosi Járás"
-          latitude: 47.92656
-          longitude: 20.99321
-        -
           name: "Tokaj"
           latitude: 48.11667
           longitude: 21.41667
-        -
-          name: "Tokaji Járás"
-          latitude: 48.14014
-          longitude: 21.37002
         -
           name: "Tolcsva"
           latitude: 48.28333
@@ -1203,10 +1006,6 @@
           latitude: 46.71332
           longitude: 20.14241
         -
-          name: "Csongrádi Járás"
-          latitude: 46.66146
-          longitude: 20.08792
-        -
           name: "Deszk"
           latitude: 46.21802
           longitude: 20.24322
@@ -1227,21 +1026,9 @@
           latitude: 46.36528
           longitude: 19.90973
         -
-          name: "Hódmezővásárhely"
-          latitude: 46.41667
-          longitude: 20.33333
-        -
-          name: "Hódmezővásárhelyi Járás"
-          latitude: 46.43301
-          longitude: 20.37598
-        -
           name: "Kistelek"
           latitude: 46.4725
           longitude: 19.97972
-        -
-          name: "Kisteleki Járás"
-          latitude: 46.48835
-          longitude: 19.99568
         -
           name: "Kiszombor"
           latitude: 46.18333
@@ -1251,10 +1038,6 @@
           latitude: 46.21667
           longitude: 20.48333
         -
-          name: "Makói Járás"
-          latitude: 46.26698
-          longitude: 20.542
-        -
           name: "Maroslele"
           latitude: 46.26667
           longitude: 20.35
@@ -1262,10 +1045,6 @@
           name: "Mindszent"
           latitude: 46.52362
           longitude: 20.19038
-        -
-          name: "Mórahalmi Járás"
-          latitude: 46.2684
-          longitude: 19.82256
         -
           name: "Mórahalom"
           latitude: 46.21806
@@ -1295,14 +1074,6 @@
           latitude: 46.34306
           longitude: 20.0402
         -
-          name: "Szeged"
-          latitude: 46.253
-          longitude: 20.14824
-        -
-          name: "Szegedi Járás"
-          latitude: 46.29536
-          longitude: 20.13758
-        -
           name: "Szegvár"
           latitude: 46.5874
           longitude: 20.22408
@@ -1314,10 +1085,6 @@
           name: "Szentes"
           latitude: 46.65834
           longitude: 20.2608
-        -
-          name: "Szentesi Járás"
-          latitude: 46.66005
-          longitude: 20.37314
         -
           name: "Tömörkény"
           latitude: 46.61716
@@ -1344,7 +1111,10 @@
       latitude: 47.5316049
       longitude: 21.6273124
       cities:
-        []
+        -
+          name: "Debrecen"
+          latitude: 47.53333
+          longitude: 21.63333
     -
       name: "Dunaújváros"
       native: "Dunaújváros"
@@ -1355,7 +1125,10 @@
       latitude: 46.9619059
       longitude: 18.9355227
       cities:
-        []
+        -
+          name: "Dunaújváros"
+          latitude: 46.96737
+          longitude: 18.93288
     -
       name: "Eger"
       native: "Buja"
@@ -1366,7 +1139,10 @@
       latitude: 47.9025348
       longitude: 20.3772284
       cities:
-        []
+        -
+          name: "Eger"
+          latitude: 47.90265
+          longitude: 20.37329
     -
       name: "Érd"
       native: "Érd"
@@ -1377,7 +1153,10 @@
       latitude: 47.3772495
       longitude: 18.9213833
       cities:
-        []
+        -
+          name: "Érd"
+          latitude: 47.39489
+          longitude: 18.91361
     -
       name: "Fejér County"
       native: "Fejér County"
@@ -1417,10 +1196,6 @@
           latitude: 47.48419
           longitude: 18.64404
         -
-          name: "Bicskei Járás"
-          latitude: 47.4338
-          longitude: 18.56757
-        -
           name: "Bodajk"
           latitude: 47.32352
           longitude: 18.23312
@@ -1437,14 +1212,6 @@
           latitude: 46.86807
           longitude: 18.45042
         -
-          name: "dunaújváros"
-          latitude: 46.96737
-          longitude: 18.93288
-        -
-          name: "Dunaújvárosi Járás"
-          latitude: 47.02801
-          longitude: 18.82997
-        -
           name: "Előszállás"
           latitude: 46.83094
           longitude: 18.83481
@@ -1452,10 +1219,6 @@
           name: "Enying"
           latitude: 46.93046
           longitude: 18.24202
-        -
-          name: "Enyingi Járás"
-          latitude: 46.8724
-          longitude: 18.30975
         -
           name: "Ercsi"
           latitude: 47.25194
@@ -1472,10 +1235,6 @@
           name: "Gárdony"
           latitude: 47.20942
           longitude: 18.63607
-        -
-          name: "Gárdonyi Járás"
-          latitude: 47.22785
-          longitude: 18.63622
         -
           name: "Iváncsa"
           latitude: 47.1567
@@ -1517,10 +1276,6 @@
           latitude: 47.31601
           longitude: 18.79045
         -
-          name: "Martonvásári Járás"
-          latitude: 47.2904
-          longitude: 18.79945
-        -
           name: "Mezőfalva"
           latitude: 46.93184
           longitude: 18.77177
@@ -1532,10 +1287,6 @@
           name: "Mór"
           latitude: 47.37787
           longitude: 18.20353
-        -
-          name: "Móri Járás"
-          latitude: 47.34685
-          longitude: 18.19838
         -
           name: "Pákozd"
           latitude: 47.21369
@@ -1573,10 +1324,6 @@
           latitude: 46.88692
           longitude: 18.62041
         -
-          name: "Sárbogárdi Járás"
-          latitude: 46.84036
-          longitude: 18.60723
-        -
           name: "Sárkeresztúr"
           latitude: 47.0054
           longitude: 18.54391
@@ -1601,18 +1348,6 @@
           latitude: 47.11902
           longitude: 18.36823
         -
-          name: "Szárliget"
-          latitude: 47.51581
-          longitude: 18.4948
-        -
-          name: "Székesfehérvár"
-          latitude: 47.18995
-          longitude: 18.41034
-        -
-          name: "Székesfehérvári Járás"
-          latitude: 47.16531
-          longitude: 18.41349
-        -
           name: "Vál"
           latitude: 47.36264
           longitude: 18.67931
@@ -1634,7 +1369,10 @@
       latitude: 47.687609
       longitude: 17.6346815
       cities:
-        []
+        -
+          name: "Győr"
+          latitude: 47.68333
+          longitude: 17.63512
     -
       name: "Győr-Moson-Sopron County"
       native: "Győr-Moson-Sopron County"
@@ -1678,10 +1416,6 @@
           latitude: 47.61155
           longitude: 17.25012
         -
-          name: "Csornai Járás"
-          latitude: 47.58403
-          longitude: 17.26041
-        -
           name: "Farád"
           latitude: 47.60633
           longitude: 17.20024
@@ -1697,14 +1431,6 @@
           name: "Fertőszentmiklós"
           latitude: 47.58996
           longitude: 16.87517
-        -
-          name: "Győr"
-          latitude: 47.68333
-          longitude: 17.63512
-        -
-          name: "Győri Járás"
-          latitude: 47.67273
-          longitude: 17.67936
         -
           name: "Győrszemere"
           latitude: 47.55256
@@ -1726,10 +1452,6 @@
           latitude: 47.59224
           longitude: 17.02886
         -
-          name: "Kapuvári Járás"
-          latitude: 47.56705
-          longitude: 17.04056
-        -
           name: "Kimle"
           latitude: 47.81726
           longitude: 17.36642
@@ -1749,10 +1471,6 @@
           name: "Mosonmagyaróvár"
           latitude: 47.86789
           longitude: 17.26994
-        -
-          name: "Mosonmagyaróvári Járás"
-          latitude: 47.85767
-          longitude: 17.28212
         -
           name: "Mosonszentmiklós"
           latitude: 47.72778
@@ -1774,10 +1492,6 @@
           latitude: 47.54946
           longitude: 17.75535
         -
-          name: "Pannonhalmi Járás"
-          latitude: 47.45571
-          longitude: 17.81335
-        -
           name: "Pér"
           latitude: 47.61153
           longitude: 17.80632
@@ -1790,14 +1504,6 @@
           latitude: 47.99643
           longitude: 17.19821
         -
-          name: "Sopron"
-          latitude: 47.68501
-          longitude: 16.59049
-        -
-          name: "Soproni Járás"
-          latitude: 47.60385
-          longitude: 16.75654
-        -
           name: "Szany"
           latitude: 47.46423
           longitude: 17.30402
@@ -1805,10 +1511,6 @@
           name: "Tét"
           latitude: 47.51922
           longitude: 17.50802
-        -
-          name: "Téti Járás"
-          latitude: 47.51515
-          longitude: 17.51612
         -
           name: "Töltéstava"
           latitude: 47.62609
@@ -1832,10 +1534,6 @@
           latitude: 47.61667
           longitude: 21.35
         -
-          name: "Balmazújvárosi Járás"
-          latitude: 47.6184
-          longitude: 21.14882
-        -
           name: "Báránd"
           latitude: 47.3
           longitude: 21.23333
@@ -1843,10 +1541,6 @@
           name: "Berettyóújfalu"
           latitude: 47.21667
           longitude: 21.55
-        -
-          name: "Berettyóújfalui Járás"
-          latitude: 47.14109
-          longitude: 21.55233
         -
           name: "Biharkeresztes"
           latitude: 47.13333
@@ -1860,21 +1554,9 @@
           latitude: 47.03333
           longitude: 21.3
         -
-          name: "Debrecen"
-          latitude: 47.53333
-          longitude: 21.63333
-        -
-          name: "Debreceni Járás"
-          latitude: 47.52706
-          longitude: 21.66869
-        -
           name: "Derecske"
           latitude: 47.35
           longitude: 21.56667
-        -
-          name: "Derecskei Járás"
-          latitude: 47.38194
-          longitude: 21.74836
         -
           name: "Ebes"
           latitude: 47.46667
@@ -1904,10 +1586,6 @@
           latitude: 47.66667
           longitude: 21.51667
         -
-          name: "Hajdúböszörményi Járás"
-          latitude: 47.74
-          longitude: 21.5
-        -
           name: "Hajdúdorog"
           latitude: 47.81667
           longitude: 21.5
@@ -1916,17 +1594,9 @@
           latitude: 47.68333
           longitude: 21.66667
         -
-          name: "Hajdúhadházi Járás"
-          latitude: 47.67
-          longitude: 21.7
-        -
           name: "Hajdúnánás"
           latitude: 47.85
           longitude: 21.43333
-        -
-          name: "Hajdúnánási Járás"
-          latitude: 47.8335
-          longitude: 21.25256
         -
           name: "Hajdúsámson"
           latitude: 47.6
@@ -1992,10 +1662,6 @@
           latitude: 47.69746
           longitude: 21.91878
         -
-          name: "Nyíradonyi Járás"
-          latitude: 47.57873
-          longitude: 22.01381
-        -
           name: "Nyírmártonfalva"
           latitude: 47.58333
           longitude: 21.9
@@ -2011,10 +1677,6 @@
           name: "Püspökladány"
           latitude: 47.31667
           longitude: 21.11667
-        -
-          name: "Püspökladányi Járás"
-          latitude: 47.31279
-          longitude: 21.21177
         -
           name: "Sáránd"
           latitude: 47.4
@@ -2066,10 +1728,6 @@
           latitude: 48.05
           longitude: 20.36667
         -
-          name: "Bélapátfalvai Járás"
-          latitude: 48.06386
-          longitude: 20.36163
-        -
           name: "Besenyőtelek"
           latitude: 47.7
           longitude: 20.43333
@@ -2090,17 +1748,9 @@
           latitude: 47.73267
           longitude: 19.76696
         -
-          name: "Eger"
-          latitude: 47.90265
-          longitude: 20.37329
-        -
           name: "Egerszalók"
           latitude: 47.86667
           longitude: 20.33333
-        -
-          name: "Egri Járás"
-          latitude: 47.92961
-          longitude: 20.37383
         -
           name: "Erdőtelek"
           latitude: 47.68333
@@ -2114,10 +1764,6 @@
           latitude: 47.75
           longitude: 20.41667
         -
-          name: "Füzesabonyi Járás"
-          latitude: 47.72671
-          longitude: 20.42875
-        -
           name: "Gyöngyös"
           latitude: 47.78257
           longitude: 19.928
@@ -2125,10 +1771,6 @@
           name: "Gyöngyöshalász"
           latitude: 47.74161
           longitude: 19.92876
-        -
-          name: "Gyöngyösi Járás"
-          latitude: 47.79079
-          longitude: 19.9543
         -
           name: "Gyöngyöspata"
           latitude: 47.81505
@@ -2146,10 +1788,6 @@
           latitude: 47.66667
           longitude: 19.68333
         -
-          name: "Hatvani Járás"
-          latitude: 47.69468
-          longitude: 19.72852
-        -
           name: "Heréd"
           latitude: 47.70638
           longitude: 19.63314
@@ -2157,10 +1795,6 @@
           name: "Heves"
           latitude: 47.6
           longitude: 20.28333
-        -
-          name: "Hevesi Járás"
-          latitude: 47.61535
-          longitude: 20.31739
         -
           name: "Hort"
           latitude: 47.69081
@@ -2217,10 +1851,6 @@
           name: "Pétervására"
           latitude: 48.01667
           longitude: 20.1
-        -
-          name: "Pétervásárai Járás"
-          latitude: 48.00589
-          longitude: 20.09466
         -
           name: "Petőfibánya"
           latitude: 47.7696
@@ -2283,7 +1913,10 @@
       latitude: 46.4181262
       longitude: 20.3300315
       cities:
-        []
+        -
+          name: "Hódmezővásárhely"
+          latitude: 46.41667
+          longitude: 20.33333
     -
       name: "Jász-Nagykun-Szolnok County"
       native: "Jász-Nagykun-Szolnok County"
@@ -2343,10 +1976,6 @@
           latitude: 47.5
           longitude: 19.91667
         -
-          name: "Jászberényi Járás"
-          latitude: 47.565
-          longitude: 19.86887
-        -
           name: "Jászdózsa"
           latitude: 47.5661
           longitude: 20.01534
@@ -2371,10 +2000,6 @@
           latitude: 47.31667
           longitude: 20.93333
         -
-          name: "Karcagi Járás"
-          latitude: 47.28583
-          longitude: 20.84218
-        -
           name: "Kenderes"
           latitude: 47.25
           longitude: 20.68333
@@ -2391,10 +2016,6 @@
           latitude: 47.36667
           longitude: 20.63333
         -
-          name: "Kunhegyesi Járás"
-          latitude: 47.40329
-          longitude: 20.59199
-        -
           name: "Kunmadaras"
           latitude: 47.43333
           longitude: 20.8
@@ -2403,17 +2024,9 @@
           latitude: 46.83916
           longitude: 20.28879
         -
-          name: "Kunszentmártoni Járás"
-          latitude: 46.87698
-          longitude: 20.25179
-        -
           name: "Mezőtúr"
           latitude: 47
           longitude: 20.63333
-        -
-          name: "Mezőtúri Járás"
-          latitude: 47.02495
-          longitude: 20.59046
         -
           name: "Öcsöd"
           latitude: 46.9
@@ -2435,14 +2048,6 @@
           latitude: 46.80259
           longitude: 20.20283
         -
-          name: "Szolnok"
-          latitude: 47.18333
-          longitude: 20.2
-        -
-          name: "Szolnoki Járás"
-          latitude: 47.2248
-          longitude: 20.19839
-        -
           name: "Tiszabő"
           latitude: 47.3
           longitude: 20.48333
@@ -2458,10 +2063,6 @@
           name: "Tiszafüred"
           latitude: 47.61667
           longitude: 20.76667
-        -
-          name: "Tiszafüredi Járás"
-          latitude: 47.53907
-          longitude: 20.78879
         -
           name: "Tiszapüspöki"
           latitude: 47.21667
@@ -2486,10 +2087,6 @@
           name: "Törökszentmiklós"
           latitude: 47.18333
           longitude: 20.41667
-        -
-          name: "Törökszentmiklósi Járás"
-          latitude: 47.18209
-          longitude: 20.44859
         -
           name: "Tószeg"
           latitude: 47.1
@@ -2516,7 +2113,10 @@
       latitude: 46.3593606
       longitude: 17.7967639
       cities:
-        []
+        -
+          name: "Kaposvár"
+          latitude: 46.36667
+          longitude: 17.8
     -
       name: "Kecskemét"
       native: "Kecskemét"
@@ -2527,7 +2127,10 @@
       latitude: 46.9073883
       longitude: 19.6917206
       cities:
-        []
+        -
+          name: "Kecskemét"
+          latitude: 46.90618
+          longitude: 19.69128
     -
       name: "Komárom-Esztergom"
       native: "Komárom-Esztergom"
@@ -2759,6 +2362,10 @@
           latitude: 47.55713056
           longitude: 18.16313056
         -
+          name: "Szárliget"
+          latitude: 47.51581
+          longitude: 18.4948
+        -
           name: "Szomód"
           latitude: 47.68253
           longitude: 18.3418
@@ -2782,10 +2389,6 @@
           name: "Tárkány"
           latitude: 47.59135
           longitude: 18.00366111
-        -
-          name: "Tatabánya"
-          latitude: 47.58616
-          longitude: 18.39485
         -
           name: "Tokodaltáró"
           latitude: 47.7339
@@ -2824,7 +2427,10 @@
       latitude: 48.1034775
       longitude: 20.7784384
       cities:
-        []
+        -
+          name: "Miskolc"
+          latitude: 48.1
+          longitude: 20.78333
     -
       name: "Nagykanizsa"
       native: "Nagykanizsa"
@@ -2835,7 +2441,10 @@
       latitude: 46.4590218
       longitude: 16.9896796
       cities:
-        []
+        -
+          name: "Nagykanizsa"
+          latitude: 46.45347
+          longitude: 16.99104
     -
       name: "Nógrád County"
       native: "Nógrád County"
@@ -2851,17 +2460,9 @@
           latitude: 48.07296
           longitude: 19.29614
         -
-          name: "Balassagyarmati Járás"
-          latitude: 48.01657
-          longitude: 19.30594
-        -
           name: "Bátonyterenye"
           latitude: 47.96962
           longitude: 19.84076
-        -
-          name: "Bátonyterenyei Járás"
-          latitude: 47.97691
-          longitude: 19.87345
         -
           name: "Bercel"
           latitude: 47.87057
@@ -2923,17 +2524,9 @@
           latitude: 47.92019
           longitude: 19.69829
         -
-          name: "Pásztói Járás"
-          latitude: 47.87012
-          longitude: 19.60648
-        -
           name: "Rétság"
           latitude: 47.92816
           longitude: 19.1372
-        -
-          name: "Rétsági Járás"
-          latitude: 47.91741
-          longitude: 19.16101
         -
           name: "Rimóc"
           latitude: 48.03695
@@ -2943,14 +2536,6 @@
           latitude: 47.92618
           longitude: 19.25723
         -
-          name: "Salgótarján"
-          latitude: 48.09872
-          longitude: 19.80303
-        -
-          name: "Salgótarjáni Járás"
-          latitude: 48.10048
-          longitude: 19.81548
-        -
           name: "Somoskőújfalu"
           latitude: 48.16374
           longitude: 19.82303
@@ -2958,10 +2543,6 @@
           name: "Szécsény"
           latitude: 48.08057
           longitude: 19.52019
-        -
-          name: "Szécsényi Járás"
-          latitude: 48.07301
-          longitude: 19.55156
         -
           name: "Szurdokpüspöki"
           latitude: 47.85923
@@ -2980,7 +2561,10 @@
       latitude: 47.9495324
       longitude: 21.7244053
       cities:
-        []
+        -
+          name: "Nyíregyháza"
+          latitude: 47.95539
+          longitude: 21.71671
     -
       name: "Pécs"
       native: "Pécs"
@@ -2991,7 +2575,10 @@
       latitude: 46.0727345
       longitude: 18.232266
       cities:
-        []
+        -
+          name: "Pécs"
+          latitude: 46.08333
+          longitude: 18.23333
     -
       name: "Pest County"
       native: "Kártevő megye"
@@ -3023,10 +2610,6 @@
           latitude: 47.65174
           longitude: 19.4785
         -
-          name: "Aszódi Járás"
-          latitude: 47.64738
-          longitude: 19.5424
-        -
           name: "Bag"
           latitude: 47.63333
           longitude: 19.48333
@@ -3042,10 +2625,6 @@
           name: "Budakeszi"
           latitude: 47.51083
           longitude: 18.92717
-        -
-          name: "Budakeszi Járás"
-          latitude: 47.49788
-          longitude: 18.8498
         -
           name: "Budaörs"
           latitude: 47.46181
@@ -3063,10 +2642,6 @@
           latitude: 47.2237
           longitude: 19.66828
         -
-          name: "Ceglédi Járás"
-          latitude: 47.2
-          longitude: 19.82463
-        -
           name: "Csemő"
           latitude: 47.11799
           longitude: 19.69092
@@ -3082,10 +2657,6 @@
           name: "Dabas"
           latitude: 47.18594
           longitude: 19.31091
-        -
-          name: "Dabasi Járás"
-          latitude: 47.19
-          longitude: 19.33
         -
           name: "Dánszentmiklós"
           latitude: 47.21486
@@ -3123,10 +2694,6 @@
           latitude: 47.63641
           longitude: 19.13864
         -
-          name: "Dunakeszi Járás"
-          latitude: 47.63365
-          longitude: 19.16254
-        -
           name: "Dunavarsány"
           latitude: 47.27859
           longitude: 19.06617
@@ -3134,14 +2701,6 @@
           name: "Ecser"
           latitude: 47.44389
           longitude: 19.3245
-        -
-          name: "Érd"
-          latitude: 47.39489
-          longitude: 18.91361
-        -
-          name: "Érdi Járás"
-          latitude: 47.356
-          longitude: 18.90167
         -
           name: "Erdőkertes"
           latitude: 47.67261
@@ -3178,10 +2737,6 @@
           name: "Gödöllő"
           latitude: 47.59657
           longitude: 19.35515
-        -
-          name: "Gödöllői Járás"
-          latitude: 47.55127
-          longitude: 19.39595
         -
           name: "Gomba"
           latitude: 47.37095
@@ -3283,25 +2838,13 @@
           latitude: 47.35133
           longitude: 19.44733
         -
-          name: "Monori Járás"
-          latitude: 47.3499
-          longitude: 19.4768
-        -
           name: "Nagykáta"
           latitude: 47.41514
           longitude: 19.7441
         -
-          name: "Nagykátai Járás"
-          latitude: 47.39109
-          longitude: 19.7392
-        -
           name: "Nagykőrös"
           latitude: 47.03419
           longitude: 19.77857
-        -
-          name: "Nagykőrösi Járás"
-          latitude: 47.03563
-          longitude: 19.79259
         -
           name: "Nagykovácsi"
           latitude: 47.65
@@ -3379,10 +2922,6 @@
           latitude: 47.61386
           longitude: 18.90893
         -
-          name: "Pilisvörösvári Járás"
-          latitude: 47.60925
-          longitude: 18.86658
-        -
           name: "Pomáz"
           latitude: 47.64227
           longitude: 19.02784
@@ -3390,10 +2929,6 @@
           name: "Ráckeve"
           latitude: 47.16095
           longitude: 18.94478
-        -
-          name: "Ráckevei Járás"
-          latitude: 47.15158
-          longitude: 19.01456
         -
           name: "Solymár"
           latitude: 47.59246
@@ -3419,10 +2954,6 @@
           latitude: 47.66943
           longitude: 19.07561
         -
-          name: "Szentendrei Járás"
-          latitude: 47.71146
-          longitude: 19.02524
-        -
           name: "Szentlőrinckáta"
           latitude: 47.51947
           longitude: 19.75286
@@ -3443,10 +2974,6 @@
           latitude: 47.34382
           longitude: 19.04335
         -
-          name: "Szigetszentmiklósi Járás"
-          latitude: 47.30566
-          longitude: 19.02829
-        -
           name: "Szigetújfalu"
           latitude: 47.23417
           longitude: 18.92746
@@ -3454,10 +2981,6 @@
           name: "Szob"
           latitude: 47.81921
           longitude: 18.8702
-        -
-          name: "Szobi Járás"
-          latitude: 47.93419
-          longitude: 18.85438
         -
           name: "Sződ"
           latitude: 47.72439
@@ -3559,10 +3082,6 @@
           latitude: 47.77591
           longitude: 19.13612
         -
-          name: "Váci Járás"
-          latitude: 47.78316
-          longitude: 19.23882
-        -
           name: "Vácszentlászló"
           latitude: 47.574
           longitude: 19.53771
@@ -3574,10 +3093,6 @@
           name: "Vecsés"
           latitude: 47.40705
           longitude: 19.28648
-        -
-          name: "Vecsési Járás"
-          latitude: 47.42923
-          longitude: 19.30136
         -
           name: "Veresegyház"
           latitude: 47.6459
@@ -3608,7 +3123,10 @@
       latitude: 48.0935237
       longitude: 19.7999813
       cities:
-        []
+        -
+          name: "Salgótarján"
+          latitude: 48.09872
+          longitude: 19.80303
     -
       name: "Somogy County"
       native: "Somogy megye"
@@ -3660,10 +3178,6 @@
           latitude: 45.96
           longitude: 17.45861
         -
-          name: "Barcsi Járás"
-          latitude: 46.03687
-          longitude: 17.47434
-        -
           name: "Berzence"
           latitude: 46.20907
           longitude: 17.1481
@@ -3676,17 +3190,9 @@
           latitude: 46.25314
           longitude: 17.1006
         -
-          name: "Csurgói Járás"
-          latitude: 46.29502
-          longitude: 17.10021
-        -
           name: "Fonyód"
           latitude: 46.75552
           longitude: 17.57945
-        -
-          name: "Fonyódi Járás"
-          latitude: 46.67289
-          longitude: 17.7
         -
           name: "Kadarkút"
           latitude: 46.23623
@@ -3695,14 +3201,6 @@
           name: "Kaposmérő"
           latitude: 46.36167
           longitude: 17.704
-        -
-          name: "Kaposvár"
-          latitude: 46.36667
-          longitude: 17.8
-        -
-          name: "Kaposvári Járás"
-          latitude: 46.39791
-          longitude: 17.7699
         -
           name: "Karád"
           latitude: 46.69076
@@ -3724,17 +3222,9 @@
           latitude: 46.58498
           longitude: 17.41196
         -
-          name: "Marcali Járás"
-          latitude: 46.54382
-          longitude: 17.39203
-        -
           name: "Nagyatád"
           latitude: 46.22961
           longitude: 17.35788
-        -
-          name: "Nagyatádi Járás"
-          latitude: 46.252
-          longitude: 17.3752
         -
           name: "Nagybajom"
           latitude: 46.39232
@@ -3748,10 +3238,6 @@
           latitude: 46.90413
           longitude: 18.058
         -
-          name: "Siófoki Járás"
-          latitude: 46.8506
-          longitude: 17.99625
-        -
           name: "Somogyvár"
           latitude: 46.5814
           longitude: 17.66289
@@ -3759,10 +3245,6 @@
           name: "Tab"
           latitude: 46.73135
           longitude: 18.03201
-        -
-          name: "Tabi Járás"
-          latitude: 46.68037
-          longitude: 18.0056
         -
           name: "Taszár"
           latitude: 46.37467
@@ -3781,7 +3263,10 @@
       latitude: 47.6803063
       longitude: 16.5983457
       cities:
-        []
+        -
+          name: "Sopron"
+          latitude: 47.68501
+          longitude: 16.59049
     -
       name: "Szabolcs-Szatmár-Bereg County"
       native: "Szabolcs-Szatmár-Bereg County"
@@ -3813,10 +3298,6 @@
           latitude: 48
           longitude: 22.08333
         -
-          name: "Baktalórántházai Járás"
-          latitude: 48.00436
-          longitude: 22.02449
-        -
           name: "Balkány"
           latitude: 47.77066
           longitude: 21.86314
@@ -3832,10 +3313,6 @@
           name: "Csenger"
           latitude: 47.83582
           longitude: 22.68096
-        -
-          name: "Csengeri Járás"
-          latitude: 47.83045
-          longitude: 22.5981
         -
           name: "Demecser"
           latitude: 48.11648
@@ -3857,10 +3334,6 @@
           latitude: 47.98333
           longitude: 22.51667
         -
-          name: "Fehérgyarmati Járás"
-          latitude: 48.00436
-          longitude: 22.63014
-        -
           name: "Fényeslitke"
           latitude: 48.27133
           longitude: 22.10009
@@ -3880,10 +3353,6 @@
           name: "Ibrány"
           latitude: 48.12329
           longitude: 21.70953
-        -
-          name: "Ibrányi Járás"
-          latitude: 48.12794
-          longitude: 21.69344
         -
           name: "Kállósemjén"
           latitude: 47.86081
@@ -3905,10 +3374,6 @@
           latitude: 48.07532
           longitude: 21.80625
         -
-          name: "Kemecsei Járás"
-          latitude: 48.10048
-          longitude: 21.88414
-        -
           name: "Kisléta"
           latitude: 47.84244
           longitude: 22.00393
@@ -3916,10 +3381,6 @@
           name: "Kisvárda"
           latitude: 48.21667
           longitude: 22.08333
-        -
-          name: "Kisvárdai Járás"
-          latitude: 48.221
-          longitude: 22.06415
         -
           name: "Kocsord"
           latitude: 47.93912
@@ -3945,10 +3406,6 @@
           latitude: 47.95528
           longitude: 22.32348
         -
-          name: "Mátészalkai Járás"
-          latitude: 47.92961
-          longitude: 22.31892
-        -
           name: "Mérk"
           latitude: 47.78824
           longitude: 22.38038
@@ -3973,10 +3430,6 @@
           latitude: 47.87491
           longitude: 21.84082
         -
-          name: "Nagykállói Járás"
-          latitude: 47.79994
-          longitude: 21.84753
-        -
           name: "Napkor"
           latitude: 47.93797
           longitude: 21.86763
@@ -3984,10 +3437,6 @@
           name: "Nyírbátor"
           latitude: 47.83333
           longitude: 22.13333
-        -
-          name: "Nyírbátori Járás"
-          latitude: 47.77553
-          longitude: 22.11755
         -
           name: "Nyírbéltek"
           latitude: 47.7
@@ -4004,14 +3453,6 @@
           name: "Nyírcsaholy"
           latitude: 47.90383
           longitude: 22.3363
-        -
-          name: "Nyíregyháza"
-          latitude: 47.95539
-          longitude: 21.71671
-        -
-          name: "Nyíregyházi Járás"
-          latitude: 47.97691
-          longitude: 21.64463
         -
           name: "Nyírgyulaj"
           latitude: 47.88622
@@ -4125,10 +3566,6 @@
           latitude: 47.96667
           longitude: 21.35
         -
-          name: "Tiszavasvári Járás"
-          latitude: 47.98606
-          longitude: 21.36545
-        -
           name: "Tornyospálca"
           latitude: 48.26667
           longitude: 22.18333
@@ -4157,17 +3594,9 @@
           latitude: 48.12542
           longitude: 22.31325
         -
-          name: "Vásárosnaményi Járás"
-          latitude: 48.17981
-          longitude: 22.35859
-        -
           name: "Záhony"
           latitude: 48.40906
           longitude: 22.17614
-        -
-          name: "Záhonyi Járás"
-          latitude: 48.34914
-          longitude: 22.18925
     -
       name: "Szeged"
       native: "Szeged"
@@ -4178,7 +3607,10 @@
       latitude: 46.2530102
       longitude: 20.1414253
       cities:
-        []
+        -
+          name: "Szeged"
+          latitude: 46.253
+          longitude: 20.14824
     -
       name: "Székesfehérvár"
       native: "Székesfehérvár"
@@ -4189,7 +3621,10 @@
       latitude: 47.1910169
       longitude: 18.410811
       cities:
-        []
+        -
+          name: "Székesfehérvár"
+          latitude: 47.18995
+          longitude: 18.41034
     -
       name: "Szekszárd"
       native: "Szekszárd"
@@ -4200,7 +3635,10 @@
       latitude: 46.3474326
       longitude: 18.7062293
       cities:
-        []
+        -
+          name: "Szekszárd"
+          latitude: 46.35014
+          longitude: 18.70905
     -
       name: "Szolnok"
       native: "Szolnok"
@@ -4211,7 +3649,10 @@
       latitude: 47.1753833
       longitude: 20.1946279
       cities:
-        []
+        -
+          name: "Szolnok"
+          latitude: 47.18333
+          longitude: 20.2
     -
       name: "Szombathely"
       native: "Szombathely"
@@ -4222,7 +3663,10 @@
       latitude: 47.2306851
       longitude: 16.6218441
       cities:
-        []
+        -
+          name: "Szombathely"
+          latitude: 47.23088
+          longitude: 16.62155
     -
       name: "Tatabánya"
       native: "Tatabánya"
@@ -4233,7 +3677,10 @@
       latitude: 47.583845
       longitude: 18.3979855
       cities:
-        []
+        -
+          name: "Tatabánya"
+          latitude: 47.58616
+          longitude: 18.39485
     -
       name: "Tolna County"
       native: "Tolna County"
@@ -4265,10 +3712,6 @@
           latitude: 46.29921
           longitude: 18.53024
         -
-          name: "Bonyhádi Járás"
-          latitude: 46.33998
-          longitude: 18.49739
-        -
           name: "Decs"
           latitude: 46.28428
           longitude: 18.76
@@ -4280,10 +3723,6 @@
           name: "Dombóvár"
           latitude: 46.37657
           longitude: 18.13696
-        -
-          name: "Dombóvári Járás"
-          latitude: 46.45592
-          longitude: 18.19076
         -
           name: "Dunaföldvár"
           latitude: 46.80713
@@ -4337,10 +3776,6 @@
           latitude: 46.6221
           longitude: 18.85569
         -
-          name: "Paksi Járás"
-          latitude: 46.66035
-          longitude: 18.78572
-        -
           name: "Pincehely"
           latitude: 46.68095
           longitude: 18.43935
@@ -4353,14 +3788,6 @@
           latitude: 46.47551
           longitude: 18.68305
         -
-          name: "Szekszárd"
-          latitude: 46.35014
-          longitude: 18.70905
-        -
-          name: "Szekszárdi Járás"
-          latitude: 46.33998
-          longitude: 18.67893
-        -
           name: "Szentgálpuszta"
           latitude: 46.37479
           longitude: 18.62601
@@ -4369,10 +3796,6 @@
           latitude: 46.63333
           longitude: 18.28333
         -
-          name: "Tamási Járás"
-          latitude: 46.65424
-          longitude: 18.35857
-        -
           name: "Tengelic"
           latitude: 46.52878
           longitude: 18.71117
@@ -4380,10 +3803,6 @@
           name: "Tolna"
           latitude: 46.42677
           longitude: 18.78248
-        -
-          name: "Tolnai Járás"
-          latitude: 46.42541
-          longitude: 18.82691
         -
           name: "Zomba"
           latitude: 46.41084
@@ -4407,10 +3826,6 @@
           latitude: 47.25713
           longitude: 17.15027
         -
-          name: "Celldömölki Járás"
-          latitude: 47.25001
-          longitude: 17.13209
-        -
           name: "Csepreg"
           latitude: 47.40098
           longitude: 16.70881
@@ -4431,17 +3846,9 @@
           latitude: 47.01096
           longitude: 16.60596
         -
-          name: "Körmendi Járás"
-          latitude: 46.92164
-          longitude: 16.53291
-        -
           name: "Kőszeg"
           latitude: 47.38922
           longitude: 16.541
-        -
-          name: "Kőszegi Járás"
-          latitude: 47.375
-          longitude: 16.6565
         -
           name: "Répcelak"
           latitude: 47.42105
@@ -4451,25 +3858,9 @@
           latitude: 47.25395
           longitude: 16.93525
         -
-          name: "Sárvári Járás"
-          latitude: 47.23868
-          longitude: 16.93299
-        -
           name: "Szentgotthárd"
           latitude: 46.95261
           longitude: 16.27358
-        -
-          name: "Szentgotthárdi Járás"
-          latitude: 46.93674
-          longitude: 16.30362
-        -
-          name: "Szombathely"
-          latitude: 47.23088
-          longitude: 16.62155
-        -
-          name: "Szombathelyi Járás"
-          latitude: 47.21037
-          longitude: 16.63954
         -
           name: "Táplánszentkereszt"
           latitude: 47.19496
@@ -4478,10 +3869,6 @@
           name: "Vasvár"
           latitude: 47.04928
           longitude: 16.79954
-        -
-          name: "Vasvári Járás"
-          latitude: 47.03487
-          longitude: 16.85939
         -
           name: "Vép"
           latitude: 47.23041
@@ -4496,7 +3883,10 @@
       latitude: 47.0933824
       longitude: 17.9080406
       cities:
-        []
+        -
+          name: "Veszprém"
+          latitude: 47.09327
+          longitude: 17.91149
     -
       name: "Veszprém County"
       native: "Veszprém County"
@@ -4512,10 +3902,6 @@
           latitude: 47.10196
           longitude: 17.55892
         -
-          name: "Ajkai Járás"
-          latitude: 47.07988
-          longitude: 17.56375
-        -
           name: "Badacsonytomaj"
           latitude: 46.80711
           longitude: 17.51385
@@ -4524,17 +3910,9 @@
           latitude: 47.03526
           longitude: 18.02076
         -
-          name: "Balatonalmádi Járás"
-          latitude: 47.04174
-          longitude: 18.09617
-        -
           name: "Balatonfüred"
           latitude: 46.96188
           longitude: 17.87187
-        -
-          name: "Balatonfüredi Járás"
-          latitude: 46.93952
-          longitude: 17.79411
         -
           name: "Balatonkenese"
           latitude: 47.04019
@@ -4560,10 +3938,6 @@
           latitude: 47.10316
           longitude: 17.43802
         -
-          name: "Devecseri Járás"
-          latitude: 47.16836
-          longitude: 17.32271
-        -
           name: "Hajmáskér"
           latitude: 47.14513
           longitude: 18.01964
@@ -4588,10 +3962,6 @@
           latitude: 47.33004
           longitude: 17.4674
         -
-          name: "Pápai Járás"
-          latitude: 47.33769
-          longitude: 17.49663
-        -
           name: "Pétfürdő"
           latitude: 47.16667
           longitude: 18.11667
@@ -4604,10 +3974,6 @@
           latitude: 46.97703
           longitude: 17.28209
         -
-          name: "Sümegi Járás"
-          latitude: 47.02648
-          longitude: 17.26779
-        -
           name: "Szentkirályszabadja"
           latitude: 47.0576
           longitude: 17.97052
@@ -4615,10 +3981,6 @@
           name: "Tapolca"
           latitude: 46.88152
           longitude: 17.44117
-        -
-          name: "Tapolcai Járás"
-          latitude: 46.89833
-          longitude: 17.4951
         -
           name: "Tihany"
           latitude: 46.91369
@@ -4632,18 +3994,6 @@
           latitude: 47.19936
           longitude: 18.13954
         -
-          name: "Várpalotai Járás"
-          latitude: 47.18514
-          longitude: 18.12211
-        -
-          name: "Veszprém"
-          latitude: 47.09327
-          longitude: 17.91149
-        -
-          name: "Veszprémi Járás"
-          latitude: 47.09666
-          longitude: 17.82157
-        -
           name: "Zánka"
           latitude: 46.87146
           longitude: 17.68473
@@ -4651,10 +4001,6 @@
           name: "Zirc"
           latitude: 47.26362
           longitude: 17.87373
-        -
-          name: "Zirci Járás"
-          latitude: 47.28583
-          longitude: 17.88412
     -
       name: "Zala County"
       native: "Zala megye"
@@ -4686,37 +4032,17 @@
           latitude: 46.76812
           longitude: 17.24317
         -
-          name: "Keszthelyi Járás"
-          latitude: 46.78356
-          longitude: 17.22381
-        -
           name: "Lenti"
           latitude: 46.62403
           longitude: 16.53863
-        -
-          name: "Lenti Járás"
-          latitude: 46.65649
-          longitude: 16.57443
         -
           name: "Letenye"
           latitude: 46.43301
           longitude: 16.72583
         -
-          name: "Letenyei Járás"
-          latitude: 46.50552
-          longitude: 16.76503
-        -
           name: "Murakeresztúr"
           latitude: 46.36422
           longitude: 16.88177
-        -
-          name: "Nagykanizsa"
-          latitude: 46.45347
-          longitude: 16.99104
-        -
-          name: "Nagykanizsai Járás"
-          latitude: 46.51873
-          longitude: 17.04433
         -
           name: "Pacsa"
           latitude: 46.71981
@@ -4734,14 +4060,6 @@
           latitude: 46.75742
           longitude: 17.31172
         -
-          name: "Zalaegerszeg"
-          latitude: 46.84
-          longitude: 16.84389
-        -
-          name: "Zalaegerszegi Járás"
-          latitude: 46.8
-          longitude: 16.83
-        -
           name: "Zalakomár"
           latitude: 46.53795
           longitude: 17.18094
@@ -4753,10 +4071,6 @@
           name: "Zalaszentgrót"
           latitude: 46.94474
           longitude: 17.07925
-        -
-          name: "Zalaszentgróti Járás"
-          latitude: 46.9207
-          longitude: 17.10095
     -
       name: "Zalaegerszeg"
       native: "Zalaegerszeg"
@@ -4767,4 +4081,7 @@
       latitude: 46.8416936
       longitude: 16.8416322
       cities:
-        []
+        -
+          name: "Zalaegerszeg"
+          latitude: 46.84
+          longitude: 16.84389

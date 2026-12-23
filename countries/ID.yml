@@ -30,69 +30,41 @@
       longitude: 97.0253024
       cities:
         -
-          name: "Aceh Barat"
-          latitude: 4.45
-          longitude: 96.16667
-        -
-          name: "Aceh Barat Daya"
-          latitude: 3.83333
-          longitude: 96.88333
-        -
-          name: "Aceh Besar"
-          latitude: 5.38333
-          longitude: 95.51667
-        -
-          name: "Aceh Jaya"
-          latitude: 4.86
-          longitude: 95.64
-        -
-          name: "Aceh Selatan"
-          latitude: 3.16667
-          longitude: 97.41667
-        -
-          name: "Aceh Singkil"
-          latitude: 2.41667
-          longitude: 97.91667
-        -
-          name: "Aceh Tamiang"
-          latitude: 4.25
-          longitude: 97.96667
-        -
-          name: "Aceh Tengah"
-          latitude: 4.51
-          longitude: 96.855
-        -
-          name: "Aceh Tenggara"
-          latitude: 3.36667
-          longitude: 97.7
-        -
-          name: "Aceh Timur"
-          latitude: 4.63333
-          longitude: 97.63333
-        -
-          name: "Aceh Utara"
-          latitude: 4.97
-          longitude: 97.14
-        -
           name: "Banda Aceh"
           latitude: 5.54167
           longitude: 95.33333
-        -
-          name: "Bener Meriah"
-          latitude: 4.73015
-          longitude: 96.86156
-        -
-          name: "Bireuen"
-          latitude: 5.08333
-          longitude: 96.58333
         -
           name: "Bireun"
           latitude: 5.203
           longitude: 96.7009
         -
-          name: "Gayo Lues"
-          latitude: 3.95
-          longitude: 97.39
+          name: "Blangkejeren"
+          latitude: 3.9971
+          longitude: 97.3384
+        -
+          name: "Blangpidie"
+          latitude: 3.73956
+          longitude: 96.83608
+        -
+          name: "Calang"
+          latitude: 4.6306
+          longitude: 95.5754
+        -
+          name: "Idi Rayeuk"
+          latitude: 4.94952
+          longitude: 97.77267
+        -
+          name: "Jantho"
+          latitude: 5.2968
+          longitude: 95.6358
+        -
+          name: "Karang Baru"
+          latitude: 4.30563
+          longitude: 98.02709
+        -
+          name: "Kutacane"
+          latitude: 3.47307781
+          longitude: 97.81921889
         -
           name: "Langsa"
           latitude: 4.4683
@@ -102,17 +74,13 @@
           latitude: 5.1801
           longitude: 97.1507
         -
+          name: "Lhoksukon"
+          latitude: 5.07555569
+          longitude: 97.30271784
+        -
           name: "Meulaboh"
           latitude: 4.14402
           longitude: 96.12664
-        -
-          name: "Nagan Raya"
-          latitude: 4.16667
-          longitude: 96.51667
-        -
-          name: "Pidie"
-          latitude: 5.08
-          longitude: 96.11
         -
           name: "Reuleuet"
           latitude: 5.21667
@@ -126,9 +94,9 @@
           latitude: 5.3848
           longitude: 95.9609
         -
-          name: "Simeulue"
-          latitude: 2.61667
-          longitude: 96.08333
+          name: "Simpang Tiga Redelong"
+          latitude: 4.722
+          longitude: 96.8743
         -
           name: "Sinabang"
           latitude: 2.4803
@@ -137,6 +105,18 @@
           name: "Singkil"
           latitude: 2.2874
           longitude: 97.7884
+        -
+          name: "Suka Makmue"
+          latitude: 4.00312
+          longitude: 96.61762
+        -
+          name: "Takengon"
+          latitude: 4.6212
+          longitude: 96.8467
+        -
+          name: "Tapaktuan"
+          latitude: 3.25805556
+          longitude: 97.18
     -
       name: "Bali"
       native: "Bali"
@@ -152,13 +132,9 @@
           latitude: -8.45
           longitude: 115.61667
         -
-          name: "Badung"
-          latitude: -8.51667
-          longitude: 115.2
-        -
           name: "Bangli"
-          latitude: -8.28333
-          longitude: 115.35
+          latitude: -8.4542
+          longitude: 115.3545
         -
           name: "Banjar"
           latitude: -8.19
@@ -172,37 +148,25 @@
           latitude: -8.4504
           longitude: 115.5925
         -
-          name: "Buleleng"
-          latitude: -8.25
-          longitude: 114.96667
+          name: "Dalung"
+          latitude: -8.62553
+          longitude: 115.17042
         -
           name: "Denpasar"
           latitude: -8.65
           longitude: 115.21667
         -
           name: "Gianyar"
-          latitude: -8.46667
-          longitude: 115.28333
-        -
-          name: "Jembrana"
-          latitude: -8.3
-          longitude: 114.66667
+          latitude: -8.5435
+          longitude: 115.3272
         -
           name: "Jimbaran"
           latitude: -8.79093
           longitude: 115.16006
         -
-          name: "Kabupaten Klungkung"
-          latitude: -8.55
-          longitude: 115.4
-        -
           name: "Kabupaten Tabanan"
           latitude: -8.43333
           longitude: 115.06667
-        -
-          name: "Karang Asem"
-          latitude: -8.3891
-          longitude: 115.5393
         -
           name: "Klungkung"
           latitude: -8.53333
@@ -220,6 +184,10 @@
           latitude: -8.14927
           longitude: 115.03999
         -
+          name: "Mangupura"
+          latitude: -8.60277778
+          longitude: 115.17861111
+        -
           name: "Munduk"
           latitude: -8.26866
           longitude: 115.07947
@@ -231,6 +199,10 @@
           name: "Nusa Dua"
           latitude: -8.80047
           longitude: 115.23341
+        -
+          name: "Semarapura"
+          latitude: -8.53527778
+          longitude: 115.40361111
         -
           name: "Seririt"
           latitude: -8.1928
@@ -258,37 +230,45 @@
       longitude: 106.1375586
       cities:
         -
+          name: "Ciruas"
+          latitude: -6.125
+          longitude: 106.23278
+        -
           name: "Kota Cilegon"
-          latitude: -5.9684985
-          longitude: 105.9214232
+          latitude: -6.01666667
+          longitude: 106.01666667
         -
           name: "Kota Serang"
           latitude: -6.11528
           longitude: 106.15417
         -
-          name: "Kota Tangerang"
-          latitude: -6.17806
-          longitude: 106.63
-        -
           name: "Kota Tangerang Selatan"
           latitude: -6.28862
           longitude: 106.71789
         -
-          name: "Lebak"
-          latitude: -6.65
-          longitude: 106.21667
+          name: "Pamulang"
+          latitude: -6.34278
+          longitude: 106.73833
         -
           name: "Pandeglang"
-          latitude: -6.63333
-          longitude: 105.75
+          latitude: -6.3084
+          longitude: 106.1067
         -
-          name: "Serang"
-          latitude: -6.15
-          longitude: 106
+          name: "Rangkasbitung"
+          latitude: -6.3591
+          longitude: 106.2494
+        -
+          name: "Serpong"
+          latitude: -6.31694
+          longitude: 106.66417
         -
           name: "Tangerang"
-          latitude: -6.2
-          longitude: 106.46667
+          latitude: -6.17806
+          longitude: 106.63
+        -
+          name: "Tigaraksa"
+          latitude: -6.22806
+          longitude: 106.51389
     -
       name: "Bengkulu"
       native: "Bengkulu"
@@ -300,49 +280,45 @@
       longitude: 102.2607641
       cities:
         -
+          name: "Arga Makmur"
+          latitude: -3.4367281
+          longitude: 102.2017836
+        -
           name: "Bengkulu"
           latitude: -3.80044
           longitude: 102.26554
         -
-          name: "Bengkulu Selatan"
-          latitude: -4.35
-          longitude: 103.03333
-        -
-          name: "Bengkulu Tengah"
-          latitude: -3.20679
-          longitude: 102.12616
-        -
-          name: "Bengkulu Utara"
-          latitude: -3.33333
-          longitude: 102.05
+          name: "Bintuhan"
+          latitude: -4.79371
+          longitude: 103.34836
         -
           name: "Curup"
           latitude: -3.4703
           longitude: 102.5207
         -
-          name: "Kaur"
-          latitude: -4.78179
-          longitude: 103.36109
+          name: "Karang Tinggi"
+          latitude: -3.75
+          longitude: 102.4225
         -
           name: "Kepahiang"
-          latitude: -3.60194
-          longitude: 102.56424
+          latitude: -3.6455
+          longitude: 102.5712
         -
-          name: "Lebong"
-          latitude: -3.24278
-          longitude: 102.3349
+          name: "Manna"
+          latitude: -4.440045
+          longitude: 102.89512292
         -
           name: "Mukomuko"
-          latitude: -3.07438
-          longitude: 101.54766
+          latitude: -2.55311111
+          longitude: 101.10378056
         -
-          name: "Rejang Lebong"
-          latitude: -3.43333
-          longitude: 102.71667
+          name: "Tais"
+          latitude: -4.07543
+          longitude: 102.57739
         -
-          name: "Seluma"
-          latitude: -3.96644
-          longitude: 102.47429
+          name: "Tubei"
+          latitude: -3.11917
+          longitude: 102.2
     -
       name: "DI Yogyakarta"
       native: "DI Yogyakarta"
@@ -355,20 +331,32 @@
       cities:
         -
           name: "Bantul"
-          latitude: -7.9
-          longitude: 110.36667
+          latitude: -7.88683055
+          longitude: 110.32765847
         -
-          name: "Gunung Kidul"
-          latitude: -7.98333
-          longitude: 110.61667
+          name: "Gamping Lor"
+          latitude: -7.79556
+          longitude: 110.32639
         -
-          name: "Kulon Progo"
-          latitude: -7.645
-          longitude: 110.02694
+          name: "Pandak"
+          latitude: -7.91306
+          longitude: 110.29361
+        -
+          name: "Sewon"
+          latitude: -7.87639
+          longitude: 110.35889
         -
           name: "Sleman"
-          latitude: -7.68167
-          longitude: 110.32333
+          latitude: -7.71556
+          longitude: 110.35556
+        -
+          name: "Wates"
+          latitude: -7.85791338
+          longitude: 110.15939229
+        -
+          name: "Wonosari"
+          latitude: -7.96556
+          longitude: 110.60361
         -
           name: "Yogyakarta"
           latitude: -7.80139
@@ -385,20 +373,20 @@
       cities:
         -
           name: "Jakarta Barat"
-          latitude: -6.1599916
-          longitude: 106.6748574
+          latitude: -6.185
+          longitude: 106.731
         -
           name: "Jakarta Pusat"
-          latitude: -6.1822261
-          longitude: 106.7952648
+          latitude: -6.17
+          longitude: 106.82
         -
           name: "Jakarta Selatan"
-          latitude: -6.2839295
-          longitude: 106.7196773
+          latitude: -6.25
+          longitude: 106.8
         -
           name: "Jakarta Timur"
-          latitude: -6.260971
-          longitude: 106.822618
+          latitude: -6.21
+          longitude: 106.94
         -
           name: "Jakarta Utara"
           latitude: -6.135709
@@ -414,29 +402,29 @@
       longitude: 123.0567693
       cities:
         -
-          name: "Boalemo"
-          latitude: 0.62689
-          longitude: 122.3568
-        -
-          name: "Bone Bolango"
-          latitude: 0.50296
-          longitude: 123.27501
-        -
           name: "Gorontalo"
           latitude: 0.5375
           longitude: 123.0625
-        -
-          name: "Gorontalo Utara"
-          latitude: 0.77
-          longitude: 122.31667
         -
           name: "Kabupaten Gorontalo"
           latitude: 0.5728
           longitude: 122.2337
         -
-          name: "Pohuwato"
-          latitude: 0.7098
-          longitude: 121.59582
+          name: "Kwandang"
+          latitude: 0.8348
+          longitude: 122.915
+        -
+          name: "Marisa"
+          latitude: 0.4655
+          longitude: 121.9386
+        -
+          name: "Suwawa"
+          latitude: 0.5325
+          longitude: 123.14694
+        -
+          name: "Tilamuta"
+          latitude: 0.5273
+          longitude: 122.3463
     -
       name: "Jambi"
       native: "Jambi"
@@ -448,25 +436,17 @@
       longitude: 103.6077806
       cities:
         -
-          name: "Batang Hari"
-          latitude: -1.75
-          longitude: 103.11667
+          name: "Bangko"
+          latitude: -2.05107512
+          longitude: 102.28165028
         -
           name: "Bejubang Dua"
           latitude: -1.7923
           longitude: 103.3167
         -
-          name: "Bungo"
-          latitude: -1.50222
-          longitude: 101.96
-        -
           name: "Jambi City"
           latitude: -1.6
           longitude: 103.61667
-        -
-          name: "Kerinci"
-          latitude: -2.03333
-          longitude: 101.53333
         -
           name: "Kuala Tungkal"
           latitude: -0.81623
@@ -476,37 +456,41 @@
           latitude: -1.0163
           longitude: 103.59331
         -
-          name: "Merangin"
-          latitude: -2.06933
-          longitude: 102.13303
+          name: "Muara Bulian"
+          latitude: -1.7142572
+          longitude: 103.2615762
         -
-          name: "Muaro Jambi"
-          latitude: -1.55214
-          longitude: 103.82163
+          name: "Muara Bungo"
+          latitude: -1.49018
+          longitude: 102.1149
+        -
+          name: "Muara Sabak"
+          latitude: -1.20601162
+          longitude: 103.79034467
+        -
+          name: "Muara Tebo"
+          latitude: -1.466075
+          longitude: 102.3582439
         -
           name: "Sarolangun"
-          latitude: -2.3
-          longitude: 102.65
+          latitude: -2.31321485
+          longitude: 102.75045406
+        -
+          name: "Sengeti"
+          latitude: -1.4479525
+          longitude: 103.5154537
         -
           name: "Simpang"
           latitude: -1.26424
           longitude: 104.09701
         -
+          name: "Siulak"
+          latitude: -1.94667
+          longitude: 101.33417
+        -
           name: "Sungai Penuh"
           latitude: -2.0561
           longitude: 101.3913
-        -
-          name: "Tanjung Jabung Barat"
-          latitude: -1.1544
-          longitude: 103.24402
-        -
-          name: "Tanjung Jabung Timur"
-          latitude: -1.13198
-          longitude: 103.61755
-        -
-          name: "Tebo"
-          latitude: -1.45576
-          longitude: 102.37473
     -
       name: "Jawa"
       native: "Jawa"
@@ -541,13 +525,9 @@
           latitude: -6.92222
           longitude: 107.60694
         -
-          name: "Bandung Barat"
-          latitude: -6.83333
-          longitude: 107.48333
-        -
           name: "Banjar"
-          latitude: -7.1955
-          longitude: 107.4313
+          latitude: -7.36666667
+          longitude: 108.53333333
         -
           name: "Banjaran"
           latitude: -7.04528
@@ -574,8 +554,8 @@
           longitude: 106.70083
         -
           name: "Cianjur"
-          latitude: -6.7725
-          longitude: 107.08306
+          latitude: -6.82222
+          longitude: 107.13944
         -
           name: "Cibinong"
           latitude: -6.48167
@@ -630,8 +610,8 @@
           longitude: 106.81861
         -
           name: "Garut"
-          latitude: -7.38333
-          longitude: 107.76667
+          latitude: -7.245
+          longitude: 107.921
         -
           name: "Indramayu"
           latitude: -6.32639
@@ -645,54 +625,6 @@
           latitude: -6.73361
           longitude: 108.26278
         -
-          name: "Kabupaten Bandung"
-          latitude: -7.1
-          longitude: 107.6
-        -
-          name: "Kabupaten Bekasi"
-          latitude: -6.24667
-          longitude: 107.10833
-        -
-          name: "Kabupaten Bogor"
-          latitude: -6.58333
-          longitude: 106.71667
-        -
-          name: "Kabupaten Ciamis"
-          latitude: -7.28333
-          longitude: 108.41667
-        -
-          name: "Kabupaten Cirebon"
-          latitude: -6.8
-          longitude: 108.56667
-        -
-          name: "Kabupaten Indramayu"
-          latitude: -6.45
-          longitude: 108.16667
-        -
-          name: "Kabupaten Kuningan"
-          latitude: -7
-          longitude: 108.55
-        -
-          name: "Kabupaten Majalengka"
-          latitude: -6.81667
-          longitude: 108.28333
-        -
-          name: "Kabupaten Purwakarta"
-          latitude: -6.58333
-          longitude: 107.45
-        -
-          name: "Kabupaten Sukabumi"
-          latitude: -7.06667
-          longitude: 106.7
-        -
-          name: "Kabupaten Sumedang"
-          latitude: -6.81667
-          longitude: 107.98333
-        -
-          name: "Kabupaten Tasikmalaya"
-          latitude: -7.5
-          longitude: 108.13333
-        -
           name: "Karangampel"
           latitude: -6.46222
           longitude: 108.45194
@@ -702,8 +634,8 @@
           longitude: 108.6422
         -
           name: "Karawang"
-          latitude: -6.26667
-          longitude: 107.41667
+          latitude: -6.3125
+          longitude: 107.295
         -
           name: "Kawalu"
           latitude: -7.3817
@@ -722,8 +654,8 @@
           longitude: 108.48306
         -
           name: "Lembang"
-          latitude: -6.81167
-          longitude: 107.6175
+          latitude: -6.81861111
+          longitude: 107.62027778
         -
           name: "Majalengka"
           latitude: -6.83611
@@ -733,9 +665,9 @@
           latitude: -6.97083
           longitude: 107.5675
         -
-          name: "Ngawi"
-          latitude: -7.4038
-          longitude: 111.4461
+          name: "Ngamprah"
+          latitude: -6.82889
+          longitude: 107.49667
         -
           name: "Padalarang"
           latitude: -6.83778
@@ -753,13 +685,9 @@
           latitude: -7.01833
           longitude: 107.60389
         -
-          name: "Pamulang"
-          latitude: -6.34278
-          longitude: 106.73833
-        -
-          name: "Pangandaran"
-          latitude: -7.6673
-          longitude: 108.64037
+          name: "Parigi"
+          latitude: -7.7015
+          longitude: 108.496
         -
           name: "Parung"
           latitude: -6.42139
@@ -801,10 +729,6 @@
           latitude: -6.11889
           longitude: 106.575
         -
-          name: "Serpong"
-          latitude: -6.31694
-          longitude: 106.66417
-        -
           name: "Singaparna"
           latitude: -7.3515
           longitude: 108.111
@@ -814,8 +738,8 @@
           longitude: 107.51833
         -
           name: "Subang"
-          latitude: -6.50833
-          longitude: 107.7025
+          latitude: -6.57
+          longitude: 107.75667
         -
           name: "Sukabumi"
           latitude: -6.91806
@@ -880,8 +804,8 @@
           longitude: 109.10056
         -
           name: "Banjarnegara"
-          latitude: -7.35111
-          longitude: 109.5875
+          latitude: -7.39611
+          longitude: 109.69611
         -
           name: "Banyumas"
           latitude: -7.51417
@@ -904,8 +828,8 @@
           longitude: 110.59583
         -
           name: "Brebes"
-          latitude: -7.05
-          longitude: 108.9
+          latitude: -6.8691
+          longitude: 109.0378
         -
           name: "Buaran"
           latitude: -7.05
@@ -928,8 +852,8 @@
           longitude: 111.5906
         -
           name: "Cilacap"
-          latitude: -7.57417
-          longitude: 108.98861
+          latitude: -7.72788889
+          longitude: 109.0095
         -
           name: "Colomadu"
           latitude: -7.53333
@@ -963,10 +887,6 @@
           latitude: -7.60722
           longitude: 109.51417
         -
-          name: "Grobogan"
-          latitude: -7.11667
-          longitude: 110.91667
-        -
           name: "Grogol"
           latitude: -7.60111
           longitude: 110.81861
@@ -988,8 +908,8 @@
           longitude: 110.9262
         -
           name: "Jepara"
-          latitude: -6.58333
-          longitude: 110.76667
+          latitude: -6.5924
+          longitude: 110.671
         -
           name: "Jogonalan"
           latitude: -7.70361
@@ -999,77 +919,21 @@
           latitude: -6.715
           longitude: 111.1514
         -
-          name: "Kabupaten Banyumas"
-          latitude: -7.45
-          longitude: 109.16667
-        -
           name: "Kabupaten Batang"
           latitude: -7.03333
           longitude: 109.88333
         -
-          name: "Kabupaten Blora"
-          latitude: -7.06667
-          longitude: 111.38333
-        -
-          name: "Kabupaten Boyolali"
-          latitude: -7.5
-          longitude: 110.7
-        -
-          name: "Kabupaten Demak"
-          latitude: -6.8993
-          longitude: 110.6122
-        -
-          name: "Kabupaten Klaten"
-          latitude: -7.68333
-          longitude: 110.61667
-        -
-          name: "Kabupaten Kudus"
-          latitude: -6.8
-          longitude: 110.86667
-        -
-          name: "Kabupaten Magelang"
-          latitude: -7.4275
-          longitude: 110.16194
-        -
-          name: "Kabupaten Pati"
-          latitude: -6.76667
-          longitude: 111.1
-        -
-          name: "Kabupaten Pekalongan"
-          latitude: -7.0319
-          longitude: 109.624
-        -
-          name: "Kabupaten Pemalang"
-          latitude: -7.03333
-          longitude: 109.4
-        -
-          name: "Kabupaten Purbalingga"
-          latitude: -7.28417
-          longitude: 109.35028
-        -
-          name: "Kabupaten Semarang"
-          latitude: -7.20667
-          longitude: 110.44139
-        -
-          name: "Kabupaten Sragen"
-          latitude: -7.41278
-          longitude: 110.935
-        -
-          name: "Kabupaten Tegal"
-          latitude: -7.03333
-          longitude: 109.16667
-        -
-          name: "Kabupaten Wonosobo"
-          latitude: -7.36139
-          longitude: 109.92667
+          name: "Kajen"
+          latitude: -7.0324
+          longitude: 109.5773
         -
           name: "Karanganom"
           latitude: -7.64889
           longitude: 110.625
         -
           name: "Karanganyar"
-          latitude: -7.62806
-          longitude: 111.0625
+          latitude: -7.59833
+          longitude: 110.94444
         -
           name: "Kartasura"
           latitude: -7.55194
@@ -1080,16 +944,16 @@
           longitude: 110.56306
         -
           name: "Kebumen"
-          latitude: -7.63917
-          longitude: 109.66056
+          latitude: -7.66861
+          longitude: 109.65361
         -
           name: "Kedungwuni"
           latitude: -6.97038
           longitude: 109.64794
         -
           name: "Kendal"
-          latitude: -7.0256
-          longitude: 110.1685
+          latitude: -6.9213
+          longitude: 110.2022
         -
           name: "Ketanggungan"
           latitude: -6.9383
@@ -1143,6 +1007,10 @@
           latitude: -7.0268
           longitude: 110.5158
         -
+          name: "Mungkid"
+          latitude: -7.5925
+          longitude: 110.21889
+        -
           name: "Muntilan"
           latitude: -7.58111
           longitude: 110.29278
@@ -1180,16 +1048,16 @@
           longitude: 109.23444
         -
           name: "Purworejo"
-          latitude: -7.7
-          longitude: 109.96667
+          latitude: -7.71139
+          longitude: 110.01028
         -
           name: "Randudongkal"
           latitude: -7.0981
           longitude: 109.3243
         -
           name: "Rembang"
-          latitude: -6.78333
-          longitude: 111.46667
+          latitude: -6.707
+          longitude: 111.3498
         -
           name: "Rembangan"
           latitude: -6.7036
@@ -1224,8 +1092,8 @@
           longitude: 111.02222
         -
           name: "Sukoharjo"
-          latitude: -7.68333
-          longitude: 110.83333
+          latitude: -7.6725
+          longitude: 110.83806
         -
           name: "Surakarta"
           latitude: -7.55611
@@ -1244,8 +1112,8 @@
           longitude: 109.1402
         -
           name: "Temanggung"
-          latitude: -7.25
-          longitude: 110.11667
+          latitude: -7.31917
+          longitude: 110.19278
         -
           name: "Trucuk"
           latitude: -7.71833
@@ -1276,8 +1144,8 @@
           longitude: 109.619
         -
           name: "Wonogiri"
-          latitude: -7.91667
-          longitude: 111
+          latitude: -7.81444
+          longitude: 110.92056
         -
           name: "Wonopringgo"
           latitude: -6.98333
@@ -1345,6 +1213,10 @@
           latitude: -7.4281
           longitude: 112.7234
         -
+          name: "Caruban"
+          latitude: -7.5447
+          longitude: 111.6566
+        -
           name: "Dampit"
           latitude: -8.21162
           longitude: 112.74934
@@ -1381,10 +1253,6 @@
           latitude: -7.15389
           longitude: 112.65611
         -
-          name: "Gresik Regency"
-          latitude: -7.1933
-          longitude: 112.553
-        -
           name: "Jember"
           latitude: -8.17211
           longitude: 113.69953
@@ -1393,105 +1261,17 @@
           latitude: -7.54595
           longitude: 112.23307
         -
-          name: "Kabupaten Bangkalan"
-          latitude: -7.05
-          longitude: 112.93333
-        -
-          name: "Kabupaten Banyuwangi"
-          latitude: -8.33333
-          longitude: 114.2
-        -
-          name: "Kabupaten Blitar"
-          latitude: -8.13333
-          longitude: 112.25
-        -
-          name: "Kabupaten Bojonegoro"
-          latitude: -7.25
-          longitude: 111.8
-        -
-          name: "Kabupaten Bondowoso"
-          latitude: -7.9404
-          longitude: 113.9834
-        -
-          name: "Kabupaten Jember"
-          latitude: -8.25
-          longitude: 113.65
-        -
-          name: "Kabupaten Jombang"
-          latitude: -7.55
-          longitude: 112.25
-        -
           name: "Kabupaten Kediri"
           latitude: -7.83333
           longitude: 112.16667
-        -
-          name: "Kabupaten Lamongan"
-          latitude: -7.13333
-          longitude: 112.31667
-        -
-          name: "Kabupaten Lumajang"
-          latitude: -8.11667
-          longitude: 113.15
-        -
-          name: "Kabupaten Madiun"
-          latitude: -7.61667
-          longitude: 111.65
-        -
-          name: "Kabupaten Malang"
-          latitude: -8.16667
-          longitude: 112.66667
         -
           name: "Kabupaten Mojokerto"
           latitude: -7.55
           longitude: 112.5
         -
-          name: "Kabupaten Nganjuk"
-          latitude: -7.6
-          longitude: 111.93333
-        -
-          name: "Kabupaten Pamekasan"
-          latitude: -7.06667
-          longitude: 113.5
-        -
-          name: "Kabupaten Pasuruan"
-          latitude: -7.73333
-          longitude: 112.83333
-        -
-          name: "Kabupaten Ponorogo"
-          latitude: -7.93333
-          longitude: 111.5
-        -
-          name: "Kabupaten Probolinggo"
-          latitude: -7.86667
-          longitude: 113.31667
-        -
-          name: "Kabupaten Sampang"
-          latitude: -7.05
-          longitude: 113.25
-        -
-          name: "Kabupaten Sidoarjo"
-          latitude: -7.45
-          longitude: 112.7
-        -
-          name: "Kabupaten Situbondo"
-          latitude: -7.71667
-          longitude: 114.05
-        -
           name: "Kabupaten Sumenep"
           latitude: -7.11667
           longitude: 114.33333
-        -
-          name: "Kabupaten Trenggalek"
-          latitude: -8.16667
-          longitude: 111.61667
-        -
-          name: "Kabupaten Tuban"
-          latitude: -6.96667
-          longitude: 111.9
-        -
-          name: "Kabupaten Tulungagung"
-          latitude: -8.11667
-          longitude: 111.91667
         -
           name: "Kalianget"
           latitude: -7.0537
@@ -1500,6 +1280,10 @@
           name: "Kamal"
           latitude: -7.16778
           longitude: 112.71917
+        -
+          name: "Kanigoro"
+          latitude: -8.13003
+          longitude: 112.21896
         -
           name: "Kebomas"
           latitude: -7.16667
@@ -1550,8 +1334,8 @@
           longitude: 111.5239
         -
           name: "Magetan"
-          latitude: -7.64472
-          longitude: 111.35917
+          latitude: -7.65667
+          longitude: 111.33139
         -
           name: "Malang"
           latitude: -7.9797
@@ -1574,8 +1358,8 @@
           longitude: 111.9035
         -
           name: "Ngawi"
-          latitude: -7.47444
-          longitude: 111.33444
+          latitude: -7.4038
+          longitude: 111.4461
         -
           name: "Ngoro"
           latitude: -7.68386
@@ -1590,8 +1374,8 @@
           longitude: 112.37606
         -
           name: "Pacitan"
-          latitude: -8.13333
-          longitude: 111.16667
+          latitude: -8.1929876
+          longitude: 111.1035277
         -
           name: "Pakisaji"
           latitude: -8.0665
@@ -1723,12 +1507,8 @@
       cities:
         -
           name: "Bengkayang"
-          latitude: 1.06911
-          longitude: 109.66393
-        -
-          name: "Kapuas Hulu"
-          latitude: 0.83333
-          longitude: 112.8
+          latitude: 0.83194
+          longitude: 109.43589
         -
           name: "Kayong Utara"
           latitude: -1.06023
@@ -1738,25 +1518,21 @@
           latitude: -1.85
           longitude: 109.98333333
         -
-          name: "Kubu Raya"
-          latitude: -0.31924
-          longitude: 109.51865
-        -
-          name: "Landak"
-          latitude: 0.42373
-          longitude: 109.75917
-        -
           name: "Manismata"
           latitude: -2.46666667
           longitude: 111.03333333
         -
-          name: "Melawi"
-          latitude: -0.33617
-          longitude: 111.698
-        -
           name: "Mempawah"
-          latitude: 0.25
-          longitude: 109.16667
+          latitude: 0.36666667
+          longitude: 108.96666667
+        -
+          name: "Nanga Pinoh"
+          latitude: -0.33333
+          longitude: 111.73333
+        -
+          name: "Ngabang"
+          latitude: 0.38333
+          longitude: 109.95
         -
           name: "Pemangkat"
           latitude: 1.1768
@@ -1766,25 +1542,33 @@
           latitude: -0.02055556
           longitude: 109.34138889
         -
+          name: "Putussibau"
+          latitude: 0.83333
+          longitude: 112.93333
+        -
           name: "Sambas"
-          latitude: 1.43333
-          longitude: 109.35
+          latitude: 1.36367806
+          longitude: 109.29991
         -
           name: "Sanggau"
-          latitude: 0.11944444
-          longitude: 110.58888889
+          latitude: 0.12337985
+          longitude: 110.59603095
         -
           name: "Sekadau"
-          latitude: 0.03485
-          longitude: 110.95066
+          latitude: 0.01667
+          longitude: 110.9
         -
           name: "Singkawang"
           latitude: 0.9
           longitude: 108.98333333
         -
           name: "Sintang"
-          latitude: 0.06805556
-          longitude: 111.49805556
+          latitude: 0.06667
+          longitude: 111.5
+        -
+          name: "Sungai Raya"
+          latitude: -0.12694
+          longitude: 109.40389
     -
       name: "Kalimantan Selatan"
       native: "Kalimantan Selatan"
@@ -1800,13 +1584,9 @@
           latitude: -2.41773
           longitude: 115.24941
         -
-          name: "Balangan"
-          latitude: -2.32314
-          longitude: 115.62922
-        -
-          name: "Banjar"
-          latitude: -3.31667
-          longitude: 115.08333
+          name: "Banjarbaru"
+          latitude: -3.4406
+          longitude: 114.8365
         -
           name: "Banjarmasin"
           latitude: -3.31987
@@ -1816,45 +1596,45 @@
           latitude: -2.58333
           longitude: 115.38333
         -
-          name: "Barito Kuala"
-          latitude: -3.08333
-          longitude: 114.61667
-        -
-          name: "Hulu Sungai Selatan"
-          latitude: -2.75
-          longitude: 115.2
+          name: "Batulicin"
+          latitude: -3.42022
+          longitude: 116.00611
         -
           name: "Hulu Sungai Tengah"
           latitude: -2.61667
           longitude: 115.41667
         -
-          name: "Hulu Sungai Utara"
-          latitude: -2.45
-          longitude: 115.13333
+          name: "Kandangan"
+          latitude: -2.78685427
+          longitude: 115.26574935
         -
-          name: "Kota Baru"
-          latitude: -3
-          longitude: 116
+          name: "Kotabaru"
+          latitude: -3.2412
+          longitude: 116.2259
+        -
+          name: "Marabahan"
+          latitude: -3.0136
+          longitude: 114.7687
         -
           name: "Martapura"
           latitude: -3.4109
           longitude: 114.8642
         -
-          name: "Tabalong"
-          latitude: -1.88333
-          longitude: 115.5
+          name: "Paringin"
+          latitude: -2.3357
+          longitude: 115.4749
         -
-          name: "Tanah Bumbu"
-          latitude: -3.45413
-          longitude: 115.70372
+          name: "Pelaihari"
+          latitude: -3.7987
+          longitude: 114.7788
         -
-          name: "Tanah Laut"
-          latitude: -3.88333
-          longitude: 114.86667
+          name: "Rantau"
+          latitude: -2.9327
+          longitude: 115.1546
         -
-          name: "Tapin"
-          latitude: -2.91667
-          longitude: 115.03333
+          name: "Tanjung"
+          latitude: -2.1709
+          longitude: 115.4077
     -
       name: "Kalimantan Tengah"
       native: "Kalimantan Tengah"
@@ -1866,73 +1646,65 @@
       longitude: 113.2903307
       cities:
         -
-          name: "Barito Selatan"
-          latitude: -1.86667
-          longitude: 114.73333
+          name: "Buntok"
+          latitude: -1.71903
+          longitude: 114.84475
         -
-          name: "Barito Timur"
-          latitude: -1.93333
-          longitude: 115.1
+          name: "Kasongan"
+          latitude: -1.8959
+          longitude: 113.3878
         -
-          name: "Barito Utara"
-          latitude: -0.98333
-          longitude: 115.1
+          name: "Kuala Kurun"
+          latitude: -1.101614
+          longitude: 113.866383
         -
-          name: "Gunung Mas"
-          latitude: -0.95
-          longitude: 113.5
-        -
-          name: "Kapuas"
-          latitude: -2.01667
-          longitude: 114.38333
-        -
-          name: "Katingan"
-          latitude: -2.06667
-          longitude: 113.4
-        -
-          name: "Kotawaringin Barat"
-          latitude: -2.4
-          longitude: 111.73333
-        -
-          name: "Kotawaringin Timur"
-          latitude: -2.08333
-          longitude: 112.75
+          name: "Kuala Pembuang"
+          latitude: -3.3871
+          longitude: 112.5434
         -
           name: "Kualakapuas"
           latitude: -3.00913
           longitude: 114.38759
         -
-          name: "Lamandau"
-          latitude: -1.83828
-          longitude: 111.2869
+          name: "Muara Teweh"
+          latitude: -0.9
+          longitude: 114.983
         -
-          name: "Murung Raya"
-          latitude: -0.01667
-          longitude: 114.26667
+          name: "Nanga Bulik"
+          latitude: -2.1624
+          longitude: 111.4885
         -
           name: "Palangkaraya"
           latitude: -2.20833
           longitude: 113.91667
+        -
+          name: "Pangkalan Bun"
+          latitude: -2.6832
+          longitude: 111.6259
         -
           name: "Pangkalanbuun"
           latitude: -2.6832
           longitude: 111.6259
         -
           name: "Pulang Pisau"
-          latitude: -3.11858
-          longitude: 113.8623
+          latitude: -2.74817
+          longitude: 114.258275
+        -
+          name: "Puruk Cahu"
+          latitude: -0.63833333
+          longitude: 114.56777778
         -
           name: "Sampit"
           latitude: -2.5315
           longitude: 112.9496
         -
-          name: "Seruyan"
-          latitude: -2.33333
-          longitude: 112.25
-        -
           name: "Sukamara"
           latitude: -2.62675
           longitude: 111.23681
+        -
+          name: "Tamiang Layang"
+          latitude: -2.116
+          longitude: 115.1691
     -
       name: "Kalimantan Timur"
       native: "Kalimantan Timur"
@@ -1948,10 +1720,6 @@
           latitude: -1.26753
           longitude: 116.82887
         -
-          name: "Berau"
-          latitude: 2
-          longitude: 117.3
-        -
           name: "Bontang"
           latitude: 0.1324
           longitude: 117.4854
@@ -1959,14 +1727,6 @@
           name: "City of Balikpapan"
           latitude: -1.24204
           longitude: 116.89419
-        -
-          name: "Kutai Barat"
-          latitude: -0.59417
-          longitude: 115.51575
-        -
-          name: "Kutai Kartanegara"
-          latitude: -0.44019
-          longitude: 116.98139
         -
           name: "Kutai Timur"
           latitude: 1.03769
@@ -1980,17 +1740,29 @@
           latitude: 0.37822
           longitude: 115.38048
         -
-          name: "Paser"
-          latitude: -1.43517
-          longitude: 116.23535
-        -
-          name: "Penajam Paser Utara"
-          latitude: -1.25
-          longitude: 116.83333
+          name: "Penajam"
+          latitude: -1.24919
+          longitude: 116.76968
         -
           name: "Samarinda"
           latitude: -0.49167
           longitude: 117.14583
+        -
+          name: "Sendawar"
+          latitude: -0.21666667
+          longitude: 115.78333333
+        -
+          name: "Tana Paser"
+          latitude: -1.9051
+          longitude: 116.1913
+        -
+          name: "Tanjung Redeb"
+          latitude: 2.15281
+          longitude: 117.49672
+        -
+          name: "Tenggarong"
+          latitude: -0.42366
+          longitude: 116.98895
     -
       name: "Kalimantan Utara"
       native: "Kalimantan Utara"
@@ -2002,21 +1774,13 @@
       longitude: 116.2049306
       cities:
         -
-          name: "Bulungan"
-          latitude: 3
-          longitude: 117.16667
-        -
           name: "Malinau"
-          latitude: 2.45
-          longitude: 115.68333
+          latitude: 3.58902111
+          longitude: 116.62289889
         -
           name: "Nunukan"
-          latitude: 4.13333
-          longitude: 116.7
-        -
-          name: "Tana Tidung"
-          latitude: 3.55
-          longitude: 117.25
+          latitude: 4.07678898
+          longitude: 117.71891526
         -
           name: "Tanjung Selor"
           latitude: 2.8375
@@ -2025,6 +1789,10 @@
           name: "Tarakan"
           latitude: 3.31332
           longitude: 117.59152
+        -
+          name: "Tideng Pale"
+          latitude: 3.60833333
+          longitude: 116.90694444
     -
       name: "Kepulauan Bangka Belitung"
       native: "Kepulauan Bangka Belitung"
@@ -2036,33 +1804,17 @@
       longitude: 106.3585607
       cities:
         -
-          name: "Bangka"
-          latitude: -1.91667
-          longitude: 105.93333
-        -
-          name: "Bangka Barat"
-          latitude: -1.95839
-          longitude: 105.53741
-        -
-          name: "Bangka Selatan"
-          latitude: -2.66803
-          longitude: 106.01257
-        -
-          name: "Bangka Tengah"
-          latitude: -2.33989
-          longitude: 106.1142
-        -
-          name: "Belitung"
-          latitude: -2.86667
-          longitude: 107.7
-        -
-          name: "Belitung Timur"
-          latitude: -2.9627
-          longitude: 108.15216
+          name: "Koba"
+          latitude: -2.49313
+          longitude: 106.4081
         -
           name: "Manggar"
           latitude: -2.88333
           longitude: 108.26667
+        -
+          name: "Mentok"
+          latitude: -2.064167
+          longitude: 105.159722
         -
           name: "Muntok"
           latitude: -2.06719
@@ -2079,6 +1831,10 @@
           name: "Tanjung Pandan"
           latitude: -2.73353
           longitude: 107.63477
+        -
+          name: "Toboali"
+          latitude: -3
+          longitude: 106.5
     -
       name: "Kepulauan Riau"
       native: "Kepulauan Riau"
@@ -2090,33 +1846,37 @@
       longitude: 104.5803745
       cities:
         -
-          name: "Bintan"
-          latitude: 0.95
-          longitude: 104.61944
+          name: "Bandar Seri Bentan"
+          latitude: 1.087197
+          longitude: 104.5021835
         -
-          name: "Karimun"
-          latitude: 0.80764
-          longitude: 103.41911
+          name: "Batam"
+          latitude: 1.14937
+          longitude: 104.02491
         -
-          name: "Kepulauan Anambas"
-          latitude: 3
-          longitude: 106
+          name: "Daik Lingga"
+          latitude: -0.21451
+          longitude: 104.61824
         -
           name: "Kijang"
           latitude: 0.9
           longitude: 104.63333
         -
-          name: "Lingga"
-          latitude: 0.2
-          longitude: 104.61667
+          name: "Ranai"
+          latitude: 3.9384
+          longitude: 108.38401
         -
-          name: "Natuna"
-          latitude: 4.71417
-          longitude: 107.97639
+          name: "Tanjung Balai"
+          latitude: 1.00005
+          longitude: 103.42186
         -
           name: "Tanjung Pinang"
           latitude: 0.91667
           longitude: 104.45833
+        -
+          name: "Tarempa"
+          latitude: 3.21583
+          longitude: 106.21722
     -
       name: "Lampung"
       native: "Lampung"
@@ -2132,29 +1892,41 @@
           latitude: -5.42917
           longitude: 105.26111
         -
+          name: "Blambangan Umpu"
+          latitude: -4.50263
+          longitude: 104.51926
+        -
+          name: "Gedong Tataan"
+          latitude: -5.3827
+          longitude: 105.0955
+        -
+          name: "Gunung Sugih"
+          latitude: -4.9753
+          longitude: 105.21396
+        -
+          name: "Kalianda"
+          latitude: -5.73805
+          longitude: 105.5916
+        -
+          name: "Kota Agung"
+          latitude: -5.4806497
+          longitude: 104.68240992
+        -
           name: "Kotabumi"
           latitude: -4.82505
           longitude: 104.8817
         -
-          name: "Lampung Barat"
-          latitude: -5.14904
-          longitude: 104.19309
+          name: "Krui"
+          latitude: -5.18888889
+          longitude: 103.93611111
         -
-          name: "Lampung Selatan"
-          latitude: -5.4531
-          longitude: 104.9877
+          name: "Liwa"
+          latitude: -5.03554
+          longitude: 104.07595
         -
-          name: "Lampung Tengah"
-          latitude: -4.86667
-          longitude: 105.26667
-        -
-          name: "Lampung Timur"
-          latitude: -5.10273
-          longitude: 105.68003
-        -
-          name: "Lampung Utara"
-          latitude: -4.81667
-          longitude: 104.8
+          name: "Menggala"
+          latitude: -4.49487225
+          longitude: 105.2201063
         -
           name: "Mesuji"
           latitude: -4.0439
@@ -2164,33 +1936,17 @@
           latitude: -5.11306
           longitude: 105.30667
         -
-          name: "Pesawaran"
-          latitude: -5.4298
-          longitude: 105.17899
-        -
-          name: "Pesisir Barat"
-          latitude: -5.19323
-          longitude: 103.93976
-        -
           name: "Pringsewu"
-          latitude: -5.42211
-          longitude: 104.93454
+          latitude: -5.35822
+          longitude: 104.97441
         -
-          name: "Tanggamus"
-          latitude: -5.38508
-          longitude: 104.62349
+          name: "Sukadana"
+          latitude: -5.06446
+          longitude: 105.54869
         -
           name: "Terbanggi Besar"
           latitude: -4.87898
           longitude: 105.21818
-        -
-          name: "Tulangbawang"
-          latitude: -4.20604
-          longitude: 105.57999
-        -
-          name: "Way Kanan"
-          latitude: -4.44705
-          longitude: 104.52753
     -
       name: "Maluku"
       native: "Maluku"
@@ -2221,41 +1977,41 @@
           latitude: -3.69583
           longitude: 128.18333
         -
-          name: "Buru"
-          latitude: -3.32767
-          longitude: 126.68413
+          name: "Dataran Hunimoa"
+          latitude: -3.10364224
+          longitude: 130.48861765
         -
-          name: "Buru Selatan"
-          latitude: -3.52187
-          longitude: 126.59271
+          name: "Dobo"
+          latitude: -5.758669
+          longitude: 134.236427
         -
-          name: "Kepulauan Aru"
-          latitude: -6.17059
-          longitude: 134.46991
+          name: "Langgur"
+          latitude: -5.68280091
+          longitude: 132.71698984
         -
-          name: "Maluku Barat Daya"
-          latitude: -7.8296
-          longitude: 126.17386
+          name: "Masohi"
+          latitude: -3.29833
+          longitude: 128.96882
         -
-          name: "Maluku Tengah"
-          latitude: -3.29167
-          longitude: 128.9675
+          name: "Namlea"
+          latitude: -3.25965218
+          longitude: 127.10292215
         -
-          name: "Maluku Tenggara"
-          latitude: -5.75
-          longitude: 132.73333
+          name: "Namrole"
+          latitude: -3.84548
+          longitude: 126.72619
         -
-          name: "Maluku Tenggara Barat"
-          latitude: -7.61186
-          longitude: 131.38
+          name: "Saumlaki"
+          latitude: -7.98618
+          longitude: 131.29675
         -
           name: "Seram Bagian Barat"
           latitude: -3.1027
           longitude: 128.42996
         -
-          name: "Seram Bagian Timur"
-          latitude: -3.39851
-          longitude: 130.39167
+          name: "Tiakur"
+          latitude: -8.138426
+          longitude: 127.78575897
         -
           name: "Tual"
           latitude: -5.62878
@@ -2271,29 +2027,17 @@
       longitude: 127.9720219
       cities:
         -
-          name: "East Halmahera Regency"
-          latitude: 1.33517
-          longitude: 128.48627
+          name: "Jailolo"
+          latitude: 1.08057534
+          longitude: 127.48012352
         -
-          name: "Halmahera Barat"
-          latitude: 1.41709
-          longitude: 127.55264
+          name: "Labuha"
+          latitude: -0.62546
+          longitude: 127.47808
         -
-          name: "Halmahera Selatan"
-          latitude: -0.3955
-          longitude: 127.90833
-        -
-          name: "Halmahera Tengah"
-          latitude: 0.48056
-          longitude: 128.25
-        -
-          name: "Halmahera Utara"
-          latitude: 1.73194
-          longitude: 128.00778
-        -
-          name: "Kepulauan Sula"
-          latitude: -1.8646
-          longitude: 125.69046
+          name: "Maba"
+          latitude: 0.7007
+          longitude: 128.29197
         -
           name: "Pulau Morotai"
           latitude: 2.19924
@@ -2302,6 +2046,10 @@
           name: "Pulau Taliabu"
           latitude: -1.84578
           longitude: 124.78992
+        -
+          name: "Sanana"
+          latitude: -2.05853
+          longitude: 125.97786
         -
           name: "Sofifi"
           latitude: 0.73729
@@ -2314,6 +2062,10 @@
           name: "Tobelo"
           latitude: 1.72837
           longitude: 128.00948
+        -
+          name: "Weda"
+          latitude: 0.32952
+          longitude: 127.87389
     -
       name: "Nusa Tenggara"
       native: "Nusa Tenggara"
@@ -2344,17 +2096,13 @@
           latitude: -8.5365
           longitude: 118.4634
         -
+          name: "Gerung"
+          latitude: -8.683
+          longitude: 116.1253
+        -
           name: "Gili Air"
           latitude: -8.35783
           longitude: 116.0824
-        -
-          name: "Kabupaten Bima"
-          latitude: -8.6
-          longitude: 118.61667
-        -
-          name: "Kabupaten Dompu"
-          latitude: -8.5094
-          longitude: 118.4816
         -
           name: "Labuan Lombok"
           latitude: -8.5
@@ -2367,18 +2115,6 @@
           name: "Lombok Barat"
           latitude: -8.69583
           longitude: 116.11667
-        -
-          name: "Lombok Tengah"
-          latitude: -8.7
-          longitude: 116.3
-        -
-          name: "Lombok Timur"
-          latitude: -8.53333
-          longitude: 116.53333
-        -
-          name: "Lombok Utara"
-          latitude: -8.35214
-          longitude: 116.40152
         -
           name: "Mataram"
           latitude: -8.58333
@@ -2396,21 +2132,29 @@
           latitude: -8.70536
           longitude: 116.27036
         -
+          name: "Selong"
+          latitude: -8.6503
+          longitude: 116.5318
+        -
           name: "Senggigi"
           latitude: -8.4919
           longitude: 116.0424
         -
-          name: "Sumbawa"
-          latitude: -8.7439
-          longitude: 117.3324
-        -
-          name: "Sumbawa Barat"
-          latitude: -8.75159
-          longitude: 116.92132
-        -
           name: "Sumbawa Besar"
           latitude: -8.49317
           longitude: 117.42024
+        -
+          name: "Taliwang"
+          latitude: -8.7449
+          longitude: 116.8532
+        -
+          name: "Tanjung"
+          latitude: -8.356
+          longitude: 116.1565
+        -
+          name: "Woha"
+          latitude: -8.61802
+          longitude: 118.64788
     -
       name: "Nusa Tenggara Timur"
       native: "Nusa Tenggara Timur"
@@ -2422,33 +2166,33 @@
       longitude: 120.6978581
       cities:
         -
-          name: "Alor"
-          latitude: -8.3
-          longitude: 124.56667
-        -
           name: "Atambua"
           latitude: -9.10611
           longitude: 124.8925
         -
-          name: "Belu"
-          latitude: -9.41258
-          longitude: 124.95066
+          name: "Baa"
+          latitude: -10.7263
+          longitude: 123.0492
+        -
+          name: "Bajawa"
+          latitude: -8.7848
+          longitude: 120.9744
+        -
+          name: "Borong"
+          latitude: -8.8125
+          longitude: 120.60972
         -
           name: "Ende"
           latitude: -8.8432
           longitude: 121.6623
         -
-          name: "Flores Timur"
-          latitude: -8.24224
-          longitude: 122.96817
-        -
-          name: "Kabupaten Ende"
-          latitude: -8.84056
-          longitude: 121.66389
-        -
           name: "Kabupaten Kupang"
           latitude: -9.91667
           longitude: 123.83333
+        -
+          name: "Kalabahi"
+          latitude: -8.2151
+          longitude: 124.5458
         -
           name: "Kefamenanu"
           latitude: -9.44667
@@ -2466,45 +2210,29 @@
           latitude: -8.4964
           longitude: 119.8877
         -
-          name: "Lembata"
-          latitude: -8.41396
-          longitude: 123.55225
+          name: "Larantuka"
+          latitude: -8.3468
+          longitude: 122.9771
+        -
+          name: "Lewoleba"
+          latitude: -8.3723
+          longitude: 123.418
         -
           name: "Malaka"
           latitude: -9.5632
           longitude: 124.89481
         -
-          name: "Manggarai"
-          latitude: -8.56667
-          longitude: 120.41667
-        -
-          name: "Manggarai Barat"
-          latitude: -8.64484
-          longitude: 119.88281
-        -
-          name: "Manggarai Timur"
-          latitude: -8.55533
-          longitude: 120.59761
-        -
           name: "Maumere"
           latitude: -8.6199
           longitude: 122.2111
         -
-          name: "Nagekeo"
-          latitude: -8.8721
-          longitude: 121.20963
+          name: "Mbay"
+          latitude: -8.56666667
+          longitude: 121.26666667
         -
           name: "Naisano Dua"
           latitude: -9.59806
           longitude: 123.77028
-        -
-          name: "Ngada"
-          latitude: -8.66667
-          longitude: 121
-        -
-          name: "Rote Ndao"
-          latitude: -10.73617
-          longitude: 123.12054
         -
           name: "Ruteng"
           latitude: -8.61139
@@ -2514,37 +2242,25 @@
           latitude: -10.56286
           longitude: 121.78894
         -
-          name: "Sikka"
-          latitude: -8.66667
-          longitude: 122.36667
-        -
           name: "Soe"
           latitude: -9.86071
           longitude: 124.28395
         -
-          name: "Sumba Barat"
-          latitude: -9.56667
-          longitude: 119.45
-        -
-          name: "Sumba Barat Daya"
-          latitude: -9.56216
-          longitude: 119.08905
-        -
-          name: "Sumba Tengah"
-          latitude: -9.62941
-          longitude: 119.61914
-        -
-          name: "Sumba Timur"
-          latitude: -9.88333
-          longitude: 120.25
-        -
-          name: "Timor Tengah Selatan"
-          latitude: -9.83333
-          longitude: 124.4
+          name: "Tambolaka"
+          latitude: -9.4283
+          longitude: 119.238
         -
           name: "Timor Tengah Utara"
           latitude: -9.33136
           longitude: 124.51904
+        -
+          name: "Waibakul"
+          latitude: -9.5899
+          longitude: 119.5077
+        -
+          name: "Waikabubak"
+          latitude: -9.6475
+          longitude: 119.3889
         -
           name: "Waingapu"
           latitude: -9.6567
@@ -2568,9 +2284,13 @@
           latitude: -1.1767
           longitude: 136.082
         -
-          name: "Biak Numfor"
-          latitude: -1.03333
-          longitude: 136
+          name: "Botawa"
+          latitude: -2.30750893
+          longitude: 136.38428706
+        -
+          name: "Burmeso"
+          latitude: -2.32611
+          longitude: 138.04139
         -
           name: "Insrom"
           latitude: -1.14473
@@ -2584,29 +2304,21 @@
           latitude: -3
           longitude: 139.95
         -
-          name: "Keerom"
-          latitude: -3.3
-          longitude: 140.61667
-        -
-          name: "Kepulauan Yapen"
-          latitude: -1.78773
-          longitude: 136.27716
-        -
-          name: "Mamberamo Raya"
-          latitude: -2.23561
-          longitude: 137.78229
-        -
           name: "Sarmi"
-          latitude: -2.41667
-          longitude: 139.08333
+          latitude: -1.85302
+          longitude: 138.75093
         -
-          name: "Supiori"
-          latitude: -0.73881
-          longitude: 135.61111
+          name: "Serui"
+          latitude: -1.8802
+          longitude: 136.2426
         -
-          name: "Waropen"
-          latitude: -2.286
-          longitude: 137.01837
+          name: "Sorendiweri"
+          latitude: -0.73069003
+          longitude: 135.73254799
+        -
+          name: "Waris"
+          latitude: -3.11667
+          longitude: 140.88333
     -
       name: "Papua"
       native: "Papua"
@@ -2629,33 +2341,29 @@
       longitude: 133.4738171
       cities:
         -
-          name: "Fakfak"
-          latitude: -2.92641
-          longitude: 132.29608
+          name: "Bintuni"
+          latitude: -2.10967
+          longitude: 133.52461
         -
-          name: "Kabupaten Manokwari"
-          latitude: -0.9
-          longitude: 133.75
+          name: "Fak Fak"
+          latitude: -2.92481
+          longitude: 132.29813
         -
           name: "Kaimana"
-          latitude: -3.66093
-          longitude: 133.77451
+          latitude: -3.6635
+          longitude: 133.7649
         -
           name: "Manokwari"
           latitude: -0.86291
           longitude: 134.06402
         -
-          name: "Manokwari Selatan"
-          latitude: -1.0798
-          longitude: 133.96729
+          name: "Ransiki"
+          latitude: -1.5083
+          longitude: 134.1708
         -
-          name: "Teluk Bintuni"
-          latitude: -1.88037
-          longitude: 133.33105
-        -
-          name: "Teluk Wondama"
-          latitude: -2.7
-          longitude: 134.5
+          name: "Rasiei"
+          latitude: -2.817
+          longitude: 134.5292
     -
       name: "Papua Barat Daya"
       native: "Papua Barat Daya"
@@ -2667,29 +2375,29 @@
       longitude: 131.3525336
       cities:
         -
+          name: "Aifat"
+          latitude: -1.1664
+          longitude: 132.5015
+        -
+          name: "Fef"
+          latitude: -0.80889
+          longitude: 132.43222
+        -
           name: "Kabupaten Sorong"
           latitude: -1.16667
           longitude: 131.5
-        -
-          name: "Maybrat"
-          latitude: -1.2155
-          longitude: 132.35092
-        -
-          name: "Raja Ampat"
-          latitude: -0.5
-          longitude: 130
         -
           name: "Sorong"
           latitude: -0.87956
           longitude: 131.26104
         -
-          name: "Sorong Selatan"
-          latitude: -1.50495
-          longitude: 132.28638
+          name: "Teminabuan"
+          latitude: -1.4416
+          longitude: 132.01428
         -
-          name: "Tambrauw"
-          latitude: -0.60515
-          longitude: 132.48962
+          name: "Waisai"
+          latitude: -0.2379
+          longitude: 130.5072
     -
       name: "Papua Pegunungan"
       native: "Papua Pegunungan"
@@ -2701,37 +2409,37 @@
       longitude: 139.3725476
       cities:
         -
-          name: "Jayawijaya"
-          latitude: -4.08333
-          longitude: 139.08333
+          name: "Elelim"
+          latitude: -3.759
+          longitude: 139.7075
         -
-          name: "Lanny Jaya"
-          latitude: -3.91244
-          longitude: 138.28766
+          name: "Karubaga"
+          latitude: -3.6994
+          longitude: 138.4579
         -
-          name: "Mamberamo Tengah"
-          latitude: -2.46064
-          longitude: 138.45245
+          name: "Kenyam"
+          latitude: -4.60138889
+          longitude: 138.38361111
         -
-          name: "Nduga"
-          latitude: -4.45093
-          longitude: 138.10089
+          name: "Kobakma"
+          latitude: -3.66417
+          longitude: 139.065
         -
-          name: "Pegunungan Bintang"
-          latitude: -4.52167
-          longitude: 140.29541
+          name: "Oksibil"
+          latitude: -4.90417
+          longitude: 140.62972
         -
-          name: "Tolikara"
-          latitude: -3.42661
-          longitude: 137.41699
+          name: "Sumohai"
+          latitude: -4.68944
+          longitude: 139.35472
         -
-          name: "Yahukimo"
-          latitude: -4.60403
-          longitude: 139.58405
+          name: "Tiom"
+          latitude: -3.92361
+          longitude: 138.45472
         -
-          name: "Yalimo"
-          latitude: -3.86037
-          longitude: 138.47305
+          name: "Wamena"
+          latitude: -4.09583
+          longitude: 138.94806
     -
       name: "Papua Selatan"
       native: "Papua Selatan"
@@ -2743,21 +2451,21 @@
       longitude: 139.3835339
       cities:
         -
-          name: "Asmat"
-          latitude: -5.3795
-          longitude: 138.46344
+          name: "Agats"
+          latitude: -5.54505
+          longitude: 138.13522
         -
-          name: "Boven Digoel"
-          latitude: -5.70519
-          longitude: 140.36349
-        -
-          name: "Mappi"
-          latitude: -6.49971
-          longitude: 139.34441
+          name: "Kepi"
+          latitude: -6.53333333
+          longitude: 139.31666667
         -
           name: "Merauke"
-          latitude: -7.66667
-          longitude: 139.66667
+          latitude: -8.49958
+          longitude: 140.40613
+        -
+          name: "Tanah Merah"
+          latitude: -6.09756
+          longitude: 140.30649
     -
       name: "Papua Tengah"
       native: "Papua Tengah"
@@ -2773,37 +2481,33 @@
           latitude: -3.94737
           longitude: 135.95032
         -
-          name: "Dogiyai"
-          latitude: -4.03186
-          longitude: 135.43945
+          name: "Enarotali"
+          latitude: -3.93019111
+          longitude: 136.37852694
         -
-          name: "Intan Jaya"
-          latitude: -3.41016
-          longitude: 136.70837
+          name: "Ilaga"
+          latitude: -3.97461
+          longitude: 137.64044
         -
-          name: "Kabupaten Nabire"
-          latitude: -3.54016
-          longitude: 135.55511
+          name: "Kigamani"
+          latitude: -3.96139
+          longitude: 135.94361
         -
-          name: "Mimika"
-          latitude: -4.54357
-          longitude: 136.56555
+          name: "Kota Mulia"
+          latitude: -3.70226
+          longitude: 137.96457111
         -
           name: "Nabire"
           latitude: -3.35989
           longitude: 135.50074
         -
-          name: "Paniai"
-          latitude: -3.9
-          longitude: 136.6
+          name: "Sugapa"
+          latitude: -3.74306
+          longitude: 137.05
         -
-          name: "Puncak"
-          latitude: -3.67241
-          longitude: 137.43896
-        -
-          name: "Puncak Jaya"
-          latitude: -3.5106944
-          longitude: 137.86611111
+          name: "Timika"
+          latitude: -4.548483
+          longitude: 136.88947
     -
       name: "Riau"
       native: "Riau"
@@ -2815,61 +2519,61 @@
       longitude: 101.6548433
       cities:
         -
+          name: "Bagan Si Api-api"
+          latitude: 2.15668
+          longitude: 100.80763
+        -
           name: "Balaipungut"
           latitude: 1.05949
           longitude: 101.29054
         -
-          name: "Batam"
-          latitude: 1.14937
-          longitude: 104.02491
+          name: "Bangkinang"
+          latitude: 0.33833
+          longitude: 101.02361
         -
           name: "Bengkalis"
-          latitude: 0.9838
-          longitude: 102.5096
+          latitude: 1.48972222
+          longitude: 102.07972222
         -
           name: "Dumai"
           latitude: 1.66711
           longitude: 101.44316
         -
-          name: "Indragiri Hilir"
-          latitude: -0.33333
-          longitude: 103.16667
-        -
-          name: "Indragiri Hulu"
-          latitude: -0.55
-          longitude: 102.31667
-        -
-          name: "Kampar"
-          latitude: 0.2344
-          longitude: 101.2131
-        -
           name: "Kepulauan Meranti"
           latitude: 0.97488
           longitude: 102.69539
         -
-          name: "Kuantan Singingi"
-          latitude: -0.47532
-          longitude: 101.45857
+          name: "Pangkalan Kerinci"
+          latitude: 0.39611
+          longitude: 101.85722
         -
           name: "Pekanbaru"
           latitude: 0.51667
           longitude: 101.44167
         -
-          name: "Pelalawan"
-          latitude: 0.20822
-          longitude: 102.18607
-        -
-          name: "Rokan Hilir"
-          latitude: 2.16599
-          longitude: 100.82514
+          name: "Rengat"
+          latitude: -0.39290976
+          longitude: 102.4378602
         -
           name: "Rokan Hulu"
           latitude: 0.88333
           longitude: 100.48333
         -
-          name: "Siak"
-          latitude: 0.97453
-          longitude: 102.01355
+          name: "Selat Panjang"
+          latitude: 0.99408
+          longitude: 102.70817
+        -
+          name: "Siak Sri Indrapura"
+          latitude: 0.79317
+          longitude: 102.0511
+        -
+          name: "Teluk Kuantan"
+          latitude: -0.50525281
+          longitude: 101.53788204
+        -
+          name: "Tembilahan"
+          latitude: -0.3227
+          longitude: 103.1603
     -
       name: "Sulawesi"
       native: "Sulawesi"
@@ -2892,41 +2596,29 @@
       longitude: 119.3918955
       cities:
         -
-          name: "Kabupaten Majene"
-          latitude: -3.15
-          longitude: 118.86667
-        -
-          name: "Kabupaten Mamuju"
-          latitude: -2.5
-          longitude: 119.41667
-        -
           name: "Majene"
           latitude: -3.5403
           longitude: 118.9707
         -
           name: "Mamasa"
-          latitude: -2.96492
-          longitude: 119.30631
+          latitude: -2.942
+          longitude: 119.3776
         -
           name: "Mamuju"
           latitude: -2.68056
           longitude: 118.88611
         -
-          name: "Mamuju Tengah"
-          latitude: -2.8212
-          longitude: 119.2662
-        -
-          name: "Mamuju Utara"
-          latitude: -1.51639
-          longitude: 119.42139
+          name: "Pasangkayu"
+          latitude: -1.1746
+          longitude: 119.3608
         -
           name: "Polewali"
           latitude: -3.4324
           longitude: 119.3435
         -
-          name: "Polewali Mandar"
-          latitude: -3.3
-          longitude: 119.16667
+          name: "Tobadak"
+          latitude: -2.08944
+          longitude: 119.34722
     -
       name: "Sulawesi Selatan"
       native: "Sulawesi Selatan"
@@ -2939,24 +2631,28 @@
       cities:
         -
           name: "Bantaeng"
-          latitude: -5.48333
-          longitude: 119.98333
+          latitude: -5.5475
+          longitude: 119.9509
         -
           name: "Barru"
-          latitude: -4.43333
-          longitude: 119.68333
+          latitude: -4.412
+          longitude: 119.618
         -
-          name: "Bone"
-          latitude: -4.7
-          longitude: 120.13333
+          name: "Belopa"
+          latitude: -3.3849
+          longitude: 120.3676
+        -
+          name: "Benteng"
+          latitude: -6.1184
+          longitude: 120.4605
         -
           name: "Bulukumba"
-          latitude: -5.41667
-          longitude: 120.23333
+          latitude: -5.55
+          longitude: 120.18333
         -
           name: "Enrekang"
-          latitude: -3.5
-          longitude: 119.86667
+          latitude: -3.56508
+          longitude: 119.77025
         -
           name: "Galesong"
           latitude: -5.3166
@@ -2967,96 +2663,72 @@
           longitude: 119.75
         -
           name: "Jeneponto"
-          latitude: -5.63333
-          longitude: 119.73333
+          latitude: -5.6765
+          longitude: 119.7484
         -
-          name: "Kabupaten Maros"
-          latitude: -5.05
-          longitude: 119.71667
-        -
-          name: "Kabupaten Sinjai"
-          latitude: -5.21667
-          longitude: 120.15
-        -
-          name: "Luwu"
-          latitude: -2.5577
-          longitude: 121.3242
-        -
-          name: "Luwu Timur"
-          latitude: -2.50957
-          longitude: 120.3978
-        -
-          name: "Luwu Utara"
-          latitude: -2.6
-          longitude: 120.25
+          name: "Makale"
+          latitude: -3.1019
+          longitude: 119.8539
         -
           name: "Makassar"
           latitude: -5.14861
           longitude: 119.43194
         -
+          name: "Malili"
+          latitude: -2.6351
+          longitude: 121.0948
+        -
           name: "Maros"
           latitude: -5.006
           longitude: 119.5727
+        -
+          name: "Masamba"
+          latitude: -2.54990669
+          longitude: 120.34620949
         -
           name: "Palopo"
           latitude: -2.9925
           longitude: 120.19694
         -
-          name: "Pangkajene Dan Kepulauan"
-          latitude: -4.7827
-          longitude: 119.5506
+          name: "Pangkajene"
+          latitude: -4.8372
+          longitude: 119.5472
+        -
+          name: "Pangkajene Sidenreng"
+          latitude: -3.93322933
+          longitude: 119.76931404
         -
           name: "Parepare"
           latitude: -4.0135
           longitude: 119.6255
         -
           name: "Pinrang"
-          latitude: -3.61667
-          longitude: 119.6
+          latitude: -3.78611
+          longitude: 119.65222
         -
           name: "Rantepao"
           latitude: -2.9701
           longitude: 119.8978
         -
-          name: "Selayar Islands Regency"
-          latitude: -6.81667
-          longitude: 120.8
-        -
           name: "Sengkang"
           latitude: -4.1279
           longitude: 120.0297
-        -
-          name: "Sidenreng Rappang"
-          latitude: -3.85
-          longitude: 119.96667
         -
           name: "Sinjai"
           latitude: -5.1241
           longitude: 120.253
         -
-          name: "Soppeng"
-          latitude: -4.3842
-          longitude: 119.89
-        -
           name: "Takalar"
-          latitude: -5.41667
-          longitude: 119.51667
-        -
-          name: "Tana Toraja"
-          latitude: -3.0024
-          longitude: 119.79655
-        -
-          name: "Toraja Utara"
-          latitude: -2.92738
-          longitude: 119.79218
-        -
-          name: "Wajo"
-          latitude: -4
-          longitude: 120.16667
+          latitude: -5.4258
+          longitude: 119.4384
         -
           name: "Watampone"
           latitude: -4.5386
           longitude: 120.3279
+        -
+          name: "Watansoppeng"
+          latitude: -4.3522
+          longitude: 119.8841
     -
       name: "Sulawesi Tengah"
       native: "Sulawesi Tengah"
@@ -3068,37 +2740,33 @@
       longitude: 120.8088555
       cities:
         -
-          name: "Banggai"
-          latitude: -0.91141
-          longitude: 122.71836
-        -
-          name: "Banggai Kepulauan"
-          latitude: -1.30236
-          longitude: 123.03726
+          name: "Ampana"
+          latitude: -0.86795
+          longitude: 121.5857
         -
           name: "Banggai Laut"
           latitude: -1.61841
           longitude: 123.49388
         -
+          name: "Baolan"
+          latitude: 0.9849
+          longitude: 120.8237
+        -
+          name: "Bungku"
+          latitude: -2.5471
+          longitude: 121.972
+        -
           name: "Buol"
-          latitude: 1.04656
-          longitude: 121.36867
+          latitude: 1.15631
+          longitude: 121.43805
         -
           name: "Donggala"
-          latitude: -0.58333
-          longitude: 119.85
-        -
-          name: "Kabupaten Poso"
-          latitude: -1.65
-          longitude: 120.5
+          latitude: -0.67849499
+          longitude: 119.75266465
         -
           name: "Luwuk"
           latitude: -0.9516
           longitude: 122.7875
-        -
-          name: "Morowali Regency"
-          latitude: -2.76062
-          longitude: 121.95267
         -
           name: "Morowali Utara"
           latitude: -1.7207
@@ -3108,25 +2776,21 @@
           latitude: -0.90833
           longitude: 119.87083
         -
-          name: "Parigi Moutong"
-          latitude: 0.3368
-          longitude: 120.17841
+          name: "Parigi"
+          latitude: -0.8156
+          longitude: 120.1768
         -
           name: "Poso"
           latitude: -1.3959
           longitude: 120.7524
         -
-          name: "Sigi"
-          latitude: -1.385
-          longitude: 119.96694
+          name: "Salakan"
+          latitude: -1.3121839
+          longitude: 123.29838777
         -
-          name: "Tojo Una-Una Regency"
-          latitude: -1.2036
-          longitude: 121.48201
-        -
-          name: "Toli-Toli"
-          latitude: 1.30862
-          longitude: 120.88643
+          name: "Sigi Biromaru"
+          latitude: -0.94982
+          longitude: 119.91805
     -
       name: "Sulawesi Tenggara"
       native: "Sulawesi Tenggara"
@@ -3138,25 +2802,13 @@
       longitude: 121.7279646
       cities:
         -
-          name: "Bombana"
-          latitude: -4.6257
-          longitude: 121.81641
+          name: "Batauga"
+          latitude: -5.5882
+          longitude: 122.5964
         -
-          name: "Buton"
-          latitude: -5.31667
-          longitude: 122.91667
-        -
-          name: "Buton Selatan"
-          latitude: -5.56667
-          longitude: 122.7
-        -
-          name: "Buton Tengah"
-          latitude: -5.31667
-          longitude: 122.33333
-        -
-          name: "Buton Utara"
-          latitude: -5.01457
-          longitude: 122.93015
+          name: "Buranga"
+          latitude: -4.81712462
+          longitude: 123.00077761
         -
           name: "Katabu"
           latitude: -4.9333
@@ -3167,20 +2819,12 @@
           longitude: 122.51507
         -
           name: "Kolaka"
-          latitude: -4.08333
-          longitude: 121.66667
+          latitude: -4.0597
+          longitude: 121.60556
         -
           name: "Kolaka Timur"
           latitude: -4.01807
           longitude: 121.86172
-        -
-          name: "Kolaka Utara"
-          latitude: -3.10452
-          longitude: 121.12427
-        -
-          name: "Konawe"
-          latitude: -3.91717
-          longitude: 122.08823
         -
           name: "Konawe Kepulauan"
           latitude: -4.11656
@@ -3190,21 +2834,41 @@
           latitude: -4.19191
           longitude: 122.44854
         -
-          name: "Konawe Utara"
-          latitude: -3.41552
-          longitude: 121.99081
+          name: "Lakudo"
+          latitude: -5.3205
+          longitude: 122.5347
         -
-          name: "Muna"
-          latitude: -4.96667
-          longitude: 122.66667
+          name: "Lasusua"
+          latitude: -3.5105
+          longitude: 120.8844
         -
-          name: "Muna Barat"
-          latitude: -4.83333
-          longitude: 122.48333
+          name: "Pasar Wajo"
+          latitude: -5.5164145
+          longitude: 122.87290197
+        -
+          name: "Raha"
+          latitude: -4.83111
+          longitude: 122.72389
+        -
+          name: "Rumbia"
+          latitude: -4.62767
+          longitude: 122.00472
+        -
+          name: "Sawerigadi"
+          latitude: -4.8503
+          longitude: 122.5536
+        -
+          name: "Unaaha"
+          latitude: -3.85454697
+          longitude: 122.04271214
         -
           name: "Wakatobi Regency"
           latitude: -5.31934
           longitude: 123.5948
+        -
+          name: "Wanggudu"
+          latitude: -3.43333
+          longitude: 122.11667
     -
       name: "Sulawesi Utara"
       native: "Sulawesi Utara"
@@ -3216,57 +2880,53 @@
       longitude: 124.090151
       cities:
         -
-          name: "Bolaang Mongondow"
-          latitude: 0.75
-          longitude: 124.08333
+          name: "Air Madidi"
+          latitude: 1.42804
+          longitude: 124.97774
         -
           name: "Bolaang Mongondow Selatan"
           latitude: 0.40912
           longitude: 123.75961
         -
-          name: "Bolaang Mongondow Timur"
-          latitude: 0.72073
-          longitude: 124.50256
-        -
-          name: "Bolaang Mongondow Utara"
-          latitude: 0.78527
-          longitude: 123.41766
-        -
-          name: "Kepulauan Sangihe"
-          latitude: 3.5
-          longitude: 125.55
+          name: "Boroko"
+          latitude: 0.9083
+          longitude: 123.2679
         -
           name: "Kepulauan Talaud"
           latitude: 4.31178
           longitude: 126.78085
         -
+          name: "Kotamobagu"
+          latitude: 0.74194
+          longitude: 124.31208
+        -
           name: "Laikit Laikit II (Dimembe)"
           latitude: 1.48833
           longitude: 124.97444
+        -
+          name: "Lolak"
+          latitude: 0.8755
+          longitude: 124.0098
         -
           name: "Manado"
           latitude: 1.48218
           longitude: 124.84892
         -
-          name: "Minahasa"
-          latitude: 1.2537
-          longitude: 124.83
-        -
           name: "Minahasa Selatan"
           latitude: 1.21291
           longitude: 124.59708
         -
-          name: "Minahasa Tenggara"
-          latitude: 1.05633
-          longitude: 124.7925
+          name: "Ondong Siau"
+          latitude: 2.7473
+          longitude: 125.3611
         -
-          name: "Minahasa Utara"
-          latitude: 1.4025
-          longitude: 124.96
+          name: "Ratahan"
+          latitude: 1.0549
+          longitude: 124.8012
         -
-          name: "Siau Tagulandang Biaro"
-          latitude: 2.11728
-          longitude: 125.37512
+          name: "Tahuna"
+          latitude: 3.61099
+          longitude: 125.4858
         -
           name: "Tomohon"
           latitude: 1.31678
@@ -3275,6 +2935,10 @@
           name: "Tondano"
           latitude: 1.3054
           longitude: 124.91261
+        -
+          name: "Tutuyan"
+          latitude: 0.7654
+          longitude: 124.6144
     -
       name: "Sumatera"
       native: "Sumatera"
@@ -3297,77 +2961,81 @@
       longitude: 100.6133379
       cities:
         -
-          name: "Agam"
-          latitude: -0.25
-          longitude: 100.16667
+          name: "Arosuka"
+          latitude: -0.95221
+          longitude: 100.621
+        -
+          name: "Batusangkar"
+          latitude: -0.4606
+          longitude: 100.6107
         -
           name: "Bukittinggi"
           latitude: -0.30907
           longitude: 100.37055
         -
-          name: "Dharmasraya"
-          latitude: -1.05
-          longitude: 101.367
-        -
           name: "Kabupaten Sijunjung"
           latitude: -1.1827
           longitude: 101.6056
         -
-          name: "Kabupaten Solok"
-          latitude: -0.96667
-          longitude: 100.81667
+          name: "Lubuk Basung"
+          latitude: -0.31523584
+          longitude: 100.02960514
         -
-          name: "Kepulauan Mentawai"
-          latitude: 1.98917
-          longitude: 99.51889
-        -
-          name: "Lima Puluh Kota"
-          latitude: -0.0168
-          longitude: 100.5872
+          name: "Lubuk Sikaping"
+          latitude: 0.14411
+          longitude: 100.1657
         -
           name: "Padang"
           latitude: -0.94924
           longitude: 100.35427
         -
-          name: "Padang Pariaman"
-          latitude: -0.6
-          longitude: 100.28333
+          name: "Padang Aro"
+          latitude: -1.53333333
+          longitude: 101.26666667
+        -
+          name: "Padangpanjang"
+          latitude: -0.45602
+          longitude: 100.40521
+        -
+          name: "Painan"
+          latitude: -1.35172
+          longitude: 100.57383
         -
           name: "Pariaman"
           latitude: -0.61898
           longitude: 100.11997
         -
-          name: "Pasaman"
-          latitude: 0.42503
-          longitude: 99.94606
-        -
-          name: "Pasaman Barat"
-          latitude: 0.28152
-          longitude: 99.51965
+          name: "Parik Malintang"
+          latitude: -0.61666667
+          longitude: 100.28333333
         -
           name: "Payakumbuh"
           latitude: -0.2159
           longitude: 100.6334
         -
-          name: "Pesisir Selatan"
-          latitude: -1.58333
-          longitude: 100.85
+          name: "Pulau Punjung"
+          latitude: -0.959
+          longitude: 101.5002
+        -
+          name: "Sarilamak"
+          latitude: -0.15
+          longitude: 100.66666667
         -
           name: "Sijunjung"
           latitude: -0.7005
           longitude: 100.9774
         -
+          name: "Simpang Empat"
+          latitude: 0.09703
+          longitude: 99.82339
+        -
           name: "Solok"
           latitude: -0.8006
           longitude: 100.6571
         -
-          name: "Solok Selatan"
-          latitude: -1.23333
-          longitude: 101.417
-        -
-          name: "Tanah Datar"
-          latitude: -0.4555
-          longitude: 100.5771
+          name: "Tuapejat"
+          latitude: -2.02833
+          longitude: 99.58944
     -
       name: "Sumatera Selatan"
       native: "Sumatera Selatan"
@@ -3383,29 +3051,33 @@
           latitude: -4.12891
           longitude: 104.16695
         -
-          name: "Empat Lawang"
-          latitude: 3.22667
-          longitude: 99.09256
+          name: "Indralaya"
+          latitude: -3.25249
+          longitude: 104.67555
+        -
+          name: "Kayu Agung"
+          latitude: -3.41174351
+          longitude: 104.82295217
         -
           name: "Lahat"
           latitude: -3.78514
           longitude: 103.54279
         -
-          name: "Lahat Regency"
-          latitude: -3.7864
-          longitude: 103.5428
-        -
           name: "Lubuklinggau"
           latitude: -3.2945
           longitude: 102.8614
         -
-          name: "Muara Enim"
-          latitude: -4.2327
-          longitude: 103.6141
+          name: "Martapura"
+          latitude: -4.36867258
+          longitude: 104.35843125
         -
-          name: "Musi Banyuasin"
-          latitude: -2.41667
-          longitude: 103.75
+          name: "Muara Enim"
+          latitude: -3.6486
+          longitude: 103.771
+        -
+          name: "Muaradua"
+          latitude: -4.53178
+          longitude: 104.07397
         -
           name: "Musi Rawas"
           latitude: -3.08333
@@ -3415,26 +3087,6 @@
           latitude: -2.48533
           longitude: 103.29346
         -
-          name: "Ogan Ilir"
-          latitude: -3.43186
-          longitude: 104.62727
-        -
-          name: "Ogan Komering Ilir"
-          latitude: -3.36667
-          longitude: 105.36667
-        -
-          name: "Ogan Komering Ulu"
-          latitude: -4.13333
-          longitude: 104.03333
-        -
-          name: "Ogan Komering Ulu Selatan"
-          latitude: -4.65728
-          longitude: 104.00659
-        -
-          name: "Ogan Komering Ulu Timur"
-          latitude: -3.85679
-          longitude: 104.75209
-        -
           name: "Pagar Alam"
           latitude: -4.02506
           longitude: 103.24694
@@ -3443,17 +3095,25 @@
           latitude: -2.91673
           longitude: 104.7458
         -
-          name: "Penukal Abab Lematang Ilir"
-          latitude: -3.21342
-          longitude: 104.08722
-        -
           name: "Prabumulih"
           latitude: -3.43447
           longitude: 104.23056
         -
+          name: "Sekayu"
+          latitude: -2.8819
+          longitude: 103.8344
+        -
+          name: "Talang Ubi"
+          latitude: -3.2656
+          longitude: 103.8253
+        -
           name: "Tanjungagung"
           latitude: -3.93728
           longitude: 103.80465
+        -
+          name: "Tebing Tinggi"
+          latitude: -3.5842
+          longitude: 103.0772
     -
       name: "Sumatera Utara"
       native: "Sumatera Utara"
@@ -3465,21 +3125,17 @@
       longitude: 99.3812201
       cities:
         -
+          name: "Aek Kanopan"
+          latitude: 2.56666667
+          longitude: 99.65
+        -
           name: "Ambarita"
           latitude: 2.6814
           longitude: 98.8311
         -
-          name: "Asahan"
-          latitude: 2.78333
-          longitude: 99.55
-        -
           name: "Bandar"
           latitude: 2.05
           longitude: 99.75
-        -
-          name: "Batu Bara"
-          latitude: 3.16166
-          longitude: 99.52652
         -
           name: "Belawan"
           latitude: 3.7755
@@ -3493,97 +3149,77 @@
           latitude: 3.6001
           longitude: 98.4854
         -
-          name: "Dairi"
-          latitude: 2.86667
-          longitude: 98.23333
-        -
-          name: "Deli Serdang"
-          latitude: 3.41667
-          longitude: 98.66667
-        -
           name: "Deli Tua"
           latitude: 3.5078
           longitude: 98.6839
+        -
+          name: "Dolok Sanggul"
+          latitude: 2.2588
+          longitude: 98.7501
+        -
+          name: "Gido"
+          latitude: 1.1519
+          longitude: 97.663
+        -
+          name: "Gunung Tua"
+          latitude: 1.51274
+          longitude: 99.62628
         -
           name: "Gunungsitoli"
           latitude: 1.2888
           longitude: 97.6143
         -
-          name: "Humbang Hasundutan"
-          latitude: 2.26551
-          longitude: 98.50376
-        -
           name: "Kabanjahe"
           latitude: 3.1001
           longitude: 98.4908
-        -
-          name: "Karo"
-          latitude: 3.11667
-          longitude: 98.3
         -
           name: "Kisaran"
           latitude: 2.9845
           longitude: 99.6158
         -
-          name: "Labuhan Batu"
-          latitude: 2.26667
-          longitude: 100.1
-        -
-          name: "Labuhan Batu Selatan"
-          latitude: 1.983
-          longitude: 100.0976
-        -
-          name: "Labuhan Batu Utara"
-          latitude: 2.33349
-          longitude: 99.63776
+          name: "Kotapinang"
+          latitude: 1.89076
+          longitude: 100.09211
         -
           name: "Labuhan Deli"
           latitude: 3.7278
           longitude: 98.6738
         -
-          name: "Langkat"
-          latitude: 3.71667
-          longitude: 98.21667
+          name: "Lima Puluh"
+          latitude: 3.1689
+          longitude: 99.4175
         -
-          name: "Mandailing Natal"
-          latitude: 0.78378
-          longitude: 99.25495
+          name: "Lotu"
+          latitude: 1.4299
+          longitude: 97.35365
+        -
+          name: "Lubuk Pakam"
+          latitude: 3.5592
+          longitude: 98.8733
         -
           name: "Medan"
           latitude: 3.58333
           longitude: 98.66667
         -
-          name: "Nias"
-          latitude: 1.03333
-          longitude: 97.76667
-        -
           name: "Nias Barat"
           latitude: 1.05966
           longitude: 97.58606
-        -
-          name: "Nias Utara"
-          latitude: 1.33037
-          longitude: 97.31964
-        -
-          name: "Padang Lawas"
-          latitude: 1.44684
-          longitude: 99.99207
-        -
-          name: "Padang Lawas Utara"
-          latitude: 1.46011
-          longitude: 99.67346
         -
           name: "Padangsidempuan"
           latitude: 1.37952
           longitude: 99.27146
         -
-          name: "Pakpak Bharat"
-          latitude: 2.56667
-          longitude: 98.28333
-        -
           name: "Pangkalan Brandan"
           latitude: 4.0238
           longitude: 98.2782
+        -
+          name: "Pangururan"
+          latitude: 2.6081
+          longitude: 98.6961
+        -
+          name: "Panyabungan"
+          latitude: 0.79676271
+          longitude: 99.57892183
         -
           name: "Parapat"
           latitude: 2.663
@@ -3609,17 +3245,25 @@
           latitude: 2.1
           longitude: 99.83333
         -
-          name: "Samosir"
-          latitude: 2.64025
-          longitude: 98.71525
+          name: "Salak"
+          latitude: 2.5566
+          longitude: 98.3235
         -
-          name: "Serdang Bedagai"
-          latitude: 3.36667
-          longitude: 99.03333
+          name: "Sei Rampah"
+          latitude: 3.4845
+          longitude: 99.1366
         -
           name: "Sibolga"
           latitude: 1.74016
           longitude: 98.78117
+        -
+          name: "Sibuhuan"
+          latitude: 1.05387
+          longitude: 99.73018
+        -
+          name: "Sidikalang"
+          latitude: 2.74899
+          longitude: 98.3127
         -
           name: "Simalungun"
           latitude: 2.9
@@ -3649,9 +3293,9 @@
           latitude: 1.9
           longitude: 98.66667
         -
-          name: "Tapanuli Utara"
-          latitude: 2.0028
-          longitude: 99.0707
+          name: "Tarutung"
+          latitude: 2.01467
+          longitude: 98.96548
         -
           name: "Tebingtinggi"
           latitude: 3.3285

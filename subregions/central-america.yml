@@ -267,13 +267,13 @@
           latitude: 10.02275
           longitude: -84.4442
         -
+          name: "Sarchí"
+          latitude: 10.18721
+          longitude: -84.3029
+        -
           name: "Upala"
           latitude: 10.85
           longitude: -85.16667
-        -
-          name: "Valverde Vega"
-          latitude: 10.18721
-          longitude: -84.3029
         -
           name: "Zarcero"
           latitude: 10.2
@@ -573,8 +573,8 @@
       iso3166_2: "CR-P"
       type: "province"
       type_es: "provincia"
-      latitude: 9.0953279
-      longitude: -84.2003038
+      latitude: 9.97794
+      longitude: -84.83068
       cities:
         -
           name: "Buenos Aires"
@@ -1060,8 +1060,8 @@
           latitude: 13.5
           longitude: -88.86667
     -
-      name: "La Unión "
-      native: "La Unión "
+      name: "La Unión"
+      native: "La Unión"
       code: "UN"
       iso3166_2: "SV-UN"
       type: "department"
@@ -1441,8 +1441,8 @@
   emoji: "🇬🇹"
   states:
     -
-      name: "Alta Verapaz "
-      native: "Alta Verapaz "
+      name: "Alta Verapaz"
+      native: "Alta Verapaz"
       code: "16"
       iso3166_2: "GT-16"
       type: "department"
@@ -1511,7 +1511,7 @@
           latitude: 15.3
           longitude: -90.06667
     -
-      name: "Baja Verapaz "
+      name: "Baja Verapaz"
       native: "Baja Verapaz"
       code: "15"
       iso3166_2: "GT-15"
@@ -1553,7 +1553,7 @@
           latitude: 15.09472
           longitude: -90.39442
     -
-      name: "Chimaltenango "
+      name: "Chimaltenango"
       native: "Chimaltenango"
       code: "04"
       iso3166_2: "GT-04"
@@ -1627,7 +1627,7 @@
           latitude: 14.64968
           longitude: -90.89034
     -
-      name: "Chiquimula "
+      name: "Chiquimula"
       native: "Chiquimula"
       code: "20"
       iso3166_2: "GT-20"
@@ -1681,7 +1681,7 @@
           latitude: 14.76471
           longitude: -89.43014
     -
-      name: "El Progreso "
+      name: "El Progreso"
       native: "El Progreso"
       code: "02"
       iso3166_2: "GT-02"
@@ -1723,7 +1723,7 @@
           latitude: 14.74572
           longitude: -90.11615
     -
-      name: "Escuintla "
+      name: "Escuintla"
       native: "Escuintla"
       code: "05"
       iso3166_2: "GT-05"
@@ -1785,7 +1785,7 @@
           latitude: 14.28356
           longitude: -91.36063
     -
-      name: "Guatemala "
+      name: "Guatemala"
       native: "Guatemala"
       code: "01"
       iso3166_2: "GT-01"
@@ -1863,7 +1863,7 @@
           latitude: 14.52512
           longitude: -90.58544
     -
-      name: "Huehuetenango "
+      name: "Huehuetenango"
       native: "Huehuetenango"
       code: "13"
       iso3166_2: "GT-13"
@@ -1993,7 +1993,7 @@
           latitude: 15.50846
           longitude: -91.60382
     -
-      name: "Izabal "
+      name: "Izabal"
       native: "Izabal"
       code: "18"
       iso3166_2: "GT-18"
@@ -2031,7 +2031,7 @@
           latitude: 15.72778
           longitude: -88.59444
     -
-      name: "Jalapa "
+      name: "Jalapa"
       native: "Jalapa"
       code: "21"
       iso3166_2: "GT-21"
@@ -2073,7 +2073,7 @@
           latitude: 14.66667
           longitude: -89.85
     -
-      name: "Jutiapa "
+      name: "Jutiapa"
       native: "Jutiapa"
       code: "22"
       iso3166_2: "GT-22"
@@ -2155,8 +2155,8 @@
           latitude: 14.13333
           longitude: -89.83333
     -
-      name: "Petén "
-      native: "Petén "
+      name: "Petén"
+      native: "Petén"
       code: "17"
       iso3166_2: "GT-17"
       type: "department"
@@ -2241,7 +2241,7 @@
           latitude: 16.52446
           longitude: -90.18801
     -
-      name: "Quetzaltenango "
+      name: "Quetzaltenango"
       native: "Quetzaltenango"
       code: "09"
       iso3166_2: "GT-09"
@@ -2351,10 +2351,6 @@
           latitude: 14.87964
           longitude: -91.45699
         -
-          name: "Samayac"
-          latitude: 14.58084
-          longitude: -91.46135
-        -
           name: "San Carlos Sija"
           latitude: 14.98436
           longitude: -91.54912
@@ -2383,7 +2379,7 @@
           latitude: 14.78463
           longitude: -91.48345
     -
-      name: "Quiché "
+      name: "Quiché"
       native: "Quiché"
       code: "14"
       iso3166_2: "GT-14"
@@ -2549,7 +2545,7 @@
           latitude: 15.02681
           longitude: -90.87815
     -
-      name: "Retalhuleu "
+      name: "Retalhuleu"
       native: "Retalhuleu"
       code: "11"
       iso3166_2: "GT-11"
@@ -2599,7 +2595,7 @@
           latitude: 14.58153
           longitude: -91.62441
     -
-      name: "Sacatepéquez "
+      name: "Sacatepéquez"
       native: "Sacatepéquez"
       code: "03"
       iso3166_2: "GT-03"
@@ -2701,7 +2697,7 @@
           latitude: 14.64623
           longitude: -90.73427
     -
-      name: "San Marcos "
+      name: "San Marcos"
       native: "San Marcos"
       code: "12"
       iso3166_2: "GT-12"
@@ -2847,7 +2843,7 @@
           latitude: 15.12254
           longitude: -91.80635
     -
-      name: "Santa Rosa "
+      name: "Santa Rosa"
       native: "Santa Rosa"
       code: "06"
       iso3166_2: "GT-06"
@@ -2925,7 +2921,7 @@
           latitude: 14.06719
           longitude: -90.46791
     -
-      name: "Sololá "
+      name: "Sololá"
       native: "Sololá"
       code: "07"
       iso3166_2: "GT-07"
@@ -3027,7 +3023,7 @@
           latitude: 14.77222
           longitude: -91.18333
     -
-      name: "Suchitepéquez "
+      name: "Suchitepéquez"
       native: "Suchitepéquez"
       code: "10"
       iso3166_2: "GT-10"
@@ -3072,6 +3068,10 @@
           name: "Río Bravo"
           latitude: 14.40042
           longitude: -91.31713
+        -
+          name: "Samayac"
+          latitude: 14.58084
+          longitude: -91.46135
         -
           name: "San Antonio Suchitepéquez"
           latitude: 14.53938
@@ -3125,7 +3125,7 @@
           latitude: 14.61264
           longitude: -91.5098
     -
-      name: "Totonicapán "
+      name: "Totonicapán"
       native: "Totonicapán"
       code: "08"
       iso3166_2: "GT-08"
@@ -5722,6 +5722,10 @@
           latitude: 12.85042
           longitude: -87.17167
         -
+          name: "San Pedro del Norte"
+          latitude: 13.27611
+          longitude: -86.87782
+        -
           name: "Santo Tomás del Norte"
           latitude: 13.1861
           longitude: -86.92267
@@ -5729,6 +5733,14 @@
           name: "Somotillo"
           latitude: 13.04387
           longitude: -86.90506
+        -
+          name: "Tonalá"
+          latitude: 12.7673
+          longitude: -87.13323
+        -
+          name: "Villanueva"
+          latitude: 12.96353
+          longitude: -86.81517
     -
       name: "Chontales"
       native: "Chontales"
@@ -5763,6 +5775,10 @@
           name: "La Libertad"
           latitude: 12.21635
           longitude: -85.16595
+        -
+          name: "San Pedro de Lóvago"
+          latitude: 12.12943
+          longitude: -85.11523
         -
           name: "Santo Domingo"
           latitude: 12.26438
@@ -5805,6 +5821,10 @@
           name: "San Juan de Limay"
           latitude: 13.17603
           longitude: -86.61234
+        -
+          name: "San Nicolás"
+          latitude: 12.93236
+          longitude: -86.34805
     -
       name: "Granada"
       native: "Granada"
@@ -5908,6 +5928,10 @@
           latitude: 12.43787
           longitude: -86.87804
         -
+          name: "Malpaisillo"
+          latitude: 12.59374
+          longitude: -86.67952
+        -
           name: "Nagarote"
           latitude: 12.26593
           longitude: -86.56474
@@ -5995,6 +6019,10 @@
           name: "Masachapa"
           latitude: 11.78687
           longitude: -86.51416
+        -
+          name: "Mateare"
+          latitude: 12.23512
+          longitude: -86.42809
         -
           name: "San Rafael del Sur"
           latitude: 11.84854
@@ -6092,6 +6120,14 @@
           latitude: 12.73143
           longitude: -86.12402
         -
+          name: "Esquipulas"
+          latitude: 12.66446
+          longitude: -85.78734
+        -
+          name: "La Dalia"
+          latitude: 13.13652
+          longitude: -85.73738
+        -
           name: "Matagalpa"
           latitude: 12.92559
           longitude: -85.91747
@@ -6104,6 +6140,10 @@
           latitude: 12.76224
           longitude: -85.62915
         -
+          name: "Rancho Grande"
+          latitude: 13.23695
+          longitude: -85.55817
+        -
           name: "Río Blanco"
           latitude: 12.93435
           longitude: -85.22354
@@ -6115,6 +6155,10 @@
           name: "San Ramón"
           latitude: 12.92344
           longitude: -85.83898
+        -
+          name: "Sébaco"
+          latitude: 12.85321
+          longitude: -86.0963
         -
           name: "Terrabona"
           latitude: 12.73028
@@ -6130,9 +6174,17 @@
       longitude: -83.7475765
       cities:
         -
+          name: "Alamikambang"
+          latitude: 13.50014
+          longitude: -84.22444
+        -
           name: "Bonanza"
           latitude: 14.02885
           longitude: -84.59103
+        -
+          name: "Mulukukú"
+          latitude: 13.17611
+          longitude: -84.95522
         -
           name: "Prinzapolka"
           latitude: 13.40708
@@ -6221,6 +6273,10 @@
       latitude: 11.3080026
       longitude: -84.7550693
       cities:
+        -
+          name: "Boca de Sábalos"
+          latitude: 11.05
+          longitude: -84.46667
         -
           name: "El Almendro"
           latitude: 11.67859
@@ -6354,6 +6410,10 @@
           latitude: 12.17575
           longitude: -83.06145
         -
+          name: "El Ayote"
+          latitude: 12.49952
+          longitude: -84.81519
+        -
           name: "El Rama"
           latitude: 12.15965
           longitude: -84.21952
@@ -6361,6 +6421,10 @@
           name: "El Tortuguero"
           latitude: 12.82247
           longitude: -84.19629
+        -
+          name: "Karawala"
+          latitude: 12.93072
+          longitude: -83.57724
         -
           name: "Kukrahill"
           latitude: 12.24096
@@ -6499,8 +6563,8 @@
       iso3166_2: "PA-4"
       type: "province"
       type_es: "provincia"
-      latitude: 9.0287351
-      longitude: -79.6223869
+      latitude: 8.42972222
+      longitude: -82.43
       cities:
         -
           name: "Alanje"
@@ -8139,10 +8203,6 @@
           latitude: 9.08916
           longitude: -79.52809
         -
-          name: "Lídice"
-          latitude: 8.74869
-          longitude: -79.90974
-        -
           name: "Los Lotes"
           latitude: 9.12425
           longitude: -79.28929
@@ -8159,7 +8219,7 @@
           latitude: 9.07937
           longitude: -79.28997
         -
-          name: "Panamá"
+          name: "Panama City"
           latitude: 8.9936
           longitude: -79.51973
         -
@@ -8356,6 +8416,10 @@
           name: "Las Uvas"
           latitude: 8.45937
           longitude: -80.00075
+        -
+          name: "Lídice"
+          latitude: 8.74869
+          longitude: -79.90974
         -
           name: "Los Llanitos"
           latitude: 8.59787
@@ -8719,7 +8783,7 @@
           latitude: 8.14011
           longitude: -81.08663
         -
-          name: "Santa Fé"
+          name: "Santa Fe"
           latitude: 8.51063
           longitude: -81.07802
         -

@@ -33,7 +33,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (76626, 'Arandis', 43, 152, -22.41667, 14.96667),
-(76633, 'Hentiesbaai', 43, 152, -22.11667, 14.28333),
+(76633, 'Henties Bay', 43, 152, -22.11667, 14.28333),
 (76636, 'Karibib', 43, 152, -21.93333, 15.83333),
 (76648, 'Omaruru', 43, 152, -21.43333, 15.93333),
 (76659, 'Otjimbingwe', 43, 152, -22.35, 16.13333),
@@ -54,6 +54,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (76668, 'Tses', 45, 152, -25.88333, 18),
 (76672, 'Warmbad', 45, 152, -28.45, 18.73333),
 (76664, 'Rundu', 36, 152, -17.93333, 19.76667),
+(165930, 'Nkurenkuru', 35, 152, -17.64182, 18.61966),
 (76638, 'Katutura', 44, 152, -22.52306, 17.06028),
 (76673, 'Windhoek', 44, 152, -22.55941, 17.08323),
 (76630, 'Epupa Constituency', 34, 152, -17.00388, 13.24825),
@@ -63,6 +64,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (76654, 'Opuwo Constituency', 34, 152, -18.54247, 13.51617),
 (76662, 'Outjo', 34, 152, -20.11667, 16.15),
 (76665, 'Sesfontein Constituency', 34, 152, -19.56106, 13.7653),
+(165300, 'Eenhana', 40, 152, -17.48535, 16.3294),
 (76657, 'Oshikango', 40, 152, -17.4, 15.88333),
 (76631, 'Gobabis', 41, 152, -22.45, 18.96667),
 (76646, 'Okahao', 39, 152, -17.88758, 15.06677),

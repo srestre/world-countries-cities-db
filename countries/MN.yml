@@ -311,6 +311,10 @@
           latitude: 48.85229
           longitude: 106.45786
         -
+          name: "Nomgon"
+          latitude: 49.2001
+          longitude: 105.66582
+        -
           name: "Sühbaatar"
           latitude: 50.23139
           longitude: 106.20778
@@ -339,10 +343,6 @@
       longitude: 106.5525161
       cities:
         -
-          name: "Centipede"
-          latitude: 47.70693
-          longitude: 106.95276
-        -
           name: "Dzuunmod"
           latitude: 47.70694
           longitude: 106.95278
@@ -358,11 +358,15 @@
           name: "Ulan Bator"
           latitude: 47.8917624
           longitude: 106.73706
+        -
+          name: "Zuunmod"
+          latitude: 47.70693
+          longitude: 106.95276
     -
       name: "Ulaanbaatar"
       native: "Улаанбаатар"
       code: "001"
-      iso3166_2: "MN-001"
+      iso3166_2: "MN-1"
       type: "capital city"
       type_es: "ciudad capital"
       latitude: 47.9184676

@@ -76,15 +76,23 @@
           latitude: 22.3457
           longitude: 31.61624
         -
+          name: "As Sibā‘īyah"
+          latitude: 25.19413
+          longitude: 32.6771
+        -
           name: "Aswan"
           latitude: 24.09082
           longitude: 32.89942
         -
-          name: "Idfū"
+          name: "Darāw"
+          latitude: 24.40796
+          longitude: 32.92324
+        -
+          name: "Edfu"
           latitude: 24.97916
           longitude: 32.87722
         -
-          name: "Kawm Umbū"
+          name: "Kom Ombo"
           latitude: 24.47669
           longitude: 32.94626
     -
@@ -140,11 +148,23 @@
           latitude: 30.91018
           longitude: 30.17438
         -
+          name: "Abū Ḩummuş"
+          latitude: 31.09311
+          longitude: 30.31418
+        -
           name: "Ad Dilinjāt"
           latitude: 30.82796
           longitude: 30.53552
         -
-          name: "Damanhūr"
+          name: "Al Maḩmūdīyah"
+          latitude: 31.18352
+          longitude: 30.52448
+        -
+          name: "Ar Raḩmānīyah"
+          latitude: 31.10483
+          longitude: 30.64135
+        -
+          name: "Damanhur"
           latitude: 31.03408
           longitude: 30.46823
         -
@@ -167,6 +187,10 @@
           name: "Rosetta"
           latitude: 31.39951
           longitude: 30.41718
+        -
+          name: "Shubrākhīt"
+          latitude: 31.02795
+          longitude: 30.71493
     -
       name: "Beni Suef"
       native: "بني سويف"
@@ -182,9 +206,17 @@
           latitude: 28.82431
           longitude: 30.89948
         -
+          name: "Al Wāsiţah"
+          latitude: 29.33778
+          longitude: 31.20556
+        -
           name: "Banī Suwayf"
           latitude: 29.07441
           longitude: 31.09785
+        -
+          name: "Bibā"
+          latitude: 28.92406
+          longitude: 30.98544
         -
           name: "Būsh"
           latitude: 29.14816
@@ -244,10 +276,6 @@
           latitude: 29.9667
           longitude: 31.25
         -
-          name: "Musturud"
-          latitude: 30.13881944
-          longitude: 31.29241111
-        -
           name: "Nasr City"
           latitude: 30.05
           longitude: 31.36667
@@ -286,11 +314,7 @@
       longitude: 31.8882499
       cities:
         -
-          name: "‘Izbat al Burj"
-          latitude: 31.5084
-          longitude: 31.84106
-        -
-          name: "Ajā"
+          name: "Aga"
           latitude: 30.94162
           longitude: 31.29039
         -
@@ -310,6 +334,10 @@
           latitude: 31.18287
           longitude: 32.03108
         -
+          name: "As Sinbillāwayn"
+          latitude: 30.88251
+          longitude: 31.46275
+        -
           name: "Bilqās"
           latitude: 31.21452
           longitude: 31.35798
@@ -321,6 +349,14 @@
           name: "Minyat an Naşr"
           latitude: 31.12624
           longitude: 31.64313
+        -
+          name: "Mīt Ghamr"
+          latitude: 30.71524
+          longitude: 31.2592
+        -
+          name: "Nabarūh"
+          latitude: 31.09755
+          longitude: 31.30312
         -
           name: "Shirbīn"
           latitude: 31.19688
@@ -340,6 +376,10 @@
       longitude: 31.7557072
       cities:
         -
+          name: "‘Izbat al Burj"
+          latitude: 31.5084
+          longitude: 31.84106
+        -
           name: "Az Zarqā"
           latitude: 31.20864
           longitude: 31.63528
@@ -351,6 +391,10 @@
           name: "Fāraskūr"
           latitude: 31.32977
           longitude: 31.71507
+        -
+          name: "Mīt Abū Ghālib"
+          latitude: 31.28837
+          longitude: 31.67719
     -
       name: "Faiyum"
       native: "الفيوم"
@@ -365,10 +409,6 @@
           name: "Al Fayyūm"
           latitude: 29.30995
           longitude: 30.8418
-        -
-          name: "Al Wāsiţah"
-          latitude: 29.33778
-          longitude: 31.20556
         -
           name: "Ibshawāy"
           latitude: 29.35896
@@ -412,7 +452,7 @@
           latitude: 30.9616
           longitude: 31.24069
         -
-          name: "Tanda"
+          name: "Tanta"
           latitude: 30.78847
           longitude: 31.00192
         -
@@ -468,6 +508,14 @@
       longitude: 32.2770825
       cities:
         -
+          name: "Al Qanţarah"
+          latitude: 30.85711
+          longitude: 32.31183
+        -
+          name: "Fāyīd"
+          latitude: 30.31263
+          longitude: 32.30935
+        -
           name: "Ismailia"
           latitude: 30.60427
           longitude: 32.27225
@@ -485,6 +533,14 @@
           name: "Al Ḩāmūl"
           latitude: 31.31146
           longitude: 31.14766
+        -
+          name: "Balţīm"
+          latitude: 31.55582
+          longitude: 31.08918
+        -
+          name: "Biyalā"
+          latitude: 31.17419
+          longitude: 31.2218
         -
           name: "Disūq"
           latitude: 31.13259
@@ -506,6 +562,14 @@
           latitude: 31.15791
           longitude: 30.70177
         -
+          name: "Muţūbas"
+          latitude: 31.29443
+          longitude: 30.52248
+        -
+          name: "Qillīn"
+          latitude: 31.0475
+          longitude: 30.85487
+        -
           name: "Sīdī Sālim"
           latitude: 31.27133
           longitude: 30.78617
@@ -520,6 +584,10 @@
       longitude: 32.647186
       cities:
         -
+          name: "Esna"
+          latitude: 25.29336
+          longitude: 32.55402
+        -
           name: "Luxor"
           latitude: 25.69893
           longitude: 32.6421
@@ -527,6 +595,10 @@
           name: "Markaz al Uqşur"
           latitude: 25.62986
           longitude: 32.59017
+        -
+          name: "Ţūd"
+          latitude: 25.58278
+          longitude: 32.5329
     -
       name: "Matrouh"
       native: "مطروح"
@@ -542,9 +614,29 @@
           latitude: 30.83007
           longitude: 28.95502
         -
+          name: "Al Ḩammām"
+          latitude: 30.84532
+          longitude: 29.38818
+        -
+          name: "An-Najaylah"
+          latitude: 31.4071
+          longitude: 26.5832
+        -
+          name: "As Sallūm"
+          latitude: 31.55371
+          longitude: 25.15793
+        -
+          name: "El Dabaa"
+          latitude: 31.02819
+          longitude: 28.44498
+        -
           name: "Mersa Matruh"
           latitude: 31.3529
           longitude: 27.23725
+        -
+          name: "Sīdī Barānī"
+          latitude: 31.61166
+          longitude: 25.92539
         -
           name: "Siwa Oasis"
           latitude: 29.2032
@@ -564,9 +656,9 @@
           latitude: 27.9312
           longitude: 30.83841
         -
-          name: "Al Minyā"
-          latitude: 28.10988
-          longitude: 30.7503
+          name: "Al ‘Idwah"
+          latitude: 28.69919
+          longitude: 30.7673
         -
           name: "Banī Mazār"
           latitude: 28.5036
@@ -576,6 +668,10 @@
           latitude: 27.64176
           longitude: 30.84662
         -
+          name: "Maghāghah"
+          latitude: 28.64776
+          longitude: 30.841
+        -
           name: "Mallawī"
           latitude: 27.7314
           longitude: 30.84165
@@ -583,6 +679,10 @@
           name: "Maţāy"
           latitude: 28.41899
           longitude: 30.77924
+        -
+          name: "Minya"
+          latitude: 28.10988
+          longitude: 30.7503
         -
           name: "Samālūţ"
           latitude: 28.31214
@@ -609,6 +709,10 @@
           name: "Ashmūn"
           latitude: 30.29735
           longitude: 30.97641
+        -
+          name: "Birkat as Sab‘"
+          latitude: 30.62914
+          longitude: 31.08235
         -
           name: "Munūf"
           latitude: 30.46597
@@ -640,6 +744,10 @@
           latitude: 25.45141
           longitude: 30.54635
         -
+          name: "Mūţ"
+          latitude: 25.48742
+          longitude: 28.97918
+        -
           name: "Qaşr al Farāfirah"
           latitude: 27.0568
           longitude: 27.96979
@@ -657,6 +765,10 @@
           name: "Arish"
           latitude: 31.13159
           longitude: 33.79844
+        -
+          name: "Ash Shaykh Zuwayd"
+          latitude: 31.2163
+          longitude: 34.11074
     -
       name: "Port Said"
       native: "بورسعيد"
@@ -694,17 +806,29 @@
           latitude: 30.45977
           longitude: 31.1842
         -
+          name: "Musturud"
+          latitude: 30.13881944
+          longitude: 31.29241111
+        -
           name: "Obour City"
           latitude: 30.205
           longitude: 31.4575
         -
-          name: "Qalyūb"
+          name: "Qahā"
+          latitude: 30.28011
+          longitude: 31.20531
+        -
+          name: "Qalyub"
           latitude: 30.17922
           longitude: 31.2056
         -
           name: "Shibīn al Qanāṭir"
           latitude: 30.31269
           longitude: 31.32018
+        -
+          name: "Shubrā al Khaymah"
+          latitude: 30.12511
+          longitude: 31.25053
         -
           name: "Toukh"
           latitude: 30.35487
@@ -720,6 +844,14 @@
       longitude: 32.7162855
       cities:
         -
+          name: "Abū Ţisht"
+          latitude: 26.12039
+          longitude: 32.09543
+        -
+          name: "Al Waqf"
+          latitude: 26.08657
+          longitude: 32.42265
+        -
           name: "Dishnā"
           latitude: 26.12467
           longitude: 32.47598
@@ -728,9 +860,9 @@
           latitude: 26.05494
           longitude: 32.16329
         -
-          name: "Isnā"
-          latitude: 25.29336
-          longitude: 32.55402
+          name: "Jarājūs"
+          latitude: 25.87198
+          longitude: 32.75585
         -
           name: "Kousa"
           latitude: 25.91407
@@ -739,6 +871,10 @@
           name: "Naja' Ḥammādī"
           latitude: 26.04949
           longitude: 32.24142
+        -
+          name: "Naqādah"
+          latitude: 25.90107
+          longitude: 32.72392
         -
           name: "Qinā"
           latitude: 26.16418
@@ -761,6 +897,10 @@
           name: "El Gouna"
           latitude: 27.39417
           longitude: 33.67825
+        -
+          name: "Hala'ib"
+          latitude: 22.22273
+          longitude: 36.64679
         -
           name: "Hurghada"
           latitude: 27.25738
@@ -799,6 +939,10 @@
           name: "Al Qurein"
           latitude: 26.2930066
           longitude: 31.8495035
+        -
+          name: "At Tall al Kabīr"
+          latitude: 30.54323
+          longitude: 31.78504
         -
           name: "Awlad Saqr"
           latitude: 30.9309623
@@ -844,6 +988,10 @@
           latitude: 30.6286879
           longitude: 31.9209906
         -
+          name: "Şān al Ḩajar al Qiblīyah"
+          latitude: 30.97478
+          longitude: 31.87231
+        -
           name: "Zagazig"
           latitude: 30.5845623
           longitude: 31.3474779
@@ -870,7 +1018,11 @@
           latitude: 26.47686
           longitude: 31.8035
         -
-          name: "Jirjā"
+          name: "Al Marāghah"
+          latitude: 26.69981
+          longitude: 31.60464
+        -
+          name: "Girga"
           latitude: 26.33826
           longitude: 31.89161
         -
@@ -886,6 +1038,10 @@
           latitude: 26.53948
           longitude: 31.67524
         -
+          name: "Sāqultah"
+          latitude: 26.65817
+          longitude: 31.67137
+        -
           name: "Sohag"
           latitude: 26.55695
           longitude: 31.69478
@@ -893,6 +1049,10 @@
           name: "Ţahţā"
           latitude: 26.7693
           longitude: 31.50214
+        -
+          name: "Ţimā"
+          latitude: 26.90843
+          longitude: 31.43469
     -
       name: "South Sinai"
       native: "جنوب سيناء"

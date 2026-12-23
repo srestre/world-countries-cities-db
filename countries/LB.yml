@@ -44,6 +44,10 @@
       longitude: 36.3134617
       cities:
         -
+          name: "Aarsâl"
+          latitude: 34.17944
+          longitude: 36.42083
+        -
           name: "Baalbek"
           latitude: 34.00583
           longitude: 36.21806
@@ -51,6 +55,14 @@
           name: "Caza de Baalbek"
           latitude: 34.09822
           longitude: 36.27157
+        -
+          name: "Chmistâr"
+          latitude: 33.96472
+          longitude: 36.0175
+        -
+          name: "El Hermel"
+          latitude: 34.39417
+          longitude: 36.38472
     -
       name: "Beirut"
       native: "بير"
@@ -98,9 +110,17 @@
       longitude: 36.092
       cities:
         -
+          name: "Aley"
+          latitude: 33.80528
+          longitude: 35.6
+        -
           name: "Baabda"
           latitude: 33.83389
           longitude: 35.54417
+        -
+          name: "Beït ed Dîne"
+          latitude: 33.69417
+          longitude: 35.58083
         -
           name: "Bhamdoun"
           latitude: 33.795
@@ -110,13 +130,13 @@
           latitude: 33.80861
           longitude: 35.65972
         -
+          name: "Byblos"
+          latitude: 34.12111
+          longitude: 35.64806
+        -
           name: "Caza de Baabda"
           latitude: 33.84592
           longitude: 35.66791
-        -
-          name: "Jbaïl"
-          latitude: 34.12111
-          longitude: 35.64806
         -
           name: "Jounieh"
           latitude: 33.98083
@@ -148,7 +168,11 @@
           latitude: 33.40729
           longitude: 35.48169
         -
-          name: "Marjayoûn"
+          name: "Hasbaya"
+          latitude: 33.39778
+          longitude: 35.685
+        -
+          name: "Marjayoun"
           latitude: 33.36028
           longitude: 35.59111
         -
@@ -166,17 +190,25 @@
       longitude: 36.092
       cities:
         -
+          name: "Amioûn"
+          latitude: 34.3
+          longitude: 35.80889
+        -
           name: "Batroûn"
           latitude: 34.25528
           longitude: 35.65806
         -
-          name: "Bcharré"
+          name: "Bsharri"
           latitude: 34.25083
           longitude: 36.01056
         -
           name: "Tripoli"
           latitude: 34.43352
           longitude: 35.84415
+        -
+          name: "Zghartā"
+          latitude: 34.39739
+          longitude: 35.89493
     -
       name: "South"
       native: "جنوب"
@@ -184,8 +216,8 @@
       iso3166_2: "LB-JA"
       type: "governorate"
       type_es: "gobernación"
-      latitude: 34.4115339
-      longitude: -81.204814
+      latitude: 33.55
+      longitude: 35.38333333
       cities:
         -
           name: "En Nâqoûra"
@@ -195,6 +227,10 @@
           name: "Ghazieh"
           latitude: 33.5175
           longitude: 35.36889
+        -
+          name: "Jezzine"
+          latitude: 33.54167
+          longitude: 35.58444
         -
           name: "Sidon"
           latitude: 33.55751

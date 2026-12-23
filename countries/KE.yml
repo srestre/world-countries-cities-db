@@ -150,6 +150,10 @@
           latitude: 0.6708
           longitude: 35.5083
         -
+          name: "Iten"
+          latitude: 0.67028
+          longitude: 35.50806
+        -
           name: "Kapcherop"
           latitude: 1.2333
           longitude: 35.3833
@@ -161,6 +165,10 @@
           name: "Kapsowar"
           latitude: 1.015
           longitude: 35.5225
+        -
+          name: "Kapsowar"
+          latitude: 0.9789
+          longitude: 35.55854
         -
           name: "Kaptalamwa"
           latitude: 1.2
@@ -264,6 +272,10 @@
           latitude: -1.85238
           longitude: 36.77683
         -
+          name: "Kiserian"
+          latitude: -1.4275
+          longitude: 36.6865
+        -
           name: "Magadi"
           latitude: -1.90122
           longitude: 36.287
@@ -271,6 +283,10 @@
           name: "Ngong"
           latitude: -1.3527
           longitude: 36.6699
+        -
+          name: "Ongata Rongai"
+          latitude: -1.3953
+          longitude: 36.764
     -
       name: "Kakamega"
       native: "Kakamega"
@@ -330,6 +346,10 @@
       longitude: 36.8431312
       cities:
         -
+          name: "Juja"
+          latitude: -1.10148
+          longitude: 37.0132
+        -
           name: "Kiambu"
           latitude: -1.17139
           longitude: 36.83556
@@ -356,14 +376,6 @@
       longitude: 39.85
       cities:
         -
-          name: "Iten"
-          latitude: 0.67028
-          longitude: 35.50806
-        -
-          name: "Kapsowar"
-          latitude: 0.9789
-          longitude: 35.55854
-        -
           name: "Kilifi"
           latitude: -3.63045
           longitude: 39.84992
@@ -379,6 +391,10 @@
           name: "Takaungu"
           latitude: -3.6835
           longitude: 39.85687
+        -
+          name: "Watamu"
+          latitude: -3.35335
+          longitude: 40.02095
     -
       name: "Kirinyaga"
       native: "Kirinyaga"
@@ -478,6 +494,10 @@
           latitude: -4.17375
           longitude: 39.45206
         -
+          name: "Matuga"
+          latitude: -4.168
+          longitude: 39.57068
+        -
           name: "Sawa Sawa"
           latitude: -4.47166
           longitude: 39.48463
@@ -485,6 +505,10 @@
           name: "Shimoni"
           latitude: -4.64756
           longitude: 39.38175
+        -
+          name: "Ukunda"
+          latitude: -4.2929
+          longitude: 39.56404
     -
       name: "Laikipia"
       native: "Laikipia"
@@ -561,6 +585,14 @@
       latitude: -2.257093
       longitude: 37.8771715
       cities:
+        -
+          name: "Emali"
+          latitude: -2.08033
+          longitude: 37.47202
+        -
+          name: "Makindu"
+          latitude: -2.27808
+          longitude: 37.81867
         -
           name: "Makueni Boma"
           latitude: -1.80388
@@ -710,6 +742,10 @@
       longitude: 36.0712048
       cities:
         -
+          name: "Elburgon"
+          latitude: -0.30037
+          longitude: 35.80935
+        -
           name: "Kijabe"
           latitude: -0.93334
           longitude: 36.57233
@@ -815,6 +851,10 @@
           name: "Othaya"
           latitude: -0.54655
           longitude: 36.93178
+        -
+          name: "Tetu"
+          latitude: -0.43419
+          longitude: 36.91681
     -
       name: "Samburu"
       native: "Samburu"
@@ -887,20 +927,20 @@
           longitude: 38.3812
         -
           name: "Taveta"
-          latitude: -3.3988
-          longitude: 37.6834
+          latitude: -3.39879
+          longitude: 37.68336
         -
           name: "Voi"
-          latitude: -3.3961
-          longitude: 38.5563
+          latitude: -3.39605
+          longitude: 38.55609
         -
           name: "Wesu"
           latitude: -3.4
           longitude: 38.35
         -
           name: "Wundanyi"
-          latitude: -3.4085
-          longitude: 38.3651
+          latitude: -3.39642
+          longitude: 38.35729
     -
       name: "Tana River"
       native: "His river"
@@ -958,6 +998,10 @@
       longitude: 35.5977228
       cities:
         -
+          name: "Kakuma"
+          latitude: 3.71363
+          longitude: 34.8572
+        -
           name: "Lodwar"
           latitude: 3.11988
           longitude: 35.59642
@@ -975,6 +1019,10 @@
           name: "Eldoret"
           latitude: 0.52036
           longitude: 35.26993
+        -
+          name: "Moi‘s Bridge"
+          latitude: 0.87178
+          longitude: 35.12213
     -
       name: "Vihiga"
       native: "Whip"
@@ -1036,6 +1084,10 @@
       longitude: 40.0594959
       cities:
         -
+          name: "Habaswein"
+          latitude: 1.01659
+          longitude: 39.49122
+        -
           name: "Wajir"
           latitude: 1.7471
           longitude: 40.05732
@@ -1057,15 +1109,3 @@
           name: "Kapenguria"
           latitude: 1.23889
           longitude: 35.11194
-        -
-          name: "Taveta"
-          latitude: -3.39879
-          longitude: 37.68336
-        -
-          name: "Voi"
-          latitude: -3.39605
-          longitude: 38.55609
-        -
-          name: "Wundanyi"
-          latitude: -3.39642
-          longitude: 38.35729

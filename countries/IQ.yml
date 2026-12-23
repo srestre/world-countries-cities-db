@@ -42,6 +42,10 @@
           latitude: 33.34913
           longitude: 43.78599
         -
+          name: "Al Qā’im"
+          latitude: 34.39251
+          longitude: 40.98945
+        -
           name: "Ar Ruţbah"
           latitude: 33.03718
           longitude: 40.28586
@@ -98,7 +102,7 @@
           latitude: 32.0643
           longitude: 45.24743
         -
-          name: "Ad Dīwānīyah"
+          name: "Al Diwaniyah"
           latitude: 31.99289
           longitude: 44.92552
         -
@@ -135,6 +139,10 @@
           name: "Imam Qasim"
           latitude: 32.29799
           longitude: 44.68282
+        -
+          name: "Nāḩiyat al Iskandarīyah"
+          latitude: 32.8873
+          longitude: 44.34619
         -
           name: "Nāḩīyat Saddat al Hindīyah"
           latitude: 32.71557
@@ -456,9 +464,17 @@
           latitude: 33.75403
           longitude: 44.60518
         -
+          name: "Habhab"
+          latitude: 33.78406
+          longitude: 44.50659
+        -
           name: "Khāliş"
           latitude: 33.80809
           longitude: 44.53343
+        -
+          name: "Khānaqīn"
+          latitude: 34.3482
+          longitude: 45.39065
         -
           name: "Kifrī"
           latitude: 34.68963
@@ -494,6 +510,10 @@
           latitude: 36.86709
           longitude: 42.98845
         -
+          name: "Simele"
+          latitude: 36.85833
+          longitude: 42.8501
+        -
           name: "Sīnah"
           latitude: 36.80851
           longitude: 43.03935
@@ -516,13 +536,25 @@
           latitude: 36.1907
           longitude: 44.00947
         -
+          name: "Choman"
+          latitude: 36.63665
+          longitude: 44.8882
+        -
           name: "Erbil"
           latitude: 36.18333
           longitude: 44.01193
         -
+          name: "Khasnahzān"
+          latitude: 36.2009
+          longitude: 44.14235
+        -
           name: "Koysinceq"
           latitude: 36.08289
           longitude: 44.62873
+        -
+          name: "Mexmur"
+          latitude: 35.77622
+          longitude: 43.57974
         -
           name: "Ruwāndiz"
           latitude: 36.61207
@@ -535,6 +567,20 @@
           name: "Soran"
           latitude: 36.6532
           longitude: 44.54407
+    -
+      name: "Halabja"
+      native: "حلبجة"
+      code: "HA"
+      iso3166_2: null
+      type: "governorate"
+      type_es: "gobernación"
+      latitude: 35.2
+      longitude: 46
+      cities:
+        -
+          name: "Halabja"
+          latitude: 35.17778
+          longitude: 45.98611
     -
       name: "Iqlim Kurdistan"
       native: "ھەرێمی کوردستان"
@@ -575,9 +621,17 @@
       longitude: 44.0311953
       cities:
         -
+          name: "Dāqūq"
+          latitude: 35.13923
+          longitude: 44.44907
+        -
           name: "Kirkuk"
           latitude: 35.46806
           longitude: 44.39222
+        -
+          name: "Tāzah Khūrmātū"
+          latitude: 35.30236
+          longitude: 44.32637
     -
       name: "Maysan"
       native: "ميسان"
@@ -675,6 +729,10 @@
       longitude: 43.6446504
       cities:
         -
+          name: "Ad Dawr"
+          latitude: 34.45597
+          longitude: 43.79341
+        -
           name: "Ad Dujayl"
           latitude: 33.84667
           longitude: 44.23444
@@ -709,21 +767,37 @@
       longitude: 45.435202
       cities:
         -
-          name: "As Sulaymānīyah"
-          latitude: 35.56496
-          longitude: 45.4329
-        -
           name: "Baynjiwayn"
           latitude: 35.62054
           longitude: 45.94908
         -
-          name: "Ḩalabjah"
-          latitude: 35.17778
-          longitude: 45.98611
+          name: "Derbendîxan"
+          latitude: 35.11207
+          longitude: 45.68663
         -
           name: "Jamjamāl"
           latitude: 35.53356
           longitude: 44.8343
+        -
+          name: "Kelar"
+          latitude: 34.62805
+          longitude: 45.31852
+        -
+          name: "Mawet"
+          latitude: 35.90123
+          longitude: 45.41422
+        -
+          name: "Rānyah"
+          latitude: 36.25511
+          longitude: 44.88239
+        -
+          name: "Seyid Sadiq"
+          latitude: 35.35278
+          longitude: 45.86682
+        -
+          name: "Sulaymaniyah"
+          latitude: 35.56496
+          longitude: 45.4329
     -
       name: "Wasit"
       native: "واسط"
@@ -746,6 +820,10 @@
           name: "Al Kūt"
           latitude: 32.5128
           longitude: 45.81817
+        -
+          name: "An Nu‘mānīyah"
+          latitude: 32.55621
+          longitude: 45.41293
         -
           name: "Aş Şuwayrah"
           latitude: 32.92556

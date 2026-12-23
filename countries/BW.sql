@@ -34,6 +34,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 (5716, 'Sowa Town', 'Sowa Town', 29, 'BW', 'ST', 'town', 'población', -20.56361111, 26.22444444);
 
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(164515, 'Bobonong', 3067, 29, -21.96554, 28.43625),
 (15738, 'Gobojango', 3067, 29, -21.8327, 28.72882),
 (15739, 'Gweta', 3067, 29, -20.18333, 25.23333),
 (15742, 'Kalamare', 3067, 29, -22.93369, 26.57032),
@@ -66,6 +67,8 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (15798, 'Tamasane', 3067, 29, -22.4184, 27.40127),
 (15800, 'Tobane', 3067, 29, -21.95, 27.9),
 (15801, 'Tonota', 3067, 29, -21.44236, 27.46153),
+(164516, 'Tutume', 3067, 29, -20.4943, 27.03479),
+(164517, 'Kasane', 5710, 29, -17.80165, 25.16024),
 (15731, 'Dekar', 3061, 29, -21.53333, 21.93333),
 (15737, 'Ghanzi', 3061, 29, -21.69785, 21.64581),
 (15740, 'Hukuntsi', 3066, 29, -23.9988, 21.77962),
@@ -77,7 +80,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (15729, 'Bokaa', 3062, 29, -24.45, 26.01667),
 (15767, 'Mmathubudukwane', 3062, 29, -24.6, 26.43333),
 (15769, 'Mochudi', 3062, 29, -24.41667, 26.15),
-(15785, 'Pilane', 3062, 29, -24.45, 26.13333),
+(15785, 'Pilane', 3062, 29, -24.405, 26.085),
 (15730, 'Botlhapatlou', 3069, 29, -24.02591, 25.48976),
 (15733, 'Dutlwe', 3069, 29, -23.98333, 23.9),
 (15734, 'Gabane', 3069, 29, -24.66667, 25.78222),
@@ -105,6 +108,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (15747, 'Kopong', 3064, 29, -24.48333, 25.88333),
 (15782, 'Otse', 3064, 29, -25.01667, 25.73333),
 (15789, 'Ramotswa', 3064, 29, -24.87158, 25.86989),
+(164514, 'Tlokweng', 3064, 29, -24.66861, 25.97111),
 (15744, 'Kanye', 3063, 29, -24.96675, 25.33273),
 (15745, 'Khakhea', 3063, 29, -24.68954, 23.49403),
 (15777, 'Mosopa', 3063, 29, -24.7718, 25.42156),

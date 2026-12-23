@@ -35,4 +35,4 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (30562, 'Alaïli Ḏaḏḏa‘', 2928, 60, 12.42167, 42.89556),
 (30571, 'Obock', 2928, 60, 11.96693, 43.28835),
 (30566, 'Dorra', 2931, 60, 12.15028, 42.47624),
-(30572, 'Tadjourah', 2931, 60, 11.78778, 42.88222);
+(30572, 'Tadjoura', 2931, 60, 11.78778, 42.88222);

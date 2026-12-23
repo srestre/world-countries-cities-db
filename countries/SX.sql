@@ -13,6 +13,6 @@ CREATE TABLE IF NOT EXISTS cities (
 );
 
 INSERT INTO countries (id, name, name_es, iso2, iso3, region, region_es, subregion, subregion_es, capital, currency, latitude, longitude, emoji) VALUES
-(250, 'Sint Maarten (Dutch part)', 'Sint Maarten (Dutch part)', 'SX', 'SXM', 'Americas', 'América', 'Caribbean', 'Caribe', 'Philipsburg', 'ANG', 18.033333, -63.05, '🇸🇽');
+(250, 'Sint Maarten (Dutch part)', 'Sint Maarten (Dutch part)', 'SX', 'SXM', 'Americas', 'América', 'Caribbean', 'Caribe', 'Philipsburg', 'XCG', 18.033333, -63.05, '🇸🇽');
 
 

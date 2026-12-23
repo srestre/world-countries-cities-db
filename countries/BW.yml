@@ -30,6 +30,10 @@
       longitude: 26.2154174
       cities:
         -
+          name: "Bobonong"
+          latitude: -21.96554
+          longitude: 28.43625
+        -
           name: "Gobojango"
           latitude: -21.8327
           longitude: 28.72882
@@ -157,6 +161,10 @@
           name: "Tonota"
           latitude: -21.44236
           longitude: 27.46153
+        -
+          name: "Tutume"
+          latitude: -20.4943
+          longitude: 27.03479
     -
       name: "Chobe"
       native: "Chobe"
@@ -167,7 +175,10 @@
       latitude: -18.5
       longitude: 25
       cities:
-        []
+        -
+          name: "Kasane"
+          latitude: -17.80165
+          longitude: 25.16024
     -
       name: "Francistown"
       native: "Francistown"
@@ -277,8 +288,8 @@
           longitude: 26.15
         -
           name: "Pilane"
-          latitude: -24.45
-          longitude: 26.13333
+          latitude: -24.405
+          longitude: 26.085
     -
       name: "Kweneng"
       native: "Kweneng"
@@ -449,6 +460,10 @@
           name: "Ramotswa"
           latitude: -24.87158
           longitude: 25.86989
+        -
+          name: "Tlokweng"
+          latitude: -24.66861
+          longitude: 25.97111
     -
       name: "Southern"
       native: "Southern"

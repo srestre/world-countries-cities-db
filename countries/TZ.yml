@@ -386,6 +386,10 @@
           latitude: -4.5015329
           longitude: 37.9144474
         -
+          name: "Lembeni"
+          latitude: -3.78333333
+          longitude: 37.61666667
+        -
           name: "Machame"
           latitude: -3.20611
           longitude: 37.2263889
@@ -401,6 +405,14 @@
           name: "Same"
           latitude: -4.22199
           longitude: 37.88278
+        -
+          name: "Same"
+          latitude: -4.06666667
+          longitude: 37.78333333
+        -
+          name: "Ugweno"
+          latitude: -3.65
+          longitude: 37.65
     -
       name: "Lindi"
       native: "Lindi"
@@ -415,6 +427,10 @@
           name: "Lindi"
           latitude: -9.99709
           longitude: 39.71649
+        -
+          name: "Liwale"
+          latitude: -9.76667
+          longitude: 37.93333
         -
           name: "Mbekenyera"
           latitude: -10
@@ -520,6 +536,10 @@
           latitude: -1.95
           longitude: 32.93333
         -
+          name: "Bunda"
+          latitude: -2.02153
+          longitude: 33.87109
+        -
           name: "Butiama"
           latitude: -1.76667
           longitude: 33.96667
@@ -540,10 +560,6 @@
           latitude: -1.85
           longitude: 34.7
         -
-          name: "Muriti"
-          latitude: -1.98333
-          longitude: 32.91667
-        -
           name: "Musoma"
           latitude: -1.5
           longitude: 33.8
@@ -551,10 +567,6 @@
           name: "Nakatunguru"
           latitude: -2.11667
           longitude: 33.06667
-        -
-          name: "Nansio"
-          latitude: -2.13333
-          longitude: 33.05
         -
           name: "Nyamuswa"
           latitude: -1.9
@@ -638,9 +650,9 @@
           latitude: -3.76666667
           longitude: 37.71666667
         -
-          name: "Lembeni"
-          latitude: -3.78333333
-          longitude: 37.61666667
+          name: "Kyela"
+          latitude: -9.58333
+          longitude: 33.85
         -
           name: "Lupata"
           latitude: -9.3
@@ -670,14 +682,6 @@
           latitude: -8.9
           longitude: 33.45
         -
-          name: "Mlowo"
-          latitude: -9
-          longitude: 32.98333333
-        -
-          name: "Moshi"
-          latitude: -3.33488333
-          longitude: 37.34038056
-        -
           name: "Mpuguso"
           latitude: -9.31666667
           longitude: 33.65
@@ -694,21 +698,9 @@
           latitude: -4.15
           longitude: 37.85
         -
-          name: "Same"
-          latitude: -4.06666667
-          longitude: 37.78333333
-        -
           name: "Tukuyu"
           latitude: -9.25833333
           longitude: 33.64166667
-        -
-          name: "Tunduma"
-          latitude: -9.3
-          longitude: 32.7667
-        -
-          name: "Ugweno"
-          latitude: -3.65
-          longitude: 37.65
         -
           name: "Ulanga"
           latitude: -8.34361
@@ -912,9 +904,17 @@
           latitude: -2.85
           longitude: 33.08333
         -
+          name: "Muriti"
+          latitude: -1.98333
+          longitude: 32.91667
+        -
           name: "Mwanza"
           latitude: -2.51667
           longitude: 32.9
+        -
+          name: "Nansio"
+          latitude: -2.13333
+          longitude: 33.05
         -
           name: "Ngudu"
           latitude: -2.96667
@@ -1001,6 +1001,10 @@
           name: "Chake Chake"
           latitude: -5.24586
           longitude: 39.76659
+        -
+          name: "Mkoani"
+          latitude: -5.36667
+          longitude: 39.65
         -
           name: "Mtambile"
           latitude: -5.38333
@@ -1298,6 +1302,10 @@
           latitude: -4.26667
           longitude: 34.36667
         -
+          name: "Manyoni"
+          latitude: -5.75
+          longitude: 34.83333
+        -
           name: "Mgandu"
           latitude: -5.95
           longitude: 34.13333
@@ -1354,7 +1362,15 @@
         -
           name: "Mlowo"
           latitude: -9
+          longitude: 32.98333333
+        -
+          name: "Mlowo"
+          latitude: -9
           longitude: 32.9667
+        -
+          name: "Tunduma"
+          latitude: -9.3
+          longitude: 32.7667
         -
           name: "Tunduma"
           latitude: -9.2881
@@ -1419,6 +1435,14 @@
           name: "Chanika"
           latitude: -5.41667
           longitude: 38.01667
+        -
+          name: "Handeni"
+          latitude: -5.43333
+          longitude: 38.01667
+        -
+          name: "Korogwe"
+          latitude: -5.15
+          longitude: 38.48333
         -
           name: "Lushoto"
           latitude: -4.78333

@@ -260,6 +260,84 @@
           latitude: 45.21056
           longitude: 18.40556
     -
+      name: "City of Zagreb"
+      native: "Grad Zagreb"
+      code: "21"
+      iso3166_2: "HR-21"
+      type: "city"
+      type_es: "ciudad"
+      latitude: 45.81305556
+      longitude: 15.97722222
+      cities:
+        -
+          name: "Brezovica"
+          latitude: 45.72919
+          longitude: 15.91069
+        -
+          name: "Centar"
+          latitude: 45.81313
+          longitude: 15.97753
+        -
+          name: "Gradska četvrt Donji grad"
+          latitude: 45.80834
+          longitude: 15.96949
+        -
+          name: "Gradska četvrt Gornji Grad - Medvescak"
+          latitude: 45.8282
+          longitude: 15.97938
+        -
+          name: "Gradska četvrt Podsljeme"
+          latitude: 45.86097
+          longitude: 15.97996
+        -
+          name: "Horvati"
+          latitude: 45.7
+          longitude: 15.81667
+        -
+          name: "Jankomir"
+          latitude: 45.79167
+          longitude: 15.9
+        -
+          name: "Ježdovec"
+          latitude: 45.78333
+          longitude: 15.85
+        -
+          name: "Kašina"
+          latitude: 45.91134
+          longitude: 16.12436
+        -
+          name: "Lučko"
+          latitude: 45.76111
+          longitude: 15.87028
+        -
+          name: "Novi Zagreb"
+          latitude: 45.78333
+          longitude: 15.98333
+        -
+          name: "Odra"
+          latitude: 45.72979
+          longitude: 15.9924
+        -
+          name: "Sesvete"
+          latitude: 45.83333
+          longitude: 16.13333
+        -
+          name: "Stenjevec"
+          latitude: 45.80846
+          longitude: 15.88245
+        -
+          name: "Strmec"
+          latitude: 45.70843
+          longitude: 15.91674
+        -
+          name: "Zadvorsko"
+          latitude: 45.71978
+          longitude: 15.9088
+        -
+          name: "Zagreb"
+          latitude: 45.81444
+          longitude: 15.97798
+    -
       name: "Dubrovnik-Neretva"
       native: "Dubrovnik-Neretva"
       code: "19"
@@ -269,6 +347,14 @@
       latitude: 42.8143166
       longitude: 17.3746628
       cities:
+        -
+          name: "Babino Polje"
+          latitude: 42.73538
+          longitude: 17.55068
+        -
+          name: "Blato"
+          latitude: 42.7625
+          longitude: 17.48222
         -
           name: "Cavtat"
           latitude: 42.58111
@@ -318,6 +404,14 @@
           latitude: 43.05417
           longitude: 17.64833
         -
+          name: "Mlini"
+          latitude: 42.62306
+          longitude: 18.20722
+        -
+          name: "Mlinište"
+          latitude: 42.9925
+          longitude: 17.61583
+        -
           name: "Mljet"
           latitude: 42.74439
           longitude: 17.53645
@@ -338,6 +432,10 @@
           latitude: 42.98556
           longitude: 17.17472
         -
+          name: "Otrić-Seoci"
+          latitude: 43.15861
+          longitude: 17.45083
+        -
           name: "Podgora"
           latitude: 42.84861
           longitude: 17.83639
@@ -346,6 +444,10 @@
           latitude: 43.15741
           longitude: 17.45152
         -
+          name: "Slano"
+          latitude: 42.78611
+          longitude: 17.89194
+        -
           name: "Slivno"
           latitude: 42.95864
           longitude: 17.54431
@@ -353,6 +455,10 @@
           name: "Smokvica"
           latitude: 42.93056
           longitude: 16.89639
+        -
+          name: "Srebreno"
+          latitude: 42.62333
+          longitude: 18.19611
         -
           name: "Ston"
           latitude: 42.83861
@@ -460,6 +566,10 @@
           latitude: 45.30083
           longitude: 13.82306
         -
+          name: "Kaštelir"
+          latitude: 45.30333
+          longitude: 13.68528
+        -
           name: "Kaštelir-Labinci"
           latitude: 45.30277
           longitude: 13.68841
@@ -497,12 +607,12 @@
           longitude: 13.82977
         -
           name: "Novigrad"
-          latitude: 45.315
-          longitude: 13.55806
-        -
-          name: "Novigrad-Cittanova"
           latitude: 45.31669
           longitude: 13.56155
+        -
+          name: "Novigrad"
+          latitude: 45.315
+          longitude: 13.55806
         -
           name: "Općina Lanišće"
           latitude: 45.4352
@@ -617,7 +727,10 @@
       latitude: 45.4892522
       longitude: 15.5486303
       cities:
-        []
+        -
+          name: "Karlovac"
+          latitude: 45.49167
+          longitude: 15.55
     -
       name: "Koprivnica-Križevci"
       native: "Koprivnica-Križevci"
@@ -735,6 +848,10 @@
           latitude: 46.19708
           longitude: 15.83786
         -
+          name: "Gornje Jesenje"
+          latitude: 46.20639
+          longitude: 15.9125
+        -
           name: "Grad Donja Stubica"
           latitude: 45.97955
           longitude: 15.97069
@@ -840,6 +957,10 @@
           name: "Karlobag"
           latitude: 44.5275
           longitude: 15.07389
+        -
+          name: "Korenica"
+          latitude: 44.74389
+          longitude: 15.70972
         -
           name: "Lički Osik"
           latitude: 44.60389
@@ -1429,6 +1550,10 @@
           latitude: 44.53056
           longitude: 14.46861
         -
+          name: "Malinska"
+          latitude: 45.12417
+          longitude: 14.52828
+        -
           name: "Malinska-Dubašnica"
           latitude: 45.12277
           longitude: 14.52873
@@ -1562,6 +1687,10 @@
           name: "Murter-Kornati"
           latitude: 43.80959
           longitude: 15.60024
+        -
+          name: "Oklaj"
+          latitude: 43.96315
+          longitude: 16.07655
         -
           name: "Pirovac"
           latitude: 43.81917
@@ -1739,6 +1868,10 @@
           latitude: 43.63678
           longitude: 16.58978
         -
+          name: "Donji Proložac"
+          latitude: 43.46972
+          longitude: 17.15639
+        -
           name: "Donji Vinjani"
           latitude: 43.44613
           longitude: 17.24064
@@ -1810,6 +1943,10 @@
           name: "Greda"
           latitude: 43.61528
           longitude: 16.69361
+        -
+          name: "Grohote"
+          latitude: 43.39167
+          longitude: 16.28722
         -
           name: "Grubine"
           latitude: 43.42986
@@ -2605,14 +2742,6 @@
           latitude: 45.84013
           longitude: 15.68792
         -
-          name: "Brezovica"
-          latitude: 45.72919
-          longitude: 15.91069
-        -
-          name: "Centar"
-          latitude: 45.81313
-          longitude: 15.97753
-        -
           name: "Donja Bistra"
           latitude: 45.90778
           longitude: 15.85444
@@ -2640,6 +2769,10 @@
           name: "Gornja Bistra"
           latitude: 45.91667
           longitude: 15.9
+        -
+          name: "Gornji Stupnik"
+          latitude: 45.75261
+          longitude: 15.84314
         -
           name: "Gračec"
           latitude: 45.83333
@@ -2681,22 +2814,6 @@
           latitude: 45.7
           longitude: 16.05
         -
-          name: "Gradska četvrt Donji grad"
-          latitude: 45.80834
-          longitude: 15.96949
-        -
-          name: "Gradska četvrt Gornji Grad - Medvescak"
-          latitude: 45.8282
-          longitude: 15.97938
-        -
-          name: "Gradska četvrt Podsljeme"
-          latitude: 45.86097
-          longitude: 15.97996
-        -
-          name: "Horvati"
-          latitude: 45.7
-          longitude: 15.81667
-        -
           name: "Jablanovec"
           latitude: 45.87583
           longitude: 15.85361
@@ -2705,21 +2822,9 @@
           latitude: 45.93611
           longitude: 15.85559
         -
-          name: "Jankomir"
-          latitude: 45.79167
-          longitude: 15.9
-        -
           name: "Jastrebarsko"
           latitude: 45.66833
           longitude: 15.64861
-        -
-          name: "Ježdovec"
-          latitude: 45.78333
-          longitude: 15.85
-        -
-          name: "Kašina"
-          latitude: 45.91134
-          longitude: 16.12436
         -
           name: "Kerestinec"
           latitude: 45.7701
@@ -2736,10 +2841,6 @@
           name: "Lonjica"
           latitude: 45.855
           longitude: 16.33
-        -
-          name: "Lučko"
-          latitude: 45.76111
-          longitude: 15.87028
         -
           name: "Luka"
           latitude: 45.95795
@@ -2761,10 +2862,6 @@
           latitude: 45.66667
           longitude: 16.09556
         -
-          name: "Novi Zagreb"
-          latitude: 45.78333
-          longitude: 15.98333
-        -
           name: "Novo Čiče"
           latitude: 45.7
           longitude: 16.11667
@@ -2772,10 +2869,6 @@
           name: "Novoselec"
           latitude: 45.6525
           longitude: 16.53639
-        -
-          name: "Odra"
-          latitude: 45.72979
-          longitude: 15.9924
         -
           name: "Općina Dubrava"
           latitude: 45.83759
@@ -2788,6 +2881,10 @@
           name: "Pojatno"
           latitude: 45.905
           longitude: 15.80056
+        -
+          name: "Poljanica Bistranska"
+          latitude: 45.90076
+          longitude: 15.87584
         -
           name: "Preseka"
           latitude: 45.97456
@@ -2817,18 +2914,6 @@
           latitude: 45.80306
           longitude: 15.71806
         -
-          name: "Sesvete"
-          latitude: 45.83333
-          longitude: 16.13333
-        -
-          name: "Stenjevec"
-          latitude: 45.80846
-          longitude: 15.88245
-        -
-          name: "Strmec"
-          latitude: 45.70843
-          longitude: 15.91674
-        -
           name: "Stupnik"
           latitude: 45.75314
           longitude: 15.84078
@@ -2856,14 +2941,6 @@
           name: "Vrbovec"
           latitude: 45.88333
           longitude: 16.42167
-        -
-          name: "Zadvorsko"
-          latitude: 45.71978
-          longitude: 15.9088
-        -
-          name: "Zagreb"
-          latitude: 45.81444
-          longitude: 15.97798
         -
           name: "Zaprešić"
           latitude: 45.85639

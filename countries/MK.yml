@@ -308,7 +308,10 @@
       latitude: 41.5230655
       longitude: 20.5238389
       cities:
-        []
+        -
+          name: "Debar"
+          latitude: 41.52286
+          longitude: 20.52198
     -
       name: "Debarca"
       native: "Дебарца"
@@ -747,10 +750,6 @@
           name: "Obršani"
           latitude: 41.28168
           longitude: 21.3615
-        -
-          name: "Клечовце"
-          latitude: 42.11611
-          longitude: 21.85722
     -
       name: "Kruševo"
       native: "Крушево"
@@ -783,6 +782,10 @@
           name: "Bedinje"
           latitude: 42.14167
           longitude: 21.69639
+        -
+          name: "Klečevce"
+          latitude: 42.11611
+          longitude: 21.85722
         -
           name: "Kumanovo"
           latitude: 42.13222
@@ -1008,7 +1011,7 @@
       longitude: 21.689921
       cities:
         -
-          name: "Sredno Konjare"
+          name: "Sredno Konjari"
           latitude: 41.95743
           longitude: 21.71494
         -
@@ -1110,7 +1113,7 @@
       longitude: 22.1165518
       cities:
         -
-          name: "Ранковце"
+          name: "Rankovce"
           latitude: 42.16964
           longitude: 22.11617
     -
@@ -1202,7 +1205,7 @@
       longitude: 21.2971559
       cities:
         -
-          name: "Сопиште"
+          name: "Sopište"
           latitude: 41.95472
           longitude: 21.4275
     -
@@ -1324,7 +1327,7 @@
           latitude: 41.90978
           longitude: 21.54997
         -
-          name: "Studeničane"
+          name: "Studeničani"
           latitude: 41.92208
           longitude: 21.53483
     -

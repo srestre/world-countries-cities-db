@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS cities (
 );
 
 INSERT INTO countries (id, name, name_es, iso2, iso3, region, region_es, subregion, subregion_es, capital, currency, latitude, longitude, emoji) VALUES
-(234, 'United States Minor Outlying Islands', 'Islas Ultramarinas Menores de Estados Unidos', 'UM', 'UMI', 'Americas', 'América', 'Northern America', 'Norteamérica', NULL, 'USD', 0, 0, '🇺🇲');
+(234, 'United States Minor Outlying Islands', 'Islas Ultramarinas Menores de Estados Unidos', 'UM', 'UMI', 'Americas', 'América', 'Northern America', 'Norteamérica', NULL, 'USD', 19.3, 166.633333, '🇺🇲');
 
 INSERT INTO states (id, name, native, country_id, country_code, state_code, type, type_es, latitude, longitude) VALUES
 (5212, 'Baker Island', 'Baker Island', 234, 'UM', '81', 'island', 'isla', 0.1936266, -176.476908),

@@ -38,6 +38,10 @@
           latitude: -7.3117
           longitude: 14.3147
         -
+          name: "Canacassala"
+          latitude: -8.16263
+          longitude: 14.11663
+        -
           name: "Caxito"
           latitude: -8.57848
           longitude: 13.66425
@@ -57,6 +61,10 @@
           name: "Pango Aluquém"
           latitude: -8.5544
           longitude: 13.5815
+        -
+          name: "Piri"
+          latitude: -8.53412
+          longitude: 14.43555
         -
           name: "Úcua"
           latitude: -8.6724
@@ -111,10 +119,6 @@
           name: "Lobito"
           latitude: -12.3644
           longitude: 13.53601
-        -
-          name: "Sumbe"
-          latitude: -11.2061
-          longitude: 13.8448
     -
       name: "Bié"
       native: "Bié"
@@ -152,45 +156,28 @@
       longitude: 12.3211749
       cities:
         -
+          name: "Buco Zau"
+          latitude: -4.76667
+          longitude: 12.55
+        -
           name: "Cabinda"
           latitude: -5.55
           longitude: 12.2
+        -
+          name: "Cacongo"
+          latitude: -5.23864
+          longitude: 12.14428
     -
-      name: "Cuando Cubango"
-      native: "Quando Cubango"
-      code: "CCU"
-      iso3166_2: "AO-CCU"
+      name: "Cuando"
+      native: "Cuando"
+      code: "CUB"
+      iso3166_2: "AO-CUB"
       type: "province"
       type_es: "provincia"
-      latitude: -16.0457694
-      longitude: 19.5621532
+      latitude: -15.79664
+      longitude: 20.36642
       cities:
-        -
-          name: "Menongue"
-          latitude: -14.6585
-          longitude: 17.69099
-    -
-      name: "Cuanza"
-      native: "Quanza"
-      code: "CUS"
-      iso3166_2: "AO-CUS"
-      type: "province"
-      type_es: "provincia"
-      latitude: -10.7707527
-      longitude: 15.0975712
-      cities:
-        -
-          name: "Quibala"
-          latitude: -10.73366
-          longitude: 14.97995
-        -
-          name: "Sumbe"
-          latitude: -11.20605
-          longitude: 13.84371
-        -
-          name: "Uacu Cungo"
-          latitude: -11.35669
-          longitude: 15.11719
+        []
     -
       name: "Cuanza Norte"
       native: "Cuanza Norte"
@@ -206,9 +193,61 @@
           latitude: -8.18812
           longitude: 15.37495
         -
+          name: "Dondo"
+          latitude: -9.68456
+          longitude: 14.42788
+        -
           name: "N’dalatando"
           latitude: -9.29782
           longitude: 14.91162
+    -
+      name: "Cuanza Sul"
+      native: "Quanza"
+      code: "CUS"
+      iso3166_2: "AO-CUS"
+      type: "province"
+      type_es: "provincia"
+      latitude: -10.7707527
+      longitude: 15.0975712
+      cities:
+        -
+          name: "Gabela"
+          latitude: -10.85147
+          longitude: 14.37993
+        -
+          name: "Porto Amboim"
+          latitude: -10.73251
+          longitude: 13.76844
+        -
+          name: "Quibala"
+          latitude: -10.73366
+          longitude: 14.97995
+        -
+          name: "Sumbe"
+          latitude: -11.20605
+          longitude: 13.84371
+        -
+          name: "Sumbe"
+          latitude: -11.2061
+          longitude: 13.8448
+        -
+          name: "Uacu Cungo"
+          latitude: -11.35669
+          longitude: 15.11719
+    -
+      name: "Cubango"
+      native: "Cubango"
+      code: "CBG"
+      iso3166_2: "AO-CBG"
+      type: "province"
+      type_es: "provincia"
+      latitude: -14.70247
+      longitude: 17.69655
+      cities:
+        -
+          name: "Menongue"
+          latitude: -14.6585
+          longitude: 17.69099
     -
       name: "Cunene"
       native: "Cunene"
@@ -223,6 +262,10 @@
           name: "Ondjiva"
           latitude: -17.06667
           longitude: 15.73333
+        -
+          name: "Xangongo"
+          latitude: -16.7444
+          longitude: 14.97494
     -
       name: "Huambo"
       native: "Huambo"
@@ -360,9 +403,21 @@
       longitude: 19.7538618
       cities:
         -
+          name: "Cafunfo"
+          latitude: -8.7672
+          longitude: 17.99572
+        -
+          name: "Dundo"
+          latitude: -7.36643
+          longitude: 20.81557
+        -
           name: "Lucapa"
           latitude: -8.68337
           longitude: 20.27045
+        -
+          name: "Nzaji"
+          latitude: -7.68896
+          longitude: 21.36201
     -
       name: "Lunda Sul"
       native: "Lunda Sul"
@@ -484,6 +539,6 @@
           latitude: -7.23116
           longitude: 12.8666
         -
-          name: "Soio"
+          name: "Soyo"
           latitude: -6.1349
           longitude: 12.36894

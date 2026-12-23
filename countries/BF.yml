@@ -40,7 +40,14 @@
       latitude: 13.468115
       longitude: -1.5986637
       cities:
-        []
+        -
+          name: "Bourzanga"
+          latitude: 13.67806
+          longitude: -1.54611
+        -
+          name: "Kouka"
+          latitude: 13.4345
+          longitude: -1.61361
     -
       name: "Banwa"
       native: "Banwa"
@@ -114,7 +121,7 @@
           latitude: 13.25
           longitude: -3
         -
-          name: "Salanso"
+          name: "Solenzo"
           latitude: 12.17423
           longitude: -4.08477
         -
@@ -146,7 +153,14 @@
       latitude: 11.464625
       longitude: -0.4089101
       cities:
-        []
+        -
+          name: "Bittou"
+          latitude: 11.25806
+          longitude: -0.30611
+        -
+          name: "Zabré"
+          latitude: 11.1825
+          longitude: -0.63222
     -
       name: "Boulkiemde"
       native: "Boulkiemde"
@@ -157,7 +171,10 @@
       latitude: 12.293712
       longitude: -2.1041312
       cities:
-        []
+        -
+          name: "Kindi"
+          latitude: 12.4386
+          longitude: -2.03279
     -
       name: "Cascades"
       native: "Cascades"
@@ -372,7 +389,10 @@
       latitude: 10.2419897
       longitude: -4.4268875
       cities:
-        []
+        -
+          name: "Niangoloko"
+          latitude: 10.28333
+          longitude: -4.91667
     -
       name: "Est"
       native: "Est"
@@ -433,7 +453,10 @@
       latitude: 12.2899154
       longitude: -0.8083429
       cities:
-        []
+        -
+          name: "Mogtédo"
+          latitude: 12.28444
+          longitude: -0.83722
     -
       name: "Gnagna"
       native: "Gnagne"
@@ -444,7 +467,10 @@
       latitude: 12.9154574
       longitude: -0.0659562
       cities:
-        []
+        -
+          name: "Mani"
+          latitude: 13.25833
+          longitude: -0.21306
     -
       name: "Gourma"
       native: "Gourma"
@@ -529,7 +555,10 @@
       latitude: 11.403998
       longitude: -4.9851028
       cities:
-        []
+        -
+          name: "Orodara"
+          latitude: 10.98115
+          longitude: -4.91885
     -
       name: "Komondjari"
       native: "Komondjari"
@@ -792,7 +821,10 @@
       latitude: 10.3085943
       longitude: -3.3016811
       cities:
-        []
+        -
+          name: "Gaoua"
+          latitude: 10.33137
+          longitude: -3.18202
     -
       name: "Sahel"
       native: "Sahel"
@@ -852,7 +884,10 @@
       latitude: 13.2405448
       longitude: -0.9747023
       cities:
-        []
+        -
+          name: "Pissila"
+          latitude: 13.16417
+          longitude: -0.8225
     -
       name: "Séno"
       native: "Keno"
@@ -967,7 +1002,10 @@
       latitude: 13.4269445
       longitude: 0.6161497
       cities:
-        []
+        -
+          name: "Sebba"
+          latitude: 13.43641
+          longitude: 0.53044
     -
       name: "Yatenga"
       native: "A pris"
@@ -1011,4 +1049,7 @@
       latitude: 11.5525895
       longitude: -1.0308938
       cities:
-        []
+        -
+          name: "Gomboussougou"
+          latitude: 11.42611
+          longitude: -0.77278

@@ -25,11 +25,11 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (67377, 'Ampasimanolotra', 2950, 130, -18.81667, 49.06667),
-(67378, 'Andovoranto', 2950, 130, -18.95443, 49.1094),
 (67379, 'Mahanoro', 2950, 130, -19.9, 48.8),
 (67380, 'Mahavelona', 2950, 130, -17.68475, 49.50869),
 (67381, 'Marolambo', 2950, 130, -20.05, 48.11667),
-(67382, 'Toamasina', 2950, 130, -18.1492, 49.40234),
 (67383, 'Toamasina I', 2950, 130, -18.13863, 49.39203),
-(67384, 'Toamasina II', 2950, 130, -17.94053, 49.14608),
-(67385, 'Vohibinany', 2950, 130, -17.35, 49.03333);
+(67385, 'Vohibinany', 2950, 130, -17.35, 49.03333),
+(67378, 'Andovoranto', 2952, 130, -18.95443, 49.1094),
+(67382, 'Toamasina', 2952, 130, -18.1492, 49.40234),
+(67384, 'Toamasina II', 2952, 130, -17.94053, 49.14608);

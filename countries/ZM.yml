@@ -126,9 +126,17 @@
           latitude: -14.06779
           longitude: 32.43917
         -
+          name: "Chama"
+          latitude: -11.21303
+          longitude: 33.1521
+        -
           name: "Chipata"
           latitude: -13.63333
           longitude: 32.65
+        -
+          name: "Katete"
+          latitude: -14.05
+          longitude: 32.08333
         -
           name: "Lundazi"
           latitude: -12.29292
@@ -207,10 +215,6 @@
       latitude: -11.1005259
       longitude: 31.639964
       cities:
-        -
-          name: "Chama"
-          latitude: -11.21303
-          longitude: 33.1521
         -
           name: "Chinsali"
           latitude: -10.54142
@@ -330,6 +334,10 @@
           latitude: -15.74092
           longitude: 26.04146
         -
+          name: "Kalomo"
+          latitude: -17.02581
+          longitude: 26.48369
+        -
           name: "Livingstone"
           latitude: -17.84194
           longitude: 25.85425
@@ -372,8 +380,8 @@
       iso3166_2: "ZM-01"
       type: "province"
       type_es: "provincia"
-      latitude: 6.9016086
-      longitude: 80.0087746
+      latitude: -16.05611111
+      longitude: 23.75222222
       cities:
         -
           name: "Kalabo"

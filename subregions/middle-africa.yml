@@ -38,6 +38,10 @@
           latitude: -7.3117
           longitude: 14.3147
         -
+          name: "Canacassala"
+          latitude: -8.16263
+          longitude: 14.11663
+        -
           name: "Caxito"
           latitude: -8.57848
           longitude: 13.66425
@@ -57,6 +61,10 @@
           name: "Pango Aluquém"
           latitude: -8.5544
           longitude: 13.5815
+        -
+          name: "Piri"
+          latitude: -8.53412
+          longitude: 14.43555
         -
           name: "Úcua"
           latitude: -8.6724
@@ -111,10 +119,6 @@
           name: "Lobito"
           latitude: -12.3644
           longitude: 13.53601
-        -
-          name: "Sumbe"
-          latitude: -11.2061
-          longitude: 13.8448
     -
       name: "Bié"
       native: "Bié"
@@ -152,45 +156,28 @@
       longitude: 12.3211749
       cities:
         -
+          name: "Buco Zau"
+          latitude: -4.76667
+          longitude: 12.55
+        -
           name: "Cabinda"
           latitude: -5.55
           longitude: 12.2
+        -
+          name: "Cacongo"
+          latitude: -5.23864
+          longitude: 12.14428
     -
-      name: "Cuando Cubango"
-      native: "Quando Cubango"
-      code: "CCU"
-      iso3166_2: "AO-CCU"
+      name: "Cuando"
+      native: "Cuando"
+      code: "CUB"
+      iso3166_2: "AO-CUB"
       type: "province"
       type_es: "provincia"
-      latitude: -16.0457694
-      longitude: 19.5621532
+      latitude: -15.79664
+      longitude: 20.36642
       cities:
-        -
-          name: "Menongue"
-          latitude: -14.6585
-          longitude: 17.69099
-    -
-      name: "Cuanza"
-      native: "Quanza"
-      code: "CUS"
-      iso3166_2: "AO-CUS"
-      type: "province"
-      type_es: "provincia"
-      latitude: -10.7707527
-      longitude: 15.0975712
-      cities:
-        -
-          name: "Quibala"
-          latitude: -10.73366
-          longitude: 14.97995
-        -
-          name: "Sumbe"
-          latitude: -11.20605
-          longitude: 13.84371
-        -
-          name: "Uacu Cungo"
-          latitude: -11.35669
-          longitude: 15.11719
+        []
     -
       name: "Cuanza Norte"
       native: "Cuanza Norte"
@@ -206,9 +193,61 @@
           latitude: -8.18812
           longitude: 15.37495
         -
+          name: "Dondo"
+          latitude: -9.68456
+          longitude: 14.42788
+        -
           name: "N’dalatando"
           latitude: -9.29782
           longitude: 14.91162
+    -
+      name: "Cuanza Sul"
+      native: "Quanza"
+      code: "CUS"
+      iso3166_2: "AO-CUS"
+      type: "province"
+      type_es: "provincia"
+      latitude: -10.7707527
+      longitude: 15.0975712
+      cities:
+        -
+          name: "Gabela"
+          latitude: -10.85147
+          longitude: 14.37993
+        -
+          name: "Porto Amboim"
+          latitude: -10.73251
+          longitude: 13.76844
+        -
+          name: "Quibala"
+          latitude: -10.73366
+          longitude: 14.97995
+        -
+          name: "Sumbe"
+          latitude: -11.20605
+          longitude: 13.84371
+        -
+          name: "Sumbe"
+          latitude: -11.2061
+          longitude: 13.8448
+        -
+          name: "Uacu Cungo"
+          latitude: -11.35669
+          longitude: 15.11719
+    -
+      name: "Cubango"
+      native: "Cubango"
+      code: "CBG"
+      iso3166_2: "AO-CBG"
+      type: "province"
+      type_es: "provincia"
+      latitude: -14.70247
+      longitude: 17.69655
+      cities:
+        -
+          name: "Menongue"
+          latitude: -14.6585
+          longitude: 17.69099
     -
       name: "Cunene"
       native: "Cunene"
@@ -223,6 +262,10 @@
           name: "Ondjiva"
           latitude: -17.06667
           longitude: 15.73333
+        -
+          name: "Xangongo"
+          latitude: -16.7444
+          longitude: 14.97494
     -
       name: "Huambo"
       native: "Huambo"
@@ -360,9 +403,21 @@
       longitude: 19.7538618
       cities:
         -
+          name: "Cafunfo"
+          latitude: -8.7672
+          longitude: 17.99572
+        -
+          name: "Dundo"
+          latitude: -7.36643
+          longitude: 20.81557
+        -
           name: "Lucapa"
           latitude: -8.68337
           longitude: 20.27045
+        -
+          name: "Nzaji"
+          latitude: -7.68896
+          longitude: 21.36201
     -
       name: "Lunda Sul"
       native: "Lunda Sul"
@@ -484,7 +539,7 @@
           latitude: -7.23116
           longitude: 12.8666
         -
-          name: "Soio"
+          name: "Soyo"
           latitude: -6.1349
           longitude: 12.36894
 -
@@ -855,6 +910,10 @@
           latitude: 4.23343
           longitude: 10.61532
         -
+          name: "Njombé"
+          latitude: 4.58056
+          longitude: 9.66472
+        -
           name: "Nkongsamba"
           latitude: 4.9547
           longitude: 9.9404
@@ -916,6 +975,10 @@
           name: "Tcholliré"
           latitude: 8.4022
           longitude: 14.1698
+        -
+          name: "Touboro"
+          latitude: 7.7708
+          longitude: 15.3568
     -
       name: "Northwest"
       native: "Nord-ouest"
@@ -1286,6 +1349,10 @@
       longitude: 19.2158871
       cities:
         -
+          name: "Dekoa"
+          latitude: 6.32229
+          longitude: 19.07922
+        -
           name: "Sibut"
           latitude: 5.71801
           longitude: 19.07389
@@ -1299,6 +1366,10 @@
       latitude: 4.1034548
       longitude: 17.5653592
       cities:
+        -
+          name: "Bobangui"
+          latitude: 4.05
+          longitude: 18.11667
         -
           name: "Boda"
           latitude: 4.31887
@@ -1374,7 +1445,7 @@
       longitude: 19.1923579
       cities:
         -
-          name: "Kaga Bandoro"
+          name: "Kaga-Bandoro"
           latitude: 6.98961
           longitude: 19.18744
     -
@@ -1414,9 +1485,17 @@
           latitude: 4.80048
           longitude: 18.12747
         -
+          name: "Bossembélé"
+          latitude: 5.26667
+          longitude: 17.65
+        -
           name: "Damara"
           latitude: 4.96075
           longitude: 18.7035
+        -
+          name: "Yaloké"
+          latitude: 5.31953
+          longitude: 17.10114
     -
       name: "Ouaka"
       native: "Ouuaka"
@@ -1810,6 +1889,10 @@
           latitude: 10.28056
           longitude: 15.37222
         -
+          name: "Fianga"
+          latitude: 9.9146
+          longitude: 15.1399
+        -
           name: "Gounou Gaya"
           latitude: 9.6294
           longitude: 15.5132
@@ -1953,6 +2036,10 @@
           name: "Aozou"
           latitude: 21.8375
           longitude: 17.4275
+        -
+          name: "Bardaï"
+          latitude: 21.35468
+          longitude: 17.00158
     -
       name: "Wadi Fira"
       native: "Wadi Fira"
@@ -1980,9 +2067,9 @@
   numeric_code: "178"
   phonecode: "242"
   capital: "Brazzaville"
-  currency: "CDF"
-  currency_name: "Congolese Franc"
-  currency_symbol: "FC"
+  currency: "XAF"
+  currency_name: "Central African CFA franc"
+  currency_symbol: "FCFA"
   tld: ".cg"
   region: "Africa"
   region_es: "África"
@@ -2003,13 +2090,29 @@
       longitude: 13.3972129
       cities:
         -
+          name: "Bouansa"
+          latitude: -4.21861
+          longitude: 13.76167
+        -
           name: "Kayes"
           latitude: -4.20493
           longitude: 13.28608
         -
+          name: "Loutété"
+          latitude: -4.29611
+          longitude: 13.85083
+        -
           name: "Madingou"
           latitude: -4.15361
           longitude: 13.55
+        -
+          name: "Mouyondzi"
+          latitude: -3.99437
+          longitude: 13.92719
+        -
+          name: "Nkayi"
+          latitude: -4.18396
+          longitude: 13.2859
     -
       name: "Brazzaville"
       native: "Brazzaville"
@@ -2042,6 +2145,10 @@
           name: "Owando"
           latitude: -0.48193
           longitude: 15.89988
+        -
+          name: "Oyo"
+          latitude: -1.165
+          longitude: 15.97
     -
       name: "Cuvette-Ouest"
       native: "Cuvette-Ouest"
@@ -2066,7 +2173,10 @@
       latitude: -4.1960964
       longitude: 11.9104388
       cities:
-        []
+        -
+          name: "Loango"
+          latitude: -4.65602
+          longitude: 11.81032
     -
       name: "Lékoumou"
       native: "Chambre à coucher"
@@ -2091,6 +2201,10 @@
       latitude: 1.6788828
       longitude: 17.4747723
       cities:
+        -
+          name: "Bétou"
+          latitude: 3.055
+          longitude: 18.51722
         -
           name: "Impfondo"
           latitude: 1.61804
@@ -2235,13 +2349,9 @@
       longitude: 18.7800729
       cities:
         -
-          name: "Gemena"
-          latitude: 3.25651
-          longitude: 19.77234
-        -
-          name: "Lisala"
-          latitude: 2.15127
-          longitude: 21.51672
+          name: "Basankusu"
+          latitude: 1.22095
+          longitude: 19.80205
         -
           name: "Lukolela"
           latitude: -1.06046
@@ -2261,6 +2371,14 @@
       longitude: 27.8432804
       cities:
         -
+          name: "Kambove"
+          latitude: -10.87352
+          longitude: 26.59746
+        -
+          name: "Kipushi"
+          latitude: -11.76097
+          longitude: 27.25135
+        -
           name: "Likasi"
           latitude: -10.98303
           longitude: 26.7384
@@ -2268,6 +2386,10 @@
           name: "Lubumbashi"
           latitude: -11.66089
           longitude: 27.47938
+        -
+          name: "Pweto"
+          latitude: -8.46604
+          longitude: 28.90079
     -
       name: "Haut-Lomami"
       native: "Haut-Lomami"
@@ -2286,6 +2408,10 @@
           name: "Kamina"
           latitude: -8.73508
           longitude: 24.99798
+        -
+          name: "Mulongo"
+          latitude: -7.83486
+          longitude: 26.99852
     -
       name: "Haut-Uélé"
       native: "Haut-Uélé"
@@ -2358,7 +2484,10 @@
       latitude: -5.9046896
       longitude: 21.4334417
       cities:
-        []
+        -
+          name: "Kananga"
+          latitude: -5.89624
+          longitude: 22.41659
     -
       name: "Kasaï Oriental"
       native: "Kasaï Oriental"
@@ -2370,17 +2499,13 @@
       longitude: 23.5998111
       cities:
         -
-          name: "Gandajika"
-          latitude: -6.74504
-          longitude: 23.95328
-        -
-          name: "Kabinda"
-          latitude: -6.13791
-          longitude: 24.48179
-        -
           name: "Mbuji-Mayi"
           latitude: -6.13603
           longitude: 23.58979
+        -
+          name: "Miabi"
+          latitude: -6.22149
+          longitude: 23.39254
     -
       name: "Kinshasa"
       native: "Kinshasa"
@@ -2413,6 +2538,10 @@
           name: "Kasangulu"
           latitude: -4.5833
           longitude: 15.16554
+        -
+          name: "Kimpese"
+          latitude: -5.5615
+          longitude: 14.43159
         -
           name: "Matadi"
           latitude: -5.83861
@@ -2462,6 +2591,14 @@
           latitude: -4.54437
           longitude: 18.60364
         -
+          name: "Dibaya-Lubwe"
+          latitude: -4.15869
+          longitude: 19.8619
+        -
+          name: "Idiofa"
+          latitude: -4.96589
+          longitude: 19.59151
+        -
           name: "Kikwit"
           latitude: -5.04098
           longitude: 18.81619
@@ -2480,6 +2617,14 @@
       longitude: 24.4577962
       cities:
         -
+          name: "Gandajika"
+          latitude: -6.74504
+          longitude: 23.95328
+        -
+          name: "Kabinda"
+          latitude: -6.13791
+          longitude: 24.48179
+        -
           name: "Lubao"
           latitude: -5.38771
           longitude: 25.74885
@@ -2497,6 +2642,10 @@
       latitude: -10.7027809
       longitude: 25.4657979
       cities:
+        -
+          name: "Fungurume"
+          latitude: -10.61771
+          longitude: 26.32107
         -
           name: "Kasaji"
           latitude: -10.38342
@@ -2564,9 +2713,17 @@
       longitude: 21.4861221
       cities:
         -
+          name: "Binga"
+          latitude: 2.37351
+          longitude: 20.49769
+        -
           name: "Bumba"
           latitude: 2.18771
           longitude: 22.46827
+        -
+          name: "Lisala"
+          latitude: 2.15127
+          longitude: 21.51672
     -
       name: "Nord-Kivu"
       native: "Nord-Kivu"
@@ -2589,6 +2746,14 @@
           name: "Goma"
           latitude: -1.67409
           longitude: 29.22845
+        -
+          name: "Kanyobagonga"
+          latitude: -0.69978
+          longitude: 29.17181
+        -
+          name: "Rutshuru"
+          latitude: -1.18666
+          longitude: 29.44669
         -
           name: "Sake"
           latitude: -1.57386
@@ -2670,6 +2835,10 @@
           latitude: 1.50695
           longitude: 21.0726
         -
+          name: "Gemena"
+          latitude: 3.25651
+          longitude: 19.77234
+        -
           name: "Libenge"
           latitude: 3.65332
           longitude: 18.63566
@@ -2695,6 +2864,14 @@
           name: "Kongolo"
           latitude: -5.38532
           longitude: 27.00029
+        -
+          name: "Manono"
+          latitude: -7.29862
+          longitude: 27.39894
+        -
+          name: "Nyunzu"
+          latitude: -5.95609
+          longitude: 28.01649
     -
       name: "Tshopo"
       native: "Tshopo"
@@ -3001,6 +3178,10 @@
           name: "Ntoum"
           latitude: 0.39051
           longitude: 9.76096
+        -
+          name: "Owendo"
+          latitude: 0.29123
+          longitude: 9.50465
     -
       name: "Haut-Ogooué"
       native: "Haut-Ogooué"
@@ -3049,6 +3230,10 @@
           name: "Ndjolé"
           latitude: -0.17827
           longitude: 10.76488
+        -
+          name: "Oyam"
+          latitude: -0.2
+          longitude: 10.68333
     -
       name: "Ngounié"
       native: "Ngounié"
@@ -3331,7 +3516,14 @@
       latitude: 5
       longitude: 31.5
       cities:
-        []
+        -
+          name: "Juba"
+          latitude: 4.85165
+          longitude: 31.58247
+        -
+          name: "Yei"
+          latitude: 4.09444
+          longitude: 30.67639
     -
       name: "Eastern Equatoria"
       native: "Eastern Equatoria"
@@ -3342,7 +3534,14 @@
       latitude: 5.283932
       longitude: 33.5912329
       cities:
-        []
+        -
+          name: "Pajok"
+          latitude: 3.86512
+          longitude: 32.48212
+        -
+          name: "Torit"
+          latitude: 4.41177
+          longitude: 32.57046
     -
       name: "Jonglei State"
       native: "Jonglei State"
@@ -3353,7 +3552,10 @@
       latitude: 8
       longitude: 32
       cities:
-        []
+        -
+          name: "Bor"
+          latitude: 6.20889
+          longitude: 31.55861
     -
       name: "Lakes"
       native: "Lakes"
@@ -3364,6 +3566,10 @@
       latitude: 6.7526716
       longitude: 30.0948429
       cities:
+        -
+          name: "Rumbek"
+          latitude: 6.80619
+          longitude: 29.67742
         -
           name: "Yirol"
           latitude: 6.5525
@@ -3378,7 +3584,10 @@
       latitude: 9
       longitude: 27
       cities:
-        []
+        -
+          name: "Aweil"
+          latitude: 8.76194
+          longitude: 27.39194
     -
       name: "Unity"
       native: "Unity"
@@ -3389,7 +3598,14 @@
       latitude: 8.4582525
       longitude: 29.9560547
       cities:
-        []
+        -
+          name: "Bentiu"
+          latitude: 9.25722
+          longitude: 29.79833
+        -
+          name: "Leer"
+          latitude: 8.30306
+          longitude: 30.14056
     -
       name: "Upper Nile"
       native: "Upper Nile"
@@ -3400,7 +3616,10 @@
       latitude: 9
       longitude: 33
       cities:
-        []
+        -
+          name: "Malakal"
+          latitude: 9.53342
+          longitude: 31.66049
     -
       name: "Warrap"
       native: "Warrap"
@@ -3411,7 +3630,18 @@
       latitude: 7.9132688
       longitude: 28.9588141
       cities:
-        []
+        -
+          name: "Gogrial"
+          latitude: 8.53324
+          longitude: 28.10037
+        -
+          name: "Kuacjok"
+          latitude: 8.30278
+          longitude: 27.98
+        -
+          name: "Tonj"
+          latitude: 7.27389
+          longitude: 28.6775
     -
       name: "Western Bahr el Ghazal"
       native: "Western bahr el ghazal"
@@ -3422,7 +3652,10 @@
       latitude: 8.5455555
       longitude: 25.2224504
       cities:
-        []
+        -
+          name: "Wau"
+          latitude: 7.70111
+          longitude: 27.98972
     -
       name: "Western Equatoria"
       native: "Western Equatoria"

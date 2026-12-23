@@ -7,9 +7,9 @@
   numeric_code: "716"
   phonecode: "263"
   capital: "Harare"
-  currency: "ZWL"
-  currency_name: "Zimbabwe Dollar"
-  currency_symbol: "$"
+  currency: "ZWG"
+  currency_name: "Zimbabwe Gold"
+  currency_symbol: "ZiG"
   tld: ".zw"
   region: "Africa"
   region_es: "África"
@@ -238,13 +238,13 @@
           latitude: -17.04711
           longitude: 32.65279
         -
-          name: "Murehwa"
-          latitude: -17.64322
-          longitude: 31.784
-        -
           name: "Murehwa District"
           latitude: -17.80057
           longitude: 31.83083
+        -
+          name: "Murewa"
+          latitude: -17.64322
+          longitude: 31.784
         -
           name: "Mutoko"
           latitude: -17.39699
@@ -373,10 +373,6 @@
           name: "Mwenezi"
           latitude: -21.35838
           longitude: 30.70668
-        -
-          name: "Zvishavane"
-          latitude: -20.32674
-          longitude: 30.06648
     -
       name: "Matabeleland North"
       native: "Matabeleland North"
@@ -551,6 +547,10 @@
           name: "Shurugwi District"
           latitude: -19.75
           longitude: 30.16667
+        -
+          name: "Zvishavane"
+          latitude: -20.32674
+          longitude: 30.06648
         -
           name: "Zvishavane"
           latitude: -20.30345

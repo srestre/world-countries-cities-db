@@ -30,9 +30,17 @@
       longitude: 30.5404282
       cities:
         -
+          name: "Kayonza"
+          latitude: -1.9509
+          longitude: 30.5205
+        -
           name: "Kibungo"
           latitude: -2.1597
           longitude: 30.5427
+        -
+          name: "Nyamata"
+          latitude: -2.20419
+          longitude: 30.14494
         -
           name: "Rwamagana"
           latitude: -1.9487
@@ -62,6 +70,10 @@
       longitude: 29.9269776
       cities:
         -
+          name: "Busogo"
+          latitude: -1.5584
+          longitude: 29.5434
+        -
           name: "Byumba"
           latitude: -1.5763
           longitude: 30.0675
@@ -69,6 +81,10 @@
           name: "Musanze"
           latitude: -1.49984
           longitude: 29.63497
+        -
+          name: "Shyorongi"
+          latitude: -1.85439
+          longitude: 29.96238
     -
       name: "Southern"
       native: "Amajyepfo"
@@ -88,13 +104,25 @@
           latitude: -1.93653
           longitude: 29.8061
         -
+          name: "Gikongoro"
+          latitude: -2.46397
+          longitude: 29.57389
+        -
           name: "Gitarama"
           latitude: -2.07444
           longitude: 29.75667
         -
+          name: "Nyanza"
+          latitude: -2.35187
+          longitude: 29.75089
+        -
           name: "Nzega"
           latitude: -2.479
           longitude: 29.5564
+        -
+          name: "Ruhango"
+          latitude: -2.2246
+          longitude: 29.79088
     -
       name: "Western"
       native: "Western"
@@ -102,9 +130,13 @@
       iso3166_2: "RW-04"
       type: "province"
       type_es: "provincia"
-      latitude: -0.7727891
-      longitude: 30.0884324
+      latitude: -2.375
+      longitude: 29.20972222
       cities:
+        -
+          name: "Bugarama"
+          latitude: -2.6924
+          longitude: 29.0077
         -
           name: "Cyangugu"
           latitude: -2.4846

@@ -90,6 +90,10 @@
           latitude: 36
           longitude: 50.83333
         -
+          name: "Shahrak-e Mohandesi-ye Zera'i"
+          latitude: 35.772
+          longitude: 50.956
+        -
           name: "Taleqan"
           latitude: 36.20528
           longitude: 50.7761
@@ -456,7 +460,7 @@
           latitude: 32.4672
           longitude: 50.12229
         -
-          name: "Chelgerd"
+          name: "Chelgard"
           latitude: 32.4626196
           longitude: 50.123462
         -
@@ -1362,7 +1366,7 @@
           latitude: 37.26318
           longitude: 49.94325
         -
-          name: "astara"
+          name: "Astara"
           latitude: 38.33333
           longitude: 48.76667
         -
@@ -1665,8 +1669,8 @@
           longitude: 54.854715
         -
           name: "Minudasht"
-          latitude: 37.11667
-          longitude: 55.45
+          latitude: 37.23015
+          longitude: 55.37211
         -
           name: "Neginshahr"
           latitude: 37.1393647
@@ -4089,8 +4093,8 @@
           longitude: 51.3308286
         -
           name: "Chermahin"
-          latitude: 32.3243343
-          longitude: 51.143245
+          latitude: 32.33892
+          longitude: 51.19474
         -
           name: "Damaneh"
           latitude: 33.0175874
@@ -4840,10 +4844,6 @@
           latitude: 34.05
           longitude: 46.66667
         -
-          name: "Ezgeleh"
-          latitude: 34.833144
-          longitude: 45.8325363
-        -
           name: "Gahvareh"
           latitude: 34.3441622
           longitude: 46.4110136
@@ -4908,6 +4908,10 @@
           latitude: 35.161354
           longitude: 46.2001169
         -
+          name: "Ozgoleh"
+          latitude: 34.833144
+          longitude: 45.8325363
+        -
           name: "Paveh"
           latitude: 35.0434
           longitude: 46.3565
@@ -4965,6 +4969,10 @@
       latitude: 31.5563051
       longitude: 49.0058885
       cities:
+        -
+          name: "'Eyn-e Do"
+          latitude: 31.3456
+          longitude: 48.60063
         -
           name: "Abadan"
           latitude: 30.3392
@@ -5309,8 +5317,8 @@
           longitude: 50.08333
         -
           name: "Basht"
-          latitude: 30.45
-          longitude: 51.11667
+          latitude: 30.361
+          longitude: 51.15735
         -
           name: "Charam"
           latitude: 30.76667
@@ -6056,7 +6064,7 @@
           latitude: 36.81626
           longitude: 50.87376
         -
-          name: "Zargarmahalleh"
+          name: "Zargar"
           latitude: 36.521389
           longitude: 52.575556
         -
@@ -6436,6 +6444,10 @@
           latitude: 34.35287
           longitude: 58.68365
         -
+          name: "Gorji-ye Sofla"
+          latitude: 36.35636
+          longitude: 59.66004
+        -
           name: "Hemmatabad"
           latitude: 36.2979042
           longitude: 58.4577392
@@ -6503,6 +6515,10 @@
           name: "Mah Velat"
           latitude: 34.98333
           longitude: 58.78333
+        -
+          name: "Maragheh"
+          latitude: 35.82916
+          longitude: 59.63324
         -
           name: "Mashhad"
           latitude: 36.31559
@@ -6844,6 +6860,10 @@
           latitude: 27.05
           longitude: 61.53333
         -
+          name: "Mehrestan"
+          latitude: 27.1338898
+          longitude: 61.6546295
+        -
           name: "Mirjaveh"
           latitude: 29.01752
           longitude: 61.45046
@@ -6915,10 +6935,6 @@
           name: "Zabol"
           latitude: 31.0306
           longitude: 61.4949
-        -
-          name: "Zaboli"
-          latitude: 27.1338898
-          longitude: 61.6546295
         -
           name: "Zahak"
           latitude: 30.8913586
@@ -7066,6 +7082,10 @@
           latitude: 32.80304
           longitude: 60.22146
         -
+          name: "Tabas"
+          latitude: 33.59586
+          longitude: 56.92437
+        -
           name: "Tabas Masina"
           latitude: 32.8077099
           longitude: 60.2150344
@@ -7184,6 +7204,10 @@
           latitude: 35.6659
           longitude: 50.9767
         -
+          name: "Morteza Gerd"
+          latitude: 35.6025
+          longitude: 51.3496
+        -
           name: "Nasimshahr"
           latitude: 35.5638588
           longitude: 51.1396836
@@ -7191,6 +7215,10 @@
           name: "Nasirshahr"
           latitude: 35.4903116
           longitude: 51.1323023
+        -
+          name: "Ovrin"
+          latitude: 35.5477
+          longitude: 51.1282
         -
           name: "Pakdasht"
           latitude: 35.49448
@@ -7211,6 +7239,10 @@
           name: "Qarchak"
           latitude: 35.42867
           longitude: 51.57544
+        -
+          name: "Qiamdasht"
+          latitude: 35.5237
+          longitude: 51.6505
         -
           name: "Qods"
           latitude: 35.71667
@@ -7318,13 +7350,13 @@
           latitude: 36.521
           longitude: 46.1303018
         -
+          name: "Chahar Borj"
+          latitude: 37.1218792
+          longitude: 45.958986
+        -
           name: "Chaldoran"
           latitude: 39.06667
           longitude: 44.33333
-        -
-          name: "Charburj"
-          latitude: 37.1218792
-          longitude: 45.958986
         -
           name: "Chaypareh"
           latitude: 38.86667
@@ -7591,10 +7623,6 @@
           name: "Shahedieh"
           latitude: 31.945398
           longitude: 54.2460245
-        -
-          name: "Tabas"
-          latitude: 33.59586
-          longitude: 56.92437
         -
           name: "Taft"
           latitude: 31.74384

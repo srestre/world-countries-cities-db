@@ -182,10 +182,6 @@
           latitude: -43.89834
           longitude: 171.73011
         -
-          name: "Ashburton District"
-          latitude: -43.9
-          longitude: 171.75
-        -
           name: "Burnham"
           latitude: -43.61667
           longitude: 172.31667
@@ -197,6 +193,10 @@
           name: "Darfield"
           latitude: -43.48333
           longitude: 172.11667
+        -
+          name: "Fairlie"
+          latitude: -44.1
+          longitude: 170.83333333
         -
           name: "Geraldine"
           latitude: -44.09061
@@ -213,10 +213,6 @@
           name: "Lincoln"
           latitude: -43.65
           longitude: 172.48333
-        -
-          name: "Mackenzie"
-          latitude: -43.93987
-          longitude: 170.51913
         -
           name: "Methven"
           latitude: -43.63333
@@ -238,29 +234,21 @@
           latitude: -43.75
           longitude: 172.01667
         -
+          name: "Rangiora"
+          latitude: -43.30437
+          longitude: 172.58356
+        -
           name: "Rolleston"
           latitude: -43.58333
           longitude: 172.38333
-        -
-          name: "Selwyn"
-          latitude: -43.32226
-          longitude: 171.87064
         -
           name: "Timaru"
           latitude: -44.39672
           longitude: 171.25364
         -
-          name: "Timaru District"
-          latitude: -44.4
-          longitude: 171.21667
-        -
           name: "Tinwald"
           latitude: -43.91667
           longitude: 171.71667
-        -
-          name: "Waimakariri"
-          latitude: -43.2075
-          longitude: 172.33286
         -
           name: "Woodend"
           latitude: -43.31667
@@ -334,21 +322,17 @@
           latitude: -40.17487
           longitude: 175.38463
         -
+          name: "Feilding"
+          latitude: -40.225
+          longitude: 175.565
+        -
           name: "Foxton"
           latitude: -40.46667
           longitude: 175.3
         -
-          name: "Horowhenua"
-          latitude: -40.57733
-          longitude: 175.38071
-        -
           name: "Levin"
           latitude: -40.63333
           longitude: 175.275
-        -
-          name: "Manawatu"
-          latitude: -40.11979
-          longitude: 175.67426
         -
           name: "Palmerston North"
           latitude: -40.35636
@@ -358,7 +342,7 @@
           latitude: -39.47753
           longitude: 175.66834
         -
-          name: "Wanganui"
+          name: "Whanganui"
           latitude: -39.93333
           longitude: 175.05
     -
@@ -412,13 +396,9 @@
           latitude: -35.93333
           longitude: 173.88333
         -
-          name: "Far North"
-          latitude: -35.03359
-          longitude: 173.48841
-        -
-          name: "Kaipara"
-          latitude: -35.99546
-          longitude: 174.04688
+          name: "Kaikohe"
+          latitude: -35.4075
+          longitude: 173.79972222
         -
           name: "Kaitaia"
           latitude: -35.11485
@@ -435,6 +415,10 @@
           name: "Maungatapere"
           latitude: -35.75
           longitude: 174.2
+        -
+          name: "Maungaturoto"
+          latitude: -36.1295565
+          longitude: 174.346245
         -
           name: "Moerewa"
           latitude: -35.38333
@@ -481,10 +465,6 @@
           name: "Balclutha"
           latitude: -46.23389
           longitude: 169.75
-        -
-          name: "Clutha"
-          latitude: -46.03883
-          longitude: 169.60617
         -
           name: "Cromwell"
           latitude: -45.03837
@@ -548,10 +528,6 @@
           latitude: -46.35
           longitude: 168.01667
         -
-          name: "Southland"
-          latitude: -45.77256
-          longitude: 167.85266
-        -
           name: "Te Anau"
           latitude: -45.41667
           longitude: 167.71667
@@ -582,10 +558,6 @@
           latitude: -39.06667
           longitude: 174.08333
         -
-          name: "New Plymouth District"
-          latitude: -39.05865
-          longitude: 174.10309
-        -
           name: "Opunake"
           latitude: -39.45556
           longitude: 173.85833
@@ -593,10 +565,6 @@
           name: "Patea"
           latitude: -39.75833
           longitude: 174.48333
-        -
-          name: "South Taranaki"
-          latitude: -39.52156
-          longitude: 174.3716
         -
           name: "Stratford"
           latitude: -39.3221517
@@ -662,6 +630,10 @@
           latitude: -37.78333
           longitude: 175.28333
         -
+          name: "Huntly"
+          latitude: -37.579727
+          longitude: 175.155307
+        -
           name: "Matamata"
           latitude: -37.8106
           longitude: 175.76237
@@ -674,6 +646,10 @@
           latitude: -37.28333
           longitude: 175.5
         -
+          name: "Otaua"
+          latitude: -37.15085
+          longitude: 174.6518993
+        -
           name: "Otorohanga"
           latitude: -38.18333
           longitude: 175.2
@@ -685,10 +661,6 @@
           name: "Raglan"
           latitude: -37.8
           longitude: 174.88333
-        -
-          name: "South Waikato"
-          latitude: -38.16797
-          longitude: 175.88624
         -
           name: "Tairua"
           latitude: -37.01667
@@ -744,10 +716,6 @@
           latitude: -40.9
           longitude: 176.21667
         -
-          name: "Kapiti Coast"
-          latitude: -40.85682
-          longitude: 175.1469
-        -
           name: "Kelburn"
           latitude: -41.28333
           longitude: 174.76667
@@ -759,6 +727,10 @@
           name: "Lower Hutt"
           latitude: -41.21667
           longitude: 174.91667
+        -
+          name: "Martinborough"
+          latitude: -41.21883889
+          longitude: 175.45906944
         -
           name: "Masterton"
           latitude: -40.95972
@@ -779,10 +751,6 @@
           name: "Porirua"
           latitude: -41.13333
           longitude: 174.85
-        -
-          name: "South Wairarapa"
-          latitude: -41.26731
-          longitude: 175.38442
         -
           name: "Upper Hutt"
           latitude: -41.13827

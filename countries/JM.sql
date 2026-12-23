@@ -95,7 +95,6 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (62875, 'Pennants', 3753, 108, 18.11025, -77.31306),
 (62886, 'Pleasant Valley', 3753, 108, 18.01101, -77.29027),
 (62897, 'Portland Cottage', 3753, 108, 17.7462, -77.18772),
-(62901, 'Porus', 3753, 108, 18.05202, -77.40007),
 (62910, 'Race Course', 3753, 108, 17.84019, -77.28223),
 (62930, 'Richmond Park', 3753, 108, 18.05172, -77.37642),
 (62934, 'Ritchies', 3753, 108, 18.13904, -77.42893),
@@ -179,7 +178,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (63016, 'Springfield', 3748, 108, 17.97117, -76.75607),
 (63052, 'Tivoli Gardens', 3748, 108, 17.97326, -76.8009),
 (63096, 'West Down Town', 3748, 108, 17.97294, -76.79704),
-(62304, 'Alligator Pond', 3754, 108, 17.88369, -77.56068),
+(62303, 'Alligator Pond', 3754, 108, 17.86932, -77.56769),
 (62321, 'Asia/Pratville', 3754, 108, 17.91584, -77.41563),
 (62323, 'Auchtembeddie', 3754, 108, 18.22543, -77.60361),
 (62349, 'Bellefield', 3754, 108, 18.09266, -77.44004),
@@ -513,7 +512,6 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (63108, 'Willowdene', 3746, 108, 17.99189, -76.98199),
 (62290, 'Aberdeen', 3743, 108, 18.20508, -77.67932),
 (62293, 'Accompong', 3743, 108, 18.22985, -77.74816),
-(62303, 'Alligator Pond', 3743, 108, 17.86932, -77.56769),
 (62326, 'Balaclava', 3743, 108, 18.17228, -77.64375),
 (62328, 'Ballards Valley', 3743, 108, 17.87949, -77.63086),
 (62333, 'Barbary Hall', 3743, 108, 17.968, -77.77961),
@@ -531,10 +529,10 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (62487, 'Crawford', 3743, 108, 18.0506, -77.91596),
 (62534, 'Elderslie', 3743, 108, 18.22416, -77.79381),
 (62577, 'Fullerswood', 3743, 108, 18.01527, -77.77572),
-(62584, 'Giddy Hall', 3743, 108, 18.09702, -77.86764);
-INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
+(62584, 'Giddy Hall', 3743, 108, 18.09702, -77.86764),
 (62586, 'Ginger Hill', 3743, 108, 18.1918, -77.84867),
-(62599, 'Goshen', 3743, 108, 18.04964, -77.64136),
+(62599, 'Goshen', 3743, 108, 18.04964, -77.64136);
+INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (62651, 'Holland', 3743, 108, 18.10358, -77.80164),
 (62655, 'Hopeton', 3743, 108, 17.95626, -77.66239),
 (62682, 'Junction', 3743, 108, 17.91467, -77.59894),

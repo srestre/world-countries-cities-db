@@ -20,8 +20,8 @@
   emoji: "🇬🇹"
   states:
     -
-      name: "Alta Verapaz "
-      native: "Alta Verapaz "
+      name: "Alta Verapaz"
+      native: "Alta Verapaz"
       code: "16"
       iso3166_2: "GT-16"
       type: "department"
@@ -90,7 +90,7 @@
           latitude: 15.3
           longitude: -90.06667
     -
-      name: "Baja Verapaz "
+      name: "Baja Verapaz"
       native: "Baja Verapaz"
       code: "15"
       iso3166_2: "GT-15"
@@ -132,7 +132,7 @@
           latitude: 15.09472
           longitude: -90.39442
     -
-      name: "Chimaltenango "
+      name: "Chimaltenango"
       native: "Chimaltenango"
       code: "04"
       iso3166_2: "GT-04"
@@ -206,7 +206,7 @@
           latitude: 14.64968
           longitude: -90.89034
     -
-      name: "Chiquimula "
+      name: "Chiquimula"
       native: "Chiquimula"
       code: "20"
       iso3166_2: "GT-20"
@@ -260,7 +260,7 @@
           latitude: 14.76471
           longitude: -89.43014
     -
-      name: "El Progreso "
+      name: "El Progreso"
       native: "El Progreso"
       code: "02"
       iso3166_2: "GT-02"
@@ -302,7 +302,7 @@
           latitude: 14.74572
           longitude: -90.11615
     -
-      name: "Escuintla "
+      name: "Escuintla"
       native: "Escuintla"
       code: "05"
       iso3166_2: "GT-05"
@@ -364,7 +364,7 @@
           latitude: 14.28356
           longitude: -91.36063
     -
-      name: "Guatemala "
+      name: "Guatemala"
       native: "Guatemala"
       code: "01"
       iso3166_2: "GT-01"
@@ -442,7 +442,7 @@
           latitude: 14.52512
           longitude: -90.58544
     -
-      name: "Huehuetenango "
+      name: "Huehuetenango"
       native: "Huehuetenango"
       code: "13"
       iso3166_2: "GT-13"
@@ -572,7 +572,7 @@
           latitude: 15.50846
           longitude: -91.60382
     -
-      name: "Izabal "
+      name: "Izabal"
       native: "Izabal"
       code: "18"
       iso3166_2: "GT-18"
@@ -610,7 +610,7 @@
           latitude: 15.72778
           longitude: -88.59444
     -
-      name: "Jalapa "
+      name: "Jalapa"
       native: "Jalapa"
       code: "21"
       iso3166_2: "GT-21"
@@ -652,7 +652,7 @@
           latitude: 14.66667
           longitude: -89.85
     -
-      name: "Jutiapa "
+      name: "Jutiapa"
       native: "Jutiapa"
       code: "22"
       iso3166_2: "GT-22"
@@ -734,8 +734,8 @@
           latitude: 14.13333
           longitude: -89.83333
     -
-      name: "Petén "
-      native: "Petén "
+      name: "Petén"
+      native: "Petén"
       code: "17"
       iso3166_2: "GT-17"
       type: "department"
@@ -820,7 +820,7 @@
           latitude: 16.52446
           longitude: -90.18801
     -
-      name: "Quetzaltenango "
+      name: "Quetzaltenango"
       native: "Quetzaltenango"
       code: "09"
       iso3166_2: "GT-09"
@@ -930,10 +930,6 @@
           latitude: 14.87964
           longitude: -91.45699
         -
-          name: "Samayac"
-          latitude: 14.58084
-          longitude: -91.46135
-        -
           name: "San Carlos Sija"
           latitude: 14.98436
           longitude: -91.54912
@@ -962,7 +958,7 @@
           latitude: 14.78463
           longitude: -91.48345
     -
-      name: "Quiché "
+      name: "Quiché"
       native: "Quiché"
       code: "14"
       iso3166_2: "GT-14"
@@ -1128,7 +1124,7 @@
           latitude: 15.02681
           longitude: -90.87815
     -
-      name: "Retalhuleu "
+      name: "Retalhuleu"
       native: "Retalhuleu"
       code: "11"
       iso3166_2: "GT-11"
@@ -1178,7 +1174,7 @@
           latitude: 14.58153
           longitude: -91.62441
     -
-      name: "Sacatepéquez "
+      name: "Sacatepéquez"
       native: "Sacatepéquez"
       code: "03"
       iso3166_2: "GT-03"
@@ -1280,7 +1276,7 @@
           latitude: 14.64623
           longitude: -90.73427
     -
-      name: "San Marcos "
+      name: "San Marcos"
       native: "San Marcos"
       code: "12"
       iso3166_2: "GT-12"
@@ -1426,7 +1422,7 @@
           latitude: 15.12254
           longitude: -91.80635
     -
-      name: "Santa Rosa "
+      name: "Santa Rosa"
       native: "Santa Rosa"
       code: "06"
       iso3166_2: "GT-06"
@@ -1504,7 +1500,7 @@
           latitude: 14.06719
           longitude: -90.46791
     -
-      name: "Sololá "
+      name: "Sololá"
       native: "Sololá"
       code: "07"
       iso3166_2: "GT-07"
@@ -1606,7 +1602,7 @@
           latitude: 14.77222
           longitude: -91.18333
     -
-      name: "Suchitepéquez "
+      name: "Suchitepéquez"
       native: "Suchitepéquez"
       code: "10"
       iso3166_2: "GT-10"
@@ -1651,6 +1647,10 @@
           name: "Río Bravo"
           latitude: 14.40042
           longitude: -91.31713
+        -
+          name: "Samayac"
+          latitude: 14.58084
+          longitude: -91.46135
         -
           name: "San Antonio Suchitepéquez"
           latitude: 14.53938
@@ -1704,7 +1704,7 @@
           latitude: 14.61264
           longitude: -91.5098
     -
-      name: "Totonicapán "
+      name: "Totonicapán"
       native: "Totonicapán"
       code: "08"
       iso3166_2: "GT-08"

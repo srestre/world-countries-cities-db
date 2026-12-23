@@ -54,10 +54,7 @@
       latitude: -9.5984209
       longitude: 160.1485117
       cities:
-        -
-          name: "Honiara"
-          latitude: -9.43333
-          longitude: 159.95
+        []
     -
       name: "Honiara"
       native: "Honeycomb"
@@ -68,7 +65,10 @@
       latitude: -9.4377975
       longitude: 159.9624175
       cities:
-        []
+        -
+          name: "Honiara"
+          latitude: -9.43333
+          longitude: 159.95
     -
       name: "Isabel"
       native: "Isabel"

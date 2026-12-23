@@ -42,10 +42,6 @@
           latitude: 40.26667
           longitude: 72.1
         -
-          name: "Isfana"
-          latitude: 39.83895
-          longitude: 69.5276
-        -
           name: "Karavan"
           latitude: 40.29513
           longitude: 72.18627
@@ -53,6 +49,10 @@
           name: "Kyzyl-Kyya"
           latitude: 40.25684
           longitude: 72.12793
+        -
+          name: "Razzakov"
+          latitude: 39.83895
+          longitude: 69.5276
         -
           name: "Suluktu"
           latitude: 39.93652
@@ -113,6 +113,10 @@
           name: "Kemin"
           latitude: 42.78611
           longitude: 75.69167
+        -
+          name: "Kojomkul"
+          latitude: 42.87378
+          longitude: 74.44058
         -
           name: "Lebedinovka"
           latitude: 42.88454
@@ -190,9 +194,9 @@
           latitude: 41.0376
           longitude: 72.74586
         -
-          name: "Jalal-Abad"
-          latitude: 40.93333
-          longitude: 73
+          name: "Kanysh-Kyya"
+          latitude: 41.76536
+          longitude: 71.09181
         -
           name: "Kazarman"
           latitude: 41.405
@@ -205,6 +209,14 @@
           name: "Kochkor-Ata"
           latitude: 41.03709
           longitude: 72.4832
+        -
+          name: "Manas"
+          latitude: 40.93333
+          longitude: 73
+        -
+          name: "Massy"
+          latitude: 41.0601
+          longitude: 72.63285
         -
           name: "Suzak"
           latitude: 40.8982
@@ -236,6 +248,14 @@
           latitude: 41.16951
           longitude: 75.80099
         -
+          name: "Baetovo"
+          latitude: 41.26668
+          longitude: 74.95698
+        -
+          name: "Chayek"
+          latitude: 41.92768
+          longitude: 74.51699
+        -
           name: "Jumgal"
           latitude: 41.94924
           longitude: 74.40566
@@ -253,7 +273,10 @@
       latitude: 40.5172678
       longitude: 72.8049894
       cities:
-        []
+        -
+          name: "Osh"
+          latitude: 40.52828
+          longitude: 72.7985
     -
       name: "Osh"
       native: "Ош"
@@ -289,10 +312,6 @@
           latitude: 40.26597
           longitude: 72.61834
         -
-          name: "Osh"
-          latitude: 40.52828
-          longitude: 72.7985
-        -
           name: "Uzgen"
           latitude: 40.76994
           longitude: 73.30068
@@ -314,6 +333,10 @@
           name: "Kara-Buurinskiy Rayon"
           latitude: 42.5
           longitude: 71.41667
+        -
+          name: "Kyzyl-Adyr"
+          latitude: 42.61981
+          longitude: 71.5891
         -
           name: "Talas"
           latitude: 42.52277

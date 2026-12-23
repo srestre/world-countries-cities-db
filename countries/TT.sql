@@ -20,7 +20,6 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 (3366, 'Chaguanas', 'SelectNas', 223, 'TT', 'CHA', 'borough', 'distrito', 10.5168387, -61.4114482),
 (3354, 'Couva-Tabaquite-Talparo', 'Couva-Tabaquite-Talparo', 223, 'TT', 'CTT', 'region', 'región', 10.4497669, -61.3443881),
 (3367, 'Diego Martin', 'Diego Martin', 223, 'TT', 'DMN', 'region', 'región', 10.7138596, -61.5793555),
-(3355, 'Eastern Tobago', 'Eastern Tobago', 223, 'TT', 'ETO', 'region', 'región', 11.2832232, -60.6925066),
 (3365, 'Penal-Debe', 'Criminal-Debe', 223, 'TT', 'PED', 'region', 'región', 10.1649187, -61.4286325),
 (3360, 'Point Fortin', 'Point Fortin', 223, 'TT', 'PTF', 'borough', 'distrito', 10.1759283, -61.6827286),
 (3363, 'Port of Spain', 'Port of Spain', 223, 'TT', 'POS', 'city', 'ciudad', 10.6572678, -61.5180173),
@@ -31,8 +30,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 (3361, 'Sangre Grande', 'Big blood', 223, 'TT', 'SGE', 'region', 'región', 10.6375402, -61.1177499),
 (3364, 'Siparia', 'Siparia', 223, 'TT', 'SIP', 'region', 'región', 10.1471607, -61.5787032),
 (5735, 'Tobago', 'Tobago', 223, 'TT', 'TOB', 'ward', 'distrito', 11.25, -60.6833333),
-(3358, 'Tunapuna-Piarco', 'Tunapuna-Piarco', 223, 'TT', 'TUP', 'region', 'región', 10.6854333, -61.3205274),
-(3353, 'Western Tobago', 'Western Tobago', 223, 'TT', 'WTO', 'region', 'región', 11.1572885, -60.8165013);
+(3358, 'Tunapuna-Piarco', 'Tunapuna-Piarco', 223, 'TT', 'TUP', 'region', 'región', 10.6854333, -61.3205274);
 
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (108968, 'Arima', 3362, 223, 10.63737, -61.28228),
@@ -40,6 +38,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (108990, 'Ward of Chaguanas', 3366, 223, 10.5, -61.38333),
 (108971, 'Couva', 3354, 223, 10.42248, -61.46748),
 (108988, 'Tabaquite', 3354, 223, 10.38824, -61.29704),
+(165617, 'Diego Martin', 3367, 223, 10.72081, -61.56616),
 (108978, 'Petit Valley', 3367, 223, 10.69974, -61.54717),
 (108991, 'Ward of Diego Martin', 3367, 223, 10.7, -61.58333),
 (108972, 'Debe', 3365, 223, 10.20846, -61.45273),

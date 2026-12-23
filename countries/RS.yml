@@ -38,9 +38,21 @@
           latitude: 44.77983
           longitude: 20.20577
         -
+          name: "Belgrade"
+          latitude: 44.80401
+          longitude: 20.46513
+        -
+          name: "Boljevci"
+          latitude: 44.72355
+          longitude: 20.22348
+        -
           name: "Dobanovci"
           latitude: 44.82631
           longitude: 20.22487
+        -
+          name: "Grabovac"
+          latitude: 44.60049
+          longitude: 20.08539
         -
           name: "Lazarevac"
           latitude: 44.38534
@@ -81,10 +93,6 @@
           name: "Surčin"
           latitude: 44.79306
           longitude: 20.28028
-        -
-          name: "Tabanović"
-          latitude: 44.82018
-          longitude: 19.64128
         -
           name: "Ugrinovci"
           latitude: 44.87635
@@ -154,10 +162,6 @@
           latitude: 44.6355216
           longitude: 21.5952559
         -
-          name: "Klenje"
-          latitude: 44.80794
-          longitude: 19.43508
-        -
           name: "Kučevo"
           latitude: 44.4893875
           longitude: 21.6349977
@@ -182,6 +186,10 @@
           latitude: 44.50883
           longitude: 21.72296
         -
+          name: "Turija"
+          latitude: 44.52273
+          longitude: 21.63945
+        -
           name: "Veliko Gradište"
           latitude: 44.7519641
           longitude: 21.4628213
@@ -203,6 +211,10 @@
       latitude: 45.4358778
       longitude: 20.5108293
       cities:
+        -
+          name: "Aleksandrovo"
+          latitude: 45.63755
+          longitude: 20.59288
         -
           name: "Aradac"
           latitude: 45.38346
@@ -448,10 +460,6 @@
           latitude: 44.33987
           longitude: 19.81368
         -
-          name: "Joševa"
-          latitude: 44.58772
-          longitude: 19.40967
-        -
           name: "Lajkovac"
           latitude: 44.3680995
           longitude: 20.1411036
@@ -578,6 +586,14 @@
           latitude: 44.53302
           longitude: 19.7625
         -
+          name: "Drenovac"
+          latitude: 44.86649
+          longitude: 19.70943
+        -
+          name: "Dublje"
+          latitude: 44.80117
+          longitude: 19.50902
+        -
           name: "Glušci"
           latitude: 44.89021
           longitude: 19.54913
@@ -585,6 +601,10 @@
           name: "Jadranska Lešnica"
           latitude: 44.5973
           longitude: 19.35209
+        -
+          name: "Jarebice"
+          latitude: 44.53995
+          longitude: 19.42418
         -
           name: "Jelenča"
           latitude: 44.727
@@ -594,13 +614,21 @@
           latitude: 44.72172
           longitude: 19.66364
         -
+          name: "Joševa"
+          latitude: 44.58772
+          longitude: 19.40967
+        -
+          name: "Klenje"
+          latitude: 44.80794
+          longitude: 19.43508
+        -
           name: "Koceljeva"
           latitude: 44.4629934
           longitude: 19.7868054
         -
-          name: "Kozjak"
-          latitude: 45.18264
-          longitude: 20.86381
+          name: "Krivaja"
+          latitude: 44.55021
+          longitude: 19.59153
         -
           name: "Krupanj"
           latitude: 44.36556
@@ -678,6 +706,10 @@
           latitude: 44.79415
           longitude: 19.59529
         -
+          name: "Tabanović"
+          latitude: 44.82018
+          longitude: 19.64128
+        -
           name: "Tršić"
           latitude: 44.49502
           longitude: 19.2649
@@ -700,8 +732,8 @@
       iso3166_2: "RS-17"
       type: "district"
       type_es: "distrito"
-      latitude: 42.3872682
-      longitude: 21.7218213
+      latitude: 43.88333333
+      longitude: 20.35
       cities:
         -
           name: "Čačak"
@@ -733,10 +765,6 @@
       latitude: 43.2178129
       longitude: 22.4795786
       cities:
-        -
-          name: "Aleksandrovo"
-          latitude: 45.63755
-          longitude: 20.59288
         -
           name: "Aleksinac"
           latitude: 43.5525548
@@ -779,10 +807,6 @@
           name: "Bačka Topola"
           latitude: 45.81516
           longitude: 19.6318
-        -
-          name: "Krivaja"
-          latitude: 44.55021
-          longitude: 19.59153
         -
           name: "Mali Iđoš"
           latitude: 45.7140624
@@ -829,6 +853,10 @@
           name: "Gornji Breg"
           latitude: 45.91995
           longitude: 20.01766
+        -
+          name: "Iđoš"
+          latitude: 45.82648
+          longitude: 20.31791
         -
           name: "Jazovo"
           latitude: 45.89876
@@ -885,10 +913,6 @@
           name: "Senta"
           latitude: 45.9275
           longitude: 20.07722
-        -
-          name: "Tiszahegyes"
-          latitude: 45.82648
-          longitude: 20.31791
     -
       name: "Pčinja"
       native: "Пас"
@@ -931,6 +955,10 @@
           name: "Samoljica"
           latitude: 42.38445
           longitude: 21.73708
+        -
+          name: "Sumulicë"
+          latitude: 42.38682
+          longitude: 21.734
         -
           name: "Surdulica"
           latitude: 42.6900819
@@ -988,10 +1016,6 @@
           name: "Pirot"
           latitude: 43.17528
           longitude: 22.59278
-        -
-          name: "Sumulicë"
-          latitude: 42.38682
-          longitude: 21.734
     -
       name: "Podunavlje"
       native: "Podunavlje"
@@ -1037,21 +1061,9 @@
           latitude: 44.0947262
           longitude: 21.3991349
         -
-          name: "Drenovac"
-          latitude: 44.86649
-          longitude: 19.70943
-        -
-          name: "Dublje"
-          latitude: 44.80117
-          longitude: 19.50902
-        -
           name: "Duboka"
           latitude: 44.52223
           longitude: 21.7603
-        -
-          name: "Grabovac"
-          latitude: 44.60049
-          longitude: 20.08539
         -
           name: "Jagodina"
           latitude: 43.97713
@@ -1123,10 +1135,6 @@
       latitude: 43.2869592
       longitude: 20.6141348
       cities:
-        -
-          name: "Jarebice"
-          latitude: 44.53995
-          longitude: 19.42418
         -
           name: "Kraljevo"
           latitude: 43.72583
@@ -1278,10 +1286,6 @@
           latitude: 45.20611
           longitude: 20.29444
         -
-          name: "Turija"
-          latitude: 44.52273
-          longitude: 21.63945
-        -
           name: "Veternik"
           latitude: 45.25446
           longitude: 19.7588
@@ -1379,6 +1383,10 @@
           name: "Kovin"
           latitude: 44.7475
           longitude: 20.97611
+        -
+          name: "Kozjak"
+          latitude: 45.18264
+          longitude: 20.86381
         -
           name: "Kuštilj"
           latitude: 45.03487
@@ -1529,6 +1537,10 @@
           name: "Krčedin"
           latitude: 45.13871
           longitude: 20.13308
+        -
+          name: "Kupinovo"
+          latitude: 44.70708
+          longitude: 20.04959
         -
           name: "Ljukovo"
           latitude: 45.02604
@@ -1686,10 +1698,6 @@
           latitude: 43.82533
           longitude: 19.41233
         -
-          name: "Kupinovo"
-          latitude: 44.70708
-          longitude: 20.04959
-        -
           name: "Kuršumlija"
           latitude: 43.1378428
           longitude: 21.2430921
@@ -1792,10 +1800,6 @@
           name: "Boljevac"
           latitude: 43.8311432
           longitude: 21.9215862
-        -
-          name: "Boljevci"
-          latitude: 44.72355
-          longitude: 20.22348
         -
           name: "Knjazevac"
           latitude: 43.56634

@@ -186,10 +186,6 @@
           latitude: 45.8514
           longitude: 5.0778
         -
-          name: "Département de l'Ain"
-          latitude: 46.16667
-          longitude: 5.33333
-        -
           name: "Divonne-les-Bains"
           latitude: 46.3571
           longitude: 6.13494
@@ -760,14 +756,6 @@
           latitude: 49.40358
           longitude: 3.32119
         -
-          name: "Département de l'Aisne"
-          latitude: 49.5
-          longitude: 3.5
-        -
-          name: "Douchy"
-          latitude: 47.94282
-          longitude: 3.05392
-        -
           name: "Esquéhéries"
           latitude: 49.98391
           longitude: 3.74743
@@ -1090,10 +1078,6 @@
           latitude: 46.13452
           longitude: 3.45639
         -
-          name: "Département de l'Allier"
-          latitude: 46.5
-          longitude: 3
-        -
           name: "Désertines"
           latitude: 46.35456
           longitude: 2.61924
@@ -1272,10 +1256,6 @@
       longitude: 6.1878515
       cities:
         -
-          name: "Alpes-de-Haute-Provence"
-          latitude: 44.09829
-          longitude: 6.26537
-        -
           name: "Annot"
           latitude: 43.96528
           longitude: 6.66879
@@ -1340,10 +1320,6 @@
           latitude: 43.82883
           longitude: 5.78688
         -
-          name: "Mezel"
-          latitude: 45.75508
-          longitude: 3.24225
-        -
           name: "Oraison"
           latitude: 43.91726
           longitude: 5.91836
@@ -1372,17 +1348,9 @@
           latitude: 43.90977
           longitude: 5.71584
         -
-          name: "Saint-Pierre"
-          latitude: 43.29282
-          longitude: 5.40682
-        -
           name: "Sainte-Tulle"
           latitude: 43.78619
           longitude: 5.76513
-        -
-          name: "Salignac"
-          latitude: 45.01607
-          longitude: -0.37964
         -
           name: "Seyne-les-Alpes"
           latitude: 44.35042
@@ -1413,10 +1381,6 @@
       latitude: 43.9419996
       longitude: 7.0202655
       cities:
-        -
-          name: "Alpes-Maritimes"
-          latitude: 43.91307
-          longitude: 7.20436
         -
           name: "Antibes"
           latitude: 43.58579
@@ -1799,10 +1763,6 @@
           latitude: 45.2552
           longitude: 4.70744
         -
-          name: "Département de l'Ardèche"
-          latitude: 44.66667
-          longitude: 4.33333
-        -
           name: "Désaignes"
           latitude: 44.99466
           longitude: 4.51695
@@ -2049,10 +2009,6 @@
           latitude: 49.78031
           longitude: 4.76483
         -
-          name: "Ardennes"
-          latitude: 49.63202
-          longitude: 4.65369
-        -
           name: "Attigny"
           latitude: 49.47846
           longitude: 4.57803
@@ -2259,10 +2215,6 @@
           latitude: 42.90228
           longitude: 1.93325
         -
-          name: "Département de l'Ariège"
-          latitude: 43
-          longitude: 1.5
-        -
           name: "Foix"
           latitude: 42.96046
           longitude: 1.60787
@@ -2294,6 +2246,10 @@
           name: "Mirepoix"
           latitude: 43.08773
           longitude: 1.8735
+        -
+          name: "Montgaillard"
+          latitude: 42.93333
+          longitude: 1.63333
         -
           name: "Montjoie-en-Couserans"
           latitude: 43.0025
@@ -2392,10 +2348,6 @@
           name: "Creney-près-Troyes"
           latitude: 48.33333
           longitude: 4.13333
-        -
-          name: "Département de l'Aube"
-          latitude: 48.25
-          longitude: 4.08333
         -
           name: "Ervy-le-Châtel"
           latitude: 48.04116
@@ -2504,10 +2456,6 @@
           name: "Troyes"
           latitude: 48.30073
           longitude: 4.08524
-        -
-          name: "Vallières"
-          latitude: 45.90043
-          longitude: 5.93863
         -
           name: "Vendeuvre-sur-Barse"
           latitude: 48.23786
@@ -2619,10 +2567,6 @@
           latitude: 43.2571
           longitude: 3.0093
         -
-          name: "Département de l'Aude"
-          latitude: 43.08333
-          longitude: 2.5
-        -
           name: "Espéraza"
           latitude: 42.93225
           longitude: 2.22006
@@ -2670,10 +2614,6 @@
           name: "Marcorignan"
           latitude: 43.22634
           longitude: 2.92281
-        -
-          name: "Montgaillard"
-          latitude: 42.93333
-          longitude: 1.63333
         -
           name: "Montréal"
           latitude: 43.1998
@@ -2740,8 +2680,8 @@
           longitude: 2.18176
         -
           name: "Rieux-Minervois"
-          latitude: 43.28194
-          longitude: 2.58687
+          latitude: 43.28238654
+          longitude: 2.5868725
         -
           name: "Saint-Marcel-sur-Aude"
           latitude: 43.25
@@ -2768,8 +2708,8 @@
           longitude: 2.97916
         -
           name: "Trèbes"
-          latitude: 43.21064
-          longitude: 2.44165
+          latitude: 43.20938875
+          longitude: 2.44310455
         -
           name: "Villegailhenc"
           latitude: 43.26867
@@ -2812,6 +2752,10 @@
       longitude: 2.5065697
       cities:
         -
+          name: "Argences en Aubrac"
+          latitude: 44.8036476
+          longitude: 2.75888468
+        -
           name: "Aubin"
           latitude: 44.52809
           longitude: 2.24439
@@ -2844,7 +2788,7 @@
           latitude: 44.34414
           longitude: 2.33772
         -
-          name: "Cransac"
+          name: "Cransac-les-Thermes"
           latitude: 44.52411
           longitude: 2.2837
         -
@@ -2855,10 +2799,6 @@
           name: "Decazeville"
           latitude: 44.56045
           longitude: 2.25091
-        -
-          name: "Département de l'Aveyron"
-          latitude: 44.25
-          longitude: 2.5
         -
           name: "Druelle"
           latitude: 44.36006
@@ -2935,10 +2875,6 @@
           name: "Montbazens"
           latitude: 44.47807
           longitude: 2.2298
-        -
-          name: "Mouret"
-          latitude: 43.36126
-          longitude: 5.43006
         -
           name: "Moyrazès"
           latitude: 44.34204
@@ -3061,10 +2997,6 @@
           name: "Barr"
           latitude: 48.40755
           longitude: 7.44873
-        -
-          name: "Bas-Rhin"
-          latitude: 48.65693
-          longitude: 7.56346
         -
           name: "Benfeld"
           latitude: 48.37062
@@ -3602,6 +3534,10 @@
           latitude: 48.74164
           longitude: 7.36221
         -
+          name: "Scharrachbergheim-Irmstett"
+          latitude: 48.59462247
+          longitude: 7.49016907
+        -
           name: "Scherwiller"
           latitude: 48.28713
           longitude: 7.42135
@@ -3669,6 +3605,10 @@
           name: "Strasbourg"
           latitude: 48.58392
           longitude: 7.74553
+        -
+          name: "Stutzheim-Offenheim"
+          latitude: 48.62847092
+          longitude: 7.62521005
         -
           name: "Sundhouse"
           latitude: 48.2511
@@ -3832,6 +3772,10 @@
           latitude: 43.47809
           longitude: 5.17044
         -
+          name: "Bon-Secours"
+          latitude: 43.31923
+          longitude: 5.38426
+        -
           name: "Bonneveine"
           latitude: 43.25
           longitude: 5.38333
@@ -3907,10 +3851,6 @@
           name: "Cuges-les-Pins"
           latitude: 43.27607
           longitude: 5.69955
-        -
-          name: "Département des Bouches-du-Rhône"
-          latitude: 43.52366
-          longitude: 5.4245
         -
           name: "Éguilles"
           latitude: 43.56867
@@ -4048,6 +3988,10 @@
           latitude: 43.26627
           longitude: 5.37377
         -
+          name: "La Panouse"
+          latitude: 43.25576
+          longitude: 5.42963
+        -
           name: "La Penne-sur-Huveaune"
           latitude: 43.28208
           longitude: 5.51642
@@ -4079,6 +4023,10 @@
           name: "La Valentine"
           latitude: 43.29757
           longitude: 5.48432
+        -
+          name: "La Villette"
+          latitude: 43.31181
+          longitude: 5.37391
         -
           name: "La Viste"
           latitude: 43.35936
@@ -4336,6 +4284,18 @@
           latitude: 43.80703
           longitude: 4.94934
         -
+          name: "Montolivet"
+          latitude: 43.31715
+          longitude: 5.4235
+        -
+          name: "Montredon"
+          latitude: 43.24016
+          longitude: 5.36629
+        -
+          name: "Mouret"
+          latitude: 43.36126
+          longitude: 5.43006
+        -
           name: "Mouriès"
           latitude: 43.68997
           longitude: 4.87089
@@ -4440,6 +4400,10 @@
           latitude: 43.35021
           longitude: 5.60414
         -
+          name: "Rouet"
+          latitude: 43.27808
+          longitude: 5.39158
+        -
           name: "Rousset"
           latitude: 43.48307
           longitude: 5.61959
@@ -4455,6 +4419,10 @@
           name: "Saint-Antoine"
           latitude: 43.37087
           longitude: 5.35888
+        -
+          name: "Saint-Barnabé"
+          latitude: 43.3
+          longitude: 5.41667
         -
           name: "Saint-Barthélémy"
           latitude: 43.33105
@@ -4496,6 +4464,10 @@
           latitude: 43.34617
           longitude: 5.37976
         -
+          name: "Saint-Julien"
+          latitude: 43.31334
+          longitude: 5.44935
+        -
           name: "Saint-Lambert"
           latitude: 43.28606
           longitude: 5.36
@@ -4535,6 +4507,10 @@
           name: "Saint-Mitre-les-Remparts"
           latitude: 43.45503
           longitude: 5.01429
+        -
+          name: "Saint-Pierre"
+          latitude: 43.29282
+          longitude: 5.40682
         -
           name: "Saint-Rémy-de-Provence"
           latitude: 43.78848
@@ -4596,6 +4572,10 @@
           latitude: 43.80583
           longitude: 4.66028
         -
+          name: "Thiers"
+          latitude: 43.29748
+          longitude: 5.38198
+        -
           name: "Trets"
           latitude: 43.44818
           longitude: 5.68328
@@ -4619,6 +4599,10 @@
           name: "Vernègues"
           latitude: 43.68575
           longitude: 5.17156
+        -
+          name: "Vieille Chapelle"
+          latitude: 43.24963
+          longitude: 5.38048
         -
           name: "Vitrolles"
           latitude: 43.46
@@ -4752,10 +4736,6 @@
           latitude: 49.24017
           longitude: -0.45046
         -
-          name: "Calvados"
-          latitude: 49.09011
-          longitude: -0.30608
-        -
           name: "Cambes-en-Plaine"
           latitude: 49.23161
           longitude: -0.3854
@@ -4803,6 +4783,10 @@
           name: "Condé-en-Normandie"
           latitude: 48.8852
           longitude: -0.5779
+        -
+          name: "Condé-sur-Noireau"
+          latitude: 48.84881
+          longitude: -0.55214
         -
           name: "Cormelles-le-Royal"
           latitude: 49.15398
@@ -4924,10 +4908,6 @@
           latitude: 49.31604
           longitude: -1.10384
         -
-          name: "La Pommeraye"
-          latitude: 47.35562
-          longitude: -0.85892
-        -
           name: "La Rivière-Saint-Sauveur"
           latitude: 49.40821
           longitude: 0.2703
@@ -4936,9 +4916,9 @@
           latitude: 49.01975
           longitude: 0.4125
         -
-          name: "La Villette"
-          latitude: 43.31181
-          longitude: 5.37391
+          name: "La Vespière-Friardel"
+          latitude: 49.01851142
+          longitude: 0.41211269
         -
           name: "Laize-Clinchamps"
           latitude: 49.0812
@@ -5092,6 +5072,10 @@
           latitude: 49.11523
           longitude: -0.37391
         -
+          name: "Saint-Martin-de-May"
+          latitude: 49.10103154
+          longitude: -0.3746093
+        -
           name: "Saint-Martin-des-Besaces"
           latitude: 49.01091
           longitude: -0.845
@@ -5184,6 +5168,10 @@
           latitude: 49.0614
           longitude: 0.3336
         -
+          name: "Vassy"
+          latitude: 48.85381
+          longitude: -0.67485
+        -
           name: "Vaudry"
           latitude: 48.8413
           longitude: -0.85309
@@ -5203,6 +5191,10 @@
           name: "Villers-sur-Mer"
           latitude: 49.32264
           longitude: 0.00027
+        -
+          name: "Vire"
+          latitude: 48.83849
+          longitude: -0.88929
         -
           name: "Vire Normandie"
           latitude: 48.8199
@@ -5229,10 +5221,6 @@
           name: "Aurillac"
           latitude: 44.92539
           longitude: 2.43983
-        -
-          name: "Cantal"
-          latitude: 45.13985
-          longitude: 2.64947
         -
           name: "Champagnac"
           latitude: 45.3566
@@ -5286,9 +5274,17 @@
           latitude: 45.12826
           longitude: 2.97627
         -
+          name: "Neussargues-Moissac"
+          latitude: 45.12611478
+          longitude: 2.97863956
+        -
           name: "Neuvéglise"
           latitude: 44.92809
           longitude: 2.98328
+        -
+          name: "Neuvéglise-sur-Truyère"
+          latitude: 44.92772577
+          longitude: 2.98410794
         -
           name: "Pierrefort"
           latitude: 44.92175
@@ -5359,8 +5355,8 @@
       iso3166_2: "FR-16"
       type: "metropolitan department"
       type_es: "departamento metropolitano"
-      latitude: 45.7302267
-      longitude: -0.7212876
+      latitude: 45.83333333
+      longitude: 0.33333333
       cities:
         -
           name: "Aigre"
@@ -5415,10 +5411,6 @@
           latitude: 45.71451
           longitude: 0.20436
         -
-          name: "Charente"
-          latitude: 45.70598
-          longitude: 0.18162
-        -
           name: "Chasseneuil-sur-Bonnieure"
           latitude: 45.81667
           longitude: 0.45
@@ -5443,10 +5435,6 @@
           latitude: 45.74345
           longitude: -0.35096
         -
-          name: "Chirac"
-          latitude: 44.52289
-          longitude: 3.26652
-        -
           name: "Cognac"
           latitude: 45.69583
           longitude: -0.32916
@@ -5467,7 +5455,7 @@
           latitude: 45.89506
           longitude: 0.77897
         -
-          name: "Exideuil"
+          name: "Exideuil-sur-Vienne"
           latitude: 45.88639
           longitude: 0.67318
         -
@@ -5498,6 +5486,10 @@
           name: "L'Isle-d'Espagnac"
           latitude: 45.6623
           longitude: 0.199
+        -
+          name: "La Boixe"
+          latitude: 45.76269984
+          longitude: 0.1238521
         -
           name: "La Couronne"
           latitude: 45.61128
@@ -5532,8 +5524,8 @@
           longitude: 0.1866
         -
           name: "Mareuil"
-          latitude: 45.45
-          longitude: 0.45
+          latitude: 45.77361111
+          longitude: -0.14111111
         -
           name: "Montbron"
           latitude: 45.66667
@@ -5698,8 +5690,8 @@
           longitude: -1.11452
         -
           name: "Ballon"
-          latitude: 48.17317
-          longitude: 0.23814
+          latitude: 46.05694444
+          longitude: -0.95222222
         -
           name: "Bords"
           latitude: 45.89722
@@ -5744,10 +5736,6 @@
           name: "Chaniers"
           latitude: 45.71858
           longitude: -0.55779
-        -
-          name: "Charente-Maritime"
-          latitude: 45.75556
-          longitude: -0.71314
         -
           name: "Charron"
           latitude: 46.29433
@@ -5826,8 +5814,8 @@
           longitude: -0.67574
         -
           name: "Jonzac"
-          latitude: 45.44668
-          longitude: -0.4337
+          latitude: 45.44581282
+          longitude: -0.43120437
         -
           name: "L'Houmeau"
           latitude: 46.1935
@@ -5862,8 +5850,8 @@
           longitude: -1.15355
         -
           name: "Landes"
-          latitude: 43.97543
-          longitude: -0.74241
+          latitude: 45.99222222
+          longitude: -0.5975
         -
           name: "Le Bois-Plage-en-Ré"
           latitude: 46.18659
@@ -5889,6 +5877,10 @@
           latitude: 46.30811
           longitude: -0.9945
         -
+          name: "Marennes"
+          latitude: 45.8228
+          longitude: -1.10546
+        -
           name: "Marennes-Hiers-Brouage"
           latitude: 45.8328
           longitude: -1.0702
@@ -5910,8 +5902,8 @@
           longitude: -0.9547
         -
           name: "Messac"
-          latitude: 47.82399
-          longitude: -1.81085
+          latitude: 45.34638889
+          longitude: -0.31416667
         -
           name: "Meursac"
           latitude: 45.6489
@@ -5982,8 +5974,8 @@
           longitude: -1.0281
         -
           name: "Sablonceaux"
-          latitude: 45.70963
-          longitude: -0.88806
+          latitude: 45.71903049
+          longitude: -0.88828671
         -
           name: "Saint-Agnant"
           latitude: 45.87354
@@ -6068,6 +6060,10 @@
           name: "Saint-Pierre-d’Oléron"
           latitude: 45.9443
           longitude: -1.3063
+        -
+          name: "Saint-Pierre-La-Noue"
+          latitude: 46.07735155
+          longitude: -0.79050354
         -
           name: "Saint-Porchaire"
           latitude: 45.82075
@@ -6230,14 +6226,6 @@
           name: "Châteauneuf-sur-Cher"
           latitude: 46.85778
           longitude: 2.3171
-        -
-          name: "Cher"
-          latitude: 47.11304
-          longitude: 2.50983
-        -
-          name: "Contres"
-          latitude: 47.41754
-          longitude: 1.42849
         -
           name: "Cours-les-Barres"
           latitude: 47.02513
@@ -6448,10 +6436,6 @@
           latitude: 44.97832
           longitude: 1.83834
         -
-          name: "Beaumont"
-          latitude: 46.73773
-          longitude: 0.42961
-        -
           name: "Beynat"
           latitude: 45.12444
           longitude: 1.72323
@@ -6496,10 +6480,6 @@
           latitude: 45.14488
           longitude: 1.30609
         -
-          name: "Département de la Corrèze"
-          latitude: 45.34754
-          longitude: 1.87319
-        -
           name: "Donzenac"
           latitude: 45.22731
           longitude: 1.524
@@ -6515,6 +6495,10 @@
           name: "Laguenne"
           latitude: 45.24218
           longitude: 1.78135
+        -
+          name: "Laguenne-sur-Avalouze"
+          latitude: 45.2419522
+          longitude: 1.78221993
         -
           name: "Larche"
           latitude: 45.12048
@@ -6654,8 +6638,8 @@
           longitude: 9.0324474
         -
           name: "Ambiegna"
-          latitude: 42.089971
-          longitude: 8.6857279
+          latitude: 42.08388889
+          longitude: 8.7925
         -
           name: "Appietto"
           latitude: 42.01426
@@ -6678,8 +6662,8 @@
           longitude: 8.7598974
         -
           name: "Aullène"
-          latitude: 41.8111298
-          longitude: 9.0104907
+          latitude: 41.77222222
+          longitude: 9.08083333
         -
           name: "Azilone-Ampaza"
           latitude: 41.8718755
@@ -6690,44 +6674,44 @@
           longitude: 8.8919024
         -
           name: "Balogna"
-          latitude: 42.1855133
-          longitude: 8.6681475
+          latitude: 42.17777778
+          longitude: 8.77916667
         -
           name: "Bastelica"
-          latitude: 41.9782793
-          longitude: 8.8904698
+          latitude: 42.00194444
+          longitude: 9.05083333
         -
           name: "Bastelicaccia"
-          latitude: 41.9327519
-          longitude: 8.754742
+          latitude: 41.92388889
+          longitude: 8.82388889
         -
           name: "Belvédère-Campomoro"
-          latitude: 41.6178641
-          longitude: 8.7396196
+          latitude: 41.62777778
+          longitude: 8.815
         -
           name: "Bilia"
           latitude: 41.6222862
           longitude: 8.8636122
         -
           name: "Bocognano"
-          latitude: 42.0872543
-          longitude: 8.8998408
+          latitude: 42.08111111
+          longitude: 9.05666667
         -
           name: "Bonifacio"
           latitude: 41.3874
           longitude: 9.15941
         -
           name: "Calcatoggio"
-          latitude: 42.030628
-          longitude: 8.5658691
+          latitude: 42.02843
+          longitude: 8.76784
         -
           name: "Cannelle"
           latitude: 42.0476311
           longitude: 8.7727864
         -
           name: "Carbini"
-          latitude: 41.6779734
-          longitude: 9.0776647
+          latitude: 41.67888889
+          longitude: 9.14666667
         -
           name: "Carbuccia"
           latitude: 42.0344405
@@ -6746,24 +6730,24 @@
           longitude: 8.9972685
         -
           name: "Casaglione"
-          latitude: 42.0701093
-          longitude: 8.6756192
+          latitude: 42.06777778
+          longitude: 8.78805556
         -
           name: "Casalabriva"
-          latitude: 41.7583912
-          longitude: 8.8350396
+          latitude: 41.75305556
+          longitude: 8.93722222
         -
           name: "Cauro"
           latitude: 41.91756
           longitude: 8.9148
         -
           name: "Ciamannacce"
-          latitude: 41.9695626
-          longitude: 9.0494379
+          latitude: 41.95194444
+          longitude: 9.1475
         -
           name: "Coggia"
-          latitude: 42.1096963
-          longitude: 8.6569937
+          latitude: 42.12305556
+          longitude: 8.74888889
         -
           name: "Cognocoli-Monticchi"
           latitude: 41.80533
@@ -6778,16 +6762,16 @@
           longitude: 9.0320483
         -
           name: "Coti-Chiavari"
-          latitude: 41.7675351
-          longitude: 8.5762958
+          latitude: 41.7725
+          longitude: 8.77111111
         -
           name: "Cozzano"
           latitude: 41.9321238
           longitude: 9.102435
         -
           name: "Cristinacce"
-          latitude: 42.2459162
-          longitude: 8.7751395
+          latitude: 42.23916667
+          longitude: 8.84027778
         -
           name: "Cuttoli-Corticchiato"
           latitude: 41.98333
@@ -6798,8 +6782,8 @@
           longitude: 8.8131953
         -
           name: "Évisa"
-          latitude: 42.2846915
-          longitude: 8.6617089
+          latitude: 42.25361111
+          longitude: 8.80138889
         -
           name: "Figari"
           latitude: 41.48792
@@ -6814,8 +6798,8 @@
           longitude: 8.9742701
         -
           name: "Fozzano"
-          latitude: 41.7014719
-          longitude: 8.9084833
+          latitude: 41.6975
+          longitude: 9.00055556
         -
           name: "Frasseto"
           latitude: 41.9199192
@@ -6830,16 +6814,16 @@
           longitude: 8.9711288
         -
           name: "Grossa"
-          latitude: 41.6050737
-          longitude: 8.7752457
+          latitude: 41.60972222
+          longitude: 8.87722222
         -
           name: "Grosseto-Prugna"
           latitude: 41.87097
           longitude: 8.96403
         -
           name: "Guagno"
-          latitude: 42.1772932
-          longitude: 8.8164635
+          latitude: 42.16861111
+          longitude: 8.94861111
         -
           name: "Guargualé"
           latitude: 41.8251179
@@ -6850,20 +6834,20 @@
           longitude: 9.0385188
         -
           name: "Lecci"
-          latitude: 41.658277
-          longitude: 9.2183479
+          latitude: 41.67916667
+          longitude: 9.3175
         -
           name: "Letia"
-          latitude: 42.2167499
-          longitude: 8.7110977
+          latitude: 42.19027778
+          longitude: 8.8475
         -
           name: "Levie"
-          latitude: 41.6613206
-          longitude: 8.9434747
+          latitude: 41.70388889
+          longitude: 9.12305556
         -
           name: "Lopigna"
-          latitude: 42.088874
-          longitude: 8.7707288
+          latitude: 42.10111111
+          longitude: 8.84333333
         -
           name: "Loreto-di-Tallano"
           latitude: 41.6959908
@@ -6878,80 +6862,80 @@
           longitude: 9.0711446
         -
           name: "Moca-Croce"
-          latitude: 41.7777022
-          longitude: 8.9226275
+          latitude: 41.80833333
+          longitude: 9.0125
         -
           name: "Monacia-d'Aullène"
-          latitude: 41.5233908
-          longitude: 8.8434461
+          latitude: 41.51333333
+          longitude: 9.01166667
         -
           name: "Murzo"
-          latitude: 42.1556726
-          longitude: 8.766666
+          latitude: 42.16805556
+          longitude: 8.82722222
         -
           name: "Ocana"
-          latitude: 41.9547946
-          longitude: 8.8209556
+          latitude: 41.95944444
+          longitude: 8.93444444
         -
           name: "Olivese"
-          latitude: 41.8366333
-          longitude: 8.9882663
+          latitude: 41.84555556
+          longitude: 9.05694444
         -
           name: "Olmeto"
           latitude: 41.71724
           longitude: 8.91783
         -
           name: "Olmiccia"
-          latitude: 41.6701445
-          longitude: 8.948673
+          latitude: 41.69305556
+          longitude: 9.06
         -
           name: "Orto"
           latitude: 42.1984463
           longitude: 8.880159
         -
           name: "Osani"
-          latitude: 42.3405481
-          longitude: 8.4443355
+          latitude: 42.32333333
+          longitude: 8.63222222
         -
           name: "Ota"
-          latitude: 42.253807
-          longitude: 8.653797
+          latitude: 42.25805556
+          longitude: 8.74361111
         -
           name: "Palneca"
-          latitude: 41.9905927
-          longitude: 9.104423
+          latitude: 41.96972222
+          longitude: 9.17333333
         -
           name: "Partinello"
-          latitude: 42.3151425
-          longitude: 8.6097221
+          latitude: 42.31194444
+          longitude: 8.6825
         -
           name: "Pastricciola"
-          latitude: 42.1445836
-          longitude: 8.85004
+          latitude: 42.13972222
+          longitude: 8.98416667
         -
           name: "Peri"
           latitude: 42.00345
           longitude: 8.92066
         -
           name: "Petreto-Bicchisano"
-          latitude: 41.7658076
-          longitude: 8.8805121
+          latitude: 41.78333333
+          longitude: 8.98027778
         -
           name: "Piana"
-          latitude: 42.2234893
-          longitude: 8.4559413
+          latitude: 42.23916667
+          longitude: 8.63638889
         -
           name: "Pianottoli-Caldarello"
-          latitude: 41.5209572
-          longitude: 8.9632423
+          latitude: 41.49416667
+          longitude: 9.05611111
         -
           name: "Pietrosella"
           latitude: 41.83576
           longitude: 8.84573
         -
           name: "Pila-Canale"
-          latitude: 41.791762
-          longitude: 8.812619
+          latitude: 41.81277778
+          longitude: 8.90972222
         -
           name: "Poggiolo"
           latitude: 42.1616857
@@ -6970,8 +6954,8 @@
           longitude: 8.9658921
         -
           name: "Quenza"
-          latitude: 41.794908
-          longitude: 9.0508361
+          latitude: 41.76611111
+          longitude: 9.13888889
         -
           name: "Renno"
           latitude: 42.2053463
@@ -6982,28 +6966,28 @@
           longitude: 8.9145121
         -
           name: "Rosazia"
-          latitude: 42.1235671
-          longitude: 8.7757429
+          latitude: 42.12777778
+          longitude: 8.875
         -
           name: "Sainte-Lucie-de-Tallano"
-          latitude: 41.6730669
-          longitude: 8.9789454
+          latitude: 41.69777778
+          longitude: 9.06416667
         -
           name: "Salice"
-          latitude: 42.1072098
-          longitude: 8.8179386
+          latitude: 42.12055556
+          longitude: 8.90083333
         -
           name: "Sampolo"
           latitude: 41.9488147
           longitude: 9.1011375
         -
           name: "San-Gavino-di-Carbini"
-          latitude: 41.6860947
-          longitude: 9.0649612
+          latitude: 41.72166667
+          longitude: 9.14777778
         -
           name: "Sant'Andréa-d'Orcino"
-          latitude: 42.0452552
-          longitude: 8.7019943
+          latitude: 42.04638889
+          longitude: 8.80888889
         -
           name: "Santa-Maria-Figaniella"
           latitude: 41.728903
@@ -7014,8 +6998,8 @@
           longitude: 8.9407354
         -
           name: "Sari-d'Orcino"
-          latitude: 42.0641036
-          longitude: 8.7544925
+          latitude: 42.06
+          longitude: 8.8275
         -
           name: "Sari-Solenzara"
           latitude: 41.83519
@@ -7026,40 +7010,40 @@
           longitude: 8.84241
         -
           name: "Sarrola-Carcopino"
-          latitude: 41.9981943
-          longitude: 8.7452132
+          latitude: 42.0275
+          longitude: 8.84277778
         -
           name: "Sartène"
           latitude: 41.61667
           longitude: 8.98333
         -
           name: "Serra-di-Ferro"
-          latitude: 41.7444169
-          longitude: 8.7318534
+          latitude: 41.72972222
+          longitude: 8.79888889
         -
           name: "Serra-di-Scopamène"
-          latitude: 41.7827842
-          longitude: 9.0363185
+          latitude: 41.75388889
+          longitude: 9.09916667
         -
           name: "Serriera"
-          latitude: 42.308481
-          longitude: 8.6471822
+          latitude: 42.30138889
+          longitude: 8.70833333
         -
           name: "Soccia"
-          latitude: 42.2066376
-          longitude: 8.8485282
+          latitude: 42.18972222
+          longitude: 8.91111111
         -
           name: "Sollacaro"
-          latitude: 41.7421174
-          longitude: 8.7935789
+          latitude: 41.74416667
+          longitude: 8.91222222
         -
           name: "Sorbollano"
           latitude: 41.7521451
           longitude: 9.0707695
         -
           name: "Sotta"
-          latitude: 41.5558909
-          longitude: 9.0118778
+          latitude: 41.54527778
+          longitude: 9.195
         -
           name: "Tasso"
           latitude: 41.9476821
@@ -7070,16 +7054,16 @@
           longitude: 8.8460661
         -
           name: "Tavera"
-          latitude: 42.0729964
-          longitude: 8.8648067
+          latitude: 42.06833333
+          longitude: 9.01555556
         -
           name: "Tolla"
-          latitude: 41.9678726
-          longitude: 8.8850309
+          latitude: 41.97527778
+          longitude: 8.97222222
         -
           name: "Ucciani"
-          latitude: 42.0515331
-          longitude: 8.9029377
+          latitude: 42.04444444
+          longitude: 8.97861111
         -
           name: "Urbalacone"
           latitude: 41.8234763
@@ -7090,32 +7074,32 @@
           longitude: 8.7754539
         -
           name: "Vero"
-          latitude: 42.0576931
-          longitude: 8.837377
+          latitude: 42.06305556
+          longitude: 8.9325
         -
           name: "Vico"
-          latitude: 42.1463302
-          longitude: 8.57127
+          latitude: 42.16638889
+          longitude: 8.79888889
         -
           name: "Viggianello"
           latitude: 41.6715834
           longitude: 8.9049308
         -
           name: "Villanova"
-          latitude: 41.9641585
-          longitude: 8.5789845
+          latitude: 41.95944444
+          longitude: 8.66777778
         -
           name: "Zérubia"
-          latitude: 41.7459679
-          longitude: 8.9721351
+          latitude: 41.75277778
+          longitude: 9.07555556
         -
           name: "Zévaco"
           latitude: 41.889064
           longitude: 9.0046085
         -
           name: "Zicavo"
-          latitude: 41.8841206
-          longitude: 9.0044751
+          latitude: 41.90722222
+          longitude: 9.13027778
         -
           name: "Zigliara"
           latitude: 41.8361431
@@ -7202,10 +7186,6 @@
           name: "Daix"
           latitude: 47.35081
           longitude: 5.00052
-        -
-          name: "Département de la Côte-d'Or"
-          latitude: 47.5
-          longitude: 4.83333
         -
           name: "Dijon"
           latitude: 47.31667
@@ -7456,10 +7436,6 @@
           name: "Créhen"
           latitude: 48.54546
           longitude: -2.21307
-        -
-          name: "Département des Côtes-d’Armor"
-          latitude: 48.34295
-          longitude: -2.78216
         -
           name: "Dinan"
           latitude: 48.45551
@@ -7929,10 +7905,6 @@
           latitude: 48.55867
           longitude: -3.10525
         -
-          name: "Saint-Barnabé"
-          latitude: 43.3
-          longitude: 5.41667
-        -
           name: "Saint-Brandan"
           latitude: 48.39008
           longitude: -2.86875
@@ -8033,6 +8005,10 @@
           latitude: 48.81869
           longitude: -3.34132
         -
+          name: "Val-d'Arguenon"
+          latitude: 48.53204909
+          longitude: -2.26821818
+        -
           name: "Yffiniac"
           latitude: 48.48428
           longitude: -2.67647
@@ -8086,10 +8062,6 @@
           name: "Chambon-sur-Voueize"
           latitude: 46.18938
           longitude: 2.42568
-        -
-          name: "Chantôme"
-          latitude: 46.41067
-          longitude: 1.5559
         -
           name: "Dun-le-Palestel"
           latitude: 46.3
@@ -8253,10 +8225,6 @@
           latitude: 46.77941
           longitude: -0.56607
         -
-          name: "Département des Deux-Sèvres"
-          latitude: 46.53918
-          longitude: -0.30838
-        -
           name: "Échiré"
           latitude: 46.38748
           longitude: -0.41511
@@ -8292,10 +8260,6 @@
           name: "La Peyratte"
           latitude: 46.67453
           longitude: -0.14912
-        -
-          name: "La Pommeraie-sur-Sèvre"
-          latitude: 46.83535
-          longitude: -0.77785
         -
           name: "Le Pin"
           latitude: 46.86179
@@ -8413,6 +8377,14 @@
           latitude: 46.39911
           longitude: -0.47988
         -
+          name: "Saint-Pardoux"
+          latitude: 46.57155
+          longitude: -0.30542
+        -
+          name: "Saint-Pardoux-Soutiers"
+          latitude: 46.57125197
+          longitude: -0.30568831
+        -
           name: "Saint-Pierre-des-Échaubrognes"
           latitude: 46.98988
           longitude: -0.74441
@@ -8425,6 +8397,10 @@
           latitude: 46.88934
           longitude: -0.2321
         -
+          name: "Sainte-Radegonde"
+          latitude: 46.98333
+          longitude: -0.25
+        -
           name: "Sainte-Verge"
           latitude: 47.00818
           longitude: -0.21033
@@ -8432,6 +8408,10 @@
           name: "Saivres"
           latitude: 46.43262
           longitude: -0.23677
+        -
+          name: "Sauzé-entre-Bois"
+          latitude: 46.13523744
+          longitude: 0.105503
         -
           name: "Sauzé-Vaussais"
           latitude: 46.13369
@@ -8507,6 +8487,10 @@
           latitude: 44.76662
           longitude: 0.76916
         -
+          name: "Beaumontois en Périgord"
+          latitude: 44.76984302
+          longitude: 0.76744209
+        -
           name: "Belvès"
           latitude: 44.77632
           longitude: 1.00588
@@ -8570,10 +8554,6 @@
           name: "Domme"
           latitude: 44.80218
           longitude: 1.21459
-        -
-          name: "Dordogne"
-          latitude: 45.12735
-          longitude: 0.73504
         -
           name: "Excideuil"
           latitude: 45.33635
@@ -8675,6 +8655,10 @@
           latitude: 44.85
           longitude: 0.06667
         -
+          name: "Montignac"
+          latitude: 45.06429
+          longitude: 1.16196
+        -
           name: "Montignac-Lascaux"
           latitude: 45.0644
           longitude: 1.1589
@@ -8707,6 +8691,10 @@
           latitude: 45.12121
           longitude: 0.71157
         -
+          name: "Pays de Belvès"
+          latitude: 44.7769796
+          longitude: 1.00551075
+        -
           name: "Payzac"
           latitude: 45.4
           longitude: 1.21667
@@ -8738,6 +8726,10 @@
           name: "Rouffignac-Saint-Cernin-de-Reilhac"
           latitude: 45.05
           longitude: 0.96667
+        -
+          name: "Saint Aulaye-Puymangou"
+          latitude: 45.20418054
+          longitude: 0.13806879
         -
           name: "Saint-Antoine-de-Breuilh"
           latitude: 44.83333
@@ -8782,6 +8774,10 @@
           name: "Sorges"
           latitude: 45.30563
           longitude: 0.87328
+        -
+          name: "Sorges et Ligueux en Périgord"
+          latitude: 45.30709731
+          longitude: 0.87219061
         -
           name: "Sourzac"
           latitude: 45.04978
@@ -8930,8 +8926,8 @@
           longitude: 6.019
         -
           name: "Doubs"
-          latitude: 47.19967
-          longitude: 6.43487
+          latitude: 46.92666667
+          longitude: 6.35
         -
           name: "École-Valentin"
           latitude: 47.26667
@@ -8960,10 +8956,6 @@
           name: "Frasne"
           latitude: 46.85641
           longitude: 6.1594
-        -
-          name: "Gennes"
-          latitude: 47.3401
-          longitude: -0.23149
         -
           name: "Grand-Charmont"
           latitude: 47.52674
@@ -9073,9 +9065,9 @@
           latitude: 47.10749
           longitude: 6.14306
         -
-          name: "Ossé"
-          latitude: 48.05542
-          longitude: -1.45029
+          name: "Pays-de-Clerval"
+          latitude: 47.39341452
+          longitude: 6.49688659
         -
           name: "Pelousey"
           latitude: 47.27538
@@ -9089,13 +9081,9 @@
           latitude: 47.26136
           longitude: 5.96466
         -
-          name: "Pont-de-Roide"
+          name: "Pont-de-Roide-Vermondans"
           latitude: 47.38738
           longitude: 6.7684
-        -
-          name: "Pont-de-Roide-Vermondans"
-          latitude: 47.3872
-          longitude: 6.7657
         -
           name: "Pontarlier"
           latitude: 46.90347
@@ -9128,6 +9116,10 @@
           name: "Sainte-Suzanne"
           latitude: 47.50017
           longitude: 6.76775
+        -
+          name: "Sancey"
+          latitude: 47.29426575
+          longitude: 6.58356874
         -
           name: "Sancey-le-Grand"
           latitude: 47.29489
@@ -9282,10 +9274,6 @@
           name: "Crest"
           latitude: 44.72639
           longitude: 5.01517
-        -
-          name: "Département de la Drôme"
-          latitude: 44.69971
-          longitude: 5.16521
         -
           name: "Die"
           latitude: 44.7536
@@ -9661,10 +9649,6 @@
           latitude: 48.71921
           longitude: 2.45728
         -
-          name: "Département de l'Essonne"
-          latitude: 48.5
-          longitude: 2.25
-        -
           name: "Dourdan"
           latitude: 48.52772
           longitude: 2.01113
@@ -9696,6 +9680,10 @@
           name: "Étréchy"
           latitude: 48.49465
           longitude: 2.19489
+        -
+          name: "Évry"
+          latitude: 48.6328
+          longitude: 2.44049
         -
           name: "Évry-Courcouronnes"
           latitude: 48.6287
@@ -9833,6 +9821,10 @@
           latitude: 48.56903
           longitude: 2.44384
         -
+          name: "Méréville"
+          latitude: 48.31476
+          longitude: 2.08609
+        -
           name: "Milly-la-Forêt"
           latitude: 48.404
           longitude: 2.47015
@@ -9960,10 +9952,6 @@
           name: "Tigery"
           latitude: 48.64257
           longitude: 2.50779
-        -
-          name: "Torfou"
-          latitude: 47.03682
-          longitude: -1.11635
         -
           name: "Varennes-Jarcy"
           latitude: 48.67914
@@ -10143,10 +10131,6 @@
           latitude: 49.18285
           longitude: 1.36008
         -
-          name: "Courteilles"
-          latitude: 48.77495
-          longitude: -0.19942
-        -
           name: "Criquebeuf-sur-Seine"
           latitude: 49.30563
           longitude: 1.09964
@@ -10158,10 +10142,6 @@
           name: "Damville"
           latitude: 48.8693
           longitude: 1.07458
-        -
-          name: "Département de l'Eure"
-          latitude: 49.16667
-          longitude: 1
         -
           name: "Épaignes"
           latitude: 49.27945
@@ -10182,6 +10162,10 @@
           name: "Fleury-sur-Andelle"
           latitude: 49.36176
           longitude: 1.35599
+        -
+          name: "Francheville"
+          latitude: 48.78647
+          longitude: 0.84962
         -
           name: "Gaillon"
           latitude: 49.16104
@@ -10230,10 +10214,6 @@
           name: "Ivry-la-Bataille"
           latitude: 48.88333
           longitude: 1.45948
-        -
-          name: "Jumelles"
-          latitude: 47.43511
-          longitude: -0.1037
         -
           name: "La Bonneville-sur-Iton"
           latitude: 49
@@ -10443,6 +10423,10 @@
           latitude: 49.10943
           longitude: 0.71016
         -
+          name: "Terres de Bord"
+          latitude: 49.23472135
+          longitude: 1.0876405
+        -
           name: "Thiberville"
           latitude: 49.13768
           longitude: 0.45502
@@ -10521,6 +10505,10 @@
           latitude: 48.19615
           longitude: 0.89189
         -
+          name: "Bailleau-Armenonville"
+          latitude: 48.53222678
+          longitude: 1.65323311
+        -
           name: "Bailleau-l’Évêque"
           latitude: 48.4896
           longitude: 1.39665
@@ -10581,6 +10569,10 @@
           latitude: 48.0069
           longitude: 1.2997
         -
+          name: "Cloyes-sur-le-Loir"
+          latitude: 47.99726
+          longitude: 1.23711
+        -
           name: "Coulombs"
           latitude: 48.65253
           longitude: 1.54646
@@ -10592,10 +10584,6 @@
           name: "Dammarie"
           latitude: 48.34314
           longitude: 1.49444
-        -
-          name: "Département d'Eure-et-Loir"
-          latitude: 48.5
-          longitude: 1.5
         -
           name: "Dreux"
           latitude: 48.73649
@@ -10692,6 +10680,10 @@
           name: "Marboué"
           latitude: 48.11377
           longitude: 1.3321
+        -
+          name: "Margon"
+          latitude: 48.33568
+          longitude: 0.83454
         -
           name: "Mézières-en-Drouais"
           latitude: 48.72413
@@ -10942,10 +10934,6 @@
           name: "Daoulas"
           latitude: 48.36089
           longitude: -4.25977
-        -
-          name: "Département du Finistère"
-          latitude: 48.25224
-          longitude: -3.99263
         -
           name: "Dinéault"
           latitude: 48.21922
@@ -11339,6 +11327,10 @@
           latitude: 48.4
           longitude: -4.71667
         -
+          name: "Plounéour-Brignogan-plages"
+          latitude: 48.66417812
+          longitude: -4.32636542
+        -
           name: "Plounéour-Ménez"
           latitude: 48.45
           longitude: -3.88333
@@ -11718,10 +11710,6 @@
           latitude: 43.71667
           longitude: 4.16667
         -
-          name: "Gard"
-          latitude: 44.0179
-          longitude: 4.28751
-        -
           name: "Garons"
           latitude: 43.76861
           longitude: 4.42753
@@ -11769,10 +11757,6 @@
           name: "Le Grau-du-Roi"
           latitude: 43.53881
           longitude: 4.13559
-        -
-          name: "Le Vigan"
-          latitude: 44.74075
-          longitude: 1.43963
         -
           name: "Lédenon"
           latitude: 43.91349
@@ -12026,6 +12010,10 @@
           latitude: 44.01362
           longitude: 4.41529
         -
+          name: "Val-d'Aigoual"
+          latitude: 44.08104955
+          longitude: 3.64144697
+        -
           name: "Vallabrègues"
           latitude: 43.85307
           longitude: 4.62662
@@ -12103,10 +12091,6 @@
           name: "Fleurance"
           latitude: 43.84824
           longitude: 0.66302
-        -
-          name: "Gers"
-          latitude: 43.71731
-          longitude: 0.45422
         -
           name: "Gimont"
           latitude: 43.62627
@@ -12330,13 +12314,9 @@
           latitude: 44.75437
           longitude: -0.53128
         -
-          name: "Cadillac"
+          name: "Cadillac-sur-Garonne"
           latitude: 44.63631
           longitude: -0.31702
-        -
-          name: "Cadillac-sur-Garonne"
-          latitude: 44.6407
-          longitude: -0.3076
         -
           name: "Cambes"
           latitude: 44.73179
@@ -12377,6 +12357,10 @@
           name: "Castelnau-de-Médoc"
           latitude: 45.02934
           longitude: -0.79828
+        -
+          name: "Castets et Castillon"
+          latitude: 44.56153745
+          longitude: -0.15307875
         -
           name: "Castets-en-Dorthe"
           latitude: 44.56146
@@ -12469,10 +12453,6 @@
           name: "Génissac"
           latitude: 44.85
           longitude: -0.25
-        -
-          name: "Gironde"
-          latitude: 44.69306
-          longitude: -0.414
         -
           name: "Gironde-sur-Dropt"
           latitude: 44.58333
@@ -12694,10 +12674,6 @@
           latitude: 44.93333
           longitude: -0.13333
         -
-          name: "Montignac"
-          latitude: 45.06429
-          longitude: 1.16196
-        -
           name: "Montussan"
           latitude: 44.88057
           longitude: -0.42181
@@ -12761,6 +12737,10 @@
           name: "Preignac"
           latitude: 44.58438
           longitude: -0.29423
+        -
+          name: "Prignac-et-Marcamps"
+          latitude: 45.03239556
+          longitude: -0.49248592
         -
           name: "Pugnac"
           latitude: 45.0819
@@ -12926,6 +12906,10 @@
           latitude: 44.83333
           longitude: -0.11667
         -
+          name: "Salignac"
+          latitude: 45.01607
+          longitude: -0.37964
+        -
           name: "Sallebœuf"
           latitude: 44.83333
           longitude: -0.4
@@ -12978,6 +12962,10 @@
           latitude: 45.021
           longitude: -0.3887
         -
+          name: "Val-de-Livenne"
+          latitude: 45.28462649
+          longitude: -0.56204209
+        -
           name: "Vayres"
           latitude: 44.9
           longitude: -0.31667
@@ -13024,8 +13012,8 @@
       cities:
         -
           name: "Saint-François"
-          latitude: 46.41537
-          longitude: 3.90542
+          latitude: 16.25138889
+          longitude: -61.27388889
     -
       name: "Haut-Rhin"
       native: "Haut-Rhin"
@@ -13064,6 +13052,10 @@
           name: "Aspach-le-Haut"
           latitude: 47.77653
           longitude: 7.13145
+        -
+          name: "Aspach-Michelbach"
+          latitude: 47.77455464
+          longitude: 7.13029949
         -
           name: "Baldersheim"
           latitude: 47.80136
@@ -13224,10 +13216,6 @@
           name: "Hagenthal-le-Bas"
           latitude: 47.52497
           longitude: 7.47783
-        -
-          name: "Haut-Rhin"
-          latitude: 47.87603
-          longitude: 7.2719
         -
           name: "Hégenheim"
           latitude: 47.56299
@@ -13433,6 +13421,10 @@
           latitude: 47.50128
           longitude: 7.16598
         -
+          name: "Porte du Ried"
+          latitude: 48.11375976
+          longitude: 7.41966887
+        -
           name: "Pulversheim"
           latitude: 47.83753
           longitude: 7.30119
@@ -13468,10 +13460,6 @@
           name: "Rixheim"
           latitude: 47.7497
           longitude: 7.40203
-        -
-          name: "Romagny"
-          latitude: 48.63931
-          longitude: -0.96605
         -
           name: "Rosenau"
           latitude: 47.63688
@@ -13636,16 +13624,16 @@
           longitude: 9.3240068
         -
           name: "Aiti"
-          latitude: 42.402729
-          longitude: 9.1460155
+          latitude: 42.39916667
+          longitude: 9.24388889
         -
           name: "Alando"
           latitude: 42.3083509
           longitude: 9.2487276
         -
           name: "Albertacce"
-          latitude: 42.314643
-          longitude: 8.7629403
+          latitude: 42.32702
+          longitude: 8.98418
         -
           name: "Aléria"
           latitude: 42.10431
@@ -13668,28 +13656,28 @@
           longitude: 9.3359742
         -
           name: "Antisanti"
-          latitude: 42.1571441
-          longitude: 9.2213185
+          latitude: 42.16722222
+          longitude: 9.34611111
         -
           name: "Aregno"
-          latitude: 42.5943365
-          longitude: 8.8352589
+          latitude: 42.58111111
+          longitude: 8.89444444
         -
           name: "Asco"
-          latitude: 42.4387415
-          longitude: 8.8275585
+          latitude: 42.45361111
+          longitude: 9.0325
         -
           name: "Avapessa"
           latitude: 42.5592976
           longitude: 8.8550348
         -
           name: "Barbaggio"
-          latitude: 42.6827444
-          longitude: 9.2812032
+          latitude: 42.68972222
+          longitude: 9.37777778
         -
           name: "Barrettali"
-          latitude: 42.8732963
-          longitude: 9.2787191
+          latitude: 42.87694444
+          longitude: 9.35527778
         -
           name: "Bastia"
           latitude: 42.70278
@@ -13720,16 +13708,16 @@
           longitude: 9.45
         -
           name: "Bustanico"
-          latitude: 42.326133
-          longitude: 9.2288226
+          latitude: 42.3225
+          longitude: 9.30027778
         -
           name: "Cagnano"
           latitude: 42.8726024
           longitude: 9.3606902
         -
           name: "Calacuccia"
-          latitude: 42.3242732
-          longitude: 8.9520559
+          latitude: 42.3353
+          longitude: 9.01623
         -
           name: "Calenzana"
           latitude: 42.50855
@@ -13768,8 +13756,8 @@
           longitude: 9.2680989
         -
           name: "Canavaggia"
-          latitude: 42.4988444
-          longitude: 9.1517091
+          latitude: 42.50333333
+          longitude: 9.26194444
         -
           name: "Carcheto-Brustico"
           latitude: 42.3554193
@@ -13780,8 +13768,8 @@
           longitude: 9.3587408
         -
           name: "Carticasi"
-          latitude: 42.3485964
-          longitude: 9.2228278
+          latitude: 42.35694444
+          longitude: 9.29027778
         -
           name: "Casabianca"
           latitude: 42.446783
@@ -13796,8 +13784,8 @@
           longitude: 8.9003565
         -
           name: "Casanova"
-          latitude: 42.259009
-          longitude: 9.067826
+          latitude: 42.25444444
+          longitude: 9.17444444
         -
           name: "Casevecchie"
           latitude: 42.1368105
@@ -13812,24 +13800,24 @@
           longitude: 9.2027257
         -
           name: "Castello-di-Rostino"
-          latitude: 42.4732688
-          longitude: 9.214279
+          latitude: 42.46361111
+          longitude: 9.315
         -
           name: "Castifao"
           latitude: 42.5309363
           longitude: 9.0514652
         -
           name: "Castiglione"
-          latitude: 42.4084661
-          longitude: 9.030516
+          latitude: 42.41777778
+          longitude: 9.12861111
         -
           name: "Castineta"
-          latitude: 42.4254708
-          longitude: 9.1908391
+          latitude: 42.4225
+          longitude: 9.29888889
         -
           name: "Castirla"
-          latitude: 42.3666718
-          longitude: 9.0421941
+          latitude: 42.37277778
+          longitude: 9.14388889
         -
           name: "Cateri"
           latitude: 42.5679008
@@ -13848,52 +13836,52 @@
           longitude: 9.4042842
         -
           name: "Chisa"
-          latitude: 41.9130356
-          longitude: 9.0977758
+          latitude: 41.92472222
+          longitude: 9.26361111
         -
           name: "Corbara"
-          latitude: 42.6197171
-          longitude: 8.8170439
+          latitude: 42.61444444
+          longitude: 8.90666667
         -
           name: "Corscia"
           latitude: 42.3625403
           longitude: 8.8804626
         -
           name: "Corte"
-          latitude: 42.2731881
-          longitude: 8.7394977
+          latitude: 42.30555556
+          longitude: 9.15055556
         -
           name: "Costa"
           latitude: 42.5764107
           longitude: 8.9779583
         -
           name: "Croce"
-          latitude: 42.408047
-          longitude: 9.2754486
+          latitude: 42.41388889
+          longitude: 9.36166667
         -
           name: "Crocicchia"
           latitude: 42.4736621
           longitude: 9.3115959
         -
           name: "Erbajolo"
-          latitude: 42.251974
-          longitude: 9.1818208
+          latitude: 42.26416667
+          longitude: 9.28333333
         -
           name: "Érone"
           latitude: 42.3754936
           longitude: 9.2253268
         -
           name: "Ersa"
-          latitude: 42.9913344
-          longitude: 9.2966787
+          latitude: 42.975
+          longitude: 9.38
         -
           name: "Farinole"
-          latitude: 42.7305837
-          longitude: 9.2806294
+          latitude: 42.73222222
+          longitude: 9.36555556
         -
           name: "Favalello"
-          latitude: 42.2885364
-          longitude: 9.1697149
+          latitude: 42.29444444
+          longitude: 9.27166667
         -
           name: "Felce"
           latitude: 42.3467138
@@ -13908,40 +13896,40 @@
           longitude: 9.3366144
         -
           name: "Focicchia"
-          latitude: 42.2471611
-          longitude: 9.2033829
+          latitude: 42.25055556
+          longitude: 9.29444444
         -
           name: "Furiani"
-          latitude: 42.6547548
-          longitude: 9.3390982
+          latitude: 42.65666667
+          longitude: 9.43305555
         -
           name: "Galéria"
-          latitude: 42.404378
-          longitude: 8.3770584
+          latitude: 42.40944444
+          longitude: 8.64861111
         -
           name: "Gavignano"
-          latitude: 42.4240332
-          longitude: 9.0991778
+          latitude: 42.41805556
+          longitude: 9.28722222
         -
           name: "Ghisonaccia"
-          latitude: 42.045236
-          longitude: 9.2547528
+          latitude: 42.01638889
+          longitude: 9.405
         -
           name: "Ghisoni"
-          latitude: 42.0938526
-          longitude: 9.0720753
+          latitude: 42.10333333
+          longitude: 9.21111111
         -
           name: "Giocatojo"
           latitude: 42.4442228
           longitude: 9.3027842
         -
           name: "Giuncaggio"
-          latitude: 42.1827319
-          longitude: 9.2334926
+          latitude: 42.21666667
+          longitude: 9.36611111
         -
           name: "Isolaccio-di-Fiumorbo"
-          latitude: 42.0167768
-          longitude: 9.1049804
+          latitude: 42.00222222
+          longitude: 9.28083333
         -
           name: "L'Île-Rousse"
           latitude: 42.6343674
@@ -13952,24 +13940,24 @@
           longitude: 9.2779466
         -
           name: "Lama"
-          latitude: 42.5830107
-          longitude: 9.0868167
+          latitude: 42.57666667
+          longitude: 9.17222222
         -
           name: "Lano"
-          latitude: 42.3752699
-          longitude: 9.1475563
+          latitude: 42.38277778
+          longitude: 9.2475
         -
           name: "Lavatoggio"
           latitude: 42.5753515
           longitude: 8.8212899
         -
           name: "Lento"
-          latitude: 42.5258396
-          longitude: 9.1819521
+          latitude: 42.52194444
+          longitude: 9.28194444
         -
           name: "Linguizzetta"
-          latitude: 42.2142855
-          longitude: 9.3370121
+          latitude: 42.26388889
+          longitude: 9.47305556
         -
           name: "Loreto-di-Casinca"
           latitude: 42.4766618
@@ -13988,12 +13976,12 @@
           longitude: 9.2403186
         -
           name: "Lumio"
-          latitude: 42.579984
-          longitude: 8.7439456
+          latitude: 42.57833333
+          longitude: 8.83333333
         -
           name: "Luri"
-          latitude: 42.8911308
-          longitude: 9.2547936
+          latitude: 42.89666667
+          longitude: 9.40527778
         -
           name: "Manso"
           latitude: 42.3685116
@@ -14004,8 +13992,8 @@
           longitude: 9.3454669
         -
           name: "Mausoléo"
-          latitude: 42.4980162
-          longitude: 8.8857662
+          latitude: 42.51972222
+          longitude: 9.00833333
         -
           name: "Mazzola"
           latitude: 42.3059712
@@ -14032,8 +14020,8 @@
           longitude: 8.7800765
         -
           name: "Monte"
-          latitude: 42.4874449
-          longitude: 9.3297628
+          latitude: 42.46775
+          longitude: 9.38961
         -
           name: "Montegrosso"
           latitude: 42.5445049
@@ -14044,20 +14032,20 @@
           longitude: 8.9202097
         -
           name: "Morosaglia"
-          latitude: 42.4498475
-          longitude: 9.0869208
+          latitude: 42.43527778
+          longitude: 9.3
         -
           name: "Morsiglia"
-          latitude: 42.9362659
-          longitude: 9.2919895
+          latitude: 42.94555556
+          longitude: 9.36444444
         -
           name: "Muracciole"
           latitude: 42.1700883
           longitude: 9.152736
         -
           name: "Murato"
-          latitude: 42.5720186
-          longitude: 9.2479382
+          latitude: 42.57722222
+          longitude: 9.32611111
         -
           name: "Muro"
           latitude: 42.5454342
@@ -14072,8 +14060,8 @@
           longitude: 9.305444
         -
           name: "Noceta"
-          latitude: 42.1965812
-          longitude: 9.1278161
+          latitude: 42.1975
+          longitude: 9.20916667
         -
           name: "Nonza"
           latitude: 42.7840355
@@ -14084,44 +14072,44 @@
           longitude: 9.3698617
         -
           name: "Novella"
-          latitude: 42.6034687
-          longitude: 9.0205381
+          latitude: 42.58444444
+          longitude: 9.1175
         -
           name: "Occhiatana"
-          latitude: 42.5967714
-          longitude: 8.9265783
+          latitude: 42.57416667
+          longitude: 9.00888889
         -
           name: "Ogliastro"
           latitude: 42.8215401
           longitude: 9.2743268
         -
           name: "Olcani"
-          latitude: 42.8073638
-          longitude: 9.303905
+          latitude: 42.81
+          longitude: 9.37027778
         -
           name: "Oletta"
-          latitude: 42.6449346
-          longitude: 9.1807876
+          latitude: 42.6325
+          longitude: 9.35555556
         -
           name: "Olmeta-di-Capocorso"
-          latitude: 42.7642457
-          longitude: 9.2967955
+          latitude: 42.76861111
+          longitude: 9.37138889
         -
           name: "Olmeta-di-Tuda"
-          latitude: 42.6094256
-          longitude: 9.1967458
+          latitude: 42.61138889
+          longitude: 9.35388889
         -
           name: "Olmi-Cappella"
-          latitude: 42.5173967
-          longitude: 8.8412613
+          latitude: 42.52861111
+          longitude: 9.01972222
         -
           name: "Olmo"
-          latitude: 42.501808
-          longitude: 9.3316465
+          latitude: 42.49583333
+          longitude: 9.4075
         -
           name: "Omessa"
-          latitude: 42.3869534
-          longitude: 9.1123441
+          latitude: 42.37
+          longitude: 9.19944444
         -
           name: "Ortale"
           latitude: 42.3104755
@@ -14132,8 +14120,8 @@
           longitude: 9.3046321
         -
           name: "Palasca"
-          latitude: 42.6358399
-          longitude: 8.9787215
+          latitude: 42.58916667
+          longitude: 9.04277778
         -
           name: "Pancheraccia"
           latitude: 42.1890626
@@ -14144,8 +14132,8 @@
           longitude: 9.3762457
         -
           name: "Patrimonio"
-          latitude: 42.7092181
-          longitude: 9.2824678
+          latitude: 42.6975
+          longitude: 9.36194444
         -
           name: "Penta-Acquatella"
           latitude: 42.465141
@@ -14184,16 +14172,16 @@
           longitude: 9.2992977
         -
           name: "Piedicorte-di-Gaggio"
-          latitude: 42.2174357
-          longitude: 9.2401167
+          latitude: 42.23555556
+          longitude: 9.32861111
         -
           name: "Piedicroce"
           latitude: 42.3846741
           longitude: 9.3259018
         -
           name: "Piedigriggio"
-          latitude: 42.4455877
-          longitude: 9.0976088
+          latitude: 42.44777778
+          longitude: 9.17222222
         -
           name: "Piedipartino"
           latitude: 42.3569393
@@ -14204,12 +14192,12 @@
           longitude: 9.4031773
         -
           name: "Pietracorbara"
-          latitude: 42.8458677
-          longitude: 9.3538872
+          latitude: 42.84638889
+          longitude: 9.42972222
         -
           name: "Pietralba"
-          latitude: 42.5426691
-          longitude: 9.0955257
+          latitude: 42.54638889
+          longitude: 9.18583333
         -
           name: "Pietranera"
           latitude: 42.72338
@@ -14224,12 +14212,12 @@
           longitude: 9.3369228
         -
           name: "Pietroso"
-          latitude: 42.1260918
-          longitude: 9.1546588
+          latitude: 42.15666667
+          longitude: 9.27027778
         -
           name: "Piève"
-          latitude: 42.6025318
-          longitude: 9.1822879
+          latitude: 42.58
+          longitude: 9.28777778
         -
           name: "Pigna"
           latitude: 42.6002771
@@ -14244,20 +14232,20 @@
           longitude: 9.3281622
         -
           name: "Pioggiola"
-          latitude: 42.5250541
-          longitude: 8.8873908
+          latitude: 42.53666667
+          longitude: 8.99833333
         -
           name: "Poggio-d'Oletta"
-          latitude: 42.6557654
-          longitude: 9.2743347
+          latitude: 42.63944444
+          longitude: 9.3625
         -
           name: "Poggio-di-Nazza"
-          latitude: 42.0538093
-          longitude: 9.135369
+          latitude: 42.05583333
+          longitude: 9.29666667
         -
           name: "Poggio-di-Venaco"
-          latitude: 42.2690125
-          longitude: 9.1225775
+          latitude: 42.25805556
+          longitude: 9.18638889
         -
           name: "Poggio-Marinaccio"
           latitude: 42.4373762
@@ -14272,24 +14260,24 @@
           longitude: 9.3214083
         -
           name: "Popolasca"
-          latitude: 42.4379056
-          longitude: 9.0506017
+          latitude: 42.4325
+          longitude: 9.1325
         -
           name: "Porri"
           latitude: 42.4486154
           longitude: 9.4033609
         -
           name: "Prato-di-Giovellina"
-          latitude: 42.4179599
-          longitude: 9.092827
+          latitude: 42.42361111
+          longitude: 9.16361111
         -
           name: "Prunelli-di-Casacconi"
           latitude: 42.5093937
           longitude: 9.3631961
         -
           name: "Prunelli-di-Fiumorbo"
-          latitude: 42.0068226
-          longitude: 9.210395
+          latitude: 42.01055556
+          longitude: 9.32472222
         -
           name: "Pruno"
           latitude: 42.4267536
@@ -14304,16 +14292,16 @@
           longitude: 9.3641664
         -
           name: "Rapale"
-          latitude: 42.6204118
-          longitude: 9.2094074
+          latitude: 42.59083333
+          longitude: 9.30361111
         -
           name: "Riventosa"
           latitude: 42.2483681
           longitude: 9.1238776
         -
           name: "Rogliano"
-          latitude: 42.9739303
-          longitude: 9.3500611
+          latitude: 42.95611111
+          longitude: 9.41833333
         -
           name: "Rospigliani"
           latitude: 42.1921544
@@ -14324,16 +14312,16 @@
           longitude: 9.2161207
         -
           name: "Rutali"
-          latitude: 42.5808304
-          longitude: 9.3007023
+          latitude: 42.57972222
+          longitude: 9.36333333
         -
           name: "Saint-Florent"
-          latitude: 42.69192
-          longitude: 9.1196405
+          latitude: 42.68083333
+          longitude: 9.3025
         -
           name: "Saliceto"
-          latitude: 42.412479
-          longitude: 9.0975099
+          latitude: 42.39944444
+          longitude: 9.29472222
         -
           name: "San-Damiano"
           latitude: 42.4040427
@@ -14344,12 +14332,12 @@
           longitude: 9.4059996
         -
           name: "San-Gavino-di-Fiumorbo"
-          latitude: 41.9657275
-          longitude: 9.174253
+          latitude: 41.98361111
+          longitude: 9.26861111
         -
           name: "San-Gavino-di-Tenda"
-          latitude: 42.6501082
-          longitude: 8.8507215
+          latitude: 42.59888889
+          longitude: 9.2675
         -
           name: "San-Giovanni-di-Moriani"
           latitude: 42.3713409
@@ -14360,8 +14348,8 @@
           longitude: 9.43895
         -
           name: "San-Lorenzo"
-          latitude: 42.3907027
-          longitude: 9.2093507
+          latitude: 42.38416667
+          longitude: 9.29055556
         -
           name: "San-Martino-di-Lota"
           latitude: 42.7306111
@@ -14372,8 +14360,8 @@
           longitude: 9.4246337
         -
           name: "Sant'Andréa-di-Bozio"
-          latitude: 42.2751312
-          longitude: 9.1975574
+          latitude: 42.29777778
+          longitude: 9.30277778
         -
           name: "Sant'Andréa-di-Cotone"
           latitude: 42.3187767
@@ -14384,8 +14372,8 @@
           longitude: 8.8683147
         -
           name: "Santa-Lucia-di-Mercurio"
-          latitude: 42.318557
-          longitude: 9.1394362
+          latitude: 42.32611111
+          longitude: 9.22111111
         -
           name: "Santa-Lucia-di-Moriani"
           latitude: 42.3841194
@@ -14400,20 +14388,20 @@
           longitude: 9.4267446
         -
           name: "Santa-Reparata-di-Balagna"
-          latitude: 42.6038437
-          longitude: 8.891987
+          latitude: 42.60494632
+          longitude: 8.92845635
         -
           name: "Santa-Reparata-di-Moriani"
           latitude: 42.3516002
           longitude: 9.4140546
         -
           name: "Santo-Pietro-di-Tenda"
-          latitude: 42.6677982
-          longitude: 9.0347283
+          latitude: 42.60527778
+          longitude: 9.25777778
         -
           name: "Santo-Pietro-di-Venaco"
-          latitude: 42.2472639
-          longitude: 9.0940235
+          latitude: 42.24583333
+          longitude: 9.17166667
         -
           name: "Scata"
           latitude: 42.4225789
@@ -14428,8 +14416,8 @@
           longitude: 9.2224785
         -
           name: "Serra-di-Fiumorbo"
-          latitude: 41.9668895
-          longitude: 9.170445
+          latitude: 41.985
+          longitude: 9.33611111
         -
           name: "Silvareccio"
           latitude: 42.4514425
@@ -14440,20 +14428,20 @@
           longitude: 9.3564972
         -
           name: "Solaro"
-          latitude: 41.8790698
-          longitude: 9.1532684
+          latitude: 41.90388889
+          longitude: 9.32638889
         -
           name: "Sorbo-Ocagnano"
           latitude: 42.4812397
           longitude: 9.400543
         -
           name: "Sorio"
-          latitude: 42.5781726
-          longitude: 9.1625246
+          latitude: 42.58305556
+          longitude: 9.27388889
         -
           name: "Soveria"
-          latitude: 42.3473891
-          longitude: 9.0601151
+          latitude: 42.35944444
+          longitude: 9.16416667
         -
           name: "Speloncato"
           latitude: 42.5757362
@@ -14472,8 +14460,8 @@
           longitude: 9.4252215
         -
           name: "Tallone"
-          latitude: 42.1898575
-          longitude: 9.3049642
+          latitude: 42.23138889
+          longitude: 9.41416667
         -
           name: "Tarrano"
           latitude: 42.3437885
@@ -14484,32 +14472,32 @@
           longitude: 9.4035405
         -
           name: "Tox"
-          latitude: 42.2454601
-          longitude: 9.3612246
+          latitude: 42.25138889
+          longitude: 9.43027778
         -
           name: "Tralonca"
-          latitude: 42.3390385
-          longitude: 9.1132355
+          latitude: 42.34333333
+          longitude: 9.20666667
         -
           name: "Urtaca"
-          latitude: 42.6256297
-          longitude: 8.9883453
+          latitude: 42.59444444
+          longitude: 9.16583333
         -
           name: "Valle-d'Alesani"
-          latitude: 42.3269082
-          longitude: 9.3495847
+          latitude: 42.32638889
+          longitude: 9.41527778
         -
           name: "Valle-d'Orezza"
           latitude: 42.3636295
           longitude: 9.364702
         -
           name: "Valle-di-Campoloro"
-          latitude: 42.3334516
-          longitude: 9.4287489
+          latitude: 42.33498987
+          longitude: 9.49511896
         -
           name: "Valle-di-Rostino"
-          latitude: 42.4599969
-          longitude: 9.1769314
+          latitude: 42.45916667
+          longitude: 9.28027778
         -
           name: "Vallecalle"
           latitude: 42.6003038
@@ -14520,60 +14508,60 @@
           longitude: 9.0170928
         -
           name: "Velone-Orneto"
-          latitude: 42.3873809
-          longitude: 9.3723055
+          latitude: 42.40055556
+          longitude: 9.48027778
         -
           name: "Venaco"
-          latitude: 42.2127832
-          longitude: 8.9810231
+          latitude: 42.2325
+          longitude: 9.17305556
         -
           name: "Ventiseri"
           latitude: 41.9384161
           longitude: 9.1905375
         -
           name: "Venzolasca"
-          latitude: 42.4996424
-          longitude: 9.3236708
+          latitude: 42.48388889
+          longitude: 9.45666667
         -
           name: "Verdèse"
           latitude: 42.3934595
           longitude: 9.3325721
         -
           name: "Vescovato"
-          latitude: 42.5121326
-          longitude: 9.3107686
+          latitude: 42.49416667
+          longitude: 9.44
         -
           name: "Vezzani"
-          latitude: 42.1500122
-          longitude: 9.1287519
+          latitude: 42.17388889
+          longitude: 9.24666667
         -
           name: "Vignale"
-          latitude: 42.5389388
-          longitude: 9.3173098
+          latitude: 42.53805556
+          longitude: 9.38138889
         -
           name: "Ville-di-Paraso"
           latitude: 42.5845103
           longitude: 8.9504785
         -
           name: "Ville-di-Pietrabugno"
-          latitude: 42.7164961
-          longitude: 9.3439082
+          latitude: 42.71333333
+          longitude: 9.43111111
         -
           name: "Vivario"
-          latitude: 42.1428225
-          longitude: 8.9490721
+          latitude: 42.17305556
+          longitude: 9.17027778
         -
           name: "Volpajola"
-          latitude: 42.524476
-          longitude: 9.2858771
+          latitude: 42.52611111
+          longitude: 9.35388889
         -
           name: "Zalana"
-          latitude: 42.2529864
-          longitude: 9.3012938
+          latitude: 42.26055556
+          longitude: 9.37555556
         -
           name: "Zilia"
-          latitude: 42.5180829
-          longitude: 8.8165079
+          latitude: 42.53027778
+          longitude: 8.90111111
         -
           name: "Zuani"
           latitude: 42.2650785
@@ -14812,10 +14800,6 @@
           name: "Grenade"
           latitude: 43.76667
           longitude: 1.28333
-        -
-          name: "Haute-Garonne"
-          latitude: 43.38724
-          longitude: 1.22191
         -
           name: "L'Union"
           latitude: 43.66042
@@ -15255,9 +15239,9 @@
           latitude: 45.30149
           longitude: 3.76366
         -
-          name: "Haute-Loire"
-          latitude: 45.11001
-          longitude: 3.8394
+          name: "Jullianges"
+          latitude: 45.30533465
+          longitude: 3.79183619
         -
           name: "La Séauve-sur-Semène"
           latitude: 45.29554
@@ -15414,8 +15398,8 @@
       cities:
         -
           name: "Ageville"
-          latitude: 48.1100383
-          longitude: 5.1731024
+          latitude: 48.11
+          longitude: 5.35555556
         -
           name: "Aigremont"
           latitude: 48.9026677
@@ -15462,8 +15446,8 @@
           longitude: 5.6367122
         -
           name: "Aprey"
-          latitude: 47.7738509
-          longitude: 5.155331
+          latitude: 47.76527778
+          longitude: 5.22305556
         -
           name: "Arbigny-sous-Varennes"
           latitude: 47.8615123
@@ -15474,8 +15458,8 @@
           longitude: 4.9753505
         -
           name: "Arc-en-Barrois"
-          latitude: 47.9484217
-          longitude: 4.9353581
+          latitude: 47.94861111
+          longitude: 5.00944444
         -
           name: "Arnancourt"
           latitude: 48.3504419
@@ -15565,6 +15549,10 @@
           latitude: 48.3175485
           longitude: 4.8202643
         -
+          name: "Bienville"
+          latitude: 48.57582
+          longitude: 5.04579
+        -
           name: "Biesles"
           latitude: 48.08597
           longitude: 5.29409
@@ -15638,32 +15626,32 @@
           longitude: 5.2566348
         -
           name: "Brethenay"
-          latitude: 48.1585163
-          longitude: 5.0576733
+          latitude: 48.155
+          longitude: 5.13527778
         -
           name: "Breuvannes-en-Bassigny"
-          latitude: 48.0860969
-          longitude: 5.4531498
+          latitude: 48.09361111
+          longitude: 5.60861111
         -
           name: "Briaucourt"
-          latitude: 48.2131636
-          longitude: 5.116444
+          latitude: 48.20805556
+          longitude: 5.18833333
         -
           name: "Bricon"
-          latitude: 48.0849606
-          longitude: 4.8999893
+          latitude: 48.08083333
+          longitude: 4.97805556
         -
           name: "Brousseval"
-          latitude: 48.4913629
-          longitude: 4.8943872
+          latitude: 48.49111111
+          longitude: 4.96694444
         -
           name: "Bugnières"
-          latitude: 47.9641633
-          longitude: 5.0077633
+          latitude: 47.94388889
+          longitude: 5.10138889
         -
           name: "Busson"
-          latitude: 48.3326654
-          longitude: 5.2617032
+          latitude: 48.32638889
+          longitude: 5.35944444
         -
           name: "Buxières-lès-Clefmont"
           latitude: 48.0917868
@@ -15674,8 +15662,8 @@
           longitude: 4.9861135
         -
           name: "Ceffonds"
-          latitude: 48.4406638
-          longitude: 4.6653347
+          latitude: 48.47
+          longitude: 4.76333333
         -
           name: "Celles-en-Bassigny"
           latitude: 47.9134076
@@ -15706,16 +15694,16 @@
           longitude: 5.15
         -
           name: "Chambroncourt"
-          latitude: 48.3503024
-          longitude: 5.3164353
+          latitude: 48.35305556
+          longitude: 5.40444444
         -
           name: "Chamouilley"
           latitude: 48.6122253
           longitude: 5.0105217
         -
           name: "Champigneulles-en-Bassigny"
-          latitude: 48.1262668
-          longitude: 5.5488156
+          latitude: 48.13166667
+          longitude: 5.64388889
         -
           name: "Champigny-lès-Langres"
           latitude: 47.8950423
@@ -15726,8 +15714,8 @@
           longitude: 5.5868279
         -
           name: "Champsevraine"
-          latitude: 47.7717309
-          longitude: 5.4462293
+          latitude: 47.74694444
+          longitude: 5.54944444
         -
           name: "Chancenay"
           latitude: 48.67001
@@ -15742,8 +15730,8 @@
           longitude: 5.2446584
         -
           name: "Chantraines"
-          latitude: 48.2187271
-          longitude: 5.1630319
+          latitude: 48.21888889
+          longitude: 5.24722222
         -
           name: "Charmes"
           latitude: 47.9219036
@@ -15754,12 +15742,12 @@
           longitude: 4.9576211
         -
           name: "Charmes-la-Grande"
-          latitude: 48.3793644
-          longitude: 4.9144786
+          latitude: 48.38388889
+          longitude: 4.99333333
         -
           name: "Chassigny"
-          latitude: 47.7164873
-          longitude: 5.3008153
+          latitude: 47.71166667
+          longitude: 5.37888889
         -
           name: "Châteauvillain"
           latitude: 48.03655
@@ -15982,8 +15970,8 @@
           longitude: 5.2941865
         -
           name: "Éclaron-Braucourt Sainte-Livière"
-          latitude: 48.5697694
-          longitude: 4.7514629
+          latitude: 48.59083333
+          longitude: 4.86611111
         -
           name: "Ecot-la-Combe"
           latitude: 48.2066707
@@ -16050,8 +16038,8 @@
           longitude: 5.3487836
         -
           name: "Foulain"
-          latitude: 48.0234144
-          longitude: 5.0805978
+          latitude: 48.03916667
+          longitude: 5.21333333
         -
           name: "Frampas"
           latitude: 48.5201973
@@ -16150,12 +16138,8 @@
           longitude: 5.5766788
         -
           name: "Haute-Amance"
-          latitude: 47.8492299
-          longitude: 5.4463608
-        -
-          name: "Haute-Marne"
-          latitude: 48.12019
-          longitude: 5.24038
+          latitude: 47.84166667
+          longitude: 5.55194444
         -
           name: "Heuilley-le-Grand"
           latitude: 47.7564211
@@ -16222,8 +16206,8 @@
           longitude: 5.6750967
         -
           name: "Laferté-sur-Aube"
-          latitude: 48.0960106
-          longitude: 4.6969476
+          latitude: 48.0975
+          longitude: 4.7825
         -
           name: "Lamancine"
           latitude: 48.2111801
@@ -16258,8 +16242,8 @@
           longitude: 5.6872893
         -
           name: "Latrecey-Ormoy-sur-Aube"
-          latitude: 47.9904226
-          longitude: 4.7677267
+          latitude: 47.98333333
+          longitude: 4.85694444
         -
           name: "Lavernoy"
           latitude: 47.9154506
@@ -16322,8 +16306,8 @@
           longitude: 5.5382255
         -
           name: "Lezéville"
-          latitude: 48.4261292
-          longitude: 5.3153623
+          latitude: 48.42916667
+          longitude: 5.39027778
         -
           name: "Liffol-le-Petit"
           latitude: 48.2895456
@@ -16670,60 +16654,60 @@
           longitude: 5.088798
         -
           name: "Pressigny"
-          latitude: 47.7465131
-          longitude: 5.5864637
+          latitude: 47.7475
+          longitude: 5.66416667
         -
           name: "Prez-sous-Lafauche"
-          latitude: 48.278233
-          longitude: 5.343314
+          latitude: 48.28638889
+          longitude: 5.4925
         -
           name: "Rachecourt-sur-Marne"
           latitude: 48.5210348
           longitude: 5.0533948
         -
           name: "Rachecourt-Suzémont"
-          latitude: 48.4559556
-          longitude: 4.8899002
+          latitude: 48.45722222
+          longitude: 4.96472222
         -
           name: "Rançonnières"
-          latitude: 47.9413511
-          longitude: 5.4781002
+          latitude: 47.93611111
+          longitude: 5.55833333
         -
           name: "Rangecourt"
-          latitude: 48.0426452
-          longitude: 5.403832
+          latitude: 48.04333333
+          longitude: 5.485
         -
           name: "Rennepont"
-          latitude: 48.1652632
-          longitude: 4.7804283
+          latitude: 48.14777778
+          longitude: 4.855
         -
           name: "Reynel"
-          latitude: 48.2958499
-          longitude: 5.259144
+          latitude: 48.295
+          longitude: 5.33833333
         -
           name: "Riaucourt"
           latitude: 48.1734913
           longitude: 5.0848373
         -
           name: "Richebourg"
-          latitude: 48.0129197
-          longitude: 4.9741317
+          latitude: 48.02138889
+          longitude: 5.05972222
         -
           name: "Rimaucourt"
           latitude: 48.2457128
           longitude: 5.2657957
         -
-          name: "Rives-Dervoises"
+          name: "Rives Dervoises"
           latitude: 48.4700813
           longitude: 4.5417326
         -
           name: "Rivière-les-Fosses"
-          latitude: 47.6452808
-          longitude: 5.1420849
+          latitude: 47.65888889
+          longitude: 5.23305556
         -
           name: "Rivières-le-Bois"
-          latitude: 47.7412169
-          longitude: 5.3722787
+          latitude: 47.7375
+          longitude: 5.44194444
         -
           name: "Rizaucourt-Buchey"
           latitude: 48.2726463
@@ -16738,8 +16722,8 @@
           longitude: 5.098041
         -
           name: "Roches-sur-Marne"
-          latitude: 48.601289
-          longitude: 4.9247326
+          latitude: 48.60666667
+          longitude: 5.03777778
         -
           name: "Rochetaillée"
           latitude: 47.8435073
@@ -16750,52 +16734,52 @@
           longitude: 5.2856
         -
           name: "Romain-sur-Meuse"
-          latitude: 48.1870431
-          longitude: 5.4349784
+          latitude: 48.17277778
+          longitude: 5.53388889
         -
           name: "Rouécourt"
           latitude: 48.3296999
           longitude: 5.0347051
         -
           name: "Rouelles"
-          latitude: 47.8040479
-          longitude: 5.0068672
+          latitude: 47.80472222
+          longitude: 5.08944444
         -
           name: "Rougeux"
-          latitude: 47.8098506
-          longitude: 5.4894379
+          latitude: 47.81027778
+          longitude: 5.58111111
         -
           name: "Rouvres-sur-Aube"
-          latitude: 47.8562542
-          longitude: 4.9091746
+          latitude: 47.85777778
+          longitude: 4.99472222
         -
           name: "Rouvroy-sur-Marne"
-          latitude: 48.3593011
-          longitude: 5.0325881
+          latitude: 48.3575
+          longitude: 5.14694444
         -
           name: "Rupt"
           latitude: 48.4220129
           longitude: 5.0896824
         -
           name: "Sailly"
-          latitude: 48.4346045
-          longitude: 5.1839207
+          latitude: 48.43388889
+          longitude: 5.27333333
         -
           name: "Saint-Blin"
-          latitude: 48.2513246
-          longitude: 5.3349074
+          latitude: 48.27138889
+          longitude: 5.41277778
         -
           name: "Saint-Broingt-le-Bois"
           latitude: 47.7290703
           longitude: 5.377214
         -
           name: "Saint-Broingt-les-Fosses"
-          latitude: 47.713488
-          longitude: 5.1874188
+          latitude: 47.71388889
+          longitude: 5.27277778
         -
           name: "Saint-Ciergues"
-          latitude: 47.8821052
-          longitude: 5.1767534
+          latitude: 47.88444444
+          longitude: 5.25472222
         -
           name: "Saint-Dizier"
           latitude: 48.63773
@@ -17046,8 +17030,8 @@
           longitude: 5.0481491
         -
           name: "Villars-en-Azois"
-          latitude: 48.0705967
-          longitude: 4.6695698
+          latitude: 48.06722222
+          longitude: 4.74416667
         -
           name: "Villars-Santenoge"
           latitude: 47.7450741
@@ -17058,8 +17042,8 @@
           longitude: 4.9076027
         -
           name: "Villegusien-le-Lac"
-          latitude: 47.7434733
-          longitude: 5.2370394
+          latitude: 47.73615
+          longitude: 5.32133
         -
           name: "Villiers-en-Lieu"
           latitude: 48.66785
@@ -17167,10 +17151,6 @@
           latitude: 47.55719
           longitude: 5.6797
         -
-          name: "Département de la Haute-Saône"
-          latitude: 47.67625
-          longitude: 6.10066
-        -
           name: "Échenoz-la-Méline"
           latitude: 47.60086
           longitude: 6.13544
@@ -17182,6 +17162,10 @@
           name: "Fontaine-lès-Luxeuil"
           latitude: 47.85592
           longitude: 6.33482
+        -
+          name: "Fougerolles"
+          latitude: 47.88542
+          longitude: 6.40454
         -
           name: "Fougerolles-Saint-Valbert"
           latitude: 47.8925
@@ -17316,10 +17300,6 @@
           name: "Abondance"
           latitude: 46.27874
           longitude: 6.72105
-        -
-          name: "Albens"
-          latitude: 45.78786
-          longitude: 5.94528
         -
           name: "Alby-sur-Chéran"
           latitude: 45.81667
@@ -17556,10 +17536,6 @@
           name: "Gruffy"
           latitude: 45.78897
           longitude: 6.05648
-        -
-          name: "Haute-Savoie"
-          latitude: 46.06143
-          longitude: 6.45374
         -
           name: "La Balme-de-Sillingy"
           latitude: 45.9689
@@ -17813,6 +17789,10 @@
           latitude: 45.84098
           longitude: 6.21374
         -
+          name: "Talloires-Montmin"
+          latitude: 45.83934218
+          longitude: 6.21489815
+        -
           name: "Taninges"
           latitude: 46.10883
           longitude: 6.59231
@@ -17837,17 +17817,17 @@
           latitude: 46.11106
           longitude: 5.97037
         -
+          name: "Vallières"
+          latitude: 45.90043
+          longitude: 5.93863
+        -
           name: "Vallières-sur-Fier"
           latitude: 45.9151
           longitude: 5.9144
         -
-          name: "Veigy"
+          name: "Veigy-Foncenex"
           latitude: 46.26787
           longitude: 6.26304
-        -
-          name: "Veigy-Foncenex"
-          latitude: 46.27
-          longitude: 6.2692
         -
           name: "Versonnex"
           latitude: 45.92914
@@ -17978,10 +17958,6 @@
           name: "Feytiat"
           latitude: 45.80905
           longitude: 1.33033
-        -
-          name: "Haute-Vienne"
-          latitude: 45.88341
-          longitude: 1.21781
         -
           name: "Isle"
           latitude: 45.80272
@@ -18143,6 +18119,10 @@
           latitude: 45.75528
           longitude: 1.27563
         -
+          name: "Val-d'Oire-et-Gartempe"
+          latitude: 46.23409503
+          longitude: 0.90614568
+        -
           name: "Verneuil-sur-Vienne"
           latitude: 45.85524
           longitude: 1.10133
@@ -18184,10 +18164,6 @@
           name: "Guillestre"
           latitude: 44.6595
           longitude: 6.64948
-        -
-          name: "Hautes-Alpes"
-          latitude: 44.68055
-          longitude: 6.28969
         -
           name: "L'Argentière-la-Bessée"
           latitude: 44.7835
@@ -18286,10 +18262,6 @@
           name: "Cauterets"
           latitude: 42.88333
           longitude: -0.11667
-        -
-          name: "Département des Hautes-Pyrénées"
-          latitude: 43.03686
-          longitude: 0.18632
         -
           name: "Gerde"
           latitude: 43.05567
@@ -18475,10 +18447,6 @@
           name: "Gennevilliers"
           latitude: 48.93333
           longitude: 2.3
-        -
-          name: "Hauts-de-Seine"
-          latitude: 48.85
-          longitude: 2.19293
         -
           name: "Issy-les-Moulineaux"
           latitude: 48.82104
@@ -18710,10 +18678,6 @@
           latitude: 43.37524
           longitude: 3.01196
         -
-          name: "Département de l'Hérault"
-          latitude: 43.66667
-          longitude: 3.5
-        -
           name: "Entre-Vignes"
           latitude: 43.7193
           longitude: 4.081
@@ -18858,13 +18822,9 @@
           latitude: 43.36895
           longitude: 3.15643
         -
-          name: "Margon"
-          latitude: 48.33568
-          longitude: 0.83454
-        -
           name: "Marseillan"
-          latitude: 43.35618
-          longitude: 3.52795
+          latitude: 43.35592483
+          longitude: 3.52752927
         -
           name: "Marsillargues"
           latitude: 43.66424
@@ -18997,10 +18957,6 @@
           name: "Restinclières"
           latitude: 43.72252
           longitude: 4.03476
-        -
-          name: "Rouet"
-          latitude: 43.27808
-          longitude: 5.39158
         -
           name: "Roujan"
           latitude: 43.50489
@@ -19163,8 +19119,8 @@
           longitude: 4.13658
         -
           name: "Villeveyrac"
-          latitude: 43.50095
-          longitude: 3.60723
+          latitude: 43.49898362
+          longitude: 3.6065281
     -
       name: "Île-de-France"
       native: "Île-de-France"
@@ -19320,8 +19276,8 @@
           longitude: -1.67114
         -
           name: "Chavagne"
-          latitude: 48.05438
-          longitude: -1.78571
+          latitude: 48.05233943
+          longitude: -1.78902146
         -
           name: "Cherrueix"
           latitude: 48.60629
@@ -19351,13 +19307,9 @@
           latitude: 47.93333
           longitude: -1.66667
         -
-          name: "Département d'Ille-et-Vilaine"
-          latitude: 48.16667
-          longitude: -1.5
-        -
           name: "Dinard"
-          latitude: 48.63143
-          longitude: -2.06144
+          latitude: 48.63160241
+          longitude: -2.05479521
         -
           name: "Dingé"
           latitude: 48.35702
@@ -19583,6 +19535,10 @@
           latitude: 48.28247
           longitude: -1.11866
         -
+          name: "Luitré-Dompierre"
+          latitude: 48.28454034
+          longitude: -1.11703908
+        -
           name: "Maen Roch"
           latitude: 48.3975
           longitude: -1.3484
@@ -19666,6 +19622,10 @@
           name: "Orgères"
           latitude: 47.99886
           longitude: -1.66781
+        -
+          name: "Ossé"
+          latitude: 48.05542
+          longitude: -1.45029
         -
           name: "Pacé"
           latitude: 48.14848
@@ -19875,13 +19835,9 @@
           latitude: 48.32805
           longitude: -1.4259
         -
-          name: "Saint-Père"
+          name: "Saint-Père-Marc-en-Poulet"
           latitude: 48.58727
           longitude: -1.92413
-        -
-          name: "Saint-Père-Marc-en-Poulet"
-          latitude: 48.5852
-          longitude: -1.9281
         -
           name: "Saint-Pierre-de-Plesguen"
           latitude: 48.44638
@@ -20017,6 +19973,10 @@
           latitude: 46.43382
           longitude: 1.29889
         -
+          name: "Chantôme"
+          latitude: 46.41067
+          longitude: 1.5559
+        -
           name: "Châteauroux"
           latitude: 46.81248
           longitude: 1.69362
@@ -20037,10 +19997,6 @@
           latitude: 46.82934
           longitude: 1.70428
         -
-          name: "Département de l'Indre"
-          latitude: 46.83333
-          longitude: 1.66667
-        -
           name: "Écueillé"
           latitude: 47.08462
           longitude: 1.34668
@@ -20048,10 +20004,6 @@
           name: "Éguzon-Chantôme"
           latitude: 46.45
           longitude: 1.58333
-        -
-          name: "Fougerolles"
-          latitude: 47.88542
-          longitude: 6.40454
         -
           name: "Issoudun"
           latitude: 46.94848
@@ -20219,6 +20171,10 @@
           latitude: 47.56948
           longitude: 0.67017
         -
+          name: "Beaumont-Louestault"
+          latitude: 47.56987422
+          longitude: 0.67068671
+        -
           name: "Bléré"
           latitude: 47.32738
           longitude: 0.99186
@@ -20290,10 +20246,6 @@
           name: "Cormery"
           latitude: 47.26812
           longitude: 0.83583
-        -
-          name: "Département d'Indre-et-Loire"
-          latitude: 47.25
-          longitude: 0.75
         -
           name: "Descartes"
           latitude: 46.96667
@@ -20547,6 +20499,10 @@
           latitude: 47.21337
           longitude: 0.83479
         -
+          name: "Tauxigny-Saint-Bauld"
+          latitude: 47.21539657
+          longitude: 0.83463071
+        -
           name: "Thilouze"
           latitude: 47.22415
           longitude: 0.57963
@@ -20796,10 +20752,6 @@
           name: "Curtin"
           latitude: 45.64353
           longitude: 5.48982
-        -
-          name: "Département de l'Isère"
-          latitude: 45.16667
-          longitude: 5.83333
         -
           name: "Diémoz"
           latitude: 45.59099
@@ -21077,13 +21029,9 @@
           latitude: 45.03626
           longitude: 6.13141
         -
-          name: "Montalieu"
+          name: "Montalieu-Vercieu"
           latitude: 45.81245
           longitude: 5.40221
-        -
-          name: "Montalieu-Vercieu"
-          latitude: 45.8143
-          longitude: 5.4036
         -
           name: "Montbonnot-Saint-Martin"
           latitude: 45.22537
@@ -21137,7 +21085,7 @@
           latitude: 45.43588
           longitude: 6.01782
         -
-          name: "Porcieu"
+          name: "Porcieu-Amblagnieu"
           latitude: 45.83416
           longitude: 5.40168
         -
@@ -21173,13 +21121,9 @@
           latitude: 45.25851
           longitude: 5.24502
         -
-          name: "Ruy"
+          name: "Ruy-Montceau"
           latitude: 45.5864
           longitude: 5.32143
-        -
-          name: "Ruy-Montceau"
-          latitude: 45.5881
-          longitude: 5.3482
         -
           name: "Sablons"
           latitude: 45.32104
@@ -21232,10 +21176,6 @@
           name: "Saint-Étienne-de-Saint-Geoirs"
           latitude: 45.33909
           longitude: 5.3465
-        -
-          name: "Saint-Genix-sur-Guiers"
-          latitude: 45.59864
-          longitude: 5.63559
         -
           name: "Saint-Geoire-en-Valdaine"
           latitude: 45.45668
@@ -21413,13 +21353,9 @@
           latitude: 45.63964
           longitude: 5.5084
         -
-          name: "Tignieu"
+          name: "Tignieu-Jameyzieu"
           latitude: 45.75164
           longitude: 5.18911
-        -
-          name: "Tignieu-Jameyzieu"
-          latitude: 45.7321
-          longitude: 5.183
         -
           name: "Trept"
           latitude: 45.68742
@@ -21428,6 +21364,10 @@
           name: "Tullins"
           latitude: 45.30239
           longitude: 5.49077
+        -
+          name: "Val-de-Virieu"
+          latitude: 45.48539028
+          longitude: 5.47649796
         -
           name: "Valencin"
           latitude: 45.61109
@@ -21460,10 +21400,6 @@
           name: "Vézeronce-Curtin"
           latitude: 45.6534
           longitude: 5.469
-        -
-          name: "Vienne"
-          latitude: 46.53528
-          longitude: 0.45201
         -
           name: "Vif"
           latitude: 45.05654
@@ -21603,10 +21539,6 @@
           latitude: 46.5165
           longitude: 6.0002
         -
-          name: "Jura"
-          latitude: 46.73431
-          longitude: 5.72349
-        -
           name: "Lavans-lès-Saint-Claude"
           latitude: 46.38484
           longitude: 5.78172
@@ -21710,8 +21642,8 @@
       cities:
         -
           name: "Saint-Leu"
-          latitude: 46.7306
-          longitude: 4.50083
+          latitude: -21.16638889
+          longitude: 55.28694444
     -
       name: "Landes"
       native: "Landes"
@@ -22109,9 +22041,9 @@
           latitude: 47.52576
           longitude: 1.24661
         -
-          name: "Cloyes-sur-le-Loir"
-          latitude: 47.99726
-          longitude: 1.23711
+          name: "Contres"
+          latitude: 47.41754
+          longitude: 1.42849
         -
           name: "Cormeray"
           latitude: 47.49195
@@ -22120,10 +22052,6 @@
           name: "Cour-Cheverny"
           latitude: 47.51033
           longitude: 1.45583
-        -
-          name: "Département du Loir-et-Cher"
-          latitude: 47.5
-          longitude: 1.5
         -
           name: "Dhuizon"
           latitude: 47.58723
@@ -22168,10 +22096,6 @@
           name: "Le Controis-en-Sologne"
           latitude: 47.4327
           longitude: 1.3851
-        -
-          name: "Les Essarts"
-          latitude: 46.7744
-          longitude: -1.22834
         -
           name: "Les Montils"
           latitude: 47.49499
@@ -22248,6 +22172,10 @@
           name: "Oucques"
           latitude: 47.82252
           longitude: 1.29383
+        -
+          name: "Oucques La Nouvelle"
+          latitude: 47.82316071
+          longitude: 1.29361213
         -
           name: "Ouzouer-le-Marché"
           latitude: 47.91055
@@ -22391,8 +22319,8 @@
       iso3166_2: "FR-42"
       type: "metropolitan department"
       type_es: "departamento metropolitano"
-      latitude: 47.6150731
-      longitude: -0.9784391
+      latitude: 45.75388889
+      longitude: 4.22472222
       cities:
         -
           name: "Ambierle"
@@ -22430,10 +22358,6 @@
           name: "Bourg-Argental"
           latitude: 45.29899
           longitude: 4.5683
-        -
-          name: "Bourg-de-Thizy"
-          latitude: 46.03371
-          longitude: 4.29904
         -
           name: "Briennon"
           latitude: 46.15127
@@ -22487,10 +22411,6 @@
           latitude: 45.996
           longitude: 4.0569
         -
-          name: "Cours-la-Ville"
-          latitude: 46.1
-          longitude: 4.31667
-        -
           name: "Coutouvre"
           latitude: 46.07303
           longitude: 4.20535
@@ -22498,10 +22418,6 @@
           name: "Cuzieu"
           latitude: 45.60764
           longitude: 4.25761
-        -
-          name: "Département de la Loire"
-          latitude: 45.47169
-          longitude: 4.43298
         -
           name: "Farnay"
           latitude: 45.49622
@@ -22618,10 +22534,6 @@
           name: "Panissières"
           latitude: 45.79185
           longitude: 4.34163
-        -
-          name: "Parigny"
-          latitude: 48.5945
-          longitude: -1.07925
         -
           name: "Pélussin"
           latitude: 45.41951
@@ -22921,10 +22833,6 @@
           latitude: 47.17762
           longitude: -1.62143
         -
-          name: "Bourg de Joué-sur-Erdre"
-          latitude: 47.49596
-          longitude: -1.42047
-        -
           name: "Bourgneuf-en-Retz"
           latitude: 47.04122
           longitude: -1.95019
@@ -22936,10 +22844,6 @@
           name: "Bouvron"
           latitude: 47.41726
           longitude: -1.84679
-        -
-          name: "Bouzillé"
-          latitude: 47.3375
-          longitude: -1.11143
         -
           name: "Brains"
           latitude: 47.1685
@@ -22956,10 +22860,6 @@
           name: "Casson"
           latitude: 47.38761
           longitude: -1.55654
-        -
-          name: "Champtoceaux"
-          latitude: 47.33476
-          longitude: -1.26131
         -
           name: "Château-Thébaud"
           latitude: 47.1169
@@ -23013,13 +22913,9 @@
           latitude: 47.41119
           longitude: -2.16952
         -
-          name: "Cugand"
-          latitude: 47.06318
-          longitude: -1.2527
-        -
           name: "Derval"
-          latitude: 47.66724
-          longitude: -1.6699
+          latitude: 47.66805327
+          longitude: -1.67230207
         -
           name: "Divatte-sur-Loire"
           latitude: 47.2789
@@ -23028,10 +22924,6 @@
           name: "Donges"
           latitude: 47.31824
           longitude: -2.07538
-        -
-          name: "Drain"
-          latitude: 47.33655
-          longitude: -1.20773
         -
           name: "Drefféac"
           latitude: 47.47464
@@ -23060,10 +22952,6 @@
           name: "Geneston"
           latitude: 47.05639
           longitude: -1.51139
-        -
-          name: "Gesté"
-          latitude: 47.18179
-          longitude: -1.10917
         -
           name: "Gétigné"
           latitude: 47.0765
@@ -23114,8 +23002,8 @@
           longitude: -1.61438
         -
           name: "Joué-sur-Erdre"
-          latitude: 47.5084
-          longitude: -1.4312
+          latitude: 47.49596
+          longitude: -1.42047
         -
           name: "La Baule-Escoublac"
           latitude: 47.29221
@@ -23140,10 +23028,6 @@
           name: "La Chapelle-Launay"
           latitude: 47.37226
           longitude: -1.97071
-        -
-          name: "La Chapelle-Saint-Florent"
-          latitude: 47.33393
-          longitude: -1.05631
         -
           name: "La Chapelle-sur-Erdre"
           latitude: 47.29583
@@ -23193,14 +23077,6 @@
           latitude: 47.34686
           longitude: -2.50734
         -
-          name: "La Varenne"
-          latitude: 47.31107
-          longitude: -1.31976
-        -
-          name: "Landemont"
-          latitude: 47.26536
-          longitude: -1.23989
-        -
           name: "Le Bignon"
           latitude: 47.09722
           longitude: -1.49167
@@ -23212,10 +23088,6 @@
           name: "Le Croisic"
           latitude: 47.29189
           longitude: -2.5138
-        -
-          name: "Le Fuilet"
-          latitude: 47.28345
-          longitude: -1.1131
         -
           name: "Le Gâvre"
           latitude: 47.52131
@@ -23264,14 +23136,6 @@
           name: "Ligné"
           latitude: 47.41096
           longitude: -1.37726
-        -
-          name: "Liré"
-          latitude: 47.34322
-          longitude: -1.16536
-        -
-          name: "Loire-Atlantique"
-          latitude: 47.32863
-          longitude: -1.65764
         -
           name: "Loireauxence"
           latitude: 47.4352
@@ -23465,10 +23329,6 @@
           latitude: 47.0175
           longitude: -1.5526
         -
-          name: "Saint-Crespin-sur-Moine"
-          latitude: 47.09968
-          longitude: -1.18651
-        -
           name: "Saint-Étienne-de-Mer-Morte"
           latitude: 46.92848
           longitude: -1.74272
@@ -23481,17 +23341,9 @@
           latitude: 47.14255
           longitude: -1.41714
         -
-          name: "Saint-Florent-le-Vieil"
-          latitude: 47.36069
-          longitude: -1.01515
-        -
           name: "Saint-Géréon"
           latitude: 47.36774
           longitude: -1.20262
-        -
-          name: "Saint-Germain-sur-Moine"
-          latitude: 47.11746
-          longitude: -1.12223
         -
           name: "Saint-Gildas-des-Bois"
           latitude: 47.51622
@@ -23513,10 +23365,6 @@
           latitude: 47.06222
           longitude: -1.30778
         -
-          name: "Saint-Hilaire-de-Loulay"
-          latitude: 47.0019
-          longitude: -1.33079
-        -
           name: "Saint-Jean-de-Boiseau"
           latitude: 47.19315
           longitude: -1.7234
@@ -23528,10 +23376,6 @@
           name: "Saint-Julien-de-Concelles"
           latitude: 47.25285
           longitude: -1.38428
-        -
-          name: "Saint-Laurent-des-Autels"
-          latitude: 47.28524
-          longitude: -1.18881
         -
           name: "Saint-Léger-les-Vignes"
           latitude: 47.13587
@@ -23648,10 +23492,6 @@
           name: "Thouaré-sur-Loire"
           latitude: 47.26893
           longitude: -1.43834
-        -
-          name: "Tillières"
-          latitude: 47.14397
-          longitude: -1.16334
         -
           name: "Touvois"
           latitude: 46.90208
@@ -23771,6 +23611,10 @@
           latitude: 47.82856
           longitude: 2.36644
         -
+          name: "Bray-Saint-Aignan"
+          latitude: 47.82860547
+          longitude: 2.36533522
+        -
           name: "Briare"
           latitude: 47.63343
           longitude: 2.7438
@@ -23875,6 +23719,14 @@
           latitude: 48.14253
           longitude: 2.76775
         -
+          name: "Douchy"
+          latitude: 47.94282
+          longitude: 3.05392
+        -
+          name: "Douchy-Montcorbon"
+          latitude: 47.94351248
+          longitude: 3.05065694
+        -
           name: "Dry"
           latitude: 47.79612
           longitude: 1.7133
@@ -23951,10 +23803,6 @@
           latitude: 47.68419
           longitude: 1.78153
         -
-          name: "Loiret"
-          latitude: 47.93598
-          longitude: 2.30173
-        -
           name: "Lorris"
           latitude: 47.8895
           longitude: 2.51478
@@ -23962,6 +23810,10 @@
           name: "Loury"
           latitude: 47.99944
           longitude: 2.08474
+        -
+          name: "Malesherbes"
+          latitude: 48.29566
+          longitude: 2.40935
         -
           name: "Marcilly-en-Villette"
           latitude: 47.76505
@@ -24056,8 +23908,8 @@
           longitude: 2.59743
         -
           name: "Puiseaux"
-          latitude: 48.09234
-          longitude: 2.05967
+          latitude: 48.20527778
+          longitude: 2.47111111
         -
           name: "Quiers-sur-Bézonde"
           latitude: 47.99615
@@ -24237,13 +24089,13 @@
           latitude: 44.33929
           longitude: 1.54501
         -
+          name: "Le Vigan"
+          latitude: 44.74075
+          longitude: 1.43963
+        -
           name: "Leyme"
           latitude: 44.78622
           longitude: 1.89897
-        -
-          name: "Lot"
-          latitude: 44.62703
-          longitude: 1.63461
         -
           name: "Luzech"
           latitude: 44.47818
@@ -24257,9 +24109,9 @@
           latitude: 44.33838
           longitude: 1.2085
         -
-          name: "Montredon"
-          latitude: 43.24016
-          longitude: 5.36629
+          name: "Montcuq-en-Quercy-Blanc"
+          latitude: 44.33846259
+          longitude: 1.20977568
         -
           name: "Pradines"
           latitude: 44.48341
@@ -24370,10 +24222,6 @@
           name: "Damazan"
           latitude: 44.29068
           longitude: 0.27694
-        -
-          name: "Département du Lot-et-Garonne"
-          latitude: 44.33333
-          longitude: 0.5
         -
           name: "Duras"
           latitude: 44.67618
@@ -24530,64 +24378,64 @@
       cities:
         -
           name: "Albaret-le-Comtal"
-          latitude: 44.8640883
-          longitude: 3.0623637
+          latitude: 44.875
+          longitude: 3.12722222
         -
           name: "Albaret-Sainte-Marie"
           latitude: 44.8804043
           longitude: 3.1713147
         -
           name: "Allenc"
-          latitude: 44.5499374
-          longitude: 3.5955525
+          latitude: 44.54111111
+          longitude: 3.66111111
         -
           name: "Altier"
-          latitude: 44.4569416
-          longitude: 3.7736638
+          latitude: 44.47416667
+          longitude: 3.86138889
         -
           name: "Antrenas"
-          latitude: 44.5893264
-          longitude: 3.172149
+          latitude: 44.58166667
+          longitude: 3.265
         -
           name: "Arzenc-d'Apcher"
           latitude: 44.8447881
           longitude: 3.0718303
         -
           name: "Arzenc-de-Randon"
-          latitude: 44.6597162
-          longitude: 3.4434994
+          latitude: 44.66194444
+          longitude: 3.63194444
         -
           name: "Aumont-Aubrac"
           latitude: 44.72205
           longitude: 3.28466
         -
           name: "Auroux"
-          latitude: 44.7609353
-          longitude: 3.6386695
+          latitude: 44.75277778
+          longitude: 3.72722222
         -
           name: "Badaroux"
-          latitude: 44.5475808
-          longitude: 3.4788545
+          latitude: 44.53666667
+          longitude: 3.55
         -
           name: "Balsièges"
-          latitude: 44.4769661
-          longitude: 3.3613262
+          latitude: 44.48055556
+          longitude: 3.45777778
         -
           name: "Banassac-Canilhac"
           latitude: 44.4295791
           longitude: 3.0870826
         -
           name: "Barjac"
-          latitude: 44.5230376
-          longitude: 3.3214663
+          latitude: 44.50444444
+          longitude: 3.41055556
         -
           name: "Barre-des-Cévennes"
           latitude: 44.2550374
           longitude: 3.5923714
         -
           name: "Bassurels"
-          latitude: 44.1626561
-          longitude: 3.5191125
+          latitude: 44.17916667
+          longitude: 3.625
         -
           name: "Bédouès-Cocurès"
           latitude: 44.3478537
@@ -24598,8 +24446,8 @@
           longitude: 3.5456975
         -
           name: "Blavignac"
-          latitude: 44.8683545
-          longitude: 3.20534
+          latitude: 44.88555556
+          longitude: 3.28666667
         -
           name: "Bourgs sur Colagne"
           latitude: 44.5321787
@@ -24610,16 +24458,16 @@
           longitude: 3.4920491
         -
           name: "Brion"
-          latitude: 44.7458054
-          longitude: 2.9956779
+          latitude: 44.75444444
+          longitude: 3.07083333
         -
-          name: "Cans-et-Cévennes"
+          name: "Cans et Cévennes"
           latitude: 44.2832539
           longitude: 3.4798333
         -
           name: "Cassagnas"
-          latitude: 44.2802494
-          longitude: 3.646878
+          latitude: 44.27083333
+          longitude: 3.74638889
         -
           name: "Chadenet"
           latitude: 44.5080919
@@ -24630,36 +24478,40 @@
           longitude: 3.34327
         -
           name: "Chastanier"
-          latitude: 44.7246209
-          longitude: 3.6685503
+          latitude: 44.72527778
+          longitude: 3.75472222
         -
           name: "Chastel-Nouvel"
-          latitude: 44.566948
-          longitude: 3.4081679
+          latitude: 44.55916667
+          longitude: 3.50166667
         -
           name: "Châteauneuf-de-Randon"
-          latitude: 44.6478783
-          longitude: 3.6055101
+          latitude: 44.64055556
+          longitude: 3.67527778
         -
           name: "Chauchailles"
-          latitude: 44.7967454
-          longitude: 2.9930542
+          latitude: 44.79527778
+          longitude: 3.08333333
         -
           name: "Chaudeyrac"
-          latitude: 44.6439955
-          longitude: 3.6688031
+          latitude: 44.65944444
+          longitude: 3.75638889
         -
           name: "Chaulhac"
           latitude: 44.9195469
           longitude: 3.2256003
         -
           name: "Cheylard-l'Évêque"
-          latitude: 44.6389202
-          longitude: 3.7273376
+          latitude: 44.64777778
+          longitude: 3.80277778
+        -
+          name: "Chirac"
+          latitude: 44.52289
+          longitude: 3.26652
         -
           name: "Cubières"
-          latitude: 44.4717855
-          longitude: 3.7082963
+          latitude: 44.47305556
+          longitude: 3.7725
         -
           name: "Cubiérettes"
           latitude: 44.4448399
@@ -24669,13 +24521,9 @@
           latitude: 44.4898907
           longitude: 3.3410792
         -
-          name: "Département de la Lozère"
-          latitude: 44.5
-          longitude: 3.5
-        -
           name: "Esclanèdes"
-          latitude: 44.4842372
-          longitude: 3.2883877
+          latitude: 44.48166667
+          longitude: 3.36138889
         -
           name: "Florac"
           latitude: 44.32632
@@ -24686,108 +24534,104 @@
           longitude: 3.4623464
         -
           name: "Fontans"
-          latitude: 44.7433563
-          longitude: 3.2972616
+          latitude: 44.73888889
+          longitude: 3.38666667
         -
           name: "Fournels"
-          latitude: 44.8099032
-          longitude: 3.0471933
+          latitude: 44.81638889
+          longitude: 3.12083333
         -
           name: "Fraissinet-de-Fourques"
-          latitude: 44.2069672
-          longitude: 3.4539663
+          latitude: 44.21527778
+          longitude: 3.53888889
         -
           name: "Gabriac"
-          latitude: 44.4635405
-          longitude: 2.7239118
+          latitude: 44.1775
+          longitude: 3.72333333
         -
           name: "Gabrias"
-          latitude: 44.5521559
-          longitude: 3.302551
+          latitude: 44.5375
+          longitude: 3.36944444
         -
           name: "Gatuzières"
-          latitude: 44.1876477
-          longitude: 3.3434661
+          latitude: 44.19861111
+          longitude: 3.48972222
         -
           name: "Gorges du Tarn Causses"
           latitude: 44.3630174
           longitude: 3.128437
         -
           name: "Grandrieu"
-          latitude: 44.7746575
-          longitude: 3.4755226
+          latitude: 44.78444444
+          longitude: 3.63305556
         -
           name: "Grandvals"
-          latitude: 44.7332354
-          longitude: 2.9729281
+          latitude: 44.73972222
+          longitude: 3.03694444
         -
           name: "Grèzes"
-          latitude: 44.9122983
-          longitude: 3.3854446
+          latitude: 44.51305556
+          longitude: 3.33861111
         -
           name: "Hures-la-Parade"
-          latitude: 44.247764
-          longitude: 3.2206352
+          latitude: 44.24472222
+          longitude: 3.3525
         -
           name: "Ispagnac"
-          latitude: 44.4007628
-          longitude: 3.3670403
+          latitude: 44.37055556
+          longitude: 3.53583333
         -
           name: "Julianges"
-          latitude: 44.9367325
-          longitude: 3.2389263
+          latitude: 44.93
+          longitude: 3.30888889
         -
           name: "La Bastide-Puylaurent"
-          latitude: 44.5661896
-          longitude: 3.8059254
+          latitude: 44.5925
+          longitude: 3.90527778
         -
           name: "La Canourgue"
           latitude: 44.43133
           longitude: 3.21584
         -
           name: "La Fage-Montivernoux"
-          latitude: 44.7503819
-          longitude: 3.066173
+          latitude: 44.75805556
+          longitude: 3.1525
         -
           name: "La Fage-Saint-Julien"
           latitude: 44.8007516
           longitude: 3.1295301
         -
           name: "La Malène"
-          latitude: 44.3072688
-          longitude: 3.2341898
-        -
-          name: "La Panouse"
-          latitude: 43.25576
-          longitude: 5.42963
+          latitude: 44.3025
+          longitude: 3.32027778
         -
           name: "La Tieule"
-          latitude: 44.3827302
-          longitude: 3.0868824
+          latitude: 44.38388889
+          longitude: 3.15638889
         -
           name: "Lachamp-Ribennes"
           latitude: 44.627379
           longitude: 3.2204505
         -
           name: "Lajo"
-          latitude: 44.8262663
-          longitude: 3.3544586
+          latitude: 44.8375
+          longitude: 3.42666667
         -
           name: "Langogne"
           latitude: 44.72726
           longitude: 3.85539
         -
           name: "Lanuéjols"
-          latitude: 44.1239061
-          longitude: 3.2118929
+          latitude: 44.50083333
+          longitude: 3.57222222
         -
           name: "Laubert"
-          latitude: 44.5955702
-          longitude: 3.5611743
+          latitude: 44.58555556
+          longitude: 3.64027778
         -
           name: "Laval-du-Tarn"
-          latitude: 44.3761577
-          longitude: 3.2688773
+          latitude: 44.35416667
+          longitude: 3.35333333
         -
           name: "Le Born"
           latitude: 44.5873929
@@ -24798,8 +24642,8 @@
           longitude: 3.1376033
         -
           name: "Le Collet-de-Dèze"
-          latitude: 44.2584316
-          longitude: 3.8386625
+          latitude: 44.24555556
+          longitude: 3.92333333
         -
           name: "Le Malzieu-Forain"
           latitude: 44.8714666
@@ -24810,56 +24654,56 @@
           longitude: 3.33302
         -
           name: "Le Pompidou"
-          latitude: 44.2068761
-          longitude: 3.5813429
+          latitude: 44.19527778
+          longitude: 3.65444444
         -
           name: "Le Rozier"
           latitude: 44.197151
           longitude: 3.1761931
         -
           name: "Les Bessons"
-          latitude: 44.7746496
-          longitude: 3.1537261
+          latitude: 44.7725
+          longitude: 3.25333333
         -
           name: "Les Bondons"
-          latitude: 44.3992028
-          longitude: 3.5541215
+          latitude: 44.38611111
+          longitude: 3.61916667
         -
           name: "Les Hermaux"
           latitude: 44.5182214
           longitude: 3.0900787
         -
           name: "Les Laubies"
-          latitude: 44.700096
-          longitude: 3.3638272
+          latitude: 44.68583333
+          longitude: 3.42944444
         -
           name: "Les Monts-Verts"
-          latitude: 44.8481645
-          longitude: 3.136082
+          latitude: 44.85777778
+          longitude: 3.20527778
         -
           name: "Les Salces"
-          latitude: 44.5566808
-          longitude: 2.967152
+          latitude: 44.53388889
+          longitude: 3.16194444
         -
           name: "Les Salelles"
-          latitude: 44.4839754
-          longitude: 3.1941334
+          latitude: 44.48138889
+          longitude: 3.27944444
         -
           name: "Luc"
-          latitude: 44.6420202
-          longitude: 3.7839799
+          latitude: 44.65027778
+          longitude: 3.89083333
         -
           name: "Marchastel"
-          latitude: 44.642091
-          longitude: 3.0254205
+          latitude: 44.65111111
+          longitude: 3.10694444
         -
           name: "Marvejols"
           latitude: 44.55378
           longitude: 3.29137
         -
           name: "Mas-Saint-Chély"
-          latitude: 44.3142822
-          longitude: 3.2453164
+          latitude: 44.30888889
+          longitude: 3.39611111
         -
           name: "Massegros Causses Gorges"
           latitude: 44.307887
@@ -24874,20 +24718,20 @@
           longitude: 3.43083
         -
           name: "Moissac-Vallée-Française"
-          latitude: 44.1586478
-          longitude: 3.7098141
+          latitude: 44.16305556
+          longitude: 3.78444444
         -
           name: "Molezon"
-          latitude: 44.2150965
-          longitude: 3.6087998
+          latitude: 44.20833333
+          longitude: 3.68138889
         -
           name: "Mont Lozère et Goulet"
           latitude: 44.5094294
           longitude: 3.4205906
         -
           name: "Montbel"
-          latitude: 44.5991136
-          longitude: 3.5537458
+          latitude: 44.59194444
+          longitude: 3.71555556
         -
           name: "Montrodat"
           latitude: 44.55038
@@ -24898,42 +24742,42 @@
           longitude: 3.3117705
         -
           name: "Nasbinals"
-          latitude: 44.6459145
-          longitude: 2.8817141
+          latitude: 44.66222222
+          longitude: 3.04638889
         -
           name: "Naussac-Fontanes"
           latitude: 44.7637242
           longitude: 3.7163344
         -
           name: "Noalhac"
-          latitude: 44.8007688
-          longitude: 3.0421941
+          latitude: 44.81138889
+          longitude: 3.10666667
         -
           name: "Palhers"
           latitude: 44.5159694
           longitude: 3.2680039
         -
           name: "Paulhac-en-Margeride"
-          latitude: 44.9466756
-          longitude: 3.30312
+          latitude: 44.94694444
+          longitude: 3.38055556
         -
           name: "Pelouse"
-          latitude: 44.5770103
-          longitude: 3.5272365
+          latitude: 44.56861111
+          longitude: 3.61666667
         -
           name: "Peyre en Aubrac"
           latitude: 44.6922001
           longitude: 3.1085055
         -
           name: "Pied-de-Borne"
-          latitude: 44.4838478
-          longitude: 3.8862521
+          latitude: 44.47555556
+          longitude: 3.98472222
         -
           name: "Pierrefiche"
-          latitude: 44.6828499
-          longitude: 3.6520972
+          latitude: 44.69055556
+          longitude: 3.73333333
         -
-          name: "Pont-de-Montvert-Sud-Mont-Lozère"
+          name: "Pont de Montvert - Sud Mont Lozère"
           latitude: 44.3678989
           longitude: 3.4487345
         -
@@ -24942,8 +24786,8 @@
           longitude: 3.8088147
         -
           name: "Prévenchères"
-          latitude: 44.514245
-          longitude: 3.7474175
+          latitude: 44.52138889
+          longitude: 3.90972222
         -
           name: "Prinsuéjols-Malbouzon"
           latitude: 44.6785835
@@ -24954,24 +24798,28 @@
           longitude: 3.2882379
         -
           name: "Recoules-d'Aubrac"
-          latitude: 44.6858347
-          longitude: 2.8719678
+          latitude: 44.69194444
+          longitude: 3.02388889
         -
           name: "Recoules-de-Fumas"
           latitude: 44.6326531
           longitude: 3.2888217
         -
           name: "Rimeize"
-          latitude: 44.762572
-          longitude: 3.237125
+          latitude: 44.765
+          longitude: 3.32388889
         -
           name: "Rocles"
-          latitude: 44.5708709
-          longitude: 4.1263173
+          latitude: 44.71361111
+          longitude: 3.78277778
         -
           name: "Rousses"
-          latitude: 44.194132
-          longitude: 3.4874347
+          latitude: 44.20583333
+          longitude: 3.58722222
+        -
+          name: "Saint Bonnet-Laval"
+          latitude: 44.8103908
+          longitude: 3.545154
         -
           name: "Saint-Alban-sur-Limagnole"
           latitude: 44.781
@@ -24982,36 +24830,32 @@
           longitude: 3.903458
         -
           name: "Saint-André-de-Lancize"
-          latitude: 44.2738744
-          longitude: 3.7168656
+          latitude: 44.25805556
+          longitude: 3.81027778
         -
           name: "Saint-Bauzile"
-          latitude: 44.4701363
-          longitude: 3.414685
+          latitude: 44.48194444
+          longitude: 3.50222222
         -
           name: "Saint-Bonnet-de-Chirac"
-          latitude: 44.5020884
-          longitude: 3.1923068
-        -
-          name: "Saint-Bonnet-Laval"
-          latitude: 44.8103908
-          longitude: 3.545154
+          latitude: 44.50833333
+          longitude: 3.27888889
         -
           name: "Saint-Chély-d'Apcher"
-          latitude: 44.8143618
-          longitude: 3.1961044
+          latitude: 44.80305556
+          longitude: 3.27583333
         -
           name: "Saint-Denis-en-Margeride"
-          latitude: 44.7376114
-          longitude: 3.3071973
+          latitude: 44.73555556
+          longitude: 3.47166667
         -
           name: "Saint-Étienne-du-Valdonnez"
-          latitude: 44.4447526
-          longitude: 3.416601
+          latitude: 44.45555556
+          longitude: 3.56277778
         -
           name: "Saint-Étienne-Vallée-Française"
-          latitude: 44.1735228
-          longitude: 3.6847308
+          latitude: 44.16666667
+          longitude: 3.84194444
         -
           name: "Saint-Flour-de-Mercoire"
           latitude: 44.6823405
@@ -25022,28 +24866,28 @@
           longitude: 3.683095
         -
           name: "Saint-Gal"
-          latitude: 44.6677865
-          longitude: 3.3339821
+          latitude: 44.66888889
+          longitude: 3.425
         -
           name: "Saint-Germain-de-Calberte"
-          latitude: 44.2261703
-          longitude: 3.6572048
+          latitude: 44.21777778
+          longitude: 3.80944444
         -
           name: "Saint-Germain-du-Teil"
-          latitude: 44.4840999
-          longitude: 3.0928092
+          latitude: 44.47805556
+          longitude: 3.17222222
         -
           name: "Saint-Hilaire-de-Lavit"
           latitude: 44.2520783
           longitude: 3.8140123
         -
           name: "Saint-Jean-la-Fouillouse"
-          latitude: 44.7052338
-          longitude: 3.6101621
+          latitude: 44.70083333
+          longitude: 3.69138889
         -
           name: "Saint-Juéry"
-          latitude: 43.9353253
-          longitude: 2.1466051
+          latitude: 44.8275
+          longitude: 3.08583333
         -
           name: "Saint-Julien-des-Points"
           latitude: 44.2594623
@@ -25058,24 +24902,24 @@
           longitude: 3.0819803
         -
           name: "Saint-Léger-de-Peyre"
-          latitude: 44.6048041
-          longitude: 3.2237054
+          latitude: 44.59444444
+          longitude: 3.30138889
         -
           name: "Saint-Léger-du-Malzieu"
-          latitude: 44.897685
-          longitude: 3.2320258
+          latitude: 44.88805556
+          longitude: 3.30972222
         -
           name: "Saint-Martin-de-Boubaux"
-          latitude: 44.1927202
-          longitude: 3.8445668
+          latitude: 44.2
+          longitude: 3.92222222
         -
           name: "Saint-Martin-de-Lansuscle"
-          latitude: 44.2189395
-          longitude: 3.6670549
+          latitude: 44.21611111
+          longitude: 3.75305556
         -
           name: "Saint-Michel-de-Dèze"
-          latitude: 44.2470013
-          longitude: 3.7987258
+          latitude: 44.25
+          longitude: 3.89638889
         -
           name: "Saint-Paul-le-Froid"
           latitude: 44.7932018
@@ -25094,8 +24938,8 @@
           longitude: 3.2668898
         -
           name: "Saint-Privat-de-Vallongue"
-          latitude: 44.2885072
-          longitude: 3.7518218
+          latitude: 44.27777778
+          longitude: 3.83611111
         -
           name: "Saint-Privat-du-Fau"
           latitude: 44.9170016
@@ -25106,12 +24950,12 @@
           longitude: 3.1537459
         -
           name: "Saint-Sauveur-de-Ginestoux"
-          latitude: 44.7103343
-          longitude: 3.5249751
+          latitude: 44.70472222
+          longitude: 3.60583333
         -
           name: "Sainte-Croix-Vallée-Française"
-          latitude: 44.1867232
-          longitude: 3.6629836
+          latitude: 44.17972222
+          longitude: 3.74222222
         -
           name: "Sainte-Eulalie"
           latitude: 44.783064
@@ -25122,28 +24966,28 @@
           longitude: 3.5611725
         -
           name: "Serverette"
-          latitude: 44.7007533
-          longitude: 3.3095121
+          latitude: 44.70416667
+          longitude: 3.38611111
         -
           name: "Termes"
-          latitude: 44.8218222
-          longitude: 3.0860216
+          latitude: 44.81305556
+          longitude: 3.16666667
         -
           name: "Trélans"
-          latitude: 44.5246266
-          longitude: 3.0187396
+          latitude: 44.49972222
+          longitude: 3.09194444
         -
           name: "Vebron"
-          latitude: 44.2512099
-          longitude: 3.38466
+          latitude: 44.23916667
+          longitude: 3.57777778
         -
           name: "Ventalon-en-Cévennes"
           latitude: 44.2974337
           longitude: 3.7941585
         -
           name: "Vialas"
-          latitude: 44.3464886
-          longitude: 3.7285686
+          latitude: 44.33361111
+          longitude: 3.89583333
         -
           name: "Villefort"
           latitude: 44.4429039
@@ -25231,9 +25075,17 @@
           latitude: 47.39951
           longitude: -0.37723
         -
+          name: "Blaison-Saint-Sulpice"
+          latitude: 47.39955414
+          longitude: -0.3701393
+        -
           name: "Bouchemaine"
           latitude: 47.42234
           longitude: -0.60888
+        -
+          name: "Bouzillé"
+          latitude: 47.3375
+          longitude: -1.11143
         -
           name: "Brain-sur-Allonnes"
           latitude: 47.30325
@@ -25278,6 +25130,10 @@
           name: "Champtocé-sur-Loire"
           latitude: 47.41239
           longitude: -0.86452
+        -
+          name: "Champtoceaux"
+          latitude: 47.33476
+          longitude: -1.26131
         -
           name: "Châteauneuf-sur-Sarthe"
           latitude: 47.68145
@@ -25327,10 +25183,6 @@
           latitude: 47.37885
           longitude: -0.60816
         -
-          name: "Département de Maine-et-Loire"
-          latitude: 47.5
-          longitude: -0.33333
-        -
           name: "Distré"
           latitude: 47.22281
           longitude: -0.11071
@@ -25342,6 +25194,10 @@
           name: "Doué-la-Fontaine"
           latitude: 47.19372
           longitude: -0.27492
+        -
+          name: "Drain"
+          latitude: 47.33655
+          longitude: -1.20773
         -
           name: "Durtal"
           latitude: 47.67247
@@ -25367,9 +25223,17 @@
           latitude: 47.18333
           longitude: 0.05
         -
+          name: "Gennes"
+          latitude: 47.3401
+          longitude: -0.23149
+        -
           name: "Gennes-Val-de-Loire"
           latitude: 47.3424
           longitude: -0.2352
+        -
+          name: "Gesté"
+          latitude: 47.18179
+          longitude: -1.10917
         -
           name: "Grez-Neuville"
           latitude: 47.60288
@@ -25403,6 +25267,10 @@
           latitude: 47.40741
           longitude: -0.47682
         -
+          name: "Jumelles"
+          latitude: 47.43511
+          longitude: -0.1037
+        -
           name: "La Bohalle"
           latitude: 47.42095
           longitude: -0.39723
@@ -25410,6 +25278,10 @@
           name: "La Chapelle-du-Genêt"
           latitude: 47.18203
           longitude: -1.01857
+        -
+          name: "La Chapelle-Saint-Florent"
+          latitude: 47.33393
+          longitude: -1.05631
         -
           name: "La Daguenière"
           latitude: 47.41934
@@ -25434,6 +25306,10 @@
           name: "La Ménitré"
           latitude: 47.4
           longitude: -0.26667
+        -
+          name: "La Pommeraye"
+          latitude: 47.35562
+          longitude: -0.85892
         -
           name: "La Possonnière"
           latitude: 47.37485
@@ -25463,13 +25339,29 @@
           latitude: 47.14375
           longitude: -0.69688
         -
+          name: "La Varenne"
+          latitude: 47.31107
+          longitude: -1.31976
+        -
+          name: "Landemont"
+          latitude: 47.26536
+          longitude: -1.23989
+        -
           name: "Le Fief-Sauvin"
           latitude: 47.22143
           longitude: -1.04214
         -
+          name: "Le Fuilet"
+          latitude: 47.28345
+          longitude: -1.1131
+        -
           name: "Le Lion-d'Angers"
           latitude: 47.634
           longitude: -0.7517
+        -
+          name: "Le Longeron"
+          latitude: 47.01845
+          longitude: -1.05763
         -
           name: "Le Louroux-Béconnais"
           latitude: 47.52211
@@ -25522,6 +25414,10 @@
           name: "Les Rosiers-sur-Loire"
           latitude: 47.35
           longitude: -0.21667
+        -
+          name: "Liré"
+          latitude: 47.34322
+          longitude: -1.16536
         -
           name: "Loire-Authion"
           latitude: 47.4695
@@ -25596,8 +25492,8 @@
           longitude: -1.0204
         -
           name: "Morannes"
-          latitude: 47.74364
-          longitude: -0.41604
+          latitude: 47.74555556
+          longitude: -0.41666667
         -
           name: "Morannes sur Sarthe-Daumeray"
           latitude: 47.7181
@@ -25638,6 +25534,10 @@
           name: "Ombrée d'Anjou"
           latitude: 47.7232
           longitude: -1.1086
+        -
+          name: "Orée d'Anjou"
+          latitude: 47.33446452
+          longitude: -1.20683342
         -
           name: "Parçay-les-Pins"
           latitude: 47.43668
@@ -25683,13 +25583,25 @@
           latitude: 47.33333
           longitude: -0.18222
         -
+          name: "Saint-Crespin-sur-Moine"
+          latitude: 47.09968
+          longitude: -1.18651
+        -
           name: "Saint-Cyr-en-Bourg"
           latitude: 47.1952
           longitude: -0.06085
         -
+          name: "Saint-Florent-le-Vieil"
+          latitude: 47.36069
+          longitude: -1.01515
+        -
           name: "Saint-Georges-sur-Loire"
           latitude: 47.40792
           longitude: -0.76194
+        -
+          name: "Saint-Germain-sur-Moine"
+          latitude: 47.11746
+          longitude: -1.12223
         -
           name: "Saint-Jean-des-Mauvrets"
           latitude: 47.39857
@@ -25706,6 +25618,10 @@
           name: "Saint-Laurent-de-la-Plaine"
           latitude: 47.31738
           longitude: -0.80333
+        -
+          name: "Saint-Laurent-des-Autels"
+          latitude: 47.28524
+          longitude: -1.18881
         -
           name: "Saint-Léger-de-Linières"
           latitude: 47.4609
@@ -25810,6 +25726,14 @@
           name: "Tiercé"
           latitude: 47.61587
           longitude: -0.46609
+        -
+          name: "Tillières"
+          latitude: 47.14397
+          longitude: -1.16334
+        -
+          name: "Torfou"
+          latitude: 47.03682
+          longitude: -1.11635
         -
           name: "Toutlemonde"
           latitude: 47.05488
@@ -26101,10 +26025,6 @@
           latitude: 49.21703
           longitude: -1.53089
         -
-          name: "Manche"
-          latitude: 49.03822
-          longitude: -1.31865
-        -
           name: "Marcey-les-Grèves"
           latitude: 48.69673
           longitude: -1.39156
@@ -26140,6 +26060,10 @@
           name: "Octeville"
           latitude: 49.62612
           longitude: -1.64349
+        -
+          name: "Parigny"
+          latitude: 48.5945
+          longitude: -1.07925
         -
           name: "Percy"
           latitude: 48.91714
@@ -26192,6 +26116,14 @@
           name: "Réville"
           latitude: 49.61906
           longitude: -1.25868
+        -
+          name: "Romagny"
+          latitude: 48.63931
+          longitude: -0.96605
+        -
+          name: "Romagny Fontenay"
+          latitude: 48.6402683
+          longitude: -0.96580836
         -
           name: "Saint-Amand"
           latitude: 49.04338
@@ -26379,6 +26311,10 @@
           latitude: 49.34962
           longitude: 4.07111
         -
+          name: "Bourgogne-Fresne"
+          latitude: 49.34928171
+          longitude: 4.06970154
+        -
           name: "Cernay-lès-Reims"
           latitude: 49.26375
           longitude: 4.10216
@@ -26486,10 +26422,6 @@
           name: "Mareuil-sur-Ay"
           latitude: 49.04581
           longitude: 4.03587
-        -
-          name: "Marne"
-          latitude: 48.99116
-          longitude: 4.25966
         -
           name: "Montmirail"
           latitude: 48.87214
@@ -26701,8 +26633,8 @@
           longitude: -0.93143
         -
           name: "Évron"
-          latitude: 48.15642
-          longitude: -0.3997
+          latitude: 48.15638163
+          longitude: -0.40085741
         -
           name: "Fougerolles-du-Plessis"
           latitude: 48.47424
@@ -26769,8 +26701,8 @@
           longitude: -0.66667
         -
           name: "Mayenne"
-          latitude: 48.13494
-          longitude: -0.66667
+          latitude: 48.30305556
+          longitude: -0.61361111
         -
           name: "Meslay-du-Maine"
           latitude: 47.95116
@@ -26888,7 +26820,82 @@
       latitude: 45.7481616
       longitude: 4.8556859
       cities:
-        []
+        -
+          name: "Bron"
+          latitude: 45.73865
+          longitude: 4.91303
+        -
+          name: "Caluire-et-Cuire"
+          latitude: 45.79462
+          longitude: 4.8464
+        -
+          name: "Chassieu"
+          latitude: 45.74584
+          longitude: 4.97088
+        -
+          name: "Corbas"
+          latitude: 45.66798
+          longitude: 4.90198
+        -
+          name: "Décines-Charpieu"
+          latitude: 45.76873
+          longitude: 4.95883
+        -
+          name: "Écully"
+          latitude: 45.77437
+          longitude: 4.77758
+        -
+          name: "Givors"
+          latitude: 45.59063
+          longitude: 4.76878
+        -
+          name: "Lyon"
+          latitude: 45.74846
+          longitude: 4.84671
+        -
+          name: "Meyzieu"
+          latitude: 45.76637
+          longitude: 5.00277
+        -
+          name: "Mions"
+          latitude: 45.66302
+          longitude: 4.95292
+        -
+          name: "Oullins"
+          latitude: 45.71404
+          longitude: 4.80755
+        -
+          name: "Rillieux-la-Pape"
+          latitude: 45.81667
+          longitude: 4.9
+        -
+          name: "Saint-Fons"
+          latitude: 45.70875
+          longitude: 4.85325
+        -
+          name: "Saint-Genis-Laval"
+          latitude: 45.69542
+          longitude: 4.79316
+        -
+          name: "Saint-Priest"
+          latitude: 45.69651
+          longitude: 4.94385
+        -
+          name: "Tassin-la-Demi-Lune"
+          latitude: 45.75499
+          longitude: 4.78812
+        -
+          name: "Vaulx-en-Velin"
+          latitude: 45.78693
+          longitude: 4.9251
+        -
+          name: "Vénissieux"
+          latitude: 45.69706
+          longitude: 4.88593
+        -
+          name: "Villeurbanne"
+          latitude: 45.76601
+          longitude: 4.8795
     -
       name: "Meurthe-et-Moselle"
       native: "Meurthe-et-Moselle"
@@ -26996,13 +27003,9 @@
           latitude: 49.16725
           longitude: 5.85515
         -
-          name: "Cosnes"
+          name: "Cosnes-et-Romain"
           latitude: 49.51964
           longitude: 5.7121
-        -
-          name: "Cosnes-et-Romain"
-          latitude: 49.5269
-          longitude: 5.7084
         -
           name: "Crusnes"
           latitude: 49.43406
@@ -27088,13 +27091,9 @@
           latitude: 49.53487
           longitude: 5.68487
         -
-          name: "Haucourt"
+          name: "Haucourt-Moulaine"
           latitude: 49.48982
           longitude: 5.80361
-        -
-          name: "Haucourt-Moulaine"
-          latitude: 49.4984
-          longitude: 5.8102
         -
           name: "Heillecourt"
           latitude: 48.65049
@@ -27204,17 +27203,9 @@
           latitude: 49.38935
           longitude: 5.75599
         -
-          name: "Méréville"
-          latitude: 48.31476
-          longitude: 2.08609
-        -
           name: "Messein"
           latitude: 48.6118
           longitude: 6.13959
-        -
-          name: "Meurthe-et-Moselle"
-          latitude: 48.65082
-          longitude: 6.1566
         -
           name: "Mexy"
           latitude: 49.50072
@@ -27407,16 +27398,16 @@
           longitude: 4.9317933
         -
           name: "Apremont-la-Forêt"
-          latitude: 48.8466685
-          longitude: 5.5381013
+          latitude: 48.85527778
+          longitude: 5.63916667
         -
           name: "Arrancy-sur-Crusnes"
           latitude: 49.4126582
           longitude: 5.6085903
         -
           name: "Aubréville"
-          latitude: 49.1597726
-          longitude: 5.0153249
+          latitude: 49.14333333
+          longitude: 5.08138889
         -
           name: "Aulnois-en-Perthois"
           latitude: 48.6362225
@@ -27495,8 +27486,8 @@
           longitude: 5.0899404
         -
           name: "Beaulieu-en-Argonne"
-          latitude: 49.0449533
-          longitude: 4.9513422
+          latitude: 49.03166667
+          longitude: 5.06694444
         -
           name: "Beaumont-en-Verdunois"
           latitude: 49.2650388
@@ -27591,8 +27582,8 @@
           longitude: 5.3861164
         -
           name: "Boureuilles"
-          latitude: 49.1987616
-          longitude: 4.9394315
+          latitude: 49.19638889
+          longitude: 5.0425
         -
           name: "Bovée-sur-Barboure"
           latitude: 48.6365559
@@ -27755,8 +27746,8 @@
           longitude: 5.2778126
         -
           name: "Chauvoncourt"
-          latitude: 48.8939702
-          longitude: 5.4522717
+          latitude: 48.90111111
+          longitude: 5.52361111
         -
           name: "Cheppy"
           latitude: 49.2269197
@@ -27859,8 +27850,8 @@
           longitude: 5.4538084
         -
           name: "Dammarie-sur-Saulx"
-          latitude: 48.5988192
-          longitude: 5.1560599
+          latitude: 48.59333333
+          longitude: 5.23916667
         -
           name: "Damvillers"
           latitude: 49.3431208
@@ -28251,8 +28242,8 @@
           longitude: 5.7314893
         -
           name: "Lachalade"
-          latitude: 49.17805
-          longitude: 4.9444265
+          latitude: 49.16694377
+          longitude: 4.95950544
         -
           name: "Lachaussée"
           latitude: 49.0321853
@@ -28343,8 +28334,8 @@
           longitude: 5.5648208
         -
           name: "Les Hauts-de-Chée"
-          latitude: 48.8724121
-          longitude: 5.0885711
+          latitude: 48.86722222
+          longitude: 5.16694444
         -
           name: "Les Islettes"
           latitude: 49.1097676
@@ -28391,8 +28382,8 @@
           longitude: 5.2143904
         -
           name: "Lisle-en-Barrois"
-          latitude: 48.9209206
-          longitude: 4.9990702
+          latitude: 48.89638889
+          longitude: 5.12611111
         -
           name: "Lissey"
           latitude: 49.3812605
@@ -28530,10 +28521,6 @@
           latitude: 49.3658157
           longitude: 5.4302205
         -
-          name: "Meuse"
-          latitude: 48.97176
-          longitude: 5.36371
-        -
           name: "Milly-sur-Bradon"
           latitude: 49.3991062
           longitude: 5.1761791
@@ -28567,8 +28554,8 @@
           longitude: 5.0939923
         -
           name: "Montiers-sur-Saulx"
-          latitude: 48.5412906
-          longitude: 5.1780875
+          latitude: 48.53305556
+          longitude: 5.26805556
         -
           name: "Montigny-devant-Sassey"
           latitude: 49.4272133
@@ -28603,8 +28590,8 @@
           longitude: 5.5280568
         -
           name: "Morley"
-          latitude: 48.5742717
-          longitude: 5.1420899
+          latitude: 48.57861111
+          longitude: 5.24694444
         -
           name: "Mouilly"
           latitude: 49.0565851
@@ -28691,8 +28678,8 @@
           longitude: 5.0083736
         -
           name: "Neuvilly-en-Argonne"
-          latitude: 49.1612937
-          longitude: 4.950212
+          latitude: 49.16138889
+          longitude: 5.05888889
         -
           name: "Nicey-sur-Aire"
           latitude: 48.8957781
@@ -28803,8 +28790,8 @@
           longitude: 5.4612167
         -
           name: "Rarécourt"
-          latitude: 49.0763553
-          longitude: 5.0472243
+          latitude: 49.07666667
+          longitude: 5.12361111
         -
           name: "Récicourt"
           latitude: 49.1542201
@@ -28943,8 +28930,8 @@
           longitude: 5.3678868
         -
           name: "Saint-Julien-sous-les-Côtes"
-          latitude: 48.8212248
-          longitude: 5.5998412
+          latitude: 48.81729359
+          longitude: 5.61310215
         -
           name: "Saint-Laurent-sur-Othain"
           latitude: 49.3974603
@@ -29022,7 +29009,7 @@
           latitude: 49.2804962
           longitude: 5.5787177
         -
-          name: "Senoncourt-lès-Maujouy"
+          name: "Senoncourt-les-Maujouy"
           latitude: 49.0585498
           longitude: 5.3046176
         -
@@ -29075,8 +29062,8 @@
           longitude: 5.5764301
         -
           name: "Souilly"
-          latitude: 49.0322921
-          longitude: 5.2138096
+          latitude: 49.02777778
+          longitude: 5.28638889
         -
           name: "Spincourt"
           latitude: 49.3359162
@@ -29091,8 +29078,8 @@
           longitude: 5.18606
         -
           name: "Taillancourt"
-          latitude: 48.5125312
-          longitude: 5.621477
+          latitude: 48.53111111
+          longitude: 5.69416667
         -
           name: "Tannois"
           latitude: 48.7191434
@@ -29127,8 +29114,8 @@
           longitude: 5.3350981
         -
           name: "Tilly-sur-Meuse"
-          latitude: 48.9950914
-          longitude: 5.3691207
+          latitude: 49.00555556
+          longitude: 5.43972222
         -
           name: "Trémont-sur-Saulx"
           latitude: 48.7435061
@@ -29752,10 +29739,6 @@
           latitude: 47.74211
           longitude: -2.6795
         -
-          name: "Morbihan"
-          latitude: 47.84765
-          longitude: -2.7776
-        -
           name: "Moréac"
           latitude: 47.91967
           longitude: -2.81934
@@ -29913,8 +29896,8 @@
           longitude: -3.41667
         -
           name: "Quiberon"
-          latitude: 47.48412
-          longitude: -3.11963
+          latitude: 47.48183199
+          longitude: -3.1209647
         -
           name: "Quistinic"
           latitude: 47.9041
@@ -30069,6 +30052,10 @@
           name: "Amnéville"
           latitude: 49.25671
           longitude: 6.13414
+        -
+          name: "Ancy-Dornot"
+          latitude: 49.056667
+          longitude: 6.0583818
         -
           name: "Ancy-sur-Moselle"
           latitude: 49.05689
@@ -30438,10 +30425,6 @@
           latitude: 49.16806
           longitude: 6.8719
         -
-          name: "Moselle"
-          latitude: 49.04177
-          longitude: 6.58355
-        -
           name: "Moulins-lès-Metz"
           latitude: 49.10434
           longitude: 6.10832
@@ -30771,10 +30754,6 @@
           name: "Decize"
           latitude: 46.82852
           longitude: 3.46192
-        -
-          name: "Département de la Nièvre"
-          latitude: 47.11695
-          longitude: 3.49192
         -
           name: "Donzy"
           latitude: 47.37066
@@ -31830,10 +31809,6 @@
           latitude: 50.49857
           longitude: 3.24991
         -
-          name: "Nord"
-          latitude: 50.33333
-          longitude: 3.36197
-        -
           name: "Onnaing"
           latitude: 50.38584
           longitude: 3.59963
@@ -32439,10 +32414,6 @@
           latitude: 49.15558
           longitude: 2.95584
         -
-          name: "Bienville"
-          latitude: 48.57582
-          longitude: 5.04579
-        -
           name: "Blaincourt-lès-Précy"
           latitude: 49.23333
           longitude: 2.35
@@ -32582,14 +32553,6 @@
           name: "Cuise-la-Motte"
           latitude: 49.38642
           longitude: 3.00588
-        -
-          name: "Département de l'Oise"
-          latitude: 49.5
-          longitude: 2.5
-        -
-          name: "Domfront"
-          latitude: 48.59208
-          longitude: -0.64588
         -
           name: "Dreslincourt"
           latitude: 49.52809
@@ -32839,10 +32802,6 @@
           latitude: 49.3
           longitude: 2.51667
         -
-          name: "Rocquencourt"
-          latitude: 48.83783
-          longitude: 2.10228
-        -
           name: "Sacy-le-Grand"
           latitude: 49.35479
           longitude: 2.54461
@@ -33061,13 +33020,13 @@
           latitude: 48.38103
           longitude: 0.85093
         -
-          name: "Condé-sur-Noireau"
-          latitude: 48.84881
-          longitude: -0.55214
-        -
           name: "Condé-sur-Sarthe"
           latitude: 48.43197
           longitude: 0.03398
+        -
+          name: "Courteilles"
+          latitude: 48.77495
+          longitude: -0.19942
         -
           name: "Couterne"
           latitude: 48.51318
@@ -33077,9 +33036,9 @@
           latitude: 48.45
           longitude: 0.06667
         -
-          name: "Département de l'Orne"
-          latitude: 48.66667
-          longitude: 0.08333
+          name: "Domfront"
+          latitude: 48.59208
+          longitude: -0.64588
         -
           name: "Domfront en Poiraie"
           latitude: 48.5866
@@ -33093,17 +33052,21 @@
           latitude: 48.7232
           longitude: -0.1316
         -
+          name: "Écouves"
+          latitude: 48.50347561
+          longitude: 0.10137171
+        -
           name: "Flers"
           latitude: 48.73722
           longitude: -0.57466
         -
-          name: "Francheville"
-          latitude: 48.78647
-          longitude: 0.84962
-        -
           name: "Gacé"
           latitude: 48.79344
           longitude: 0.29624
+        -
+          name: "Giel-Courteilles"
+          latitude: 48.76442467
+          longitude: -0.19668796
         -
           name: "Gouffern en Auge"
           latitude: 48.7851
@@ -33189,9 +33152,17 @@
           latitude: 48.42867
           longitude: 0.77185
         -
+          name: "Rémalard en Perche"
+          latitude: 48.42937632
+          longitude: 0.77444621
+        -
           name: "Rives d'Andaine"
           latitude: 48.5352
           longitude: -0.4434
+        -
+          name: "Sablons sur Huisne"
+          latitude: 48.38143179
+          longitude: 0.84818579
         -
           name: "Saint-Denis-sur-Sarthon"
           latitude: 48.4532
@@ -33252,10 +33223,6 @@
           name: "Valframbert"
           latitude: 48.46465
           longitude: 0.10828
-        -
-          name: "Vassy"
-          latitude: 48.85381
-          longitude: -0.67485
         -
           name: "Vimoutiers"
           latitude: 48.92772
@@ -33537,6 +33504,10 @@
           latitude: 50.92463
           longitude: 1.88137
         -
+          name: "Coupelle-Vieille"
+          latitude: 50.52425239
+          longitude: 2.09985964
+        -
           name: "Courcelles-lès-Lens"
           latitude: 50.41667
           longitude: 3.01667
@@ -33748,6 +33719,10 @@
           name: "Hesdin"
           latitude: 50.37349
           longitude: 2.0382
+        -
+          name: "Hesdin-la-Forêt"
+          latitude: 50.37288692
+          longitude: 2.03668025
         -
           name: "Heuringhem"
           latitude: 50.69638
@@ -33989,10 +33964,6 @@
           latitude: 50.97713
           longitude: 2.04276
         -
-          name: "Pas-de-Calais"
-          latitude: 50.4828
-          longitude: 2.28664
-        -
           name: "Pernes"
           latitude: 50.48437
           longitude: 2.41253
@@ -34016,6 +33987,10 @@
           name: "Rety"
           latitude: 50.8
           longitude: 1.76667
+        -
+          name: "Richebourg"
+          latitude: 50.5782351
+          longitude: 2.7392784
         -
           name: "Richebourg-l'Avoué"
           latitude: 50.56999
@@ -34189,10 +34164,6 @@
           latitude: 50.40234
           longitude: 1.64766
         -
-          name: "Vieille Chapelle"
-          latitude: 43.24963
-          longitude: 5.38048
-        -
           name: "Vieille-Église"
           latitude: 50.92823
           longitude: 2.07671
@@ -34317,6 +34288,10 @@
           latitude: 45.41407
           longitude: 3.329
         -
+          name: "Brousse"
+          latitude: 45.60182875
+          longitude: 3.458342
+        -
           name: "Cébazat"
           latitude: 45.8314
           longitude: 3.09992
@@ -34397,10 +34372,6 @@
           latitude: 45.77047
           longitude: 3.23875
         -
-          name: "Département du Puy-de-Dôme"
-          latitude: 45.70549
-          longitude: 3.146
-        -
           name: "Durtol"
           latitude: 45.79621
           longitude: 3.05156
@@ -34461,7 +34432,7 @@
           latitude: 45.7719
           longitude: 3.192
         -
-          name: "Les Ancizes"
+          name: "Les Ancizes-Comps"
           latitude: 45.92524
           longitude: 2.81265
         -
@@ -34504,6 +34475,10 @@
           name: "Messeix"
           latitude: 45.61702
           longitude: 2.54157
+        -
+          name: "Mezel"
+          latitude: 45.75508
+          longitude: 3.24225
         -
           name: "Mirefleurs"
           latitude: 45.69319
@@ -34569,10 +34544,6 @@
           latitude: 45.7983
           longitude: 3.24839
         -
-          name: "Pragoulin"
-          latitude: 46.05425
-          longitude: 3.39346
-        -
           name: "Puy-Guillaume"
           latitude: 45.96036
           longitude: 3.47405
@@ -34633,10 +34604,6 @@
           latitude: 45.85024
           longitude: 2.89163
         -
-          name: "Saint-Pardoux"
-          latitude: 46.57155
-          longitude: -0.30542
-        -
           name: "Saint-Rémy-sur-Durolle"
           latitude: 45.88815
           longitude: 3.59257
@@ -34644,6 +34611,10 @@
           name: "Saint-Sauves-d'Auvergne"
           latitude: 45.6
           longitude: 2.68333
+        -
+          name: "Saint-Sylvestre-Pragoulin"
+          latitude: 46.05425
+          longitude: 3.39346
         -
           name: "Sauxillanges"
           latitude: 45.55109
@@ -34656,10 +34627,6 @@
           name: "Tallende"
           latitude: 45.6704
           longitude: 3.1246
-        -
-          name: "Thiers"
-          latitude: 43.29748
-          longitude: 5.38198
         -
           name: "Vertaizon"
           latitude: 45.76983
@@ -34823,10 +34790,6 @@
           latitude: 43.36667
           longitude: -0.5
         -
-          name: "Département des Pyrénées-Atlantiques"
-          latitude: 43.23587
-          longitude: -0.81642
-        -
           name: "Espelette"
           latitude: 43.34015
           longitude: -1.44737
@@ -34947,7 +34910,7 @@
           latitude: 43.13333
           longitude: -0.2
         -
-          name: "Morlaas"
+          name: "Morlaàs"
           latitude: 43.35
           longitude: -0.26667
         -
@@ -35060,8 +35023,8 @@
           longitude: -1.47559
         -
           name: "Urcuit"
-          latitude: 43.48594
-          longitude: -1.33668
+          latitude: 43.485605
+          longitude: -1.33726392
         -
           name: "Urrugne"
           latitude: 43.36361
@@ -35101,13 +35064,9 @@
           latitude: 42.4508
           longitude: 2.687
         -
-          name: "Argelers"
+          name: "Argelès-sur-Mer"
           latitude: 42.54714
           longitude: 3.02253
-        -
-          name: "Argelès-sur-Mer"
-          latitude: 42.53
-          longitude: 3.0234
         -
           name: "Arles-sur-Tech"
           latitude: 42.4531
@@ -35125,17 +35084,13 @@
           latitude: 42.74969
           longitude: 2.81002
         -
-          name: "Banyuls de la Marenda"
-          latitude: 42.48375
-          longitude: 3.12897
-        -
           name: "Banyuls-dels-Aspres"
           latitude: 42.56567
           longitude: 2.86667
         -
           name: "Banyuls-sur-Mer"
-          latitude: 42.4602
-          longitude: 3.1014
+          latitude: 42.48375
+          longitude: 3.12897
         -
           name: "Bompas"
           latitude: 42.73333
@@ -35176,14 +35131,6 @@
           name: "Corneilla-la-Rivière"
           latitude: 42.69675
           longitude: 2.72962
-        -
-          name: "Département des Pyrénées-Orientales"
-          latitude: 42.60075
-          longitude: 2.58889
-        -
-          name: "el Voló"
-          latitude: 42.52424
-          longitude: 2.83336
         -
           name: "Elne"
           latitude: 42.60031
@@ -35230,8 +35177,8 @@
           longitude: 3.03656
         -
           name: "Le Boulou"
-          latitude: 42.5267
-          longitude: 2.8328
+          latitude: 42.52424
+          longitude: 2.83336
         -
           name: "Le Soler"
           latitude: 42.68101
@@ -35317,6 +35264,10 @@
           latitude: 42.76945
           longitude: 2.87239
         -
+          name: "Saint-Cyprien"
+          latitude: 42.61739685
+          longitude: 3.00388058
+        -
           name: "Saint-Cyprien-Plage"
           latitude: 42.63229
           longitude: 3.03333
@@ -35334,8 +35285,8 @@
           longitude: 2.9206
         -
           name: "Saint-Jean-Pla-de-Corts"
-          latitude: 42.5183
-          longitude: 2.7938
+          latitude: 42.51069
+          longitude: 2.79091
         -
           name: "Saint-Laurent-de-la-Salanque"
           latitude: 42.7727
@@ -35368,10 +35319,6 @@
           name: "Sant Andreu de Sureda"
           latitude: 42.55201
           longitude: 2.97129
-        -
-          name: "Sant Joan de Pladecorts"
-          latitude: 42.51069
-          longitude: 2.79091
         -
           name: "Sant Llorenç de Cerdans"
           latitude: 42.38473
@@ -35467,6 +35414,10 @@
           latitude: 46.15428
           longitude: 4.58826
         -
+          name: "Beauvallon"
+          latitude: 45.58468826
+          longitude: 4.69575013
+        -
           name: "Belleville-en-Beaujolais"
           latitude: 46.1145
           longitude: 4.7291
@@ -35479,6 +35430,10 @@
           latitude: 46.03152
           longitude: 4.64448
         -
+          name: "Bourg-de-Thizy"
+          latitude: 46.03371
+          longitude: 4.29904
+        -
           name: "Brignais"
           latitude: 45.67383
           longitude: 4.75418
@@ -35487,10 +35442,6 @@
           latitude: 45.72111
           longitude: 4.69349
         -
-          name: "Bron"
-          latitude: 45.73865
-          longitude: 4.91303
-        -
           name: "Bully"
           latitude: 45.85113
           longitude: 4.58328
@@ -35498,10 +35449,6 @@
           name: "Cailloux-sur-Fontaines"
           latitude: 45.85259
           longitude: 4.87473
-        -
-          name: "Caluire-et-Cuire"
-          latitude: 45.79462
-          longitude: 4.8464
         -
           name: "Chabanière"
           latitude: 45.5853
@@ -35543,10 +35490,6 @@
           latitude: 45.8744
           longitude: 4.77237
         -
-          name: "Chassieu"
-          latitude: 45.74584
-          longitude: 4.97088
-        -
           name: "Chazay-d'Azergues"
           latitude: 45.8743
           longitude: 4.71
@@ -35554,10 +35497,6 @@
           name: "Cogny"
           latitude: 45.98747
           longitude: 4.62475
-        -
-          name: "Coise"
-          latitude: 45.52822
-          longitude: 6.14389
         -
           name: "Collonges-au-Mont-d'Or"
           latitude: 45.8188
@@ -35575,13 +35514,13 @@
           latitude: 45.463
           longitude: 4.76765
         -
-          name: "Corbas"
-          latitude: 45.66798
-          longitude: 4.90198
-        -
           name: "Cours"
           latitude: 46.0968
           longitude: 4.3445
+        -
+          name: "Cours-la-Ville"
+          latitude: 46.1
+          longitude: 4.31667
         -
           name: "Courzieu"
           latitude: 45.7427
@@ -35603,17 +35542,9 @@
           latitude: 45.80558
           longitude: 4.75319
         -
-          name: "Décines-Charpieu"
-          latitude: 45.76873
-          longitude: 4.95883
-        -
           name: "Denicé"
           latitude: 46.00158
           longitude: 4.64555
-        -
-          name: "Département du Rhône"
-          latitude: 45.89126
-          longitude: 4.53039
         -
           name: "Dommartin"
           latitude: 45.8372
@@ -35622,10 +35553,6 @@
           name: "Échalas"
           latitude: 45.55203
           longitude: 4.71544
-        -
-          name: "Écully"
-          latitude: 45.77437
-          longitude: 4.77758
         -
           name: "Feyzin"
           latitude: 45.67287
@@ -35658,10 +35585,6 @@
           name: "Genay"
           latitude: 45.89681
           longitude: 4.84091
-        -
-          name: "Givors"
-          latitude: 45.59063
-          longitude: 4.76878
         -
           name: "Gleizé"
           latitude: 45.98916
@@ -35755,33 +35678,17 @@
           latitude: 45.91274
           longitude: 4.70287
         -
-          name: "Lyon"
-          latitude: 45.74846
-          longitude: 4.84671
-        -
           name: "Marcy-l'Étoile"
           latitude: 45.7855
           longitude: 4.7129
-        -
-          name: "Marennes"
-          latitude: 45.8228
-          longitude: -1.10546
         -
           name: "Messimy"
           latitude: 45.69816
           longitude: 4.67429
         -
-          name: "Meyzieu"
-          latitude: 45.76637
-          longitude: 5.00277
-        -
           name: "Millery"
           latitude: 45.63232
           longitude: 4.78207
-        -
-          name: "Mions"
-          latitude: 45.66302
-          longitude: 4.95292
         -
           name: "Montagny"
           latitude: 45.62801
@@ -35811,10 +35718,6 @@
           latitude: 45.65886
           longitude: 4.71832
         -
-          name: "Oullins"
-          latitude: 45.71404
-          longitude: 4.80755
-        -
           name: "Oullins-Pierre-Bénite"
           latitude: 45.708
           longitude: 4.8112
@@ -35835,6 +35738,10 @@
           latitude: 45.87413
           longitude: 4.48989
         -
+          name: "Porte des Pierres Dorées"
+          latitude: 45.96593841
+          longitude: 4.66936994
+        -
           name: "Pusignan"
           latitude: 45.75558
           longitude: 5.06722
@@ -35846,10 +35753,6 @@
           name: "Quincieux"
           latitude: 45.91374
           longitude: 4.77698
-        -
-          name: "Rillieux-la-Pape"
-          latitude: 45.81667
-          longitude: 4.9
         -
           name: "Rochetaillée-sur-Saône"
           latitude: 45.85
@@ -35887,17 +35790,9 @@
           latitude: 46.06731
           longitude: 4.64945
         -
-          name: "Saint-Fons"
-          latitude: 45.70875
-          longitude: 4.85325
-        -
           name: "Saint-Forgeux"
           latitude: 45.85895
           longitude: 4.4748
-        -
-          name: "Saint-Genis-Laval"
-          latitude: 45.69542
-          longitude: 4.79316
         -
           name: "Saint-Genis-les-Ollières"
           latitude: 45.7571
@@ -35942,10 +35837,6 @@
           name: "Saint-Pierre-la-Palud"
           latitude: 45.79092
           longitude: 4.61177
-        -
-          name: "Saint-Priest"
-          latitude: 45.69651
-          longitude: 4.94385
         -
           name: "Saint-Romain-de-Popey"
           latitude: 45.84725
@@ -36015,10 +35906,6 @@
           latitude: 45.89614
           longitude: 4.433
         -
-          name: "Tassin-la-Demi-Lune"
-          latitude: 45.75499
-          longitude: 4.78812
-        -
           name: "Ternay"
           latitude: 45.60234
           longitude: 4.81064
@@ -36047,14 +35934,6 @@
           latitude: 45.73791
           longitude: 4.65645
         -
-          name: "Vaulx-en-Velin"
-          latitude: 45.78693
-          longitude: 4.9251
-        -
-          name: "Vénissieux"
-          latitude: 45.69706
-          longitude: 4.88593
-        -
           name: "Vernaison"
           latitude: 45.64781
           longitude: 4.8114
@@ -36062,10 +35941,6 @@
           name: "Villefranche-sur-Saône"
           latitude: 45.98967
           longitude: 4.71961
-        -
-          name: "Villeurbanne"
-          latitude: 45.76601
-          longitude: 4.8795
         -
           name: "Villié-Morgon"
           latitude: 46.16227
@@ -36210,10 +36085,6 @@
           latitude: 46.93048
           longitude: 4.83381
         -
-          name: "Département de Saône-et-Loire"
-          latitude: 46.63646
-          longitude: 4.58819
-        -
           name: "Digoin"
           latitude: 46.48124
           longitude: 3.97946
@@ -36221,10 +36092,6 @@
           name: "Dracy-le-Fort"
           latitude: 46.7975
           longitude: 4.76215
-        -
-          name: "Écuelles"
-          latitude: 48.35636
-          longitude: 2.82335
         -
           name: "Écuisses"
           latitude: 46.75631
@@ -36289,6 +36156,10 @@
           name: "Le Creusot"
           latitude: 46.80714
           longitude: 4.41632
+        -
+          name: "Les Bordes"
+          latitude: 46.89597223
+          longitude: 5.02996715
         -
           name: "Louhans"
           latitude: 46.62637
@@ -36390,9 +36261,17 @@
           latitude: 46.69938
           longitude: 4.9851
         -
+          name: "Saint-Laurent-d'Andenay"
+          latitude: 46.73625365
+          longitude: 4.51410577
+        -
           name: "Saint-Léger-sur-Dheune"
           latitude: 46.84548
           longitude: 4.63607
+        -
+          name: "Saint-Leu"
+          latitude: 46.7306
+          longitude: 4.50083
         -
           name: "Saint-Martin-Belle-Roche"
           latitude: 46.38312
@@ -36466,10 +36345,6 @@
           latitude: 46.89692
           longitude: 5.02127
         -
-          name: "Vire"
-          latitude: 48.83849
-          longitude: -0.88929
-        -
           name: "Virey-le-Grand"
           latitude: 46.83333
           longitude: 4.86667
@@ -36507,6 +36382,10 @@
           name: "Ballon-Saint Mars"
           latitude: 48.174
           longitude: 0.2563
+        -
+          name: "Bazouges Cré sur Loir"
+          latitude: 47.6888752
+          longitude: -0.17151493
         -
           name: "Bazouges-sur-le-Loir"
           latitude: 47.68928
@@ -36601,8 +36480,8 @@
           longitude: 0.08333
         -
           name: "Fillé"
-          latitude: 47.90011
-          longitude: 0.12543
+          latitude: 47.89686205
+          longitude: 0.12655513
         -
           name: "Fresnay-sur-Sarthe"
           latitude: 48.28199
@@ -36648,6 +36527,10 @@
           latitude: 47.87706
           longitude: 0.22795
         -
+          name: "Laigné-Saint-Gervais"
+          latitude: 47.87867581
+          longitude: 0.22798699
+        -
           name: "Le Breil-sur-Mérize"
           latitude: 48.00755
           longitude: 0.47808
@@ -36681,8 +36564,8 @@
           longitude: -0.1545
         -
           name: "Louplande"
-          latitude: 47.95
-          longitude: -0.05
+          latitude: 47.94333333
+          longitude: 0.04166667
         -
           name: "Luceau"
           latitude: 47.71167
@@ -36844,10 +36727,6 @@
           latitude: 48.03333
           longitude: 0.23333
         -
-          name: "Sarthe"
-          latitude: 48.00493
-          longitude: 0.26516
-        -
           name: "Savigné-l'Évêque"
           latitude: 48.0836
           longitude: 0.281
@@ -36887,6 +36766,10 @@
           name: "Tuffé"
           latitude: 48.11319
           longitude: 0.51551
+        -
+          name: "Tuffé Val de la Chéronne"
+          latitude: 48.11197017
+          longitude: 0.51898828
         -
           name: "Vaas"
           latitude: 47.6689
@@ -36942,6 +36825,10 @@
           latitude: 45.69173
           longitude: 5.90863
         -
+          name: "Albens"
+          latitude: 45.78786
+          longitude: 5.94528
+        -
           name: "Albertville"
           latitude: 45.67452
           longitude: 6.39061
@@ -36990,6 +36877,10 @@
           latitude: 45.55952
           longitude: 5.89113
         -
+          name: "Coise"
+          latitude: 45.52822
+          longitude: 6.14389
+        -
           name: "Courchevel"
           latitude: 45.41538
           longitude: 6.63643
@@ -37002,13 +36893,9 @@
           latitude: 45.54739
           longitude: 5.70495
         -
-          name: "Drumettaz"
+          name: "Drumettaz-Clarafond"
           latitude: 45.66136
           longitude: 5.92191
-        -
-          name: "Drumettaz-Clarafond"
-          latitude: 45.661
-          longitude: 5.9377
         -
           name: "Entrelacs"
           latitude: 45.7865
@@ -37126,7 +37013,7 @@
           latitude: 45.50509
           longitude: 6.05634
         -
-          name: "Moutiers"
+          name: "Moûtiers"
           latitude: 45.48459
           longitude: 6.53146
         -
@@ -37166,6 +37053,10 @@
           latitude: 45.6102
           longitude: 5.6703
         -
+          name: "Saint-Genix-sur-Guiers"
+          latitude: 45.59864
+          longitude: 5.63559
+        -
           name: "Saint-Jean-de-Maurienne"
           latitude: 45.27534
           longitude: 6.35293
@@ -37190,13 +37081,13 @@
           latitude: 45.61434
           longitude: 6.32052
         -
+          name: "Salins-Fontaine"
+          latitude: 45.471764
+          longitude: 6.52873314
+        -
           name: "Salins-les-Thermes"
           latitude: 45.47169
           longitude: 6.53051
-        -
-          name: "Savoie"
-          latitude: 45.46805
-          longitude: 6.48547
         -
           name: "Séez"
           latitude: 45.62368
@@ -37428,6 +37319,10 @@
           latitude: 48.61462
           longitude: 3.19459
         -
+          name: "Chenoise-Cucharmoy"
+          latitude: 48.6162923
+          longitude: 3.19539415
+        -
           name: "Chessy"
           latitude: 48.88333
           longitude: 2.76667
@@ -37523,6 +37418,10 @@
           name: "Doue"
           latitude: 48.86641
           longitude: 3.16269
+        -
+          name: "Écuelles"
+          latitude: 48.35636
+          longitude: 2.82335
         -
           name: "Égreville"
           latitude: 48.17606
@@ -37716,10 +37615,6 @@
           latitude: 48.54977
           longitude: 2.70017
         -
-          name: "Malesherbes"
-          latitude: 48.29566
-          longitude: 2.40935
-        -
           name: "Mareuil-lès-Meaux"
           latitude: 48.92648
           longitude: 2.86134
@@ -37779,10 +37674,6 @@
           name: "Montigny-sur-Loing"
           latitude: 48.33575
           longitude: 2.74423
-        -
-          name: "Montolivet"
-          latitude: 43.31715
-          longitude: 5.4235
         -
           name: "Montry"
           latitude: 48.88409
@@ -37992,10 +37883,6 @@
           latitude: 48.57409
           longitude: 2.58287
         -
-          name: "Seine-et-Marne"
-          latitude: 48.64599
-          longitude: 2.95905
-        -
           name: "Seine-Port"
           latitude: 48.55743
           longitude: 2.55316
@@ -38197,10 +38084,6 @@
           name: "Bolbec"
           latitude: 49.57321
           longitude: 0.47339
-        -
-          name: "Bon-Secours"
-          latitude: 43.31923
-          longitude: 5.38426
         -
           name: "Boos"
           latitude: 49.38849
@@ -38570,7 +38453,7 @@
           latitude: 49.87208
           longitude: 1.04817
         -
-          name: "Oissel"
+          name: "Oissel-sur-Seine"
           latitude: 49.33309
           longitude: 1.09413
         -
@@ -38670,6 +38553,10 @@
           latitude: 49.55137
           longitude: 0.45599
         -
+          name: "Saint-Hellier"
+          latitude: 49.73115025
+          longitude: 1.19028256
+        -
           name: "Saint-Jacques-sur-Darnétal"
           latitude: 49.4398
           longitude: 1.20359
@@ -38761,10 +38648,6 @@
           name: "Sainte-Marie-des-Champs"
           latitude: 49.6212
           longitude: 0.77904
-        -
-          name: "Seine-Maritime"
-          latitude: 49.67278
-          longitude: 1.12519
         -
           name: "Sotteville-lès-Rouen"
           latitude: 49.40972
@@ -38952,6 +38835,10 @@
           latitude: 48.89437
           longitude: 2.40935
         -
+          name: "Pierrefitte-sur-Seine"
+          latitude: 48.96691
+          longitude: 2.36104
+        -
           name: "Romainville"
           latitude: 48.8854
           longitude: 2.43482
@@ -38967,10 +38854,6 @@
           name: "Saint-Ouen-sur-Seine"
           latitude: 48.9118
           longitude: 2.3329
-        -
-          name: "Seine-Saint-Denis"
-          latitude: 48.91421
-          longitude: 2.47604
         -
           name: "Sevran"
           latitude: 48.94472
@@ -39101,10 +38984,6 @@
           name: "Crécy-en-Ponthieu"
           latitude: 50.25193
           longitude: 1.88085
-        -
-          name: "Creuse"
-          latitude: 46.07523
-          longitude: 2.05476
         -
           name: "Dargnies"
           latitude: 50.04144
@@ -39317,10 +39196,6 @@
           name: "Salouël"
           latitude: 49.86988
           longitude: 2.2434
-        -
-          name: "Somme"
-          latitude: 49.93141
-          longitude: 2.27639
         -
           name: "Talmas"
           latitude: 50.03049
@@ -39588,10 +39463,6 @@
           latitude: 43.5553
           longitude: 2.11679
         -
-          name: "Tarn"
-          latitude: 43.7817
-          longitude: 2.16317
-        -
           name: "Valence-d’Albigeois"
           latitude: 44.01928
           longitude: 2.40534
@@ -39657,10 +39528,6 @@
           name: "Corbarieu"
           latitude: 43.94415
           longitude: 1.36881
-        -
-          name: "Département du Tarn-et-Garonne"
-          latitude: 44
-          longitude: 1.16667
         -
           name: "Finhan"
           latitude: 43.91335
@@ -39876,10 +39743,6 @@
           latitude: 47.66959
           longitude: 6.81269
         -
-          name: "Territoire de Belfort"
-          latitude: 47.63578
-          longitude: 6.88843
-        -
           name: "Valdoie"
           latitude: 47.67041
           longitude: 6.84203
@@ -39994,10 +39857,6 @@
           latitude: 49.03513
           longitude: 2.00096
         -
-          name: "Département du Val-d’Oise"
-          latitude: 49.07891
-          longitude: 2.17673
-        -
           name: "Deuil-la-Barre"
           latitude: 48.97674
           longitude: 2.32722
@@ -40066,13 +39925,9 @@
           latitude: 48.98561
           longitude: 2.34736
         -
-          name: "Herblay"
+          name: "Herblay-sur-Seine"
           latitude: 48.98994
           longitude: 2.1699
-        -
-          name: "Herblay-sur-Seine"
-          latitude: 49.0052
-          longitude: 2.1556
         -
           name: "Jouy-le-Moutier"
           latitude: 49.01068
@@ -40181,10 +40036,6 @@
           name: "Persan"
           latitude: 49.15335
           longitude: 2.27218
-        -
-          name: "Pierrefitte-sur-Seine"
-          latitude: 48.96691
-          longitude: 2.36104
         -
           name: "Pierrelaye"
           latitude: 49.0211
@@ -40451,10 +40302,6 @@
           name: "Thiais"
           latitude: 48.76496
           longitude: 2.3961
-        -
-          name: "Val-de-Marne"
-          latitude: 48.78149
-          longitude: 2.49331
         -
           name: "Valenton"
           latitude: 48.74527
@@ -40818,10 +40665,6 @@
           latitude: 43.18048
           longitude: 5.7012
         -
-          name: "Saint-Julien"
-          latitude: 43.31334
-          longitude: 5.44935
-        -
           name: "Saint-Mandrier-sur-Mer"
           latitude: 43.078
           longitude: 5.929
@@ -40913,10 +40756,6 @@
           name: "Trans-en-Provence"
           latitude: 43.50326
           longitude: 6.48641
-        -
-          name: "Var"
-          latitude: 43.4586
-          longitude: 6.29145
         -
           name: "Vidauban"
           latitude: 43.42721
@@ -41031,10 +40870,6 @@
           name: "Cucuron"
           latitude: 43.77298
           longitude: 5.43858
-        -
-          name: "Département du Vaucluse"
-          latitude: 44
-          longitude: 5.16667
         -
           name: "Entraigues-sur-la-Sorgue"
           latitude: 44.0032
@@ -41326,7 +41161,7 @@
           latitude: 46.36972
           longitude: -0.59333
         -
-          name: "Bois-de-Cené"
+          name: "Bois-de-Céné"
           latitude: 46.93689
           longitude: -1.88656
         -
@@ -41398,9 +41233,13 @@
           latitude: 46.76049
           longitude: -1.83901
         -
-          name: "Département de la Vendée"
-          latitude: 46.64169
-          longitude: -1.30407
+          name: "Cugand"
+          latitude: 47.06318
+          longitude: -1.2527
+        -
+          name: "Cugand-la-Bernardière"
+          latitude: 47.06536908
+          longitude: -1.25311002
         -
           name: "Dompierre-sur-Yon"
           latitude: 46.73857
@@ -41526,6 +41365,10 @@
           latitude: 46.61586
           longitude: -1.65938
         -
+          name: "La Pommeraie-sur-Sèvre"
+          latitude: 46.83535
+          longitude: -0.77785
+        -
           name: "La Roche-sur-Yon"
           latitude: 46.66667
           longitude: -1.43333
@@ -41562,10 +41405,6 @@
           latitude: 46.4385
           longitude: -0.94767
         -
-          name: "Le Longeron"
-          latitude: 47.01845
-          longitude: -1.05763
-        -
           name: "Le Perrier"
           latitude: 46.81932
           longitude: -1.99306
@@ -41589,6 +41428,10 @@
           name: "Les Epesses"
           latitude: 46.88333
           longitude: -0.9
+        -
+          name: "Les Essarts"
+          latitude: 46.7744
+          longitude: -1.22834
         -
           name: "Les Herbiers"
           latitude: 46.86667
@@ -41666,9 +41509,17 @@
           latitude: 46.71898
           longitude: -1.45463
         -
+          name: "Mouilleron-Saint-Germain"
+          latitude: 46.67583911
+          longitude: -0.84805495
+        -
           name: "Moutiers-les-Mauxfaits"
           latitude: 46.48333
           longitude: -1.41667
+        -
+          name: "Mouzeuil-Saint-Martin"
+          latitude: 46.46524519
+          longitude: -0.98361749
         -
           name: "Nalliers"
           latitude: 46.47071
@@ -41762,6 +41613,10 @@
           latitude: 46.69761
           longitude: -1.94561
         -
+          name: "Saint-Hilaire-de-Loulay"
+          latitude: 47.0019
+          longitude: -1.33079
+        -
           name: "Saint-Hilaire-de-Riez"
           latitude: 46.71308
           longitude: -1.92583
@@ -41773,6 +41628,10 @@
           name: "Saint-Hilaire-des-Loges"
           latitude: 46.4719
           longitude: -0.66393
+        -
+          name: "Saint-Jean-d'Hermine"
+          latitude: 46.55670358
+          longitude: -1.06053879
         -
           name: "Saint-Jean-de-Monts"
           latitude: 46.79088
@@ -41858,6 +41717,10 @@
           latitude: 46.55619
           longitude: -1.05476
         -
+          name: "Saligny"
+          latitude: 46.80833
+          longitude: -1.42726
+        -
           name: "Sallertaine"
           latitude: 46.86017
           longitude: -1.95522
@@ -41916,8 +41779,8 @@
       iso3166_2: "FR-86"
       type: "metropolitan department"
       type_es: "departamento metropolitano"
-      latitude: 45.52524
-      longitude: 4.87477
+      latitude: 46.58138889
+      longitude: 0.34055556
       cities:
         -
           name: "Antran"
@@ -41939,6 +41802,10 @@
           name: "Ayron"
           latitude: 46.66026
           longitude: 0.07545
+        -
+          name: "Beaumont"
+          latitude: 46.73773
+          longitude: 0.42961
         -
           name: "Beaumont Saint-Cyr"
           latitude: 46.7256
@@ -41969,8 +41836,8 @@
           longitude: 0.57063
         -
           name: "Buxerolles"
-          latitude: 46.61667
-          longitude: 0.48333
+          latitude: 46.5975
+          longitude: 0.34916667
         -
           name: "Celle-Lévescault"
           latitude: 46.42406
@@ -42183,10 +42050,6 @@
           name: "Saint-Sauvant"
           latitude: 46.35965
           longitude: 0.05634
-        -
-          name: "Sainte-Radegonde"
-          latitude: 46.98333
-          longitude: -0.25
         -
           name: "Saulgé"
           latitude: 46.37758
@@ -42402,6 +42265,10 @@
           latitude: 47.99974
           longitude: 6.86499
         -
+          name: "La Vôge-les-Bains"
+          latitude: 48.00135728
+          longitude: 6.26450422
+        -
           name: "Lamarche"
           latitude: 48.06967
           longitude: 5.78141
@@ -42566,10 +42433,6 @@
           latitude: 48.20085
           longitude: 5.94843
         -
-          name: "Vosges"
-          latitude: 48.19161
-          longitude: 6.40533
-        -
           name: "Xertigny"
           latitude: 48.04394
           longitude: 6.40836
@@ -42671,10 +42534,6 @@
           latitude: 48.33927
           longitude: 3.1666
         -
-          name: "Département de l'Yonne"
-          latitude: 47.91667
-          longitude: 3.75
-        -
           name: "Diges"
           latitude: 47.72862
           longitude: 3.39786
@@ -42682,10 +42541,6 @@
           name: "Égriselles-le-Bocage"
           latitude: 48.12103
           longitude: 3.18233
-        -
-          name: "Évry"
-          latitude: 48.6328
-          longitude: 2.44049
         -
           name: "Fleury-la-Vallée"
           latitude: 47.86672
@@ -42794,10 +42649,6 @@
           name: "Saint-Valérien"
           latitude: 48.17805
           longitude: 3.09523
-        -
-          name: "Saligny"
-          latitude: 46.80833
-          longitude: -1.42726
         -
           name: "Seignelay"
           latitude: 47.90542
@@ -43313,6 +43164,10 @@
           latitude: 48.64374
           longitude: 1.82992
         -
+          name: "Rocquencourt"
+          latitude: 48.83783
+          longitude: 2.10228
+        -
           name: "Rosny-sur-Seine"
           latitude: 48.99808
           longitude: 1.6313
@@ -43405,7 +43260,7 @@
           latitude: 48.82815
           longitude: 1.9976
         -
-          name: "Villiers-Saint-Fréderic"
+          name: "Villiers-Saint-Frédéric"
           latitude: 48.81667
           longitude: 1.88333
         -
@@ -43416,7 +43271,3 @@
           name: "Voisins-le-Bretonneux"
           latitude: 48.75793
           longitude: 2.05137
-        -
-          name: "Yvelines"
-          latitude: 48.80546
-          longitude: 1.85696

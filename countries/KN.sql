@@ -36,6 +36,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (65176, 'Nicola Town', 3833, 185, 17.37956, -62.75318),
 (65178, 'Sandy Point Town', 3836, 185, 17.35908, -62.84858),
+(165144, 'Basseterre', 5348, 185, 17.2955, -62.72499),
 (65172, 'Market Shop', 3837, 185, 17.13218, -62.57267),
 (65175, 'Newcastle', 3835, 185, 17.2, -62.58333),
 (65170, 'Dieppe Bay Town', 3845, 185, 17.41473, -62.8139),

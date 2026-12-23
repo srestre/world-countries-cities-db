@@ -38,6 +38,10 @@
           latitude: 58.28378
           longitude: 7.35487
         -
+          name: "Birketveit"
+          latitude: 58.45909
+          longitude: 7.91692
+        -
           name: "Farsund"
           latitude: 58.09538
           longitude: 6.80403
@@ -45,6 +49,14 @@
           name: "Flekkefjord"
           latitude: 58.29791
           longitude: 6.66345
+        -
+          name: "Gjerstad"
+          latitude: 58.88083
+          longitude: 9.01861
+        -
+          name: "Grimstad"
+          latitude: 58.3405
+          longitude: 8.59343
         -
           name: "Hægebostad"
           latitude: 58.37572
@@ -62,9 +74,17 @@
           latitude: 58.23894
           longitude: 6.71445
         -
+          name: "Kyrkjebygda"
+          latitude: 58.61523
+          longitude: 7.41391
+        -
           name: "Liknes"
           latitude: 58.31216
           longitude: 6.9618
+        -
+          name: "Lillesand"
+          latitude: 58.24879
+          longitude: 8.3778
         -
           name: "Lindesnes"
           latitude: 58.08435
@@ -82,9 +102,17 @@
           latitude: 58.19802
           longitude: 7.52802
         -
+          name: "Myra"
+          latitude: 58.74921
+          longitude: 8.86254
+        -
           name: "Nodeland"
           latitude: 58.15517
           longitude: 7.83576
+        -
+          name: "Risør"
+          latitude: 58.72057
+          longitude: 9.23422
         -
           name: "Sirdal"
           latitude: 58.6651
@@ -106,13 +134,25 @@
           latitude: 58.1893
           longitude: 7.92826
         -
+          name: "Tingvatn"
+          latitude: 58.3757
+          longitude: 7.2197
+        -
           name: "Tonstad"
           latitude: 58.66263
           longitude: 6.71694
         -
+          name: "Tvedestrand"
+          latitude: 58.62203
+          longitude: 8.93147
+        -
           name: "Tveit"
           latitude: 58.23366
           longitude: 8.12199
+        -
+          name: "Valle"
+          latitude: 59.21259
+          longitude: 7.53559
         -
           name: "Vanse"
           latitude: 58.09812
@@ -147,6 +187,10 @@
           name: "Årnes"
           latitude: 60.12237
           longitude: 11.47005
+        -
+          name: "Åros"
+          latitude: 59.7061
+          longitude: 10.51092
         -
           name: "Ås"
           latitude: 59.66366
@@ -232,17 +276,37 @@
           latitude: 60.07159
           longitude: 11.03597
         -
+          name: "Grua"
+          latitude: 60.25701
+          longitude: 10.66222
+        -
           name: "Hurdal"
           latitude: 60.43518
           longitude: 11.06707
+        -
+          name: "Hurum"
+          latitude: 59.61401
+          longitude: 10.45763
         -
           name: "Jessheim"
           latitude: 60.14151
           longitude: 11.17515
         -
+          name: "Jevnaker"
+          latitude: 60.2406
+          longitude: 10.38587
+        -
+          name: "Kjenn"
+          latitude: 59.93098
+          longitude: 10.95373
+        -
           name: "Kløfta"
           latitude: 60.07407
           longitude: 11.13805
+        -
+          name: "Kolbotn"
+          latitude: 59.81056
+          longitude: 10.80389
         -
           name: "Leirsund"
           latitude: 59.99682
@@ -255,6 +319,10 @@
           name: "Lørenskog"
           latitude: 59.93209
           longitude: 10.96079
+        -
+          name: "Lunner"
+          latitude: 60.29462
+          longitude: 10.6086
         -
           name: "Lysaker"
           latitude: 59.90994
@@ -300,9 +368,29 @@
           latitude: 59.92626
           longitude: 11.06527
         -
+          name: "Roa"
+          latitude: 60.29093
+          longitude: 10.61585
+        -
           name: "Rotnes"
           latitude: 60.05707
           longitude: 10.86135
+        -
+          name: "Rømskog"
+          latitude: 59.74968
+          longitude: 11.81122
+        -
+          name: "Røyken"
+          latitude: 59.74019
+          longitude: 10.41321
+        -
+          name: "Sandvika"
+          latitude: 59.89073
+          longitude: 10.52774
+        -
+          name: "Sætre"
+          latitude: 59.68129
+          longitude: 10.52749
         -
           name: "Skedsmo"
           latitude: 59.95448
@@ -323,6 +411,14 @@
           name: "Sørumsand"
           latitude: 59.98621
           longitude: 11.24154
+        -
+          name: "Teigebyen"
+          latitude: 60.22069
+          longitude: 11.0176
+        -
+          name: "Tofte"
+          latitude: 59.54275
+          longitude: 10.56138
         -
           name: "Ullensaker"
           latitude: 60.14401
@@ -346,9 +442,9 @@
           latitude: 60.63028
           longitude: 8.56115
         -
-          name: "Åros"
-          latitude: 59.7061
-          longitude: 10.51092
+          name: "Berger"
+          latitude: 59.54994
+          longitude: 10.38641
         -
           name: "Drammen"
           latitude: 59.74389
@@ -374,6 +470,10 @@
           latitude: 60.86114
           longitude: 8.56537
         -
+          name: "Hokksund"
+          latitude: 59.77077
+          longitude: 9.90987
+        -
           name: "Hol"
           latitude: 60.61528
           longitude: 8.30194
@@ -385,10 +485,6 @@
           name: "Hønefoss"
           latitude: 60.16804
           longitude: 10.25647
-        -
-          name: "Hurum"
-          latitude: 59.61401
-          longitude: 10.45763
         -
           name: "Hvittingfoss"
           latitude: 59.48572
@@ -402,9 +498,17 @@
           latitude: 60.17944
           longitude: 9.62124
         -
+          name: "Lampeland"
+          latitude: 59.83486
+          longitude: 9.57912
+        -
           name: "Lier"
           latitude: 59.78663
           longitude: 10.2459
+        -
+          name: "Lierbyen"
+          latitude: 59.78651
+          longitude: 10.24447
         -
           name: "Modum"
           latitude: 59.97346
@@ -442,13 +546,9 @@
           latitude: 59.98413
           longitude: 9.29489
         -
-          name: "Røyken"
-          latitude: 59.74019
-          longitude: 10.41321
-        -
-          name: "Sætre"
-          latitude: 59.68129
-          longitude: 10.52749
+          name: "Rødberg"
+          latitude: 60.26722
+          longitude: 8.94721
         -
           name: "Sigdal"
           latitude: 60.04592
@@ -458,17 +558,17 @@
           latitude: 59.71327
           longitude: 10.25356
         -
-          name: "Tofte"
-          latitude: 59.54275
-          longitude: 10.56138
-        -
-          name: "Tomter"
-          latitude: 59.6591
-          longitude: 10.99487
+          name: "Svelvik"
+          latitude: 59.60677
+          longitude: 10.40225
         -
           name: "Tranby"
           latitude: 59.8085
           longitude: 10.26114
+        -
+          name: "Vik"
+          latitude: 60.07706
+          longitude: 10.27908
         -
           name: "Vikersund"
           latitude: 59.96838
@@ -496,10 +596,6 @@
           latitude: 70.63428
           longitude: 29.7175
         -
-          name: "Berg"
-          latitude: 69.44444
-          longitude: 17.2995
-        -
           name: "Berlevåg"
           latitude: 70.85778
           longitude: 29.08636
@@ -508,33 +604,13 @@
           latitude: 69.66745
           longitude: 29.98722
         -
-          name: "Borkenes"
-          latitude: 68.77261
-          longitude: 16.17115
-        -
-          name: "Evenskjer"
-          latitude: 68.58283
-          longitude: 16.57203
-        -
-          name: "Finnsnes"
-          latitude: 69.22959
-          longitude: 17.98114
-        -
           name: "Gamvik"
           latitude: 71.04107
           longitude: 27.85144
         -
-          name: "Gryllefjord"
-          latitude: 69.36304
-          longitude: 17.05284
-        -
           name: "Hammerfest"
           latitude: 70.66257
           longitude: 23.68295
-        -
-          name: "Hansnes"
-          latitude: 69.96701
-          longitude: 19.62752
         -
           name: "Hasvik"
           latitude: 70.59164
@@ -543,10 +619,6 @@
           name: "Honningsvåg"
           latitude: 70.98209
           longitude: 25.97037
-        -
-          name: "Kåfjord"
-          latitude: 69.604
-          longitude: 20.53456
         -
           name: "Kárášjohka"
           latitude: 69.47187
@@ -580,17 +652,9 @@
           latitude: 70.94535
           longitude: 27.35134
         -
-          name: "Lenvik"
-          latitude: 69.23111
-          longitude: 17.98739
-        -
           name: "Loppa"
           latitude: 70.23952
           longitude: 22.35136
-        -
-          name: "Lyngseidet"
-          latitude: 69.57629
-          longitude: 20.21887
         -
           name: "Måsøy"
           latitude: 70.99654
@@ -600,10 +664,6 @@
           latitude: 71.04137
           longitude: 27.85133
         -
-          name: "Moen"
-          latitude: 69.13043
-          longitude: 18.61226
-        -
           name: "Nesseby"
           latitude: 69.88541
           longitude: 28.43368
@@ -611,10 +671,6 @@
           name: "Nordkapp"
           latitude: 70.97808
           longitude: 25.97473
-        -
-          name: "Olderdalen"
-          latitude: 69.60407
-          longitude: 20.53272
         -
           name: "Øksfjord"
           latitude: 70.23936
@@ -628,41 +684,13 @@
           latitude: 70.64126
           longitude: 23.67213
         -
-          name: "Setermoen"
-          latitude: 68.86099
-          longitude: 18.34857
-        -
-          name: "Sjøvegan"
-          latitude: 68.87363
-          longitude: 17.84706
-        -
-          name: "Skånland"
-          latitude: 68.58378
-          longitude: 16.57305
-        -
           name: "Sør-Varanger"
           latitude: 69.72859
           longitude: 30.04264
         -
-          name: "Storslett"
-          latitude: 69.76783
-          longitude: 21.02466
-        -
-          name: "Storsteinnes"
-          latitude: 69.24081
-          longitude: 19.23437
-        -
           name: "Tana"
           latitude: 70.19976
           longitude: 28.18494
-        -
-          name: "Torsken"
-          latitude: 69.36184
-          longitude: 17.05384
-        -
-          name: "Tranøy"
-          latitude: 69.17022
-          longitude: 17.7348
         -
           name: "Vadsø"
           latitude: 70.07412
@@ -671,6 +699,10 @@
           name: "Vardø"
           latitude: 70.3704
           longitude: 31.10866
+        -
+          name: "Vuonnabahta"
+          latitude: 70.17278
+          longitude: 28.55598
     -
       name: "Innlandet"
       native: "Innlandet"
@@ -678,8 +710,8 @@
       iso3166_2: "NO-34"
       type: "county"
       type_es: "condado"
-      latitude: 63.1047826
-      longitude: 7.7351793
+      latitude: 61.5
+      longitude: 10.66666667
       cities:
         -
           name: "Alvdal"
@@ -697,6 +729,10 @@
           name: "Bagn"
           latitude: 60.82249
           longitude: 9.55207
+        -
+          name: "Bismo"
+          latitude: 61.88406
+          longitude: 8.26665
         -
           name: "Brumunddal"
           latitude: 60.88095
@@ -734,6 +770,10 @@
           latitude: 60.98584
           longitude: 9.23236
         -
+          name: "Flisa"
+          latitude: 60.61318
+          longitude: 12.01088
+        -
           name: "Folldal"
           latitude: 62.13329
           longitude: 9.9971
@@ -754,10 +794,6 @@
           latitude: 60.39293
           longitude: 10.56045
         -
-          name: "Grua"
-          latitude: 60.25701
-          longitude: 10.66222
-        -
           name: "Grue"
           latitude: 60.45133
           longitude: 12.05489
@@ -777,10 +813,6 @@
           name: "Innbygda"
           latitude: 61.31484
           longitude: 12.26374
-        -
-          name: "Jevnaker"
-          latitude: 60.2406
-          longitude: 10.38587
         -
           name: "Kirkenær"
           latitude: 60.4579
@@ -813,10 +845,6 @@
           name: "Løten"
           latitude: 60.81771
           longitude: 11.34373
-        -
-          name: "Lunner"
-          latitude: 60.29462
-          longitude: 10.6086
         -
           name: "Moelv"
           latitude: 60.93333
@@ -886,6 +914,10 @@
           latitude: 60.3922
           longitude: 11.5403
         -
+          name: "Segalstad bru"
+          latitude: 61.22819
+          longitude: 10.22255
+        -
           name: "Sel"
           latitude: 61.77278
           longitude: 9.53415
@@ -905,6 +937,10 @@
           name: "Skreia"
           latitude: 60.65257
           longitude: 10.93564
+        -
+          name: "Slidre"
+          latitude: 61.08802
+          longitude: 8.98141
         -
           name: "Søndre Land"
           latitude: 60.69944
@@ -1027,6 +1063,10 @@
           latitude: 62.59991
           longitude: 6.44426
         -
+          name: "Bruhagen"
+          latitude: 63.05259
+          longitude: 7.63416
+        -
           name: "Eide"
           latitude: 62.9157
           longitude: 7.44496
@@ -1039,6 +1079,10 @@
           latitude: 62.85426
           longitude: 7.13769
         -
+          name: "Fosnavåg"
+          latitude: 62.34194
+          longitude: 5.63396
+        -
           name: "Fræna"
           latitude: 62.85375
           longitude: 7.1538
@@ -1050,10 +1094,6 @@
           name: "Gjemnes"
           latitude: 62.89379
           longitude: 7.67714
-        -
-          name: "Halsa"
-          latitude: 63.11855
-          longitude: 8.31536
         -
           name: "Haram"
           latitude: 62.59898
@@ -1075,9 +1115,17 @@
           latitude: 63.46539
           longitude: 8.01437
         -
+          name: "Hornindal"
+          latitude: 61.96925
+          longitude: 6.52249
+        -
           name: "Kristiansund"
           latitude: 63.11152
           longitude: 7.73198
+        -
+          name: "Langevåg"
+          latitude: 62.44085
+          longitude: 6.19137
         -
           name: "Larsnes"
           latitude: 62.20282
@@ -1389,6 +1437,10 @@
           latitude: 66.31278
           longitude: 14.14278
         -
+          name: "Moldjord"
+          latitude: 67.00601
+          longitude: 14.5743
+        -
           name: "Mosjøen"
           latitude: 65.83599
           longitude: 13.19076
@@ -1409,6 +1461,10 @@
           latitude: 66.19796
           longitude: 13.02229
         -
+          name: "Oppeid"
+          latitude: 68.08522
+          longitude: 15.60942
+        -
           name: "Øksnes"
           latitude: 68.91463
           longitude: 15.08703
@@ -1416,6 +1472,10 @@
           name: "Ørnes"
           latitude: 66.86878
           longitude: 13.70579
+        -
+          name: "Ramberg"
+          latitude: 68.08991
+          longitude: 13.22989
         -
           name: "Rana"
           latitude: 66.31122
@@ -1444,6 +1504,14 @@
           name: "Sandnessjøen"
           latitude: 66.02166
           longitude: 12.63158
+        -
+          name: "Silvalen"
+          latitude: 65.9832
+          longitude: 12.28856
+        -
+          name: "Solfjellsjøen"
+          latitude: 66.11667
+          longitude: 12.48333
         -
           name: "Sortland"
           latitude: 68.69618
@@ -1484,10 +1552,6 @@
           name: "Terråk"
           latitude: 65.087
           longitude: 12.37148
-        -
-          name: "Tjeldsund"
-          latitude: 68.55557
-          longitude: 16.36172
         -
           name: "Træna"
           latitude: 66.50159
@@ -1569,6 +1633,10 @@
           latitude: 59.55148
           longitude: 11.33587
         -
+          name: "Elvestad"
+          latitude: 59.62401
+          longitude: 10.9508
+        -
           name: "Fossby"
           latitude: 59.22218
           longitude: 11.69928
@@ -1629,10 +1697,6 @@
           latitude: 59.42822
           longitude: 11.3435
         -
-          name: "Rømskog"
-          latitude: 59.74968
-          longitude: 11.81122
-        -
           name: "Rygge"
           latitude: 59.40629
           longitude: 10.69298
@@ -1657,9 +1721,17 @@
           latitude: 59.21148
           longitude: 11.19025
         -
+          name: "Skjønhaug"
+          latitude: 59.64069
+          longitude: 11.31591
+        -
           name: "Spydeberg"
           latitude: 59.62028
           longitude: 11.08069
+        -
+          name: "Tomter"
+          latitude: 59.6591
+          longitude: 10.99487
         -
           name: "Trøgstad"
           latitude: 59.64016
@@ -1682,6 +1754,14 @@
           name: "Åkrehamn"
           latitude: 59.26053
           longitude: 5.18689
+        -
+          name: "Aksdal"
+          latitude: 59.42408
+          longitude: 5.44553
+        -
+          name: "Ålgård"
+          latitude: 58.76417
+          longitude: 5.85253
         -
           name: "Bjerkreim"
           latitude: 58.6305
@@ -1735,6 +1815,10 @@
           latitude: 59.23668
           longitude: 6.17912
         -
+          name: "Hjelmelandsvågen"
+          latitude: 59.23692
+          longitude: 6.17907
+        -
           name: "Hommersåk"
           latitude: 58.92556
           longitude: 5.85104
@@ -1754,6 +1838,10 @@
           name: "Klepp"
           latitude: 58.77655
           longitude: 5.63009
+        -
+          name: "Kleppe"
+          latitude: 58.77423
+          longitude: 5.62936
         -
           name: "Kopervik"
           latitude: 59.28354
@@ -1790,6 +1878,10 @@
           name: "Rennesøy"
           latitude: 59.09899
           longitude: 5.69966
+        -
+          name: "Sand"
+          latitude: 59.48468
+          longitude: 6.25109
         -
           name: "Sandnes"
           latitude: 58.8476
@@ -1874,6 +1966,10 @@
           name: "Vormedal"
           latitude: 59.35607
           longitude: 5.31962
+        -
+          name: "Ydstebøhamn"
+          latitude: 59.06227
+          longitude: 5.40249
     -
       name: "Svalbard"
       native: "Svalbard"
@@ -1895,6 +1991,10 @@
       latitude: 59.3962676
       longitude: 8.66266
       cities:
+        -
+          name: "Åmot"
+          latitude: 59.56974
+          longitude: 7.98871
         -
           name: "Bamble"
           latitude: 59.00146
@@ -1936,6 +2036,10 @@
           latitude: 59.40194
           longitude: 8.49459
         -
+          name: "Langesund"
+          latitude: 59.00071
+          longitude: 9.74876
+        -
           name: "Lunde"
           latitude: 59.29832
           longitude: 9.10268
@@ -1960,21 +2064,17 @@
           latitude: 59.09773
           longitude: 9.05866
         -
-          name: "Re"
-          latitude: 59.35056
-          longitude: 10.24763
-        -
           name: "Rjukan"
           latitude: 59.87891
           longitude: 8.59411
         -
-          name: "Sande"
-          latitude: 59.59362
-          longitude: 10.20757
-        -
           name: "Sauherad"
           latitude: 59.39642
           longitude: 9.2491
+        -
+          name: "Sauland"
+          latitude: 59.6161
+          longitude: 8.93755
         -
           name: "Seljord"
           latitude: 59.48274
@@ -1995,6 +2095,10 @@
           name: "Tokke"
           latitude: 59.44569
           longitude: 8.01388
+        -
+          name: "Treungen"
+          latitude: 59.02064
+          longitude: 8.5202
         -
           name: "Ulefoss"
           latitude: 59.28245
@@ -2022,21 +2126,61 @@
           latitude: 68.86058
           longitude: 18.35052
         -
+          name: "Berg"
+          latitude: 69.44444
+          longitude: 17.2995
+        -
+          name: "Borkenes"
+          latitude: 68.77261
+          longitude: 16.17115
+        -
+          name: "Brøstadbotn"
+          latitude: 69.08873
+          longitude: 17.69489
+        -
+          name: "Burfjord"
+          latitude: 69.93804
+          longitude: 22.05205
+        -
           name: "Dyrøy"
           latitude: 69.09154
           longitude: 17.69094
+        -
+          name: "Evenskjer"
+          latitude: 68.58283
+          longitude: 16.57203
+        -
+          name: "Finnsnes"
+          latitude: 69.22959
+          longitude: 17.98114
         -
           name: "Gratangen"
           latitude: 68.69273
           longitude: 17.53186
         -
+          name: "Gryllefjord"
+          latitude: 69.36304
+          longitude: 17.05284
+        -
+          name: "Hansnes"
+          latitude: 69.96701
+          longitude: 19.62752
+        -
           name: "Harstad"
           latitude: 68.79896
           longitude: 16.5293
         -
+          name: "Hatteng"
+          latitude: 69.27072
+          longitude: 19.95944
+        -
           name: "Ibestad"
           latitude: 68.77866
           longitude: 17.17661
+        -
+          name: "Kåfjord"
+          latitude: 69.604
+          longitude: 20.53456
         -
           name: "Karlsøy"
           latitude: 69.96185
@@ -2054,21 +2198,49 @@
           latitude: 68.74722
           longitude: 17.80558
         -
+          name: "Lenvik"
+          latitude: 69.23111
+          longitude: 17.98739
+        -
           name: "Lyngen"
           latitude: 69.57621
           longitude: 20.21702
+        -
+          name: "Lyngseidet"
+          latitude: 69.57629
+          longitude: 20.21887
         -
           name: "Målselv"
           latitude: 69.12389
           longitude: 18.61498
         -
+          name: "Moen"
+          latitude: 69.13043
+          longitude: 18.61226
+        -
           name: "Nordreisa"
           latitude: 69.76825
           longitude: 21.02569
         -
+          name: "Olderdalen"
+          latitude: 69.60407
+          longitude: 20.53272
+        -
           name: "Salangen"
           latitude: 68.87669
           longitude: 17.83375
+        -
+          name: "Setermoen"
+          latitude: 68.86099
+          longitude: 18.34857
+        -
+          name: "Sjøvegan"
+          latitude: 68.87363
+          longitude: 17.84706
+        -
+          name: "Skånland"
+          latitude: 68.58378
+          longitude: 16.57305
         -
           name: "Skjervøy"
           latitude: 70.03379
@@ -2081,6 +2253,30 @@
           name: "Storfjord"
           latitude: 69.2686
           longitude: 19.96089
+        -
+          name: "Storslett"
+          latitude: 69.76783
+          longitude: 21.02466
+        -
+          name: "Storsteinnes"
+          latitude: 69.24081
+          longitude: 19.23437
+        -
+          name: "Tennevoll"
+          latitude: 68.7471
+          longitude: 17.80621
+        -
+          name: "Tjeldsund"
+          latitude: 68.55557
+          longitude: 16.36172
+        -
+          name: "Torsken"
+          latitude: 69.36184
+          longitude: 17.05384
+        -
+          name: "Tranøy"
+          latitude: 69.17022
+          longitude: 17.7348
         -
           name: "Tromsø"
           latitude: 69.64961
@@ -2120,6 +2316,10 @@
           latitude: 63.76484
           longitude: 9.80863
         -
+          name: "Børsa"
+          latitude: 63.32672
+          longitude: 10.0692
+        -
           name: "Brekstad"
           latitude: 63.68697
           longitude: 9.66541
@@ -2147,6 +2347,10 @@
           name: "Grong"
           latitude: 64.46397
           longitude: 12.31114
+        -
+          name: "Halsa"
+          latitude: 63.11855
+          longitude: 8.31536
         -
           name: "Hemne"
           latitude: 63.29095
@@ -2184,6 +2388,10 @@
           latitude: 64.86549
           longitude: 11.60465
         -
+          name: "Krokstadøra"
+          latitude: 63.40099
+          longitude: 9.50062
+        -
           name: "Kyrksæterøra"
           latitude: 63.29057
           longitude: 9.08909
@@ -2195,6 +2403,10 @@
           name: "Leka"
           latitude: 65.09244
           longitude: 11.70513
+        -
+          name: "Leknes"
+          latitude: 65.1
+          longitude: 11.7
         -
           name: "Levanger"
           latitude: 63.74585
@@ -2215,6 +2427,10 @@
           name: "Malvik"
           latitude: 63.41057
           longitude: 10.79382
+        -
+          name: "Mebonden"
+          latitude: 63.23034
+          longitude: 11.03099
         -
           name: "Meldal"
           latitude: 63.04598
@@ -2252,6 +2468,10 @@
           latitude: 62.59495
           longitude: 9.68761
         -
+          name: "Orkanger"
+          latitude: 63.30668
+          longitude: 9.85025
+        -
           name: "Orkdal"
           latitude: 63.29989
           longitude: 9.84365
@@ -2283,6 +2503,10 @@
           name: "Rindal"
           latitude: 63.05511
           longitude: 9.21274
+        -
+          name: "Rissa"
+          latitude: 63.58368
+          longitude: 9.95989
         -
           name: "Roan"
           latitude: 64.17281
@@ -2340,6 +2564,10 @@
           latitude: 63.4681
           longitude: 10.92618
         -
+          name: "Støren"
+          latitude: 63.0391
+          longitude: 10.28501
+        -
           name: "Straumen"
           latitude: 63.87163
           longitude: 11.29617
@@ -2386,9 +2614,9 @@
           latitude: 59.31859
           longitude: 10.38963
         -
-          name: "Berger"
-          latitude: 59.54994
-          longitude: 10.38641
+          name: "Borgheim"
+          latitude: 59.22629
+          longitude: 10.40745
         -
           name: "Færder"
           latitude: 59.22791
@@ -2414,6 +2642,18 @@
           latitude: 59.22394
           longitude: 10.33616
         -
+          name: "Re"
+          latitude: 59.35056
+          longitude: 10.24763
+        -
+          name: "Revetal"
+          latitude: 59.3724
+          longitude: 10.26308
+        -
+          name: "Sande"
+          latitude: 59.59362
+          longitude: 10.20757
+        -
           name: "Sandefjord"
           latitude: 59.12881
           longitude: 10.21971
@@ -2437,10 +2677,6 @@
           name: "Stokke"
           latitude: 59.22255
           longitude: 10.30055
-        -
-          name: "Svelvik"
-          latitude: 59.60677
-          longitude: 10.40225
         -
           name: "Tjøme"
           latitude: 59.1109
@@ -2483,6 +2719,10 @@
           name: "Aurland"
           latitude: 60.90556
           longitude: 7.18734
+        -
+          name: "Aurlandsvangen"
+          latitude: 60.90578
+          longitude: 7.18706
         -
           name: "Austevoll"
           latitude: 60.09578
@@ -2608,10 +2848,6 @@
           latitude: 61.18461
           longitude: 6.85016
         -
-          name: "Hornindal"
-          latitude: 61.96925
-          longitude: 6.52249
-        -
           name: "Høyanger"
           latitude: 61.2188
           longitude: 6.07308
@@ -2628,6 +2864,10 @@
           latitude: 60.41768
           longitude: 5.47087
         -
+          name: "Isdalstø"
+          latitude: 60.55519
+          longitude: 5.26942
+        -
           name: "Jondal"
           latitude: 60.2762
           longitude: 6.25257
@@ -2639,6 +2879,10 @@
           name: "Kinsarvik"
           latitude: 60.37567
           longitude: 6.71948
+        -
+          name: "Kleppestø"
+          latitude: 60.40844
+          longitude: 5.2276
         -
           name: "Knappskog"
           latitude: 60.37906
@@ -2728,6 +2972,10 @@
           latitude: 60.18547
           longitude: 5.46962
         -
+          name: "Osøyro"
+          latitude: 60.18385
+          longitude: 5.4638
+        -
           name: "Osterøy"
           latitude: 60.52389
           longitude: 5.50551
@@ -2816,6 +3064,10 @@
           latitude: 61.76976
           longitude: 5.29544
         -
+          name: "Svortland"
+          latitude: 59.79284
+          longitude: 5.17226
+        -
           name: "Syfteland"
           latitude: 60.23803
           longitude: 5.45285
@@ -2823,6 +3075,14 @@
           name: "Tysnes"
           latitude: 60.04076
           longitude: 5.53129
+        -
+          name: "Tysse"
+          latitude: 60.37404
+          longitude: 5.75952
+        -
+          name: "Uggdal"
+          latitude: 60.00402
+          longitude: 5.52876
         -
           name: "Ullensvang"
           latitude: 60.37501

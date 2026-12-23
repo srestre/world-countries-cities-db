@@ -22,7 +22,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 (4137, 'Cuscatlán', 'Cuscatlán', 66, 'SV', 'CU', 'department', 'departamento', 13.8586903, -89.0632592),
 (4134, 'La Libertad', 'La Libertad', 66, 'SV', 'LI', 'department', 'departamento', 13.7449622, -89.3610819),
 (4136, 'La Paz', 'La Paz', 66, 'SV', 'PA', 'department', 'departamento', 13.4669766, -88.9850622),
-(4138, 'La Unión ', 'La Unión ', 66, 'SV', 'UN', 'department', 'departamento', 13.5326318, -87.902582),
+(4138, 'La Unión', 'La Unión', 66, 'SV', 'UN', 'department', 'departamento', 13.5326318, -87.902582),
 (4130, 'Morazán', 'Morazán', 66, 'SV', 'MO', 'department', 'departamento', 13.7726176, -88.0951973),
 (4135, 'San Miguel', 'San Miguel', 66, 'SV', 'SM', 'department', 'departamento', 13.4320224, -88.271737),
 (4133, 'San Salvador', 'San Salvador', 66, 'SV', 'SS', 'department', 'departamento', 13.735588, -89.2005546),

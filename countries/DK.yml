@@ -20,6 +20,364 @@
   emoji: "🇩🇰"
   states:
     -
+      name: "Capital Region of Denmark"
+      native: "Danmark"
+      code: "84"
+      iso3166_2: "DK-84"
+      type: "region"
+      type_es: "región"
+      latitude: 55.93150733
+      longitude: 12.35011779
+      cities:
+        -
+          name: "Åkirkeby"
+          latitude: 55.0708
+          longitude: 14.91978
+        -
+          name: "Albertslund"
+          latitude: 55.65691
+          longitude: 12.36381
+        -
+          name: "Albertslund Kommune"
+          latitude: 55.68022
+          longitude: 12.34797
+        -
+          name: "Allerød Kommune"
+          latitude: 55.85856
+          longitude: 12.32558
+        -
+          name: "Ballerup"
+          latitude: 55.73165
+          longitude: 12.36328
+        -
+          name: "Ballerup Kommune"
+          latitude: 55.73248
+          longitude: 12.35793
+        -
+          name: "Birkerød"
+          latitude: 55.84759
+          longitude: 12.42791
+        -
+          name: "Blovstrød"
+          latitude: 55.87038
+          longitude: 12.3864
+        -
+          name: "Bornholm Kommune"
+          latitude: 55.12386
+          longitude: 14.91115
+        -
+          name: "Brøndby Kommune"
+          latitude: 55.6429
+          longitude: 12.41101
+        -
+          name: "Charlottenlund"
+          latitude: 55.75238
+          longitude: 12.5745
+        -
+          name: "Christianshavn"
+          latitude: 55.67383
+          longitude: 12.59541
+        -
+          name: "Christiansø"
+          latitude: 55.31982
+          longitude: 15.18783
+        -
+          name: "Copenhagen"
+          latitude: 55.676098
+          longitude: 12.568337
+        -
+          name: "Dragør"
+          latitude: 55.5928
+          longitude: 12.67221
+        -
+          name: "Dragør Kommune"
+          latitude: 55.58233
+          longitude: 12.62756
+        -
+          name: "Egedal Kommune"
+          latitude: 55.75556
+          longitude: 12.22778
+        -
+          name: "Espergærde"
+          latitude: 55.99464
+          longitude: 12.54733
+        -
+          name: "Farum"
+          latitude: 55.80858
+          longitude: 12.36066
+        -
+          name: "Fløng"
+          latitude: 55.66212
+          longitude: 12.18698
+        -
+          name: "Fredensborg"
+          latitude: 55.97558
+          longitude: 12.40314
+        -
+          name: "Fredensborg Kommune"
+          latitude: 55.95
+          longitude: 12.45
+        -
+          name: "Frederiksberg"
+          latitude: 55.67938
+          longitude: 12.53463
+        -
+          name: "Frederiksberg Kommune"
+          latitude: 55.67856
+          longitude: 12.52216
+        -
+          name: "Frederikssund"
+          latitude: 55.83956
+          longitude: 12.06896
+        -
+          name: "Frederikssund Kommune"
+          latitude: 55.80957
+          longitude: 12.04038
+        -
+          name: "Frederiksværk"
+          latitude: 55.97073
+          longitude: 12.0225
+        -
+          name: "Furesø Kommune"
+          latitude: 55.78333
+          longitude: 12.34167
+        -
+          name: "Ganløse"
+          latitude: 55.79124
+          longitude: 12.26421
+        -
+          name: "Gentofte Kommune"
+          latitude: 55.75
+          longitude: 12.55
+        -
+          name: "Gilleleje"
+          latitude: 56.12196
+          longitude: 12.31056
+        -
+          name: "Gladsaxe"
+          latitude: 55.76667
+          longitude: 12.43333
+        -
+          name: "Glostrup"
+          latitude: 55.6666
+          longitude: 12.40377
+        -
+          name: "Glostrup Kommune"
+          latitude: 55.68188
+          longitude: 12.41018
+        -
+          name: "Græsted"
+          latitude: 56.06558
+          longitude: 12.28512
+        -
+          name: "Gribskov Kommune"
+          latitude: 56.05833
+          longitude: 12.24167
+        -
+          name: "Halsnæs Kommune"
+          latitude: 55.96765
+          longitude: 11.94214
+        -
+          name: "Hedehusene"
+          latitude: 55.6480127
+          longitude: 12.1968926
+        -
+          name: "Hellebæk"
+          latitude: 56.06823
+          longitude: 12.55782
+        -
+          name: "Helsinge"
+          latitude: 56.02283
+          longitude: 12.19752
+        -
+          name: "Helsingør"
+          latitude: 56.03606
+          longitude: 12.6136
+        -
+          name: "Helsingør Kommune"
+          latitude: 56.05
+          longitude: 12.5
+        -
+          name: "Herlev Kommune"
+          latitude: 55.73317
+          longitude: 12.43106
+        -
+          name: "Hillerød"
+          latitude: 55.92791
+          longitude: 12.30081
+        -
+          name: "Hillerød Kommune"
+          latitude: 55.92319
+          longitude: 12.23794
+        -
+          name: "Hornbæk"
+          latitude: 56.09027
+          longitude: 12.45693
+        -
+          name: "Høje-Taastrup Kommune"
+          latitude: 55.65643
+          longitude: 12.24854
+        -
+          name: "Hørsholm"
+          latitude: 55.88098
+          longitude: 12.50111
+        -
+          name: "Hørsholm Kommune"
+          latitude: 55.88759
+          longitude: 12.48566
+        -
+          name: "Humlebæk"
+          latitude: 55.9618
+          longitude: 12.5341
+        -
+          name: "Hundested"
+          latitude: 55.96397
+          longitude: 11.85044
+        -
+          name: "Hvidovre"
+          latitude: 55.65719
+          longitude: 12.47364
+        -
+          name: "Hvidovre Kommune"
+          latitude: 55.63166
+          longitude: 12.46615
+        -
+          name: "Ishøj"
+          latitude: 55.61543
+          longitude: 12.35182
+        -
+          name: "Ishøj Kommune"
+          latitude: 55.62299
+          longitude: 12.30567
+        -
+          name: "Jægerspris"
+          latitude: 55.85248
+          longitude: 11.98565
+        -
+          name: "Kokkedal"
+          latitude: 55.91179
+          longitude: 12.49952
+        -
+          name: "Kongens Lyngby"
+          latitude: 55.77044
+          longitude: 12.50378
+        -
+          name: "København"
+          latitude: 55.6711
+          longitude: 12.56529
+        -
+          name: "Lillerød"
+          latitude: 55.87496
+          longitude: 12.34579
+        -
+          name: "Liseleje"
+          latitude: 56.01295
+          longitude: 11.96544
+        -
+          name: "Lyngby-Tårbæk Kommune"
+          latitude: 55.78456
+          longitude: 12.50508
+        -
+          name: "Lynge"
+          latitude: 55.83941
+          longitude: 12.27725
+        -
+          name: "Måløv"
+          latitude: 55.75528
+          longitude: 12.32327
+        -
+          name: "Nexø"
+          latitude: 55.06067
+          longitude: 15.13058
+        -
+          name: "Nivå"
+          latitude: 55.93405
+          longitude: 12.50485
+        -
+          name: "Nødebo"
+          latitude: 55.97877
+          longitude: 12.34685
+        -
+          name: "Ølstykke"
+          latitude: 55.79567
+          longitude: 12.15509
+        -
+          name: "Rødovre"
+          latitude: 55.68062
+          longitude: 12.45373
+        -
+          name: "Rødovre Kommune"
+          latitude: 55.68852
+          longitude: 12.44834
+        -
+          name: "Rønne"
+          latitude: 55.10091
+          longitude: 14.70664
+        -
+          name: "Rudersdal Kommune"
+          latitude: 55.825
+          longitude: 12.49167
+        -
+          name: "Skævinge"
+          latitude: 55.90785
+          longitude: 12.15036
+        -
+          name: "Skibby"
+          latitude: 55.75122
+          longitude: 11.96083
+        -
+          name: "Slangerup"
+          latitude: 55.85
+          longitude: 12.18333
+        -
+          name: "Smørumnedre"
+          latitude: 55.74232
+          longitude: 12.30276
+        -
+          name: "Stavnsholt"
+          latitude: 55.81479
+          longitude: 12.40545
+        -
+          name: "Stenløse"
+          latitude: 55.76828
+          longitude: 12.19723
+        -
+          name: "Taastrup"
+          latitude: 55.65006
+          longitude: 12.3016
+        -
+          name: "Tårnby"
+          latitude: 55.6303
+          longitude: 12.60035
+        -
+          name: "Tårnby Kommune"
+          latitude: 55.60391
+          longitude: 12.59599
+        -
+          name: "Trørød"
+          latitude: 55.83946
+          longitude: 12.54432
+        -
+          name: "Vallensbæk Kommune"
+          latitude: 55.63128
+          longitude: 12.37369
+        -
+          name: "Vallensbæk Strand"
+          latitude: 55.62199
+          longitude: 12.38511
+        -
+          name: "Vanløse"
+          latitude: 55.68361
+          longitude: 12.48713
+        -
+          name: "Værløse"
+          latitude: 55.78251
+          longitude: 12.36856
+        -
+          name: "Veksø"
+          latitude: 55.75473
+          longitude: 12.23837
+    -
       name: "Central Denmark"
       native: "Central Danmark"
       code: "82"
@@ -410,364 +768,6 @@
           latitude: 56.13218
           longitude: 9.55582
     -
-      name: "Denmark"
-      native: "Danmark"
-      code: "84"
-      iso3166_2: "DK-84"
-      type: "region"
-      type_es: "región"
-      latitude: 55.670249
-      longitude: 10.3333283
-      cities:
-        -
-          name: "Åkirkeby"
-          latitude: 55.0708
-          longitude: 14.91978
-        -
-          name: "Albertslund"
-          latitude: 55.65691
-          longitude: 12.36381
-        -
-          name: "Albertslund Kommune"
-          latitude: 55.68022
-          longitude: 12.34797
-        -
-          name: "Allerød Kommune"
-          latitude: 55.85856
-          longitude: 12.32558
-        -
-          name: "Ballerup"
-          latitude: 55.73165
-          longitude: 12.36328
-        -
-          name: "Ballerup Kommune"
-          latitude: 55.73248
-          longitude: 12.35793
-        -
-          name: "Birkerød"
-          latitude: 55.84759
-          longitude: 12.42791
-        -
-          name: "Blovstrød"
-          latitude: 55.87038
-          longitude: 12.3864
-        -
-          name: "Bornholm Kommune"
-          latitude: 55.12386
-          longitude: 14.91115
-        -
-          name: "Brøndby Kommune"
-          latitude: 55.6429
-          longitude: 12.41101
-        -
-          name: "Charlottenlund"
-          latitude: 55.75238
-          longitude: 12.5745
-        -
-          name: "Christianshavn"
-          latitude: 55.67383
-          longitude: 12.59541
-        -
-          name: "Christiansø"
-          latitude: 55.31982
-          longitude: 15.18783
-        -
-          name: "Copenhagen"
-          latitude: 43.893439
-          longitude: -75.673828
-        -
-          name: "Dragør"
-          latitude: 55.5928
-          longitude: 12.67221
-        -
-          name: "Dragør Kommune"
-          latitude: 55.58233
-          longitude: 12.62756
-        -
-          name: "Egedal Kommune"
-          latitude: 55.75556
-          longitude: 12.22778
-        -
-          name: "Espergærde"
-          latitude: 55.99464
-          longitude: 12.54733
-        -
-          name: "Farum"
-          latitude: 55.80858
-          longitude: 12.36066
-        -
-          name: "Fløng"
-          latitude: 55.66212
-          longitude: 12.18698
-        -
-          name: "Fredensborg"
-          latitude: 55.97558
-          longitude: 12.40314
-        -
-          name: "Fredensborg Kommune"
-          latitude: 55.95
-          longitude: 12.45
-        -
-          name: "Frederiksberg"
-          latitude: 55.67938
-          longitude: 12.53463
-        -
-          name: "Frederiksberg Kommune"
-          latitude: 55.67856
-          longitude: 12.52216
-        -
-          name: "Frederikssund"
-          latitude: 55.83956
-          longitude: 12.06896
-        -
-          name: "Frederikssund Kommune"
-          latitude: 55.80957
-          longitude: 12.04038
-        -
-          name: "Frederiksværk"
-          latitude: 55.97073
-          longitude: 12.0225
-        -
-          name: "Furesø Kommune"
-          latitude: 55.78333
-          longitude: 12.34167
-        -
-          name: "Ganløse"
-          latitude: 55.79124
-          longitude: 12.26421
-        -
-          name: "Gentofte Kommune"
-          latitude: 55.75
-          longitude: 12.55
-        -
-          name: "Gilleleje"
-          latitude: 56.12196
-          longitude: 12.31056
-        -
-          name: "Gladsaxe"
-          latitude: 55.76667
-          longitude: 12.43333
-        -
-          name: "Glostrup"
-          latitude: 55.6666
-          longitude: 12.40377
-        -
-          name: "Glostrup Kommune"
-          latitude: 55.68188
-          longitude: 12.41018
-        -
-          name: "Græsted"
-          latitude: 56.06558
-          longitude: 12.28512
-        -
-          name: "Gribskov Kommune"
-          latitude: 56.05833
-          longitude: 12.24167
-        -
-          name: "Halsnæs Kommune"
-          latitude: 55.96765
-          longitude: 11.94214
-        -
-          name: "Hedehusene"
-          latitude: 55.6480127
-          longitude: 12.1968926
-        -
-          name: "Hellebæk"
-          latitude: 56.06823
-          longitude: 12.55782
-        -
-          name: "Helsinge"
-          latitude: 56.02283
-          longitude: 12.19752
-        -
-          name: "Helsingør"
-          latitude: 56.03606
-          longitude: 12.6136
-        -
-          name: "Helsingør Kommune"
-          latitude: 56.05
-          longitude: 12.5
-        -
-          name: "Herlev Kommune"
-          latitude: 55.73317
-          longitude: 12.43106
-        -
-          name: "Hillerød"
-          latitude: 55.92791
-          longitude: 12.30081
-        -
-          name: "Hillerød Kommune"
-          latitude: 55.92319
-          longitude: 12.23794
-        -
-          name: "Hornbæk"
-          latitude: 56.09027
-          longitude: 12.45693
-        -
-          name: "Høje-Taastrup Kommune"
-          latitude: 55.65643
-          longitude: 12.24854
-        -
-          name: "Hørsholm"
-          latitude: 55.88098
-          longitude: 12.50111
-        -
-          name: "Hørsholm Kommune"
-          latitude: 55.88759
-          longitude: 12.48566
-        -
-          name: "Humlebæk"
-          latitude: 55.9618
-          longitude: 12.5341
-        -
-          name: "Hundested"
-          latitude: 55.96397
-          longitude: 11.85044
-        -
-          name: "Hvidovre"
-          latitude: 55.65719
-          longitude: 12.47364
-        -
-          name: "Hvidovre Kommune"
-          latitude: 55.63166
-          longitude: 12.46615
-        -
-          name: "Ishøj"
-          latitude: 55.61543
-          longitude: 12.35182
-        -
-          name: "Ishøj Kommune"
-          latitude: 55.62299
-          longitude: 12.30567
-        -
-          name: "Jægerspris"
-          latitude: 55.85248
-          longitude: 11.98565
-        -
-          name: "Kokkedal"
-          latitude: 55.91179
-          longitude: 12.49952
-        -
-          name: "Kongens Lyngby"
-          latitude: 55.77044
-          longitude: 12.50378
-        -
-          name: "København"
-          latitude: 55.6711
-          longitude: 12.56529
-        -
-          name: "Lillerød"
-          latitude: 55.87496
-          longitude: 12.34579
-        -
-          name: "Liseleje"
-          latitude: 56.01295
-          longitude: 11.96544
-        -
-          name: "Lyngby-Tårbæk Kommune"
-          latitude: 55.78456
-          longitude: 12.50508
-        -
-          name: "Lynge"
-          latitude: 55.83941
-          longitude: 12.27725
-        -
-          name: "Måløv"
-          latitude: 55.75528
-          longitude: 12.32327
-        -
-          name: "Nexø"
-          latitude: 55.06067
-          longitude: 15.13058
-        -
-          name: "Nivå"
-          latitude: 55.93405
-          longitude: 12.50485
-        -
-          name: "Nødebo"
-          latitude: 55.97877
-          longitude: 12.34685
-        -
-          name: "Ølstykke"
-          latitude: 55.79567
-          longitude: 12.15509
-        -
-          name: "Rødovre"
-          latitude: 55.68062
-          longitude: 12.45373
-        -
-          name: "Rødovre Kommune"
-          latitude: 55.68852
-          longitude: 12.44834
-        -
-          name: "Rønne"
-          latitude: 55.10091
-          longitude: 14.70664
-        -
-          name: "Rudersdal Kommune"
-          latitude: 55.825
-          longitude: 12.49167
-        -
-          name: "Skævinge"
-          latitude: 55.90785
-          longitude: 12.15036
-        -
-          name: "Skibby"
-          latitude: 55.75122
-          longitude: 11.96083
-        -
-          name: "Slangerup"
-          latitude: 55.85
-          longitude: 12.18333
-        -
-          name: "Smørumnedre"
-          latitude: 55.74232
-          longitude: 12.30276
-        -
-          name: "Stavnsholt"
-          latitude: 55.81479
-          longitude: 12.40545
-        -
-          name: "Stenløse"
-          latitude: 55.76828
-          longitude: 12.19723
-        -
-          name: "Taastrup"
-          latitude: 55.65006
-          longitude: 12.3016
-        -
-          name: "Tårnby"
-          latitude: 55.6303
-          longitude: 12.60035
-        -
-          name: "Tårnby Kommune"
-          latitude: 55.60391
-          longitude: 12.59599
-        -
-          name: "Trørød"
-          latitude: 55.83946
-          longitude: 12.54432
-        -
-          name: "Vallensbæk Kommune"
-          latitude: 55.63128
-          longitude: 12.37369
-        -
-          name: "Vallensbæk Strand"
-          latitude: 55.62199
-          longitude: 12.38511
-        -
-          name: "Vanløse"
-          latitude: 55.68361
-          longitude: 12.48713
-        -
-          name: "Værløse"
-          latitude: 55.78251
-          longitude: 12.36856
-        -
-          name: "Veksø"
-          latitude: 55.75473
-          longitude: 12.23837
-    -
       name: "North Denmark"
       native: "North Danmark"
       code: "81"
@@ -813,6 +813,10 @@
           name: "Brønderslev Kommune"
           latitude: 57.23506
           longitude: 10.10061
+        -
+          name: "Byrum"
+          latitude: 57.25679
+          longitude: 10.99738
         -
           name: "Dronninglund"
           latitude: 57.16035
@@ -1160,6 +1164,10 @@
           latitude: 54.98978
           longitude: 9.87174
         -
+          name: "Haarby"
+          latitude: 55.22357
+          longitude: 10.12268
+        -
           name: "Haderslev"
           latitude: 55.24943
           longitude: 9.48771
@@ -1167,10 +1175,6 @@
           name: "Haderslev Kommune"
           latitude: 55.24441
           longitude: 9.32261
-        -
-          name: "Hårby"
-          latitude: 55.22357
-          longitude: 10.12268
         -
           name: "Holsted"
           latitude: 55.51086

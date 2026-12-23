@@ -29,7 +29,18 @@
       latitude: 56.2455029
       longitude: 22.7471169
       cities:
-        []
+        -
+          name: "Akmenė"
+          latitude: 56.25
+          longitude: 22.75
+        -
+          name: "Naujoji Akmene"
+          latitude: 56.31667
+          longitude: 22.9
+        -
+          name: "Venta"
+          latitude: 56.19162
+          longitude: 22.69528
     -
       name: "Alytus"
       native: "Alytus"
@@ -40,7 +51,14 @@
       latitude: 54.3924677
       longitude: 24.1087607
       cities:
-        []
+        -
+          name: "Daugai"
+          latitude: 54.36667
+          longitude: 24.33333
+        -
+          name: "Simnas"
+          latitude: 54.382
+          longitude: 23.646
     -
       name: "Alytus"
       native: "Alytus"
@@ -56,29 +74,13 @@
           latitude: 54.39635
           longitude: 24.04142
         -
-          name: "Daugai"
-          latitude: 54.36667
-          longitude: 24.33333
-        -
-          name: "Druskininkai"
-          latitude: 54.01573
-          longitude: 23.98703
-        -
           name: "Lazdijai"
           latitude: 54.23333
           longitude: 23.51667
         -
-          name: "Simnas"
-          latitude: 54.382
-          longitude: 23.646
-        -
           name: "Varėna"
           latitude: 54.21667
           longitude: 24.56667
-        -
-          name: "Veisiejai"
-          latitude: 54.1011
-          longitude: 23.69614
     -
       name: "Alytus"
       native: "Alytus"
@@ -122,7 +124,14 @@
       latitude: 56.2017719
       longitude: 24.7560118
       cities:
-        []
+        -
+          name: "Birzai"
+          latitude: 56.2
+          longitude: 24.75
+        -
+          name: "Vabalninkas"
+          latitude: 55.98151
+          longitude: 24.74828
     -
       name: "Druskininkai"
       native: "Druskininkai"
@@ -133,7 +142,10 @@
       latitude: 54.0171932
       longitude: 23.9772282
       cities:
-        []
+        -
+          name: "Druskininkai"
+          latitude: 54.01573
+          longitude: 23.98703
     -
       name: "Elektrėnai"
       native: "Elektrėnai"
@@ -144,7 +156,10 @@
       latitude: 54.786657
       longitude: 24.6708398
       cities:
-        []
+        -
+          name: "Elektrėnai"
+          latitude: 54.78544
+          longitude: 24.66302
     -
       name: "Ignalina"
       native: "Ignalina"
@@ -155,7 +170,10 @@
       latitude: 55.3398975
       longitude: 26.1614043
       cities:
-        []
+        -
+          name: "Dūkštas"
+          latitude: 55.522
+          longitude: 26.321
     -
       name: "Jonava"
       native: "Jonava"
@@ -166,7 +184,10 @@
       latitude: 55.0727242
       longitude: 24.2793337
       cities:
-        []
+        -
+          name: "Jonava"
+          latitude: 55.08333
+          longitude: 24.28333
     -
       name: "Joniškis"
       native: "Joniškis"
@@ -177,7 +198,14 @@
       latitude: 56.236073
       longitude: 23.6136579
       cities:
-        []
+        -
+          name: "Joniškis"
+          latitude: 56.23333
+          longitude: 23.61667
+        -
+          name: "Žagarė"
+          latitude: 56.36149
+          longitude: 23.25094
     -
       name: "Jurbarkas"
       native: "Jurbarkas"
@@ -188,7 +216,10 @@
       latitude: 55.0777077
       longitude: 22.7646945
       cities:
-        []
+        -
+          name: "Jurbarkas"
+          latitude: 55.10859
+          longitude: 22.79885
     -
       name: "Kaišiadorys"
       native: "Kaišiadorys"
@@ -199,7 +230,10 @@
       latitude: 54.8602337
       longitude: 24.4544785
       cities:
-        []
+        -
+          name: "Žiežmariai"
+          latitude: 54.80725
+          longitude: 24.44073
     -
       name: "Kalvarija"
       native: "Kalvarija"
@@ -210,7 +244,10 @@
       latitude: 54.3761674
       longitude: 23.1920321
       cities:
-        []
+        -
+          name: "Kalvarija"
+          latitude: 54.417
+          longitude: 23.223
     -
       name: "Kaunas"
       native: "Kaunas"
@@ -232,7 +269,30 @@
       latitude: 54.8982139
       longitude: 23.9044817
       cities:
-        []
+        -
+          name: "Ežerėlis"
+          latitude: 54.88315
+          longitude: 23.60396
+        -
+          name: "Garliava"
+          latitude: 54.82139
+          longitude: 23.8713
+        -
+          name: "Karmėlava"
+          latitude: 54.97055
+          longitude: 24.06182
+        -
+          name: "Kulautuva"
+          latitude: 54.94212
+          longitude: 23.64218
+        -
+          name: "Ramučiai"
+          latitude: 54.9483
+          longitude: 24.0305
+        -
+          name: "Vilkija"
+          latitude: 55.04609
+          longitude: 23.58552
     -
       name: "Kaunas"
       native: "Kaunas"
@@ -252,10 +312,6 @@
           latitude: 54.88037
           longitude: 23.90842
         -
-          name: "Ariogala"
-          latitude: 55.262
-          longitude: 23.477
-        -
           name: "Birštonas"
           latitude: 54.61667
           longitude: 24.03333
@@ -268,41 +324,13 @@
           latitude: 54.93133
           longitude: 23.93243
         -
-          name: "Ežerėlis"
-          latitude: 54.88315
-          longitude: 23.60396
-        -
-          name: "Garliava"
-          latitude: 54.82139
-          longitude: 23.8713
-        -
-          name: "Jieznas"
-          latitude: 54.59937
-          longitude: 24.17593
-        -
-          name: "Jonava"
-          latitude: 55.08333
-          longitude: 24.28333
-        -
           name: "Kaišiadorys"
           latitude: 54.86667
           longitude: 24.45
         -
-          name: "Karmėlava"
-          latitude: 54.97055
-          longitude: 24.06182
-        -
           name: "Kaunas"
           latitude: 54.90272
           longitude: 23.90961
-        -
-          name: "Kėdainiai"
-          latitude: 55.28333
-          longitude: 23.96667
-        -
-          name: "Kulautuva"
-          latitude: 54.94212
-          longitude: 23.64218
         -
           name: "Mastaiciai"
           latitude: 54.81998
@@ -311,10 +339,6 @@
           name: "Prienai"
           latitude: 54.63333
           longitude: 23.95
-        -
-          name: "Ramučiai"
-          latitude: 54.9483
-          longitude: 24.0305
         -
           name: "Raseiniai"
           latitude: 55.36667
@@ -327,14 +351,6 @@
           name: "Šilainiai"
           latitude: 54.92911
           longitude: 23.88599
-        -
-          name: "Vilkija"
-          latitude: 55.04609
-          longitude: 23.58552
-        -
-          name: "Žiežmariai"
-          latitude: 54.80725
-          longitude: 24.44073
     -
       name: "Kazlų Rūda"
       native: "Kazlų Rūda"
@@ -345,7 +361,10 @@
       latitude: 54.7520669
       longitude: 23.4985141
       cities:
-        []
+        -
+          name: "Kazlų Rūda"
+          latitude: 54.749
+          longitude: 23.49
     -
       name: "Kėdainiai"
       native: "Kėdainiai"
@@ -356,7 +375,10 @@
       latitude: 55.2887322
       longitude: 23.9758359
       cities:
-        []
+        -
+          name: "Kėdainiai"
+          latitude: 55.28333
+          longitude: 23.96667
     -
       name: "Kelmė"
       native: "Kelmė"
@@ -394,14 +416,6 @@
           latitude: 55.70951
           longitude: 21.39441
         -
-          name: "Klaipėda"
-          latitude: 55.71667
-          longitude: 21.11667
-        -
-          name: "Kretinga"
-          latitude: 55.8888
-          longitude: 21.24448
-        -
           name: "Neringa"
           latitude: 55.36667
           longitude: 21.06667
@@ -410,10 +424,6 @@
           latitude: 55.3086
           longitude: 20.99651
         -
-          name: "Palanga"
-          latitude: 55.9175
-          longitude: 21.06861
-        -
           name: "Priekulė"
           latitude: 55.55427
           longitude: 21.31903
@@ -421,14 +431,6 @@
           name: "Rusnė"
           latitude: 55.2982
           longitude: 21.3712
-        -
-          name: "Salantai"
-          latitude: 56.0565
-          longitude: 21.5689
-        -
-          name: "Silute"
-          latitude: 55.34889
-          longitude: 21.48306
         -
           name: "Skuodas"
           latitude: 56.26667
@@ -451,7 +453,10 @@
       latitude: 55.7032943
       longitude: 21.1442795
       cities:
-        []
+        -
+          name: "Klaipėda"
+          latitude: 55.71667
+          longitude: 21.11667
     -
       name: "Kretinga"
       native: "Kretinga"
@@ -462,7 +467,14 @@
       latitude: 55.883842
       longitude: 21.2350919
       cities:
-        []
+        -
+          name: "Kretinga"
+          latitude: 55.8888
+          longitude: 21.24448
+        -
+          name: "Salantai"
+          latitude: 56.0565
+          longitude: 21.5689
     -
       name: "Kupiškis"
       native: "Kupiškis"
@@ -473,7 +485,10 @@
       latitude: 55.8388909
       longitude: 24.9760431
       cities:
-        []
+        -
+          name: "Kupiskis"
+          latitude: 55.84027
+          longitude: 24.97976
     -
       name: "Lazdijai"
       native: "Lazdijai"
@@ -484,7 +499,10 @@
       latitude: 54.2343267
       longitude: 23.5156505
       cities:
-        []
+        -
+          name: "Veisiejai"
+          latitude: 54.1011
+          longitude: 23.69614
     -
       name: "Marijampolė"
       native: "Marijampolė"
@@ -496,21 +514,9 @@
       longitude: 23.3503665
       cities:
         -
-          name: "Gelgaudiškis"
-          latitude: 55.07688
-          longitude: 22.97699
-        -
-          name: "Kalvarija"
-          latitude: 54.417
-          longitude: 23.223
-        -
           name: "Kalvarija Municipality"
           latitude: 54.41468
           longitude: 23.22484
-        -
-          name: "Kazlų Rūda"
-          latitude: 54.749
-          longitude: 23.49
         -
           name: "Kazlų Rūda Municipality"
           latitude: 54.74751
@@ -519,10 +525,6 @@
           name: "Kudirkos Naumiestis"
           latitude: 54.77353
           longitude: 22.86138
-        -
-          name: "Kybartai"
-          latitude: 54.63858
-          longitude: 22.76316
         -
           name: "Marijampolė"
           latitude: 54.55991
@@ -543,10 +545,6 @@
           name: "Vilkaviškis District Municipality"
           latitude: 54.65
           longitude: 23.03333
-        -
-          name: "Virbalis"
-          latitude: 54.62858
-          longitude: 22.82272
     -
       name: "Marijampolė"
       native: "Marijampolė"
@@ -568,7 +566,18 @@
       latitude: 56.3092439
       longitude: 22.341468
       cities:
-        []
+        -
+          name: "Mazeikiai"
+          latitude: 56.31667
+          longitude: 22.33333
+        -
+          name: "Seda"
+          latitude: 56.16854
+          longitude: 22.09071
+        -
+          name: "Viekšniai"
+          latitude: 56.23598
+          longitude: 22.51667
     -
       name: "Molėtai"
       native: "Molėtai"
@@ -579,7 +588,10 @@
       latitude: 55.2265309
       longitude: 25.4180011
       cities:
-        []
+        -
+          name: "Moletai"
+          latitude: 55.23333
+          longitude: 25.41667
     -
       name: "Neringa"
       native: "Neringa"
@@ -612,7 +624,10 @@
       latitude: 55.9777084
       longitude: 23.8451797
       cities:
-        []
+        -
+          name: "Linkuva"
+          latitude: 56.08596
+          longitude: 23.97061
     -
       name: "Palanga"
       native: "Palanga"
@@ -623,7 +638,10 @@
       latitude: 55.920198
       longitude: 21.0677614
       cities:
-        []
+        -
+          name: "Palanga"
+          latitude: 55.9175
+          longitude: 21.06861
     -
       name: "Panevėžio miestas"
       native: "Panevėžio miestas"
@@ -634,7 +652,10 @@
       latitude: 55.7344985
       longitude: 24.3578055
       cities:
-        []
+        -
+          name: "Panevėžys"
+          latitude: 55.73333
+          longitude: 24.35
     -
       name: "Panevėžys"
       native: "Panevėžys"
@@ -646,25 +667,9 @@
       longitude: 24.3578055
       cities:
         -
-          name: "Birzai"
-          latitude: 56.2
-          longitude: 24.75
-        -
-          name: "Juodupė"
-          latitude: 56.087
-          longitude: 25.607
-        -
-          name: "Kupiskis"
-          latitude: 55.84027
-          longitude: 24.97976
-        -
           name: "Obeliai"
           latitude: 55.96895
           longitude: 25.15648
-        -
-          name: "Panevėžys"
-          latitude: 55.73333
-          longitude: 24.35
         -
           name: "Panevėžys District Municipality"
           latitude: 55.73301
@@ -681,10 +686,6 @@
           name: "Rokiškis"
           latitude: 55.96667
           longitude: 25.58333
-        -
-          name: "Vabalninkas"
-          latitude: 55.98151
-          longitude: 24.74828
     -
       name: "Panevėžys"
       native: "Panevėžys"
@@ -717,7 +718,14 @@
       latitude: 55.910784
       longitude: 21.8454069
       cities:
-        []
+        -
+          name: "Plateliai"
+          latitude: 56.04657
+          longitude: 21.81615
+        -
+          name: "Plunge"
+          latitude: 55.91139
+          longitude: 21.84417
     -
       name: "Prienai"
       native: "Prienai"
@@ -728,7 +736,10 @@
       latitude: 54.638358
       longitude: 23.9468009
       cities:
-        []
+        -
+          name: "Jieznas"
+          latitude: 54.59937
+          longitude: 24.17593
     -
       name: "Radviliškis"
       native: "Radviliškis"
@@ -739,7 +750,14 @@
       latitude: 55.8108399
       longitude: 23.546487
       cities:
-        []
+        -
+          name: "Radviliskis"
+          latitude: 55.81667
+          longitude: 23.53333
+        -
+          name: "Šeduva"
+          latitude: 55.7493
+          longitude: 23.7561
     -
       name: "Raseiniai"
       native: "Raseiniai"
@@ -750,7 +768,10 @@
       latitude: 55.3819499
       longitude: 23.1156129
       cities:
-        []
+        -
+          name: "Ariogala"
+          latitude: 55.262
+          longitude: 23.477
     -
       name: "Rietavas"
       native: "Rietavas"
@@ -772,7 +793,10 @@
       latitude: 55.9555039
       longitude: 25.5859249
       cities:
-        []
+        -
+          name: "Juodupė"
+          latitude: 56.087
+          longitude: 25.607
     -
       name: "Šakiai"
       native: "Šakiai"
@@ -783,7 +807,10 @@
       latitude: 54.952671
       longitude: 23.0480199
       cities:
-        []
+        -
+          name: "Gelgaudiškis"
+          latitude: 55.07688
+          longitude: 22.97699
     -
       name: "Šalčininkai"
       native: "Šalčininkai"
@@ -794,7 +821,10 @@
       latitude: 54.309767
       longitude: 25.387564
       cities:
-        []
+        -
+          name: "Eišiškės"
+          latitude: 54.17414
+          longitude: 24.99917
     -
       name: "Šiauliai"
       native: "Šiauliai"
@@ -817,41 +847,13 @@
       longitude: 23.3157775
       cities:
         -
-          name: "Akmenė"
-          latitude: 56.25
-          longitude: 22.75
-        -
-          name: "Joniškis"
-          latitude: 56.23333
-          longitude: 23.61667
-        -
           name: "Kelmė"
           latitude: 55.63333
           longitude: 22.93333
         -
-          name: "Kuršėnai"
-          latitude: 56.00318
-          longitude: 22.93662
-        -
-          name: "Linkuva"
-          latitude: 56.08596
-          longitude: 23.97061
-        -
-          name: "Naujoji Akmene"
-          latitude: 56.31667
-          longitude: 22.9
-        -
           name: "Pakruojis"
           latitude: 55.96667
           longitude: 23.86667
-        -
-          name: "Radviliskis"
-          latitude: 55.81667
-          longitude: 23.53333
-        -
-          name: "Šeduva"
-          latitude: 55.7493
-          longitude: 23.7561
         -
           name: "Šiauliai"
           latitude: 55.93333
@@ -860,14 +862,6 @@
           name: "Tytuvėnėliai"
           latitude: 55.62345
           longitude: 23.17162
-        -
-          name: "Venta"
-          latitude: 56.19162
-          longitude: 22.69528
-        -
-          name: "Žagarė"
-          latitude: 56.36149
-          longitude: 23.25094
     -
       name: "Šiauliai"
       native: "Šiauliai"
@@ -878,9 +872,12 @@
       latitude: 55.9340823
       longitude: 23.3157775
       cities:
-        []
+        -
+          name: "Kuršėnai"
+          latitude: 56.00318
+          longitude: 22.93662
     -
-      name: "Šilalė "
+      name: "Šilalė"
       native: "Šilalė"
       code: "45"
       iso3166_2: "LT-45"
@@ -889,7 +886,10 @@
       latitude: 55.49268
       longitude: 22.1845559
       cities:
-        []
+        -
+          name: "Šilalė"
+          latitude: 55.46667
+          longitude: 22.2
     -
       name: "Šilutė"
       native: "Šilutė"
@@ -900,7 +900,10 @@
       latitude: 55.3413747
       longitude: 21.4605697
       cities:
-        []
+        -
+          name: "Silute"
+          latitude: 55.34889
+          longitude: 21.48306
     -
       name: "Širvintos"
       native: "Širvintos"
@@ -933,7 +936,14 @@
       latitude: 55.1336865
       longitude: 26.1630146
       cities:
-        []
+        -
+          name: "Pabradė"
+          latitude: 54.981
+          longitude: 25.761
+        -
+          name: "Švenčionėliai"
+          latitude: 55.16163
+          longitude: 26.00177
     -
       name: "Tauragė"
       native: "Tauragė"
@@ -945,25 +955,9 @@
       longitude: 22.3572939
       cities:
         -
-          name: "Būgai"
-          latitude: 55.41387
-          longitude: 22.60894
-        -
-          name: "Jurbarkas"
-          latitude: 55.10859
-          longitude: 22.79885
-        -
           name: "Pagėgiai"
           latitude: 55.134
           longitude: 21.90446
-        -
-          name: "Šilalė"
-          latitude: 55.46667
-          longitude: 22.2
-        -
-          name: "Taurage"
-          latitude: 55.25222
-          longitude: 22.28972
     -
       name: "Tauragė"
       native: "Tauragė"
@@ -974,7 +968,14 @@
       latitude: 55.250366
       longitude: 22.29095
       cities:
-        []
+        -
+          name: "Būgai"
+          latitude: 55.41387
+          longitude: 22.60894
+        -
+          name: "Taurage"
+          latitude: 55.25222
+          longitude: 22.28972
     -
       name: "Telšiai"
       native: "Telšiai"
@@ -986,25 +987,9 @@
       longitude: 22.2490753
       cities:
         -
-          name: "Mazeikiai"
-          latitude: 56.31667
-          longitude: 22.33333
-        -
-          name: "Plateliai"
-          latitude: 56.04657
-          longitude: 21.81615
-        -
-          name: "Plunge"
-          latitude: 55.91139
-          longitude: 21.84417
-        -
           name: "Rietavas"
           latitude: 55.72375
           longitude: 21.93266
-        -
-          name: "Seda"
-          latitude: 56.16854
-          longitude: 22.09071
         -
           name: "Telsiai"
           latitude: 55.98139
@@ -1013,10 +998,6 @@
           name: "Varniai"
           latitude: 55.74435
           longitude: 22.37251
-        -
-          name: "Viekšniai"
-          latitude: 56.23598
-          longitude: 22.51667
     -
       name: "Telšiai"
       native: "Telšiai"
@@ -1038,7 +1019,18 @@
       latitude: 54.6379113
       longitude: 24.9346894
       cities:
-        []
+        -
+          name: "Aukstadvaris"
+          latitude: 54.57946
+          longitude: 24.52683
+        -
+          name: "Rūdiškės"
+          latitude: 54.51609
+          longitude: 24.83084
+        -
+          name: "Trakai"
+          latitude: 54.63783
+          longitude: 24.93433
     -
       name: "Ukmergė"
       native: "Ukmergė"
@@ -1049,7 +1041,10 @@
       latitude: 55.2477293
       longitude: 24.7599714
       cities:
-        []
+        -
+          name: "Ukmerge"
+          latitude: 55.25
+          longitude: 24.75
     -
       name: "Utena"
       native: "Utena"
@@ -1060,7 +1055,10 @@
       latitude: 55.4871833
       longitude: 25.6386221
       cities:
-        []
+        -
+          name: "Utena"
+          latitude: 55.49764
+          longitude: 25.59918
     -
       name: "Utena"
       native: "Utena"
@@ -1072,33 +1070,13 @@
       longitude: 25.6386221
       cities:
         -
-          name: "Anyksciai"
+          name: "Anykščiai"
           latitude: 55.52557
           longitude: 25.10264
-        -
-          name: "Dūkštas"
-          latitude: 55.522
-          longitude: 26.321
         -
           name: "Ignalina"
           latitude: 55.35
           longitude: 26.16667
-        -
-          name: "Moletai"
-          latitude: 55.23333
-          longitude: 25.41667
-        -
-          name: "Utena"
-          latitude: 55.49764
-          longitude: 25.59918
-        -
-          name: "Visaginas"
-          latitude: 55.6
-          longitude: 26.41667
-        -
-          name: "Zarasai"
-          latitude: 55.73333
-          longitude: 26.25
     -
       name: "Varėna"
       native: "Varėna"
@@ -1120,7 +1098,14 @@
       latitude: 54.651945
       longitude: 23.035155
       cities:
-        []
+        -
+          name: "Kybartai"
+          latitude: 54.63858
+          longitude: 22.76316
+        -
+          name: "Virbalis"
+          latitude: 54.62858
+          longitude: 22.82272
     -
       name: "Vilnius"
       native: "Vilnius"
@@ -1131,7 +1116,14 @@
       latitude: 54.6870458
       longitude: 25.2829111
       cities:
-        []
+        -
+          name: "Nemenčinė"
+          latitude: 54.84776
+          longitude: 25.46992
+        -
+          name: "Skaidiškės"
+          latitude: 54.61398
+          longitude: 25.39573
     -
       name: "Vilnius"
       native: "Vilnius"
@@ -1143,21 +1135,9 @@
       longitude: 25.2829111
       cities:
         -
-          name: "Aukstadvaris"
-          latitude: 54.57946
-          longitude: 24.52683
-        -
           name: "Baltoji Vokė"
           latitude: 54.60002
           longitude: 25.19318
-        -
-          name: "Eišiškės"
-          latitude: 54.17414
-          longitude: 24.99917
-        -
-          name: "Elektrėnai"
-          latitude: 54.78544
-          longitude: 24.66302
         -
           name: "Fabijoniškės"
           latitude: 54.73333
@@ -1183,14 +1163,6 @@
           latitude: 54.67951
           longitude: 25.26855
         -
-          name: "Nemenčinė"
-          latitude: 54.84776
-          longitude: 25.46992
-        -
-          name: "Pabradė"
-          latitude: 54.981
-          longitude: 25.761
-        -
           name: "Pašilaičiai"
           latitude: 54.73429
           longitude: 25.21912
@@ -1202,10 +1174,6 @@
           name: "Rasos"
           latitude: 54.67877
           longitude: 25.31173
-        -
-          name: "Rūdiškės"
-          latitude: 54.51609
-          longitude: 24.83084
         -
           name: "Šalčininkai"
           latitude: 54.3
@@ -1223,25 +1191,9 @@
           latitude: 55.05
           longitude: 24.95
         -
-          name: "Skaidiškės"
-          latitude: 54.61398
-          longitude: 25.39573
-        -
-          name: "Švenčionėliai"
-          latitude: 55.16163
-          longitude: 26.00177
-        -
           name: "Svencionys"
           latitude: 55.15
           longitude: 26.16667
-        -
-          name: "Trakai"
-          latitude: 54.63783
-          longitude: 24.93433
-        -
-          name: "Ukmerge"
-          latitude: 55.25
-          longitude: 24.75
         -
           name: "Vievis"
           latitude: 54.76667
@@ -1279,7 +1231,10 @@
       latitude: 55.594118
       longitude: 26.4307954
       cities:
-        []
+        -
+          name: "Visaginas"
+          latitude: 55.6
+          longitude: 26.41667
     -
       name: "Zarasai"
       native: "Zarasai"
@@ -1290,4 +1245,7 @@
       latitude: 55.7309609
       longitude: 26.245295
       cities:
-        []
+        -
+          name: "Zarasai"
+          latitude: 55.73333
+          longitude: 26.25

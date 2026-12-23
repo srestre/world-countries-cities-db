@@ -20,17 +20,6 @@
   emoji: "🇬🇷"
   states:
     -
-      name: "Achaea"
-      native: "Αχαΐα"
-      code: "13"
-      iso3166_2: "GR-13"
-      type: "regional unit"
-      type_es: "unidad regional"
-      latitude: 38.0692748
-      longitude: 21.8727304
-      cities:
-        []
-    -
       name: "Attica"
       native: "Αττική"
       code: "I"
@@ -615,10 +604,6 @@
           latitude: 38.45212
           longitude: 23.68775
         -
-          name: "Agia"
-          latitude: 39.7179466
-          longitude: 22.7461475
-        -
           name: "Agía Triáda"
           latitude: 38.35505
           longitude: 22.90881
@@ -643,14 +628,6 @@
           latitude: 38.41667
           longitude: 24.03333
         -
-          name: "Almyros"
-          latitude: 39.1826301
-          longitude: 22.7501588
-        -
-          name: "Alonnisos"
-          latitude: 39.1498265
-          longitude: 23.8425617
-        -
           name: "Amárynthos"
           latitude: 38.393
           longitude: 23.88492
@@ -674,10 +651,6 @@
           name: "Aráchova"
           latitude: 38.47958
           longitude: 22.5835
-        -
-          name: "Argithea"
-          latitude: 39.3593096
-          longitude: 21.5270906
         -
           name: "Árma"
           latitude: 38.35121
@@ -735,10 +708,6 @@
           latitude: 38.253
           longitude: 22.98211
         -
-          name: "Elassona"
-          latitude: 39.8900566
-          longitude: 22.1792011
-        -
           name: "Eláteia"
           latitude: 38.6277
           longitude: 22.76492
@@ -747,17 +716,9 @@
           latitude: 38.40097
           longitude: 23.8022
         -
-          name: "Farkadona"
-          latitude: 39.5926028
-          longitude: 22.0575341
-        -
           name: "Fáros"
           latitude: 38.39959
           longitude: 23.62275
-        -
-          name: "Farsala"
-          latitude: 39.296579
-          longitude: 22.36031
         -
           name: "Fílla"
           latitude: 38.44177
@@ -779,10 +740,6 @@
           latitude: 38.79283
           longitude: 22.7247
         -
-          name: "Kalampaka"
-          latitude: 39.7044204
-          longitude: 21.6173882
-        -
           name: "Kaména Voúrla"
           latitude: 38.77844
           longitude: 22.78573
@@ -790,10 +747,6 @@
           name: "Kaparéllion"
           latitude: 38.23697
           longitude: 23.21411
-        -
-          name: "Karditsa"
-          latitude: 39.290949
-          longitude: 21.476486
         -
           name: "Karpenísi"
           latitude: 38.91218
@@ -815,10 +768,6 @@
           latitude: 39.00556
           longitude: 21.63778
         -
-          name: "Kileler"
-          latitude: 39.5049665
-          longitude: 22.6286141
-        -
           name: "Kírra"
           latitude: 38.42944
           longitude: 22.44443
@@ -831,17 +780,9 @@
           latitude: 38.35365
           longitude: 22.78841
         -
-          name: "Lake Plastiras"
-          latitude: 39.3010872
-          longitude: 21.5642521
-        -
           name: "Lamía"
           latitude: 38.9
           longitude: 22.43333
-        -
-          name: "Larissa"
-          latitude: 39.6283748
-          longitude: 22.1801145
         -
           name: "Lianokládhion"
           latitude: 38.91655
@@ -907,10 +848,6 @@
           latitude: 38.80998
           longitude: 22.64544
         -
-          name: "Mouzaki"
-          latitude: 39.4278035
-          longitude: 21.6521625
-        -
           name: "Mytikas"
           latitude: 38.44373
           longitude: 23.65365
@@ -959,10 +896,6 @@
           latitude: 38.57988
           longitude: 24.11184
         -
-          name: "Palamas"
-          latitude: 39.4661894
-          longitude: 22.0632778
-        -
           name: "Paralía Avlídhos"
           latitude: 38.38002
           longitude: 23.62842
@@ -987,14 +920,6 @@
           latitude: 38.57852
           longitude: 23.64326
         -
-          name: "Pyli"
-          latitude: 39.4596818
-          longitude: 21.6113291
-        -
-          name: "Rigas Feraios"
-          latitude: 39.4319329
-          longitude: 22.4907738
-        -
           name: "Rodhítsa"
           latitude: 38.88829
           longitude: 22.4641
@@ -1007,25 +932,9 @@
           latitude: 38.35
           longitude: 23.58333
         -
-          name: "Skiathos"
-          latitude: 39.1667413
-          longitude: 23.4761508
-        -
-          name: "Skopelos"
-          latitude: 39.1190126
-          longitude: 23.7224244
-        -
           name: "Skýros"
           latitude: 38.90417
           longitude: 24.56306
-        -
-          name: "Sofades"
-          latitude: 39.3356899
-          longitude: 22.0770513
-        -
-          name: "South Pelion"
-          latitude: 39.2328712
-          longitude: 22.8690876
         -
           name: "Spercheiáda"
           latitude: 38.90656
@@ -1047,10 +956,6 @@
           latitude: 38.91667
           longitude: 22.61667
         -
-          name: "Tempi"
-          latitude: 39.8593749
-          longitude: 22.5284198
-        -
           name: "Thespiés"
           latitude: 38.303
           longitude: 23.15016
@@ -1058,14 +963,6 @@
           name: "Thívai"
           latitude: 38.325
           longitude: 23.31889
-        -
-          name: "Trikala"
-          latitude: 39.6274703
-          longitude: 21.0134613
-        -
-          name: "Tyrnavos"
-          latitude: 39.7405486
-          longitude: 22.265109
         -
           name: "Vágia"
           latitude: 38.31748
@@ -1079,17 +976,9 @@
           latitude: 38.4049
           longitude: 23.60332
         -
-          name: "Volos"
-          latitude: 39.3652645
-          longitude: 22.9061203
-        -
           name: "Yimnón"
           latitude: 38.44048
           longitude: 23.884
-        -
-          name: "Zagora-Mouresi"
-          latitude: 39.4381789
-          longitude: 22.9406918
     -
       name: "Central Macedonia"
       native: "Κεντρική Μακεδονία"
@@ -1152,10 +1041,6 @@
           name: "Ágios Vasíleios"
           latitude: 40.66424
           longitude: 23.11373
-        -
-          name: "Agiou Pavlou"
-          latitude: 40.160417
-          longitude: 24.2882986
         -
           name: "Agkathiá"
           latitude: 40.55535
@@ -1281,14 +1166,6 @@
           latitude: 40.17169
           longitude: 22.48463
         -
-          name: "Dionysiou"
-          latitude: 40.1682855
-          longitude: 24.2718839
-        -
-          name: "Docheiariou"
-          latitude: 40.2679135
-          longitude: 24.1641472
-        -
           name: "Dravískos"
           latitude: 40.92393
           longitude: 23.87119
@@ -1316,10 +1193,6 @@
           name: "Episkopí"
           latitude: 40.68748
           longitude: 22.1364
-        -
-          name: "Esphigmenou"
-          latitude: 40.3526124
-          longitude: 24.1355338
         -
           name: "Évosmos"
           latitude: 40.67056
@@ -1365,10 +1238,6 @@
           latitude: 40.94604
           longitude: 22.44974
         -
-          name: "Hilandar"
-          latitude: 40.3400108
-          longitude: 24.1180966
-        -
           name: "Ierissós"
           latitude: 40.39748
           longitude: 23.87505
@@ -1376,10 +1245,6 @@
           name: "Irákleia"
           latitude: 41.18217
           longitude: 23.28243
-        -
-          name: "Iviron"
-          latitude: 40.2460732
-          longitude: 24.2823018
         -
           name: "Kalá Déndra"
           latitude: 41.09941
@@ -1412,10 +1277,6 @@
           name: "Kampánis"
           latitude: 40.88951
           longitude: 22.91682
-        -
-          name: "Karakallou"
-          latitude: 40.2234118
-          longitude: 24.306265
         -
           name: "Kardiá"
           latitude: 40.46909
@@ -1481,10 +1342,6 @@
           latitude: 40.47888
           longitude: 22.48319
         -
-          name: "Konstamonitou"
-          latitude: 40.2886739
-          longitude: 24.1723228
-        -
           name: "Kontariótissa"
           latitude: 40.22754
           longitude: 22.461
@@ -1508,10 +1365,6 @@
           name: "Kouloúra"
           latitude: 40.54652
           longitude: 22.31795
-        -
-          name: "Koutloumousiou"
-          latitude: 40.2531634
-          longitude: 24.2452006
         -
           name: "Krithiá"
           latitude: 40.84184
@@ -1597,10 +1450,6 @@
           latitude: 40.44505
           longitude: 23.67999
         -
-          name: "Megisti Lavra"
-          latitude: 40.1708291
-          longitude: 24.3801444
-        -
           name: "Melíki"
           latitude: 40.51685
           longitude: 22.39599
@@ -1685,10 +1534,6 @@
           latitude: 40.19409
           longitude: 23.32832
         -
-          name: "Néa Potídhaia"
-          latitude: 40.19428
-          longitude: 23.32874
-        -
           name: "Néa Róda"
           latitude: 40.38119
           longitude: 23.92374
@@ -1765,18 +1610,6 @@
           latitude: 40.6361
           longitude: 22.38884
         -
-          name: "Nomós Chalkidikís"
-          latitude: 40.41667
-          longitude: 23.5
-        -
-          name: "Nomós Péllis"
-          latitude: 40.83333
-          longitude: 22.25
-        -
-          name: "Nomós Thessaloníkis"
-          latitude: 40.66667
-          longitude: 23
-        -
           name: "Ólynthos"
           latitude: 40.29147
           longitude: 23.34205
@@ -1788,10 +1621,6 @@
           name: "Ormýlia"
           latitude: 40.29451
           longitude: 23.54332
-        -
-          name: "Osiou Gregoriou"
-          latitude: 40.1955136
-          longitude: 24.1974812
         -
           name: "Ouranoupolis"
           latitude: 40.33333
@@ -1812,10 +1641,6 @@
           name: "Panórama"
           latitude: 40.58779
           longitude: 23.0315
-        -
-          name: "Pantokratoros"
-          latitude: 40.2791829
-          longitude: 24.2339853
         -
           name: "Paralía"
           latitude: 40.2671
@@ -1856,10 +1681,6 @@
           name: "Peristerá"
           latitude: 40.54881
           longitude: 23.1654
-        -
-          name: "Philotheou"
-          latitude: 40.2256458
-          longitude: 24.2886713
         -
           name: "Plagiári"
           latitude: 40.47276
@@ -1961,10 +1782,6 @@
           latitude: 40.34563
           longitude: 23.31026
         -
-          name: "Simonopetra"
-          latitude: 40.1908988
-          longitude: 24.2447271
-        -
           name: "Síndos"
           latitude: 40.67045
           longitude: 22.80545
@@ -1993,17 +1810,9 @@
           latitude: 40.47274
           longitude: 23.09197
         -
-          name: "St. Panteleimon"
-          latitude: 40.2378439
-          longitude: 24.1987318
-        -
           name: "Stathmós Mourión"
           latitude: 41.26378
           longitude: 22.83855
-        -
-          name: "Stavronikita"
-          latitude: 40.2673189
-          longitude: 24.2734189
         -
           name: "Stavrós"
           latitude: 40.66498
@@ -2073,10 +1882,6 @@
           latitude: 40.76942
           longitude: 22.7088
         -
-          name: "Vatopedi"
-          latitude: 40.3147582
-          longitude: 24.2083269
-        -
           name: "Vergína"
           latitude: 40.48654
           longitude: 22.31735
@@ -2089,21 +1894,9 @@
           latitude: 40.19356
           longitude: 22.43203
         -
-          name: "Xenophontos"
-          latitude: 40.2586399
-          longitude: 24.176092
-        -
-          name: "Xeropotamou"
-          latitude: 40.2349446
-          longitude: 24.1485644
-        -
           name: "Xilópolis"
           latitude: 40.92713
           longitude: 23.17944
-        -
-          name: "Zografou"
-          latitude: 40.3062721
-          longitude: 24.1576616
     -
       name: "Crete"
       native: "Κρήτη"
@@ -2203,10 +1996,6 @@
           latitude: 35.01467
           longitude: 25.69127
         -
-          name: "Heraklion"
-          latitude: 35.3387
-          longitude: 25.1442
-        -
           name: "Ierápetra"
           latitude: 35.01186
           longitude: 25.74234
@@ -2298,14 +2087,6 @@
           name: "Nerokoúros"
           latitude: 35.47587
           longitude: 24.03995
-        -
-          name: "Nomós Irakleíou"
-          latitude: 35.32969
-          longitude: 25.12985
-        -
-          name: "Nomós Rethýmnis"
-          latitude: 35.25
-          longitude: 24.58333
         -
           name: "Palaióchora"
           latitude: 35.23128
@@ -2409,17 +2190,31 @@
       longitude: 23.9767854
       cities:
         -
+          name: "Lesbos"
+          latitude: 39.1710726
+          longitude: 25.0409859
+    -
+      name: "East Macedonia and Thrace"
+      native: "Ανατολική Μακεδονία και Θράκη"
+      code: "A"
+      iso3166_2: "GR-A"
+      type: "administrative region"
+      type_es: "región administrativa"
+      latitude: 40.8533759
+      longitude: 25.8030499
+      cities:
+        -
           name: "Ágios Athanásios"
           latitude: 41.07463
           longitude: 24.24545
         -
-          name: "Agios Efstratios"
-          latitude: 39.539105
-          longitude: 24.9845113
-        -
           name: "Alexandroupoli"
           latitude: 40.84995
           longitude: 25.87644
+        -
+          name: "Alexandroupolis"
+          latitude: 40.849166
+          longitude: 25.8547107
         -
           name: "Amygdaleónas"
           latitude: 40.96346
@@ -2433,6 +2228,10 @@
           latitude: 41.07
           longitude: 25.59041
         -
+          name: "Arriana"
+          latitude: 41.0821078
+          longitude: 25.6903593
+        -
           name: "Arrianá"
           latitude: 41.08131
           longitude: 25.69494
@@ -2440,10 +2239,6 @@
           name: "Ávato"
           latitude: 40.96279
           longitude: 24.80441
-        -
-          name: "Chios"
-          latitude: 38.374514
-          longitude: 26.0894052
         -
           name: "Choristí"
           latitude: 41.13056
@@ -2457,9 +2252,17 @@
           latitude: 40.98556
           longitude: 24.69389
         -
+          name: "Didymoteicho"
+          latitude: 41.349858
+          longitude: 26.4868266
+        -
           name: "Didymóteicho"
           latitude: 41.34806
           longitude: 26.49611
+        -
+          name: "Doxato"
+          latitude: 41.0926285
+          longitude: 24.2197993
         -
           name: "Dráma"
           latitude: 41.15283
@@ -2485,6 +2288,10 @@
           latitude: 40.98333
           longitude: 24.8
         -
+          name: "Evros"
+          latitude: 41.0657898
+          longitude: 24.719878
+        -
           name: "Féres"
           latitude: 40.89305
           longitude: 26.17234
@@ -2496,10 +2303,6 @@
           name: "Fotolívos"
           latitude: 41.06013
           longitude: 24.04724
-        -
-          name: "Fournoi Korseon"
-          latitude: 37.5797847
-          longitude: 26.3176132
         -
           name: "Fteliá"
           latitude: 41.08266
@@ -2513,9 +2316,9 @@
           latitude: 41.12747
           longitude: 25.18573
         -
-          name: "Ikaria"
-          latitude: 37.5973962
-          longitude: 25.9416643
+          name: "Iasmos"
+          latitude: 41.1262512
+          longitude: 25.1742861
         -
           name: "Iliokentima"
           latitude: 40.94931
@@ -2549,9 +2352,17 @@
           latitude: 41.35
           longitude: 23.86667
         -
+          name: "Kato Nevrokopi"
+          latitude: 41.3422444
+          longitude: 23.8569312
+        -
           name: "Kavála"
           latitude: 40.93959
           longitude: 24.40687
+        -
+          name: "Kavala"
+          latitude: 40.962738
+          longitude: 24.0026949
         -
           name: "Kavýli"
           latitude: 41.56225
@@ -2568,6 +2379,10 @@
           name: "Kokkinóchoma"
           latitude: 40.9269
           longitude: 24.30805
+        -
+          name: "Komotini"
+          latitude: 41.1181272
+          longitude: 25.3863295
         -
           name: "Komotiní"
           latitude: 41.11917
@@ -2593,14 +2408,6 @@
           latitude: 41.26957
           longitude: 26.38522
         -
-          name: "Lemnos"
-          latitude: 39.9090413
-          longitude: 25.0755253
-        -
-          name: "Lesbos"
-          latitude: 39.1710726
-          longitude: 25.0409859
-        -
           name: "Limenária"
           latitude: 40.62741
           longitude: 24.5765
@@ -2609,17 +2416,21 @@
           latitude: 41.06413
           longitude: 25.6857
         -
+          name: "Maroneia-Sapes"
+          latitude: 41.02861
+          longitude: 25.69306
+        -
           name: "Mikrópolis"
           latitude: 41.19351
           longitude: 23.8157
         -
+          name: "Myki"
+          latitude: 41.2449567
+          longitude: 24.9148614
+        -
           name: "Mýki"
           latitude: 41.24384
           longitude: 24.92084
-        -
-          name: "Mytilene"
-          latitude: 39.0995382
-          longitude: 26.5154529
         -
           name: "Néa Iraklítsa"
           latitude: 40.86442
@@ -2649,10 +2460,6 @@
           latitude: 40.94739
           longitude: 24.14311
         -
-          name: "Oinousses"
-          latitude: 38.5145746
-          longitude: 26.215269
-        -
           name: "Orestiáda"
           latitude: 41.50306
           longitude: 26.52972
@@ -2669,6 +2476,10 @@
           latitude: 40.94338
           longitude: 24.17747
         -
+          name: "Pangaio"
+          latitude: 40.85151
+          longitude: 24.13387
+        -
           name: "Paralía Ofryníou"
           latitude: 40.76663
           longitude: 23.90039
@@ -2676,6 +2487,10 @@
           name: "Paranésti"
           latitude: 41.26667
           longitude: 24.5
+        -
+          name: "Paranesti"
+          latitude: 41.2677108
+          longitude: 24.4947093
         -
           name: "Péplos"
           latitude: 40.95755
@@ -2701,21 +2516,21 @@
           latitude: 40.7409
           longitude: 24.57787
         -
+          name: "Prosotsani"
+          latitude: 41.1812894
+          longitude: 23.9617749
+        -
           name: "Prosotsáni"
           latitude: 41.18333
           longitude: 23.96667
-        -
-          name: "Psara"
-          latitude: 38.5414418
-          longitude: 25.5584773
         -
           name: "Rízia"
           latitude: 41.6249
           longitude: 26.42771
         -
-          name: "Samos"
-          latitude: 37.7135674
-          longitude: 25.6351504
+          name: "Samothrace"
+          latitude: 40.4514239
+          longitude: 25.4067672
         -
           name: "Samothráki"
           latitude: 40.47333
@@ -2745,6 +2560,10 @@
           latitude: 40.77806
           longitude: 24.70944
         -
+          name: "Topeiros"
+          latitude: 41.01457
+          longitude: 24.80995
+        -
           name: "Tycheró"
           latitude: 41.02878
           longitude: 26.29455
@@ -2752,10 +2571,6 @@
           name: "Vólakas"
           latitude: 41.31661
           longitude: 24.00215
-        -
-          name: "West Lesbos"
-          latitude: 39.1760525
-          longitude: 25.8940422
         -
           name: "Xánthi"
           latitude: 41.13488
@@ -2772,100 +2587,6 @@
           name: "Zygós"
           latitude: 41.0132
           longitude: 24.38132
-    -
-      name: "East Macedonia and Thrace"
-      native: "Ανατολική Μακεδονία και Θράκη"
-      code: "A"
-      iso3166_2: "GR-A"
-      type: "administrative region"
-      type_es: "región administrativa"
-      latitude: 40.8533759
-      longitude: 25.8030499
-      cities:
-        -
-          name: "Alexandroupolis"
-          latitude: 40.849166
-          longitude: 25.8547107
-        -
-          name: "Arriana"
-          latitude: 41.0821078
-          longitude: 25.6903593
-        -
-          name: "Didymoteicho"
-          latitude: 41.349858
-          longitude: 26.4868266
-        -
-          name: "Doxato"
-          latitude: 41.0926285
-          longitude: 24.2197993
-        -
-          name: "Drama"
-          latitude: 41.2698592
-          longitude: 23.5442795
-        -
-          name: "Evros"
-          latitude: 41.0657898
-          longitude: 24.719878
-        -
-          name: "Iasmos"
-          latitude: 41.1262512
-          longitude: 25.1742861
-        -
-          name: "Kato Nevrokopi"
-          latitude: 41.3422444
-          longitude: 23.8569312
-        -
-          name: "Kavala"
-          latitude: 40.962738
-          longitude: 24.0026949
-        -
-          name: "Komotini"
-          latitude: 41.1181272
-          longitude: 25.3863295
-        -
-          name: "Maroneia-Sapes"
-          latitude: 40.9967086
-          longitude: 25.4972172
-        -
-          name: "Myki"
-          latitude: 41.2449567
-          longitude: 24.9148614
-        -
-          name: "Orestiada"
-          latitude: 41.5043779
-          longitude: 26.4534423
-        -
-          name: "Pangaio"
-          latitude: 40.862375
-          longitude: 23.7791664
-        -
-          name: "Paranesti"
-          latitude: 41.2677108
-          longitude: 24.4947093
-        -
-          name: "Prosotsani"
-          latitude: 41.1812894
-          longitude: 23.9617749
-        -
-          name: "Rhodope"
-          latitude: 41.1026544
-          longitude: 25.1748878
-        -
-          name: "Samothrace"
-          latitude: 40.4514239
-          longitude: 25.4067672
-        -
-          name: "Soufli"
-          latitude: 41.1794307
-          longitude: 25.8528596
-        -
-          name: "Topeiros"
-          latitude: 41.0101736
-          longitude: 24.4743152
-        -
-          name: "Xanthi"
-          latitude: 41.1270648
-          longitude: 24.5132893
     -
       name: "Epirus"
       native: "Ήπειρος"
@@ -2996,10 +2717,6 @@
           name: "Néos Oropós"
           latitude: 39.15064
           longitude: 20.73636
-        -
-          name: "Nomós Ioannínon"
-          latitude: 39.75
-          longitude: 20.66667
         -
           name: "Pappadátes"
           latitude: 39.31444
@@ -3135,10 +2852,6 @@
           latitude: 39.56785
           longitude: 19.88362
         -
-          name: "Lefkada"
-          latitude: 38.75
-          longitude: 20.66667
-        -
           name: "Lefkímmi"
           latitude: 39.42336
           longitude: 20.07094
@@ -3154,14 +2867,6 @@
           name: "Mouzaki"
           latitude: 37.73565
           longitude: 20.82291
-        -
-          name: "Nomós Kerkýras"
-          latitude: 39.66667
-          longitude: 19.75
-        -
-          name: "Nomós Zakýnthou"
-          latitude: 37.75
-          longitude: 20.75
         -
           name: "Perama"
           latitude: 39.58289
@@ -3199,6 +2904,96 @@
           latitude: 37.78022
           longitude: 20.89555
     -
+      name: "Mount Athos"
+      native: "Άγιον Όρος"
+      code: "69"
+      iso3166_2: "GR-69"
+      type: "self-governed part"
+      type_es: "self-governed part"
+      latitude: 40.28333333
+      longitude: 24.18333333
+      cities:
+        -
+          name: "Agiou Pavlou"
+          latitude: 40.160417
+          longitude: 24.2882986
+        -
+          name: "Dionysiou"
+          latitude: 40.1682855
+          longitude: 24.2718839
+        -
+          name: "Docheiariou"
+          latitude: 40.266574
+          longitude: 24.172843
+        -
+          name: "Esphigmenou"
+          latitude: 40.3526124
+          longitude: 24.1355338
+        -
+          name: "Hilandar"
+          latitude: 40.3400108
+          longitude: 24.1180966
+        -
+          name: "Iviron"
+          latitude: 40.2460732
+          longitude: 24.2823018
+        -
+          name: "Karakallou"
+          latitude: 40.2234118
+          longitude: 24.306265
+        -
+          name: "Konstamonitou"
+          latitude: 40.2886739
+          longitude: 24.1723228
+        -
+          name: "Koutloumousiou"
+          latitude: 40.2531634
+          longitude: 24.2452006
+        -
+          name: "Megisti Lavra"
+          latitude: 40.1708291
+          longitude: 24.3801444
+        -
+          name: "Osiou Gregoriou"
+          latitude: 40.179455
+          longitude: 24.255839
+        -
+          name: "Pantokratoros"
+          latitude: 40.28357222
+          longitude: 24.26655
+        -
+          name: "Philotheou"
+          latitude: 40.2256458
+          longitude: 24.2886713
+        -
+          name: "Simonopetra"
+          latitude: 40.1908988
+          longitude: 24.2447271
+        -
+          name: "St. Panteleimon"
+          latitude: 40.2378439
+          longitude: 24.1987318
+        -
+          name: "Stavronikita"
+          latitude: 40.2673189
+          longitude: 24.2734189
+        -
+          name: "Vatopedi"
+          latitude: 40.3147582
+          longitude: 24.2083269
+        -
+          name: "Xenophontos"
+          latitude: 40.2586399
+          longitude: 24.176092
+        -
+          name: "Xeropotamou"
+          latitude: 40.228417
+          longitude: 24.220889
+        -
+          name: "Zografou"
+          latitude: 40.3062721
+          longitude: 24.1576616
+    -
       name: "North Aegean"
       native: "Βόρειο Αιγαίο"
       code: "K"
@@ -3208,7 +3003,42 @@
       latitude: 38.7645361
       longitude: 24.7011328
       cities:
-        []
+        -
+          name: "Agios Efstratios"
+          latitude: 39.539105
+          longitude: 24.9845113
+        -
+          name: "Chios"
+          latitude: 38.3725
+          longitude: 26.1375
+        -
+          name: "Fournoi Korseon"
+          latitude: 37.5785
+          longitude: 26.48069
+        -
+          name: "Ikaria"
+          latitude: 37.5963
+          longitude: 26.15186
+        -
+          name: "Mytilene"
+          latitude: 39.0995382
+          longitude: 26.5154529
+        -
+          name: "Oinousses"
+          latitude: 38.5145746
+          longitude: 26.215269
+        -
+          name: "Psara"
+          latitude: 38.5414418
+          longitude: 25.5584773
+        -
+          name: "Samos"
+          latitude: 37.75805556
+          longitude: 26.97444444
+        -
+          name: "West Lesbos"
+          latitude: 39.23318
+          longitude: 26.20724
     -
       name: "Peloponnese"
       native: "Πελοπόννησος"
@@ -3468,10 +3298,6 @@
           latitude: 37.82068
           longitude: 22.66102
         -
-          name: "Nomós Arkadías"
-          latitude: 37.58333
-          longitude: 22.25
-        -
           name: "Palaiá Epídavros"
           latitude: 37.63847
           longitude: 23.15609
@@ -3531,10 +3357,6 @@
           name: "Tolón"
           latitude: 37.52021
           longitude: 22.8586
-        -
-          name: "Traganón"
-          latitude: 37.89789
-          longitude: 21.31245
         -
           name: "Trípoli"
           latitude: 37.50889
@@ -3766,7 +3588,7 @@
           latitude: 36.84472
           longitude: 27.15932
         -
-          name: "Ródos"
+          name: "Rhodes"
           latitude: 36.43556
           longitude: 28.22199
         -
@@ -3804,6 +3626,10 @@
       longitude: 21.4078368
       cities:
         -
+          name: "Agia"
+          latitude: 39.7179466
+          longitude: 22.7461475
+        -
           name: "Agía Triáda"
           latitude: 39.46361
           longitude: 21.89848
@@ -3820,9 +3646,17 @@
           latitude: 39.37039
           longitude: 22.9835
         -
+          name: "Almyros"
+          latitude: 39.1826301
+          longitude: 22.7501588
+        -
           name: "Almyrós"
           latitude: 39.18222
           longitude: 22.75944
+        -
+          name: "Alonnisos"
+          latitude: 39.1498265
+          longitude: 23.8425617
         -
           name: "Anakasiá"
           latitude: 39.38112
@@ -3844,9 +3678,17 @@
           latitude: 39.22627
           longitude: 23.21868
         -
+          name: "Argithea"
+          latitude: 39.3593096
+          longitude: 21.5270906
+        -
           name: "Artesianó"
           latitude: 39.40194
           longitude: 21.89649
+        -
+          name: "Elassona"
+          latitude: 39.8900566
+          longitude: 22.1792011
         -
           name: "Evxinoúpolis"
           latitude: 39.18414
@@ -3855,6 +3697,14 @@
           name: "Farkadóna"
           latitude: 39.6
           longitude: 22.06667
+        -
+          name: "Farkadona"
+          latitude: 39.5926028
+          longitude: 22.0575341
+        -
+          name: "Farsala"
+          latitude: 39.296579
+          longitude: 22.36031
         -
           name: "Fíki"
           latitude: 39.51602
@@ -3871,6 +3721,10 @@
           name: "Itéa"
           latitude: 39.45669
           longitude: 22.16577
+        -
+          name: "Kalampaka"
+          latitude: 39.7044204
+          longitude: 21.6173882
         -
           name: "Kalampáka"
           latitude: 39.70444
@@ -3908,6 +3762,18 @@
           latitude: 39.33091
           longitude: 23.03957
         -
+          name: "Kileler"
+          latitude: 39.5049665
+          longitude: 22.6286141
+        -
+          name: "Lake Plastiras"
+          latitude: 39.30364
+          longitude: 21.72676
+        -
+          name: "Larissa"
+          latitude: 39.62172
+          longitude: 22.33606
+        -
           name: "Magoúla"
           latitude: 39.45395
           longitude: 21.80351
@@ -3935,6 +3801,10 @@
           name: "Morfovoúni"
           latitude: 39.3525
           longitude: 21.75
+        -
+          name: "Mouzaki"
+          latitude: 39.4278035
+          longitude: 21.6521625
         -
           name: "Mouzáki"
           latitude: 39.42972
@@ -3964,6 +3834,10 @@
           latitude: 39.46667
           longitude: 22.08333
         -
+          name: "Palamas"
+          latitude: 39.4661894
+          longitude: 22.0632778
+        -
           name: "Patitírion"
           latitude: 39.14657
           longitude: 23.86494
@@ -3984,6 +3858,10 @@
           latitude: 39.05261
           longitude: 22.95271
         -
+          name: "Pyli"
+          latitude: 39.4596818
+          longitude: 21.6113291
+        -
           name: "Pýli"
           latitude: 39.45806
           longitude: 21.61889
@@ -3991,6 +3869,10 @@
           name: "Pyrgetós"
           latitude: 39.55276
           longitude: 21.74846
+        -
+          name: "Rigas Feraios"
+          latitude: 39.43598
+          longitude: 22.81044
         -
           name: "Rízoma"
           latitude: 39.66432
@@ -4004,9 +3886,21 @@
           latitude: 39.16227
           longitude: 23.49089
         -
+          name: "Skiathos"
+          latitude: 39.1667413
+          longitude: 23.4761508
+        -
           name: "Skópelos"
           latitude: 39.12144
           longitude: 23.72686
+        -
+          name: "Skopelos"
+          latitude: 39.1190126
+          longitude: 23.7224244
+        -
+          name: "Sofades"
+          latitude: 39.3356899
+          longitude: 22.0770513
         -
           name: "Sofádes"
           latitude: 39.33333
@@ -4016,6 +3910,10 @@
           latitude: 39.10319
           longitude: 22.89789
         -
+          name: "South Pelion"
+          latitude: 39.23354
+          longitude: 23.20802
+        -
           name: "Stefanovíkeio"
           latitude: 39.46354
           longitude: 22.74198
@@ -4024,6 +3922,10 @@
           latitude: 39.57565
           longitude: 21.89245
         -
+          name: "Tempi"
+          latitude: 39.8593749
+          longitude: 22.5284198
+        -
           name: "Tríkala"
           latitude: 39.55493
           longitude: 21.76837
@@ -4031,6 +3933,10 @@
           name: "Tríkeri"
           latitude: 39.10114
           longitude: 23.07669
+        -
+          name: "Tyrnavos"
+          latitude: 39.7405486
+          longitude: 22.265109
         -
           name: "Vasilikí"
           latitude: 39.63984
@@ -4041,12 +3947,20 @@
           longitude: 22.74616
         -
           name: "Volos"
+          latitude: 39.3652645
+          longitude: 22.9061203
+        -
+          name: "Volos"
           latitude: 39.36103
           longitude: 22.94248
         -
           name: "Zagorá"
           latitude: 39.45
           longitude: 23.1
+        -
+          name: "Zagora-Mouresi"
+          latitude: 39.43551
+          longitude: 23.09752
         -
           name: "Zárkos"
           latitude: 39.6086
@@ -4302,18 +4216,6 @@
           latitude: 38.40847
           longitude: 21.27511
         -
-          name: "Nomós Achaḯas"
-          latitude: 38
-          longitude: 22
-        -
-          name: "Nomós Aitolías kai Akarnanías"
-          latitude: 38.5
-          longitude: 21.5
-        -
-          name: "Nomós Ileías"
-          latitude: 37.75
-          longitude: 21.58333
-        -
           name: "Ovriá"
           latitude: 38.18866
           longitude: 21.72903
@@ -4393,6 +4295,10 @@
           name: "Thérmo"
           latitude: 38.57358
           longitude: 21.66628
+        -
+          name: "Traganón"
+          latitude: 37.89789
+          longitude: 21.31245
         -
           name: "Triandaíika"
           latitude: 38.6553
@@ -4551,10 +4457,6 @@
           name: "Nestório"
           latitude: 40.41278
           longitude: 21.06222
-        -
-          name: "Nomós Kozánis"
-          latitude: 40.33333
-          longitude: 21.71667
         -
           name: "Platanórevma"
           latitude: 40.20083

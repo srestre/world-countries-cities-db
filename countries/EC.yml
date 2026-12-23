@@ -64,6 +64,14 @@
       longitude: -79.0816505
       cities:
         -
+          name: "Chillanes"
+          latitude: -1.9429
+          longitude: -79.06646
+        -
+          name: "Echeandía"
+          latitude: -1.43208
+          longitude: -79.28018
+        -
           name: "Guaranda"
           latitude: -1.59263
           longitude: -79.00098
@@ -130,6 +138,10 @@
           latitude: -2.20329
           longitude: -78.84714
         -
+          name: "Cumandá"
+          latitude: -2.20497
+          longitude: -79.1358
+        -
           name: "Guano"
           latitude: -1.60789
           longitude: -78.63105
@@ -147,6 +159,10 @@
       latitude: -0.8268521
       longitude: -78.8937757
       cities:
+        -
+          name: "El Corazón"
+          latitude: -1.13663
+          longitude: -79.08137
         -
           name: "La Maná"
           latitude: -0.94094
@@ -167,6 +183,10 @@
           name: "Saquisilí"
           latitude: -0.8399
           longitude: -78.667
+        -
+          name: "Sigchos"
+          latitude: -0.7047
+          longitude: -78.88868
     -
       name: "El Oro"
       native: "El Oro"
@@ -178,13 +198,41 @@
       longitude: -79.8333234
       cities:
         -
+          name: "Arenillas"
+          latitude: -3.55399
+          longitude: -80.06682
+        -
+          name: "Balsas"
+          latitude: -3.76087
+          longitude: -79.82363
+        -
+          name: "Chilla"
+          latitude: -3.4582
+          longitude: -79.5809
+        -
+          name: "El Guabo"
+          latitude: -3.24401
+          longitude: -79.82874
+        -
           name: "Huaquillas"
           latitude: -3.47523
           longitude: -80.23084
         -
+          name: "La Victoria"
+          latitude: -3.78536
+          longitude: -80.06366
+        -
           name: "Machala"
           latitude: -3.25861
           longitude: -79.96053
+        -
+          name: "Marcabelí"
+          latitude: -3.7839
+          longitude: -79.91227
+        -
+          name: "Paccha"
+          latitude: -3.58861
+          longitude: -79.66602
         -
           name: "Pasaje"
           latitude: -3.32561
@@ -219,6 +267,10 @@
       latitude: 0.9681789
       longitude: -79.6517202
       cities:
+        -
+          name: "Atacames"
+          latitude: 0.86903
+          longitude: -79.84806
         -
           name: "Esmeraldas"
           latitude: 0.9592
@@ -300,6 +352,10 @@
           latitude: -2.20924
           longitude: -79.43248
         -
+          name: "Daule"
+          latitude: -1.86032
+          longitude: -79.97683
+        -
           name: "El Triunfo"
           latitude: -1.93333
           longitude: -79.96667
@@ -311,6 +367,10 @@
           name: "Guayaquil"
           latitude: -2.19616
           longitude: -79.88621
+        -
+          name: "Isidro Ayora"
+          latitude: -1.88048
+          longitude: -80.14509
         -
           name: "Lomas de Sargentillo"
           latitude: -1.88333
@@ -347,6 +407,10 @@
           name: "Santa Lucía"
           latitude: -2.18333
           longitude: -80
+        -
+          name: "Simón Bolívar"
+          latitude: -2.00248
+          longitude: -79.48517
         -
           name: "Velasco Ibarra"
           latitude: -1.04376
@@ -396,9 +460,25 @@
       longitude: -79.20422
       cities:
         -
+          name: "Cariamanga"
+          latitude: -4.32804
+          longitude: -79.55575
+        -
+          name: "Catacocha"
+          latitude: -4.05031
+          longitude: -79.64982
+        -
+          name: "Catamayo"
+          latitude: -3.98661
+          longitude: -79.35763
+        -
           name: "Loja"
           latitude: -3.99313
           longitude: -79.20422
+        -
+          name: "Saraguro"
+          latitude: -3.62459
+          longitude: -79.23919
     -
       name: "Los Ríos"
       native: "Los Ríos"
@@ -429,6 +509,14 @@
           name: "Quevedo"
           latitude: -1.02863
           longitude: -79.46352
+        -
+          name: "San Jacinto de Buena Fé"
+          latitude: -0.89409
+          longitude: -79.48985
+        -
+          name: "Valencia"
+          latitude: -0.95312
+          longitude: -79.35513
         -
           name: "Ventanas"
           latitude: -1.44158
@@ -464,6 +552,10 @@
           latitude: -0.69819
           longitude: -80.09361
         -
+          name: "Jama"
+          latitude: -0.20172
+          longitude: -80.26358
+        -
           name: "Jipijapa"
           latitude: -1.34872
           longitude: -80.57875
@@ -491,6 +583,10 @@
           name: "Portoviejo"
           latitude: -1.05458
           longitude: -80.45445
+        -
+          name: "Puerto López"
+          latitude: -1.55873
+          longitude: -80.80931
         -
           name: "Rocafuerte"
           latitude: -0.9236
@@ -653,6 +749,10 @@
       latitude: -0.2546212
       longitude: -79.1686724
       cities:
+        -
+          name: "La Concordia"
+          latitude: 0.00801
+          longitude: -79.39462
         -
           name: "Santo Domingo de los Colorados"
           latitude: -0.25305

@@ -92,10 +92,6 @@
       longitude: 27.0458076
       cities:
         -
-          name: "Daugavpils"
-          latitude: 55.88333
-          longitude: 26.53333
-        -
           name: "Ilūkste"
           latitude: 55.97754
           longitude: 26.29655
@@ -191,7 +187,10 @@
       latitude: 55.8712267
       longitude: 26.5159337
       cities:
-        []
+        -
+          name: "Daugavpils"
+          latitude: 55.88333
+          longitude: 26.53333
     -
       name: "Dienvidkurzemes"
       native: "Dienvidkurzemes"
@@ -498,13 +497,13 @@
           longitude: 28.12165
     -
       name: "Madona"
-      native: "Madona"
+      native: "Madonas novads"
       code: "059"
       iso3166_2: "LV-059"
       type: "municipality"
       type_es: "municipio"
-      latitude: 56.8517467
-      longitude: 26.2184769
+      latitude: 56.85329
+      longitude: 26.21698
       cities:
         -
           name: "Cesvaine"
@@ -522,6 +521,10 @@
           name: "Madona"
           latitude: 56.85329
           longitude: 26.21698
+        -
+          name: "Varakļāni"
+          latitude: 56.60826
+          longitude: 26.75377
     -
       name: "Mārupe"
       native: "Mārupe"
@@ -617,20 +620,6 @@
     -
       name: "Rēzekne"
       native: "Rēzekne"
-      code: "REZ"
-      iso3166_2: "LV-REZ"
-      type: "state city"
-      type_es: "ciudad-estado"
-      latitude: 56.506281
-      longitude: 27.3306623
-      cities:
-        -
-          name: "Rēzekne"
-          latitude: 56.51028
-          longitude: 27.34
-    -
-      name: "Rēzekne"
-      native: "Rēzekne"
       code: "077"
       iso3166_2: "LV-077"
       type: "municipality"
@@ -642,6 +631,20 @@
           name: "Viļāni"
           latitude: 56.55253
           longitude: 26.92449
+    -
+      name: "Rēzekne"
+      native: "Rēzekne"
+      code: "REZ"
+      iso3166_2: "LV-REZ"
+      type: "state city"
+      type_es: "ciudad-estado"
+      latitude: 56.506281
+      longitude: 27.3306623
+      cities:
+        -
+          name: "Rēzekne"
+          latitude: 56.51028
+          longitude: 27.34
     -
       name: "Riga"
       native: "Riga"
@@ -908,20 +911,6 @@
           name: "Valmiera"
           latitude: 57.54108
           longitude: 25.42751
-    -
-      name: "Varakļāni"
-      native: "Varakļāni"
-      code: "102"
-      iso3166_2: "LV-102"
-      type: "municipality"
-      type_es: "municipio"
-      latitude: 56.6088743
-      longitude: 26.7539093
-      cities:
-        -
-          name: "Varakļāni"
-          latitude: 56.60826
-          longitude: 26.75377
     -
       name: "Ventspils"
       native: "Ventspils"

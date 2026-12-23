@@ -102,13 +102,13 @@
           latitude: 47.84565
           longitude: 16.52327
         -
-          name: "Eisenstadt Stadt"
-          latitude: 47.8445
-          longitude: 16.52575
-        -
           name: "Eisenstadt-Umgebung"
           latitude: 47.83333
           longitude: 16.58333
+        -
+          name: "Eisenzicken"
+          latitude: 47.27603
+          longitude: 16.25908
         -
           name: "Eltendorf"
           latitude: 47.0087
@@ -526,10 +526,6 @@
           latitude: 47.80122
           longitude: 16.67158
         -
-          name: "Rust Stadt"
-          latitude: 47.80174
-          longitude: 16.6721
-        -
           name: "Sankt Andrä am Zicksee"
           latitude: 47.7841
           longitude: 16.94195
@@ -932,7 +928,7 @@
           latitude: 46.90722
           longitude: 13.52944
         -
-          name: "Gmünd in Kärnten"
+          name: "Gmünd"
           latitude: 46.91472
           longitude: 13.5467
         -
@@ -1020,13 +1016,13 @@
           latitude: 46.6416
           longitude: 13.18454
         -
-          name: "Klagenfurt"
-          latitude: 46.63873
-          longitude: 14.2973
-        -
           name: "Klagenfurt am Wörthersee"
           latitude: 46.63333
           longitude: 14.3
+        -
+          name: "Klagenfurt am Wörthersee"
+          latitude: 46.63873
+          longitude: 14.2973
         -
           name: "Klagenfurt-Land"
           latitude: 46.56722
@@ -1505,10 +1501,6 @@
           longitude: 13.82681
         -
           name: "Velden am Wörther See"
-          latitude: 46.6125
-          longitude: 14.04194444
-        -
-          name: "Velden am Wörthersee"
           latitude: 46.61301
           longitude: 14.0413
         -
@@ -2538,10 +2530,6 @@
           latitude: 48.40921
           longitude: 15.61415
         -
-          name: "Krems an der Donau Stadt"
-          latitude: 48.4104
-          longitude: 15.60574
-        -
           name: "Kritzendorf"
           latitude: 48.32932
           longitude: 16.30011
@@ -3314,10 +3302,6 @@
           latitude: 48.2
           longitude: 15.63333
         -
-          name: "Sankt Pölten Stadt"
-          latitude: 48.2
-          longitude: 15.61667
-        -
           name: "Sankt Valentin"
           latitude: 48.16667
           longitude: 14.51667
@@ -3658,10 +3642,6 @@
           latitude: 47.96004
           longitude: 14.77361
         -
-          name: "Waidhofen an der Ybbs Stadt"
-          latitude: 47.95999
-          longitude: 14.77438
-        -
           name: "Waidmannsfeld"
           latitude: 47.87042
           longitude: 15.98116
@@ -3761,10 +3741,6 @@
           name: "Wiener Neustadt"
           latitude: 47.80485
           longitude: 16.23196
-        -
-          name: "Wiener Neustadt Stadt"
-          latitude: 47.8
-          longitude: 16.25
         -
           name: "Wienersdorf"
           latitude: 48.00819
@@ -4327,10 +4303,6 @@
           name: "Salzburg"
           latitude: 47.79941
           longitude: 13.04399
-        -
-          name: "Salzburg Stadt"
-          latitude: 47.80067
-          longitude: 13.04532
         -
           name: "Sankt Andrä im Lungau"
           latitude: 47.15
@@ -4978,10 +4950,6 @@
           latitude: 47.06667
           longitude: 15.45
         -
-          name: "Graz Stadt"
-          latitude: 47.06667
-          longitude: 15.43333
-        -
           name: "Greisdorf"
           latitude: 46.92647
           longitude: 15.21906
@@ -5065,10 +5033,6 @@
           name: "Haus"
           latitude: 47.40997
           longitude: 13.76724
-        -
-          name: "Haus im Ennstal"
-          latitude: 47.41058
-          longitude: 13.76759
         -
           name: "Hausmannstätten"
           latitude: 46.99111
@@ -6852,10 +6816,6 @@
           latitude: 47.26266
           longitude: 11.39454
         -
-          name: "Innsbruck Stadt"
-          latitude: 47.28433
-          longitude: 11.37706
-        -
           name: "Inzing"
           latitude: 47.2737
           longitude: 11.19751
@@ -8202,10 +8162,6 @@
           latitude: 48.30639
           longitude: 14.28611
         -
-          name: "Linz Stadt"
-          latitude: 48.3
-          longitude: 14.28333
-        -
           name: "Losenstein"
           latitude: 47.92428
           longitude: 14.43672
@@ -8858,10 +8814,6 @@
           latitude: 48.04274
           longitude: 14.42127
         -
-          name: "Steyr Stadt"
-          latitude: 48.03333
-          longitude: 14.41667
-        -
           name: "Steyregg"
           latitude: 48.28513
           longitude: 14.36995
@@ -9013,10 +8965,6 @@
           name: "Wels"
           latitude: 48.16667
           longitude: 14.03333
-        -
-          name: "Wels Stadt"
-          latitude: 48.16082
-          longitude: 14.02164
         -
           name: "Wels-Land"
           latitude: 48.1166

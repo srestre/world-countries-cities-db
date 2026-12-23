@@ -86,6 +86,10 @@
           latitude: 49.6275
           longitude: 6.02333
         -
+          name: "Olm"
+          latitude: 49.65722
+          longitude: 6.00028
+        -
           name: "Schouweiler"
           latitude: 49.5825
           longitude: 5.95639
@@ -347,13 +351,13 @@
           longitude: 6.04222
     -
       name: "Grevenmacher"
-      native: "Great"
-      code: "G"
-      iso3166_2: "LU-G"
+      native: "Kanton Gréiwemaacher"
+      code: "GR"
+      iso3166_2: "LU-GR"
       type: "canton"
       type_es: "cantón"
-      latitude: 49.680851
-      longitude: 6.4407524
+      latitude: 49.68333333
+      longitude: 6.34305556
       cities:
         -
           name: "Betzdorf"
@@ -396,14 +400,14 @@
           latitude: 49.61114
           longitude: 6.40546
     -
-      name: "Luxembourg "
-      native: "Luxembourg"
-      code: "L"
-      iso3166_2: "LU-L"
+      name: "Luxembourg"
+      native: "Kanton Lëtzebuerg"
+      code: "LU"
+      iso3166_2: "LU-LU"
       type: "canton"
       type_es: "cantón"
-      latitude: 49.6112768
-      longitude: 6.129799
+      latitude: 49.6
+      longitude: 6.1
       cities:
         -
           name: "Alzingen"
@@ -461,10 +465,6 @@
           name: "Niederanven"
           latitude: 49.65196
           longitude: 6.26199
-        -
-          name: "Olm"
-          latitude: 49.65722
-          longitude: 6.00028
         -
           name: "Sandweiler"
           latitude: 49.61471

@@ -64,6 +64,10 @@
           latitude: 13.10271
           longitude: 103.19822
         -
+          name: "Moung Ruessei"
+          latitude: 12.77452
+          longitude: 103.44926
+        -
           name: "Srŏk Âk Phnŭm"
           latitude: 13.23621
           longitude: 103.45894
@@ -171,7 +175,10 @@
       latitude: 12.6687923
       longitude: 104.8879197
       cities:
-        []
+        -
+          name: "Kampong Thom"
+          latitude: 12.71112
+          longitude: 104.88873
     -
       name: "Kampot"
       native: "កំពត"
@@ -298,6 +305,10 @@
       latitude: 12.6783017
       longitude: 106.0581733
       cities:
+        -
+          name: "Chhloung"
+          latitude: 12.2561
+          longitude: 105.97004
         -
           name: "Kracheh"
           latitude: 12.57
@@ -646,6 +657,10 @@
       latitude: 11.091615
       longitude: 105.8034577
       cities:
+        -
+          name: "Bavet"
+          latitude: 11.06317
+          longitude: 106.13557
         -
           name: "Srŏk Svay Chrŭm"
           latitude: 11.1116

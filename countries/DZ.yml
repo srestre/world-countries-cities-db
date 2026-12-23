@@ -41,10 +41,6 @@
           name: "Reggane"
           latitude: 26.71576
           longitude: 0.1714
-        -
-          name: "Timimoun"
-          latitude: 29.26388
-          longitude: 0.23098
     -
       name: "Aïn Defla"
       native: "عين الدفلى"
@@ -71,10 +67,6 @@
           name: "Khemis Miliana"
           latitude: 36.26104
           longitude: 2.22015
-        -
-          name: "Theniet el Had"
-          latitude: 35.87111
-          longitude: 2.02806
     -
       name: "Aïn Témouchent"
       native: "عين تموشنت"
@@ -116,6 +108,10 @@
       longitude: 3.0291266
       cities:
         -
+          name: "’Aïn Benian"
+          latitude: 36.80277
+          longitude: 2.92185
+        -
           name: "Aïn Taya"
           latitude: 36.79333
           longitude: 3.28694
@@ -128,6 +124,10 @@
           latitude: 36.72615
           longitude: 3.18291
         -
+          name: "Baraki"
+          latitude: 36.66655
+          longitude: 3.09606
+        -
           name: "Birkhadem"
           latitude: 36.71499
           longitude: 3.05002
@@ -136,13 +136,37 @@
           latitude: 36.74871
           longitude: 3.19249
         -
+          name: "Cheraga"
+          latitude: 36.76775
+          longitude: 2.95924
+        -
           name: "Dar el Beïda"
           latitude: 36.71333
           longitude: 3.2125
         -
+          name: "Douéra"
+          latitude: 36.67
+          longitude: 2.94444
+        -
+          name: "Reghaïa"
+          latitude: 36.73587
+          longitude: 3.34018
+        -
           name: "Rouiba"
           latitude: 36.73829
           longitude: 3.28079
+        -
+          name: "Saoula"
+          latitude: 36.70456
+          longitude: 3.02462
+        -
+          name: "Sidi Moussa"
+          latitude: 36.60637
+          longitude: 3.08783
+        -
+          name: "Zeralda"
+          latitude: 36.71169
+          longitude: 2.84244
     -
       name: "Annaba"
       native: "عنابة"
@@ -161,10 +185,6 @@
           name: "Berrahal"
           latitude: 36.83528
           longitude: 7.45333
-        -
-          name: "Drean"
-          latitude: 36.68482
-          longitude: 7.75111
         -
           name: "El Hadjar"
           latitude: 36.80377
@@ -248,9 +268,13 @@
           latitude: 36.56667
           longitude: 4.96667
         -
-          name: "Bejaïa"
+          name: "Béjaïa"
           latitude: 36.75587
           longitude: 5.08433
+        -
+          name: "Chemini"
+          latitude: 36.6
+          longitude: 4.61667
         -
           name: "el hed"
           latitude: 36.65
@@ -264,14 +288,18 @@
           latitude: 36.56041
           longitude: 4.85454
         -
+          name: "Ighram"
+          latitude: 36.46295
+          longitude: 4.50532
+        -
           name: "Seddouk"
           latitude: 36.54722
           longitude: 4.68611
     -
       name: "Béni Abbès"
       native: "بني عباس"
-      code: "53"
-      iso3166_2: "DZ-53"
+      code: "52"
+      iso3166_2: "DZ-52"
       type: "province"
       type_es: "provincia"
       latitude: 30.108921
@@ -296,10 +324,6 @@
           name: "Oumache"
           latitude: 34.69292
           longitude: 5.68092
-        -
-          name: "Sidi Khaled"
-          latitude: 34.387
-          longitude: 4.98785
         -
           name: "Sidi Okba"
           latitude: 34.74512
@@ -355,6 +379,10 @@
           latitude: 36.46293
           longitude: 2.73873
         -
+          name: "El Affroun"
+          latitude: 36.4701
+          longitude: 2.62528
+        -
           name: "Larbaâ"
           latitude: 36.56471
           longitude: 3.15434
@@ -363,9 +391,13 @@
           latitude: 36.6204
           longitude: 3.22248
         -
-          name: "Sidi Moussa"
-          latitude: 36.60637
-          longitude: 3.08783
+          name: "Mouzaïa"
+          latitude: 36.46695
+          longitude: 2.68991
+        -
+          name: "Oued el Alleug"
+          latitude: 36.55528
+          longitude: 2.79028
         -
           name: "Souma"
           latitude: 36.51833
@@ -373,8 +405,8 @@
     -
       name: "Bordj Baji Mokhtar"
       native: "برج باجي مختار"
-      code: "52"
-      iso3166_2: "DZ-52"
+      code: "50"
+      iso3166_2: "DZ-50"
       type: "province"
       type_es: "provincia"
       latitude: 22.6261461
@@ -412,10 +444,6 @@
           latitude: 36.08725
           longitude: 4.45192
         -
-          name: "Melouza"
-          latitude: 35.97999
-          longitude: 4.18665
-        -
           name: "Râs el Oued"
           latitude: 35.9441
           longitude: 5.03107
@@ -441,10 +469,6 @@
           name: "Chorfa"
           latitude: 36.36505
           longitude: 4.32636
-        -
-          name: "Draa el Mizan"
-          latitude: 36.53628
-          longitude: 3.8334
         -
           name: "Lakhdaria"
           latitude: 36.56463
@@ -492,10 +516,6 @@
           latitude: 36.64997
           longitude: 3.3308
         -
-          name: "Makouda"
-          latitude: 36.78567
-          longitude: 4.06273
-        -
           name: "Naciria"
           latitude: 36.74625
           longitude: 3.83163
@@ -504,21 +524,9 @@
           latitude: 36.68394
           longitude: 3.36661
         -
-          name: "Reghaïa"
-          latitude: 36.73587
-          longitude: 3.34018
-        -
-          name: "Tadmaït"
-          latitude: 36.74413
-          longitude: 3.90045
-        -
           name: "Thenia"
           latitude: 36.72544
           longitude: 3.55665
-        -
-          name: "Tizi Gheniff"
-          latitude: 36.58839
-          longitude: 3.77445
     -
       name: "Chlef"
       native: "الشلف"
@@ -529,6 +537,10 @@
       latitude: 36.164592
       longitude: 1.331499
       cities:
+        -
+          name: "’Aïn Merane"
+          latitude: 36.16277
+          longitude: 0.97037
         -
           name: "Abou el Hassan"
           latitude: 36.41657
@@ -557,6 +569,10 @@
           name: "Sidi Akkacha"
           latitude: 36.46472
           longitude: 1.30258
+        -
+          name: "Ténès"
+          latitude: 36.51076
+          longitude: 1.30809
     -
       name: "Constantine"
       native: "قسطنطين"
@@ -641,6 +657,10 @@
           latitude: 34.44542
           longitude: 2.52749
         -
+          name: "Hassi Bahbah"
+          latitude: 35.07109
+          longitude: 3.0299
+        -
           name: "Messaad"
           latitude: 34.15429
           longitude: 3.50309
@@ -669,19 +689,34 @@
     -
       name: "El M'ghair"
       native: "المغير"
-      code: "49"
-      iso3166_2: "DZ-49"
+      code: "57"
+      iso3166_2: "DZ-57"
       type: "province"
       type_es: "provincia"
       latitude: 33.95807
       longitude: 5.7011262
       cities:
-        []
+        -
+          name: "Djamaa"
+          latitude: 33.53388
+          longitude: 5.99306
+        -
+          name: "Sidi Amrane"
+          latitude: 33.49885
+          longitude: 6.00803
+        -
+          name: "Sidi Yahia"
+          latitude: 33.52166667
+          longitude: 5.94555556
+        -
+          name: "Tamerna Djedida"
+          latitude: 33.4464
+          longitude: 5.95639
     -
       name: "El Menia"
       native: "المنيا"
-      code: "50"
-      iso3166_2: "DZ-50"
+      code: "58"
+      iso3166_2: "DZ-58"
       type: "province"
       type_es: "provincia"
       latitude: 30.7071885
@@ -732,6 +767,10 @@
           name: "Besbes"
           latitude: 36.70222
           longitude: 7.84722
+        -
+          name: "Drean"
+          latitude: 36.68482
+          longitude: 7.75111
         -
           name: "El Kala"
           latitude: 36.89556
@@ -801,8 +840,8 @@
     -
       name: "In Guezzam"
       native: "في قزام"
-      code: "58"
-      iso3166_2: "DZ-58"
+      code: "54"
+      iso3166_2: "DZ-54"
       type: "province"
       type_es: "provincia"
       latitude: 20.42753
@@ -812,14 +851,17 @@
     -
       name: "In Salah"
       native: "في صلاح"
-      code: "57"
-      iso3166_2: "DZ-57"
+      code: "53"
+      iso3166_2: "DZ-53"
       type: "province"
       type_es: "provincia"
       latitude: 27.1950331
       longitude: 2.4826132
       cities:
-        []
+        -
+          name: "In Salah"
+          latitude: 27.19351
+          longitude: 2.46069
     -
       name: "Jijel"
       native: "جيجل"
@@ -888,6 +930,10 @@
           name: "M’Sila"
           latitude: 35.70583
           longitude: 4.54194
+        -
+          name: "Melouza"
+          latitude: 35.97999
+          longitude: 4.18665
         -
           name: "Sidi Aïssa"
           latitude: 35.88548
@@ -1025,6 +1071,10 @@
           latitude: 35.80389
           longitude: -0.30178
         -
+          name: "Arzew"
+          latitude: 35.85048
+          longitude: -0.318
+        -
           name: "Bir el Djir"
           latitude: 35.72
           longitude: -0.545
@@ -1036,6 +1086,10 @@
           name: "Es Senia"
           latitude: 35.64779
           longitude: -0.62397
+        -
+          name: "Gdyel"
+          latitude: 35.78111
+          longitude: -0.42581
         -
           name: "Mers el Kebir"
           latitude: 35.7279
@@ -1059,21 +1113,13 @@
       longitude: 5.3217813
       cities:
         -
-          name: "Djamaa"
-          latitude: 33.53388
-          longitude: 5.99306
-        -
-          name: "El Hadjira"
-          latitude: 32.61336
-          longitude: 5.51259
+          name: "El Bour"
+          latitude: 32.16305556
+          longitude: 5.34527778
         -
           name: "Hassi Messaoud"
           latitude: 31.68041
           longitude: 6.07286
-        -
-          name: "Megarine"
-          latitude: 33.19195
-          longitude: 6.08695
         -
           name: "Ouargla"
           latitude: 31.94932
@@ -1082,18 +1128,6 @@
           name: "Rouissat"
           latitude: 31.92427
           longitude: 5.35018
-        -
-          name: "Sidi Amrane"
-          latitude: 33.49885
-          longitude: 6.00803
-        -
-          name: "Tebesbest"
-          latitude: 33.11667
-          longitude: 6.08333
-        -
-          name: "Touggourt"
-          latitude: 33.10527
-          longitude: 6.05796
     -
       name: "Ouled Djellal"
       native: "أولاد جلال"
@@ -1104,7 +1138,10 @@
       latitude: 34.4254103
       longitude: 5.0644342
       cities:
-        []
+        -
+          name: "Sidi Khaled"
+          latitude: 34.387
+          longitude: 4.98785
     -
       name: "Oum El Bouaghi"
       native: "أم البواقي"
@@ -1128,10 +1165,6 @@
           latitude: 35.92472
           longitude: 6.69528
         -
-          name: "El Aouinet"
-          latitude: 35.86691
-          longitude: 7.88673
-        -
           name: "Meskiana"
           latitude: 35.63058
           longitude: 7.66606
@@ -1149,10 +1182,6 @@
       latitude: 35.7381193
       longitude: 0.5547673
       cities:
-        -
-          name: "’Aïn Merane"
-          latitude: 36.16277
-          longitude: 0.97037
         -
           name: "Ammi Moussa"
           latitude: 35.86781
@@ -1260,25 +1289,9 @@
           latitude: 34.95277778
           longitude: -0.91444444
         -
-          name: "Djamaa"
-          latitude: 33.5313787
-          longitude: 5.9909821
-        -
-          name: "El Bour"
-          latitude: 32.16305556
-          longitude: 5.34527778
-        -
-          name: "El Hadjira"
-          latitude: 32.61666667
-          longitude: 5.51666667
-        -
           name: "Haoud El Hamra"
           latitude: 31.88944444
           longitude: 5.97305556
-        -
-          name: "Hassi Messaoud"
-          latitude: 31.7
-          longitude: 6.06666667
         -
           name: "Lamtar"
           latitude: 35.070627
@@ -1287,10 +1300,6 @@
           name: "Marhoum"
           latitude: 34.4460042
           longitude: -0.1950244
-        -
-          name: "Megarine"
-          latitude: 33.1926232
-          longitude: 6.0934639
         -
           name: "Merine"
           latitude: 34.7807472
@@ -1312,14 +1321,6 @@
           latitude: 32.1408797
           longitude: 5.3082848
         -
-          name: "Ouargla"
-          latitude: 31.95
-          longitude: 5.31666667
-        -
-          name: "Rouissat"
-          latitude: 31.936576
-          longitude: 5.3354073
-        -
           name: "Sfissef"
           latitude: 35.2344028
           longitude: -0.2434158
@@ -1327,10 +1328,6 @@
           name: "Sidi Ali Boussidi"
           latitude: 35.1
           longitude: -0.83333333
-        -
-          name: "Sidi Amrane"
-          latitude: 33.5
-          longitude: 6.01666667
         -
           name: "Sidi Bel Abbès"
           latitude: 35.2
@@ -1352,29 +1349,13 @@
           latitude: 35.13333333
           longitude: -0.78333333
         -
-          name: "Sidi Yahia"
-          latitude: 33.52166667
-          longitude: 5.94555556
-        -
           name: "Tabia Sid Bel Abbés"
           latitude: 35.0178366
           longitude: -0.7338524
         -
-          name: "Taibet"
-          latitude: 33.0839189
-          longitude: 6.3999653
-        -
           name: "Tamellaht"
           latitude: 33.0119
           longitude: 6.00972
-        -
-          name: "Tamerna Djedida"
-          latitude: 33.4464
-          longitude: 5.95639
-        -
-          name: "Tebesbest"
-          latitude: 33.1200129
-          longitude: 6.0800743
         -
           name: "Teghalimet"
           latitude: 34.882833
@@ -1396,10 +1377,6 @@
           latitude: 35.243
           longitude: -0.773163
         -
-          name: "Touggourt"
-          latitude: 33.1
-          longitude: 6.06666667
-        -
           name: "Zerouala"
           latitude: 35.2423245
           longitude: -0.5221939
@@ -1418,7 +1395,7 @@
           latitude: 36.73944
           longitude: 7.10528
         -
-          name: "Karkira"
+          name: "Kerkera"
           latitude: 36.92917
           longitude: 6.58556
         -
@@ -1458,10 +1435,6 @@
       longitude: 5.5291395
       cities:
         -
-          name: "I-n-Salah"
-          latitude: 27.19351
-          longitude: 2.46069
-        -
           name: "Tamanrasset"
           latitude: 22.785
           longitude: 5.52278
@@ -1483,6 +1456,10 @@
           name: "Cheria"
           latitude: 35.27306
           longitude: 7.75194
+        -
+          name: "El Aouinet"
+          latitude: 35.86691
+          longitude: 7.88673
         -
           name: "Hammamet"
           latitude: 35.44862
@@ -1532,14 +1509,17 @@
     -
       name: "Timimoun"
       native: "تيميمون"
-      code: "54"
-      iso3166_2: "DZ-54"
+      code: "49"
+      iso3166_2: "DZ-49"
       type: "province"
       type_es: "provincia"
       latitude: 30.0244725
       longitude: 0.8485979
       cities:
-        []
+        -
+          name: "Timimoun"
+          latitude: 29.26388
+          longitude: 0.23098
     -
       name: "Tindouf"
       native: "تندوف"
@@ -1565,29 +1545,9 @@
       longitude: 2.1672012
       cities:
         -
-          name: "’Aïn Benian"
-          latitude: 36.80277
-          longitude: 2.92185
-        -
-          name: "Baraki"
-          latitude: 36.66655
-          longitude: 3.09606
-        -
           name: "Bou Ismaïl"
           latitude: 36.64262
           longitude: 2.69007
-        -
-          name: "Cheraga"
-          latitude: 36.76775
-          longitude: 2.95924
-        -
-          name: "Douera"
-          latitude: 36.67
-          longitude: 2.94444
-        -
-          name: "El Affroun"
-          latitude: 36.4701
-          longitude: 2.62528
         -
           name: "Hadjout"
           latitude: 36.51257
@@ -1597,25 +1557,9 @@
           latitude: 36.63888
           longitude: 2.76845
         -
-          name: "Mouzaïa"
-          latitude: 36.46695
-          longitude: 2.68991
-        -
-          name: "Oued el Alleug"
-          latitude: 36.55528
-          longitude: 2.79028
-        -
-          name: "Saoula"
-          latitude: 36.70456
-          longitude: 3.02462
-        -
           name: "Tipasa"
           latitude: 36.58972
           longitude: 2.4475
-        -
-          name: "Zeralda"
-          latitude: 36.71169
-          longitude: 2.84244
     -
       name: "Tissemsilt"
       native: "تيسمسيلت"
@@ -1630,6 +1574,10 @@
           name: "Lardjem"
           latitude: 35.74922
           longitude: 1.54778
+        -
+          name: "Theniet el Had"
+          latitude: 35.87111
+          longitude: 2.02806
         -
           name: "Tissemsilt"
           latitude: 35.60722
@@ -1669,29 +1617,33 @@
           latitude: 36.80218
           longitude: 4.15187
         -
-          name: "Chemini"
-          latitude: 36.6
-          longitude: 4.61667
-        -
           name: "Draa Ben Khedda"
           latitude: 36.73436
           longitude: 3.96223
+        -
+          name: "Draa el Mizan"
+          latitude: 36.53628
+          longitude: 3.8334
         -
           name: "Freha"
           latitude: 36.75234
           longitude: 4.3155
         -
-          name: "Ighram"
-          latitude: 36.46295
-          longitude: 4.50532
-        -
           name: "L’Arbaa Naït Irathen"
           latitude: 36.63112
           longitude: 4.19864
         -
+          name: "Makouda"
+          latitude: 36.78567
+          longitude: 4.06273
+        -
           name: "Mekla"
           latitude: 36.68178
           longitude: 4.26378
+        -
+          name: "Tadmaït"
+          latitude: 36.74413
+          longitude: 3.90045
         -
           name: "Timizart"
           latitude: 36.8
@@ -1700,6 +1652,10 @@
           name: "Tirmitine"
           latitude: 36.65393
           longitude: 3.98143
+        -
+          name: "Tizi Gheniff"
+          latitude: 36.58839
+          longitude: 3.77445
         -
           name: "Tizi Ouzou"
           latitude: 36.71182
@@ -1738,6 +1694,10 @@
           name: "Hennaya"
           latitude: 34.95139
           longitude: -1.36806
+        -
+          name: "Maghnia"
+          latitude: 34.84969
+          longitude: -1.72753
         -
           name: "Mansoûra"
           latitude: 34.86158
@@ -1780,4 +1740,23 @@
       latitude: 33.1048574
       longitude: 6.0667276
       cities:
-        []
+        -
+          name: "El Hadjira"
+          latitude: 32.61336
+          longitude: 5.51259
+        -
+          name: "Megarine"
+          latitude: 33.19195
+          longitude: 6.08695
+        -
+          name: "Taibet"
+          latitude: 33.0839189
+          longitude: 6.3999653
+        -
+          name: "Tebesbest"
+          latitude: 33.11667
+          longitude: 6.08333
+        -
+          name: "Touggourt"
+          latitude: 33.10527
+          longitude: 6.05796

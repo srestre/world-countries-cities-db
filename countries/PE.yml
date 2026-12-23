@@ -34,6 +34,10 @@
           latitude: -5.75611
           longitude: -78.44111
         -
+          name: "Bagua Grande"
+          latitude: -5.75722222
+          longitude: -78.44527778
+        -
           name: "Cajaruro"
           latitude: -5.73639
           longitude: -78.42556
@@ -41,6 +45,10 @@
           name: "Chachapoyas"
           latitude: -6.23169
           longitude: -77.86903
+        -
+          name: "Chachapoyas"
+          latitude: -6.23
+          longitude: -77.87
         -
           name: "Condorcanqui"
           latitude: -4.16515
@@ -58,10 +66,6 @@
           latitude: -5.68341
           longitude: -77.87308
         -
-          name: "Provincia de Chachapoyas"
-          latitude: -6.2748
-          longitude: -77.81067
-        -
           name: "Provincia de Luya"
           latitude: -6.41667
           longitude: -78
@@ -69,10 +73,6 @@
           name: "Provincia de Rodríguez de Mendoza"
           latitude: -6.33333
           longitude: -77.41667
-        -
-          name: "Utcubamba"
-          latitude: -5.77031
-          longitude: -78.3285
     -
       name: "Áncash"
       native: "Áncash"
@@ -88,13 +88,21 @@
           latitude: -9.18987
           longitude: -77.39878
         -
-          name: "Carás"
+          name: "Caraz"
           latitude: -9.04692
           longitude: -77.80901
+        -
+          name: "Caraz"
+          latitude: -9.04833333
+          longitude: -77.81083333
         -
           name: "Carhuaz"
           latitude: -9.28194
           longitude: -77.64472
+        -
+          name: "Carhuaz"
+          latitude: -9.28138889
+          longitude: -77.64638889
         -
           name: "Carlos Fermin Fitzcarrald"
           latitude: -9.04415
@@ -103,6 +111,10 @@
           name: "Chimbote"
           latitude: -9.08528
           longitude: -78.57833
+        -
+          name: "Chimbote"
+          latitude: -9.07454444
+          longitude: -78.59357222
         -
           name: "Coishco"
           latitude: -9.02306
@@ -116,9 +128,17 @@
           latitude: -10.06806
           longitude: -78.15222
         -
+          name: "Huarmey"
+          latitude: -10.068763
+          longitude: -78.152221
+        -
           name: "Pomabamba"
           latitude: -8.83333
           longitude: -77.46667
+        -
+          name: "Pomabamba"
+          latitude: -8.82
+          longitude: -77.46055556
         -
           name: "Provincia de Aija"
           latitude: -9.83333
@@ -131,10 +151,6 @@
           name: "Provincia de Bolognesi"
           latitude: -10.10723
           longitude: -77.14804
-        -
-          name: "Provincia de Carhuaz"
-          latitude: -9.317
-          longitude: -77.551
         -
           name: "Provincia de Casma"
           latitude: -9.47638
@@ -152,14 +168,6 @@
           latitude: -9.33333
           longitude: -77.16667
         -
-          name: "Provincia de Huarmey"
-          latitude: -9.91667
-          longitude: -78
-        -
-          name: "Provincia de Huaylas"
-          latitude: -8.91667
-          longitude: -77.83333
-        -
           name: "Provincia de Mariscal Luzuriaga"
           latitude: -8.83333
           longitude: -77.25
@@ -168,25 +176,13 @@
           latitude: -8.33333
           longitude: -77.91667
         -
-          name: "Provincia de Pomabamba"
-          latitude: -8.82311
-          longitude: -77.47559
-        -
           name: "Provincia de Recuay"
           latitude: -10
           longitude: -77.41667
         -
-          name: "Provincia de Santa"
-          latitude: -9
-          longitude: -78.25
-        -
           name: "Provincia de Sihuas"
           latitude: -8.5
           longitude: -77.5
-        -
-          name: "Provincia de Yungay"
-          latitude: -9.16667
-          longitude: -77.75
         -
           name: "Puerto Santa"
           latitude: -8.98772
@@ -199,6 +195,10 @@
           name: "Yungay"
           latitude: -9.13833
           longitude: -77.74361
+        -
+          name: "Yungay"
+          latitude: -9.13888889
+          longitude: -77.74444444
     -
       name: "Apurímac"
       native: "Apurímac"
@@ -214,17 +214,17 @@
           latitude: -13.63389
           longitude: -72.88139
         -
+          name: "Abancay"
+          latitude: -13.63333333
+          longitude: -72.88333333
+        -
+          name: "Andahuaylas"
+          latitude: -13.66667
+          longitude: -73.41667
+        -
           name: "Andahuaylas"
           latitude: -13.65556
           longitude: -73.38722
-        -
-          name: "Provincia de Abancay"
-          latitude: -13.66667
-          longitude: -72.91667
-        -
-          name: "Provincia de Andahuaylas"
-          latitude: -13.66667
-          longitude: -73.41667
         -
           name: "Provincia de Antabamba"
           latitude: -14.41667
@@ -263,6 +263,14 @@
           name: "Arequipa"
           latitude: -16.39889
           longitude: -71.535
+        -
+          name: "Arequipa"
+          latitude: -16.39888889
+          longitude: -71.53694444
+        -
+          name: "Camaná"
+          latitude: -16.62388889
+          longitude: -72.71055556
         -
           name: "Camaná"
           latitude: -16.62375
@@ -315,14 +323,6 @@
           name: "Orcopampa"
           latitude: -15.26611
           longitude: -72.34167
-        -
-          name: "Provincia de Arequipa"
-          latitude: -16.33333
-          longitude: -71.5
-        -
-          name: "Provincia de Camaná"
-          latitude: -16.41667
-          longitude: -72.83333
         -
           name: "Provincia de Caravelí"
           latitude: -15.58333
@@ -378,6 +378,10 @@
           latitude: -13.15878
           longitude: -74.22321
         -
+          name: "Ayacucho"
+          latitude: -13.16305556
+          longitude: -74.22444444
+        -
           name: "Ayna"
           latitude: -12.65
           longitude: -73.91667
@@ -386,9 +390,17 @@
           latitude: -15.03333
           longitude: -73.78333
         -
+          name: "Coracora"
+          latitude: -15.01699444
+          longitude: -73.78041944
+        -
           name: "Huanta"
           latitude: -12.93333
           longitude: -74.25
+        -
+          name: "Huanta"
+          latitude: -12.93972222
+          longitude: -74.2475
         -
           name: "Paucar Del Sara Sara"
           latitude: -15.12275
@@ -398,17 +410,9 @@
           latitude: -13.573
           longitude: -74.389
         -
-          name: "Provincia de Huamanga"
-          latitude: -13.2
-          longitude: -74.25
-        -
           name: "Provincia de Huanca Sancos"
           latitude: -14.076
           longitude: -74.428
-        -
-          name: "Provincia de Huanta"
-          latitude: -12.5
-          longitude: -74.16667
         -
           name: "Provincia de La Mar"
           latitude: -12.91667
@@ -417,10 +421,6 @@
           name: "Provincia de Lucanas"
           latitude: -14.5
           longitude: -74.33333
-        -
-          name: "Provincia de Parinacochas"
-          latitude: -15.02965
-          longitude: -73.63487
         -
           name: "Provincia de Sucre"
           latitude: -14.103
@@ -460,9 +460,17 @@
           latitude: -6.68333
           longitude: -78.53333
         -
+          name: "Bambamarca"
+          latitude: -6.68
+          longitude: -78.53
+        -
           name: "Cajabamba"
           latitude: -7.61667
           longitude: -78.05
+        -
+          name: "Cajabamba"
+          latitude: -7.62372222
+          longitude: -78.04603056
         -
           name: "Cajamarca"
           latitude: -7.16378
@@ -472,41 +480,37 @@
           latitude: -6.8659
           longitude: -78.14585
         -
+          name: "Celendín"
+          latitude: -6.86590556
+          longitude: -78.14489167
+        -
           name: "Chota"
           latitude: -6.55
           longitude: -78.65
+        -
+          name: "Chota"
+          latitude: -6.56138889
+          longitude: -78.64861111
+        -
+          name: "Contumazá"
+          latitude: -7.36633
+          longitude: -78.80505
+        -
+          name: "Contumazá"
+          latitude: -7.36651667
+          longitude: -78.80511667
         -
           name: "Jaén"
           latitude: -5.70729
           longitude: -78.80785
         -
-          name: "Provincia de Cajabamba"
-          latitude: -7.5
-          longitude: -78.16667
-        -
           name: "Provincia de Cajamarca"
           latitude: -7.33333
           longitude: -78.41667
         -
-          name: "Provincia de Celendín"
-          latitude: -6.83333
-          longitude: -78.25
-        -
-          name: "Provincia de Chota"
-          latitude: -6.38332
-          longitude: -79.18055
-        -
-          name: "Provincia de Contumazá"
-          latitude: -7.33333
-          longitude: -78.91667
-        -
           name: "Provincia de Cutervo"
           latitude: -6.36667
           longitude: -78.85
-        -
-          name: "Provincia de Hualgayoc"
-          latitude: -6.68
-          longitude: -78.53
         -
           name: "Provincia de Jaén"
           latitude: -5.71074
@@ -516,10 +520,6 @@
           latitude: -5.08333
           longitude: -79
         -
-          name: "Provincia de San Miguel"
-          latitude: -7
-          longitude: -79
-        -
           name: "Provincia de Santa Cruz"
           latitude: -6.83333
           longitude: -79
@@ -527,6 +527,10 @@
           name: "San Ignacio"
           latitude: -5.14583
           longitude: -79.00139
+        -
+          name: "San Miguel de Pallaques"
+          latitude: -7.00037
+          longitude: -78.85142
     -
       name: "Callao"
       native: "Callao"
@@ -688,18 +692,6 @@
           latitude: -14.41667
           longitude: -72
         -
-          name: "Provincia de Cusco"
-          latitude: -13.5
-          longitude: -72
-        -
-          name: "Provincia de Espinar"
-          latitude: -14.75
-          longitude: -71.41667
-        -
-          name: "Provincia de La Convención"
-          latitude: -12
-          longitude: -73
-        -
           name: "Provincia de Paruro"
           latitude: -13.91667
           longitude: -71.91667
@@ -712,10 +704,6 @@
           latitude: -13.41667
           longitude: -71
         -
-          name: "Provincia de Urubamba"
-          latitude: -13.25
-          longitude: -72.33333
-        -
           name: "Qquea"
           latitude: -14.05417
           longitude: -71.38583
@@ -723,6 +711,10 @@
           name: "Queromarca"
           latitude: -14.18391
           longitude: -71.38343
+        -
+          name: "Quillabamba"
+          latitude: -12.86334
+          longitude: -72.69306
         -
           name: "Santa Ana"
           latitude: -12.86667
@@ -752,9 +744,17 @@
           latitude: -13.30472
           longitude: -72.11583
         -
+          name: "Urubamba"
+          latitude: -13.30416667
+          longitude: -72.11666667
+        -
           name: "Yanaoca"
           latitude: -14.21806
           longitude: -71.43167
+        -
+          name: "Yauri"
+          latitude: -14.79083
+          longitude: -71.40986
     -
       name: "Huancavelica"
       native: "Huancavelica"
@@ -769,6 +769,10 @@
           name: "Huancavelica"
           latitude: -12.78261
           longitude: -74.97266
+        -
+          name: "Huancavelica"
+          latitude: -12.785
+          longitude: -74.97138889
         -
           name: "Huaytara"
           latitude: -13.65616
@@ -794,10 +798,6 @@
           latitude: -12.6
           longitude: -74.52
         -
-          name: "Provincia de Huancavelica"
-          latitude: -12.66667
-          longitude: -75.25
-        -
           name: "Provincia de Tayacaja"
           latitude: -12.25
           longitude: -74.75
@@ -811,6 +811,10 @@
       latitude: -9.9207648
       longitude: -76.2410843
       cities:
+        -
+          name: "Ambo"
+          latitude: -10.13083
+          longitude: -76.20472
         -
           name: "Ambo"
           latitude: -10.13083
@@ -832,10 +836,6 @@
           latitude: -9.41667
           longitude: -76.78333
         -
-          name: "Provincia de Ambo"
-          latitude: -10.16667
-          longitude: -76.16667
-        -
           name: "Provincia de Dos de Mayo"
           latitude: -9.91667
           longitude: -76.75
@@ -847,10 +847,6 @@
           name: "Provincia de Huánuco"
           latitude: -9.66667
           longitude: -76.08333
-        -
-          name: "Provincia de Leoncio Prado"
-          latitude: -9.16667
-          longitude: -76
         -
           name: "Provincia de Marañón"
           latitude: -8.75
@@ -894,9 +890,17 @@
           latitude: -13.40985
           longitude: -76.13235
         -
+          name: "Chincha Alta"
+          latitude: -13.40985
+          longitude: -76.13235
+        -
           name: "Ica"
           latitude: -14.06777
           longitude: -75.72861
+        -
+          name: "Ica"
+          latitude: -14.06666667
+          longitude: -75.73333333
         -
           name: "Los Aquijes"
           latitude: -14.09667
@@ -906,6 +910,10 @@
           latitude: -15.21194
           longitude: -75.11028
         -
+          name: "Nasca"
+          latitude: -14.82888889
+          longitude: -74.94361111
+        -
           name: "Nazca"
           latitude: -14.83098
           longitude: -74.93895
@@ -914,33 +922,21 @@
           latitude: -14.53361
           longitude: -75.18556
         -
+          name: "Palpa"
+          latitude: -14.53393333
+          longitude: -75.18548333
+        -
           name: "Paracas"
           latitude: -13.86667
           longitude: -76.26667
         -
           name: "Pisco"
+          latitude: -13.70998056
+          longitude: -76.20320556
+        -
+          name: "Pisco"
           latitude: -13.71029
           longitude: -76.20538
-        -
-          name: "Provincia de Chincha"
-          latitude: -13.31791
-          longitude: -75.9393
-        -
-          name: "Provincia de Ica"
-          latitude: -14.33861
-          longitude: -75.64833
-        -
-          name: "Provincia de Nazca"
-          latitude: -15
-          longitude: -75.08333
-        -
-          name: "Provincia de Palpa"
-          latitude: -14.41667
-          longitude: -75.16667
-        -
-          name: "Provincia de Pisco"
-          latitude: -13.80377
-          longitude: -75.94264
         -
           name: "Río Grande"
           latitude: -14.516
@@ -1000,6 +996,10 @@
           latitude: -12.06513
           longitude: -75.20486
         -
+          name: "Huancayo"
+          latitude: -12.06866
+          longitude: -75.21027
+        -
           name: "Huasahuasi"
           latitude: -11.26527
           longitude: -75.64722
@@ -1019,6 +1019,10 @@
           name: "La Oroya"
           latitude: -11.51893
           longitude: -75.89935
+        -
+          name: "La Oroya"
+          latitude: -11.53333333
+          longitude: -75.9
         -
           name: "Mazamari"
           latitude: -11.32583
@@ -1048,10 +1052,6 @@
           latitude: -11.75
           longitude: -75
         -
-          name: "Provincia de Huancayo"
-          latitude: -12.17319
-          longitude: -75.16169
-        -
           name: "Provincia de Jauja"
           latitude: -11.726
           longitude: -75.547
@@ -1059,18 +1059,6 @@
           name: "Provincia de Junín"
           latitude: -11.08333
           longitude: -76
-        -
-          name: "Provincia de Satipo"
-          latitude: -11.5
-          longitude: -74.25
-        -
-          name: "Provincia de Tarma"
-          latitude: -11.40562
-          longitude: -75.69129
-        -
-          name: "Provincia de Yauli"
-          latitude: -11.66667
-          longitude: -76.16667
         -
           name: "San Agustin"
           latitude: -11.97195
@@ -1092,6 +1080,10 @@
           latitude: -11.25222
           longitude: -74.63861
         -
+          name: "Satipo"
+          latitude: -11.25422778
+          longitude: -74.63673611
+        -
           name: "Sicaya"
           latitude: -12.03333
           longitude: -75.28333
@@ -1099,6 +1091,10 @@
           name: "Tarma"
           latitude: -11.41899
           longitude: -75.68992
+        -
+          name: "Tarma"
+          latitude: -11.40562
+          longitude: -75.69129
     -
       name: "La Libertad"
       native: "La Libertad"
@@ -1118,6 +1114,10 @@
           latitude: -7.48333
           longitude: -78.81667
         -
+          name: "Cascas"
+          latitude: -7.47972222
+          longitude: -78.81777778
+        -
           name: "Chepen"
           latitude: -7.14367
           longitude: -79.45674
@@ -1130,10 +1130,6 @@
           latitude: -7.79139
           longitude: -79.22167
         -
-          name: "Gran Chimu"
-          latitude: -7.57976
-          longitude: -78.64718
-        -
           name: "Guadalupe"
           latitude: -7.25
           longitude: -79.48333
@@ -1141,6 +1137,10 @@
           name: "Huamachuco"
           latitude: -7.8
           longitude: -78.06667
+        -
+          name: "Huamachuco"
+          latitude: -7.81208333
+          longitude: -78.04869444
         -
           name: "Julcan"
           latitude: -8.17238
@@ -1158,6 +1158,10 @@
           latitude: -7.9
           longitude: -78.58333
         -
+          name: "Otuzco"
+          latitude: -7.90457
+          longitude: -78.56362
+        -
           name: "Pacanga"
           latitude: -7.16667
           longitude: -79.5
@@ -1174,10 +1178,6 @@
           latitude: -7.33333
           longitude: -77.75
         -
-          name: "Provincia de Otuzco"
-          latitude: -7.90457
-          longitude: -78.56362
-        -
           name: "Provincia de Pacasmayo"
           latitude: -7.25
           longitude: -79.5
@@ -1185,10 +1185,6 @@
           name: "Provincia de Pataz"
           latitude: -8.25
           longitude: -77.33333
-        -
-          name: "Provincia de Santiago de Chuco"
-          latitude: -8.33333
-          longitude: -78.25
         -
           name: "Provincia de Trujillo"
           latitude: -8.08333
@@ -1206,10 +1202,6 @@
           latitude: -7.4289
           longitude: -79.50416
         -
-          name: "Sanchez Carrion"
-          latitude: -7.78538
-          longitude: -77.92586
-        -
           name: "Santiago de Cao"
           latitude: -7.95889
           longitude: -79.23917
@@ -1217,6 +1209,10 @@
           name: "Santiago de Chuco"
           latitude: -8.14099
           longitude: -78.17329
+        -
+          name: "Santiago de Chuco"
+          latitude: -8.15021667
+          longitude: -78.17831944
         -
           name: "Trujillo"
           latitude: -8.11599
@@ -1386,10 +1382,6 @@
           latitude: -11.99
           longitude: -77.04583
         -
-          name: "Lima"
-          latitude: -12.04318
-          longitude: -77.02824
-        -
           name: "Mala"
           latitude: -12.65806
           longitude: -76.63083
@@ -1418,10 +1410,6 @@
           latitude: -10.66667
           longitude: -77
         -
-          name: "Provincia de Cañete"
-          latitude: -12.75
-          longitude: -76.33333
-        -
           name: "Provincia de Canta"
           latitude: -11.46667
           longitude: -76.61667
@@ -1437,10 +1425,6 @@
           name: "Provincia de Yauyos"
           latitude: -12.41667
           longitude: -76
-        -
-          name: "Puerto Supe"
-          latitude: -10.80135
-          longitude: -77.74333
         -
           name: "Quilmaná"
           latitude: -12.9486
@@ -1462,6 +1446,10 @@
           latitude: -13.07556
           longitude: -76.38528
         -
+          name: "San Vicente de Cañete"
+          latitude: -13.077767
+          longitude: -76.3874465
+        -
           name: "Santa María"
           latitude: -12.00538
           longitude: -76.89329
@@ -1473,6 +1461,10 @@
           name: "Supe"
           latitude: -10.7975
           longitude: -77.71306
+        -
+          name: "Supe Puerto"
+          latitude: -10.80135
+          longitude: -77.74333
         -
           name: "Urb. Santo Domingo"
           latitude: -11.87655
@@ -1507,6 +1499,10 @@
           name: "Cape Pantoja"
           latitude: -0.96435
           longitude: -75.18144
+        -
+          name: "Contamana"
+          latitude: -7.33333
+          longitude: -75.01667
         -
           name: "Indiana"
           latitude: -3.501427
@@ -1582,10 +1578,6 @@
           latitude: -11.25
           longitude: -70.5
         -
-          name: "Provincia de Tambopata"
-          latitude: -12.19948
-          longitude: -70.05006
-        -
           name: "Puerto Maldonado"
           latitude: -12.59331
           longitude: -69.18913
@@ -1616,6 +1608,10 @@
           latitude: -17.19832
           longitude: -70.93567
         -
+          name: "Moquegua"
+          latitude: -17.2
+          longitude: -70.933333
+        -
           name: "Pacocha"
           latitude: -17.64604
           longitude: -71.34481
@@ -1627,10 +1623,6 @@
           name: "Provincia de Ilo"
           latitude: -17.49694
           longitude: -71.16722
-        -
-          name: "Provincia de Mariscal Nieto"
-          latitude: -17.08361
-          longitude: -71.00333
         -
           name: "Torata"
           latitude: -17.07694
@@ -1657,6 +1649,10 @@
           name: "La Molina"
           latitude: -12.0807
           longitude: -76.9351
+        -
+          name: "Lima"
+          latitude: -12.04318
+          longitude: -77.02824
         -
           name: "Lince"
           latitude: -12.0821
@@ -1802,9 +1798,17 @@
           latitude: -5.08917
           longitude: -81.11444
         -
+          name: "Paita"
+          latitude: -5.10189
+          longitude: -81.09695
+        -
           name: "Piura"
           latitude: -5.19449
           longitude: -80.63282
+        -
+          name: "Piura"
+          latitude: -5.19416667
+          longitude: -80.62888889
         -
           name: "Provincia de Ayabaca"
           latitude: -4.75
@@ -1813,22 +1817,6 @@
           name: "Provincia de Huancabamba"
           latitude: -5.5
           longitude: -79.58333
-        -
-          name: "Provincia de Paita"
-          latitude: -5.10189
-          longitude: -81.09695
-        -
-          name: "Provincia de Piura"
-          latitude: -5.21416
-          longitude: -80.40617
-        -
-          name: "Provincia de Sullana"
-          latitude: -4.5
-          longitude: -80.66667
-        -
-          name: "Provincia de Talara"
-          latitude: -4.41667
-          longitude: -81.08333
         -
           name: "Querecotillo"
           latitude: -4.83778
@@ -1849,6 +1837,10 @@
           name: "Sullana"
           latitude: -4.90389
           longitude: -80.68528
+        -
+          name: "Sullana"
+          latitude: -4.90388889
+          longitude: -80.68527778
         -
           name: "Talara"
           latitude: -4.57722
@@ -1896,6 +1888,10 @@
           latitude: -15.82327
           longitude: -70.8854
         -
+          name: "Huancané"
+          latitude: -15.20054
+          longitude: -69.76314
+        -
           name: "Ilave"
           latitude: -16.08333
           longitude: -69.66667
@@ -1903,6 +1899,14 @@
           name: "Juli"
           latitude: -16.21667
           longitude: -69.45
+        -
+          name: "Juli"
+          latitude: -16.2125
+          longitude: -69.46027778
+        -
+          name: "Juliaca"
+          latitude: -15.49083333
+          longitude: -70.12694444
         -
           name: "Juliaca"
           latitude: -15.5
@@ -1920,7 +1924,7 @@
           latitude: -14.08333
           longitude: -70.43333
         -
-          name: "Ñuñoa"
+          name: "Nuñoa"
           latitude: -14.47788
           longitude: -70.63583
         -
@@ -1931,10 +1935,6 @@
           name: "Provincia de Carabaya"
           latitude: -13.83333
           longitude: -70.25
-        -
-          name: "Provincia de Chucuito"
-          latitude: -16.60545
-          longitude: -69.35761
         -
           name: "Provincia de Huancané"
           latitude: -15.16667
@@ -1948,10 +1948,6 @@
           latitude: -14.75
           longitude: -70.75
         -
-          name: "Provincia de Puno"
-          latitude: -16
-          longitude: -70
-        -
           name: "Provincia de Sandia"
           latitude: -13.83333
           longitude: -69.33333
@@ -1960,13 +1956,13 @@
           latitude: -15.8422
           longitude: -70.0199
         -
+          name: "Puno"
+          latitude: -15.84333333
+          longitude: -70.02361111
+        -
           name: "San Antonio De Putina"
           latitude: -14.71175
           longitude: -69.61559
-        -
-          name: "San Roman"
-          latitude: -15.83333
-          longitude: -70.5
         -
           name: "Santa Lucía"
           latitude: -15.69788
@@ -1998,10 +1994,6 @@
           latitude: -6.57087
           longitude: -76.13753
         -
-          name: "El Dorado"
-          latitude: -6.56298
-          longitude: -76.7413
-        -
           name: "Huicungo"
           latitude: -7.3186
           longitude: -76.77556
@@ -2018,9 +2010,17 @@
           latitude: -6.41667
           longitude: -76.53333
         -
+          name: "Lamas"
+          latitude: -6.421847
+          longitude: -76.516197
+        -
           name: "Moyobamba"
           latitude: -6.03416
           longitude: -76.97168
+        -
+          name: "Moyobamba"
+          latitude: -6.03333333
+          longitude: -76.96666667
         -
           name: "Picota"
           latitude: -6.92033
@@ -2030,25 +2030,13 @@
           latitude: -6.75664
           longitude: -76.90143
         -
-          name: "Provincia de Lamas"
-          latitude: -6.33333
-          longitude: -76.66667
-        -
           name: "Provincia de Mariscal Cáceres"
           latitude: -7.2739
           longitude: -77.18216
         -
-          name: "Provincia de Moyobamba"
-          latitude: -5.75
-          longitude: -77.25
-        -
           name: "Provincia de Rioja"
           latitude: -6
           longitude: -77.41667
-        -
-          name: "Provincia de San Martín"
-          latitude: -6.58333
-          longitude: -76.16667
         -
           name: "Rioja"
           latitude: -6.05675
@@ -2073,6 +2061,10 @@
           name: "Tarapoto"
           latitude: -6.50139
           longitude: -76.36556
+        -
+          name: "Tarapoto"
+          latitude: -6.48333333
+          longitude: -76.36666667
         -
           name: "Tocache"
           latitude: -8.1877
@@ -2116,10 +2108,6 @@
           latitude: -17.57919
           longitude: -70.73083
         -
-          name: "Provincia de Tacna"
-          latitude: -17.83333
-          longitude: -70.5
-        -
           name: "Provincia de Tarata"
           latitude: -17.41667
           longitude: -70.08333
@@ -2131,6 +2119,10 @@
           name: "Quilahuani"
           latitude: -17.31778
           longitude: -70.25806
+        -
+          name: "Tacna"
+          latitude: -18.01465
+          longitude: -70.25362
         -
           name: "Tacna"
           latitude: -18.01465
@@ -2166,10 +2158,6 @@
           latitude: -4
           longitude: -80.75
         -
-          name: "Provincia de Tumbes"
-          latitude: -3.75
-          longitude: -80.41667
-        -
           name: "Provincia de Zarumilla"
           latitude: -3.66667
           longitude: -80.25
@@ -2177,6 +2165,10 @@
           name: "Tumbes"
           latitude: -3.56694
           longitude: -80.45153
+        -
+          name: "Tumbes"
+          latitude: -3.57083333
+          longitude: -80.45972222
         -
           name: "Zarumilla"
           latitude: -3.50306
@@ -2196,6 +2188,10 @@
       longitude: -73.5
       cities:
         -
+          name: "Aguaytía"
+          latitude: -9.03778
+          longitude: -75.50906
+        -
           name: "Atalaya"
           latitude: -10.3898
           longitude: -73.21977
@@ -2203,14 +2199,6 @@
           name: "Campoverde"
           latitude: -8.47533
           longitude: -74.80709
-        -
-          name: "Padre Abad"
-          latitude: -8.7968
-          longitude: -75.4285
-        -
-          name: "Provincia de Coronel Portillo"
-          latitude: -9.5
-          longitude: -73.33333
         -
           name: "Pucallpa"
           latitude: -8.37915

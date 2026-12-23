@@ -42,6 +42,10 @@
           latitude: 40.37444
           longitude: 49.68194
         -
+          name: "Hokmali"
+          latitude: 40.43111
+          longitude: 49.73722
+        -
           name: "Khirdalan"
           latitude: 40.44808
           longitude: 49.75502
@@ -64,7 +68,7 @@
       longitude: 46.9324013
       cities:
         -
-          name: "Ağdam"
+          name: "Aghdam"
           latitude: 39.99096
           longitude: 46.92736
     -
@@ -74,8 +78,8 @@
       iso3166_2: "AZ-AGS"
       type: "district"
       type_es: "distrito"
-      latitude: 40.1672967
-      longitude: 46.0857252
+      latitude: 40.63333333
+      longitude: 47.46666667
       cities:
         -
           name: "Ağdaş"
@@ -92,7 +96,7 @@
       longitude: 47.4607462
       cities:
         -
-          name: "Agdzhabedy"
+          name: "Aghjabadi"
           latitude: 40.05015
           longitude: 47.45937
         -
@@ -163,7 +167,10 @@
       latitude: 39.1507613
       longitude: 45.4485368
       cities:
-        []
+        -
+          name: "Nehram"
+          latitude: 39.11597
+          longitude: 45.46168
     -
       name: "Baku"
       native: "Bakı"
@@ -219,7 +226,7 @@
           latitude: 40.37444
           longitude: 50.08528
         -
-          name: "Khodzhi-Gasan"
+          name: "Khojasan"
           latitude: 40.41293
           longitude: 49.76904
         -
@@ -227,7 +234,7 @@
           latitude: 40.30446
           longitude: 49.6236
         -
-          name: "Lökbatan"
+          name: "Lokbatan"
           latitude: 40.3256
           longitude: 49.73376
         -
@@ -385,13 +392,13 @@
       longitude: 46.0150705
       cities:
         -
+          name: "Dashkasan"
+          latitude: 40.52393
+          longitude: 46.08186
+        -
           name: "Verkhniy Dashkesan"
           latitude: 40.49357
           longitude: 46.07175
-        -
-          name: "Yukhary-Dashkesan"
-          latitude: 40.52393
-          longitude: 46.08186
     -
       name: "Fizuli"
       native: "Fizuli"
@@ -403,7 +410,7 @@
       longitude: 47.3806998
       cities:
         -
-          name: "Fizuli"
+          name: "Fuzuli"
           latitude: 39.60094
           longitude: 47.14529
         -
@@ -447,7 +454,7 @@
           latitude: 40.57626
           longitude: 45.63727
         -
-          name: "Kyadabek"
+          name: "Gadabay"
           latitude: 40.57055
           longitude: 45.81229
         -
@@ -465,7 +472,7 @@
       longitude: 48.9941676
       cities:
         -
-          name: "Qobustan"
+          name: "Gobustan"
           latitude: 40.5336
           longitude: 48.92819
     -
@@ -511,7 +518,7 @@
       longitude: 46.321095
       cities:
         -
-          name: "Yelenendorf"
+          name: "Goygol"
           latitude: 40.58584
           longitude: 46.3189
     -
@@ -589,13 +596,13 @@
       longitude: 48.5100604
       cities:
         -
+          name: "Göytəpə"
+          latitude: 39.11998
+          longitude: 48.59383
+        -
           name: "Jalilabad"
           latitude: 39.20963
           longitude: 48.49186
-        -
-          name: "Prishibinskoye"
-          latitude: 39.11998
-          longitude: 48.59383
     -
       name: "Julfa"
       native: "Ciyərli"
@@ -618,7 +625,7 @@
       longitude: 46.0364872
       cities:
         -
-          name: "Kerbakhiar"
+          name: "Kalbajar"
           latitude: 40.10984
           longitude: 46.04446
         -
@@ -683,7 +690,7 @@
           latitude: 40.85785
           longitude: 48.9354
         -
-          name: "Khyzy"
+          name: "Khizi"
           latitude: 40.90847
           longitude: 49.07481
         -
@@ -701,8 +708,8 @@
       iso3166_2: "AZ-XCI"
       type: "district"
       type_es: "distrito"
-      latitude: 38.7584727
-      longitude: 48.8564302
+      latitude: 39.9
+      longitude: 46.78333333
       cities:
         -
           name: "Askyaran"
@@ -834,7 +841,7 @@
       longitude: 47.0496015
       cities:
         -
-          name: "Mingelchaur"
+          name: "Mingachevir"
           latitude: 40.76395
           longitude: 47.05953
     -
@@ -884,17 +891,21 @@
           latitude: 39.44167
           longitude: 45.28333
         -
-          name: "Culfa"
-          latitude: 38.95397
-          longitude: 45.62961
-        -
           name: "Deste"
           latitude: 38.88375
           longitude: 45.90963
         -
+          name: "Givrag"
+          latitude: 39.39939
+          longitude: 45.11513
+        -
           name: "Heydarabad"
           latitude: 39.72286
           longitude: 44.84846
+        -
+          name: "Julfa"
+          latitude: 38.95397
+          longitude: 45.62961
         -
           name: "Julfa Rayon"
           latitude: 39.16667
@@ -912,17 +923,13 @@
           latitude: 39.08333
           longitude: 45.91667
         -
-          name: "Qıvraq"
-          latitude: 39.39939
-          longitude: 45.11513
-        -
-          name: "Şahbuz"
-          latitude: 39.40722
-          longitude: 45.57389
-        -
           name: "Sedarak"
           latitude: 39.71427
           longitude: 44.88455
+        -
+          name: "Shahbuz"
+          latitude: 39.40722
+          longitude: 45.57389
         -
           name: "Shahbuz Rayon"
           latitude: 39.41667
@@ -1005,7 +1012,7 @@
       longitude: 47.8213377
       cities:
         -
-          name: "Qutqashen"
+          name: "Qabala"
           latitude: 40.98247
           longitude: 47.84909
     -
@@ -1045,7 +1052,7 @@
       longitude: 45.2528833
       cities:
         -
-          name: "Qazax"
+          name: "Gazakh"
           latitude: 41.09246
           longitude: 45.36561
     -
@@ -1178,7 +1185,7 @@
           latitude: 40.93972
           longitude: 46.37889
         -
-          name: "Samux"
+          name: "Samukh"
           latitude: 40.76485
           longitude: 46.40868
     -
@@ -1271,7 +1278,7 @@
           latitude: 40.81243
           longitude: 46.25938
         -
-          name: "Shamkhor"
+          name: "Şəmkir"
           latitude: 40.82975
           longitude: 46.0178
     -
@@ -1310,7 +1317,7 @@
       longitude: 46.7511501
       cities:
         -
-          name: "Shushi"
+          name: "Shusha"
           latitude: 39.76006
           longitude: 46.74989
     -
@@ -1368,7 +1375,7 @@
           latitude: 40.21127
           longitude: 46.82135
         -
-          name: "Terter"
+          name: "Tartar"
           latitude: 40.34201
           longitude: 46.93161
     -
@@ -1393,6 +1400,10 @@
           name: "Dondar Quşçu"
           latitude: 40.9539
           longitude: 45.61942
+        -
+          name: "Govlar"
+          latitude: 40.94595
+          longitude: 45.73175
         -
           name: "Qaraxanlı"
           latitude: 41.04358

@@ -23,4 +23,4 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (160134, 'Ono', 5709, 243, -14.31055556, -178.105),
 (160133, 'Leava', 5708, 243, -14.2961, -178.1585),
-(160132, 'Mata Utu', 5707, 243, -13.28333333, -176.18333333);
+(160132, 'Mata-Utu', 5707, 243, -13.28333333, -176.18333333);

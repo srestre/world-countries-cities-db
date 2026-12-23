@@ -34,7 +34,7 @@
           latitude: -22.41667
           longitude: 14.96667
         -
-          name: "Hentiesbaai"
+          name: "Henties Bay"
           latitude: -22.11667
           longitude: 14.28333
         -
@@ -157,7 +157,10 @@
       latitude: -18.256111
       longitude: 18.970201
       cities:
-        []
+        -
+          name: "Nkurenkuru"
+          latitude: -17.64182
+          longitude: 18.61966
     -
       name: "Khomas"
       native: "Khomas"
@@ -224,6 +227,10 @@
       latitude: -17.5877369
       longitude: 16.7737955
       cities:
+        -
+          name: "Eenhana"
+          latitude: -17.48535
+          longitude: 16.3294
         -
           name: "Oshikango"
           latitude: -17.4

@@ -26,10 +26,21 @@
       iso3166_2: "FJ-01"
       type: "province"
       type_es: "provincia"
-      latitude: 36.0613893
-      longitude: -95.8005872
+      latitude: -17.53333333
+      longitude: 177.68333333
       cities:
-        []
+        -
+          name: "Ba"
+          latitude: -17.5343
+          longitude: 177.67407
+        -
+          name: "Lautoka"
+          latitude: -17.61686
+          longitude: 177.45049
+        -
+          name: "Nadi"
+          latitude: -17.80309
+          longitude: 177.41617
     -
       name: "Bua"
       native: "Bua"
@@ -37,8 +48,8 @@
       iso3166_2: "FJ-02"
       type: "province"
       type_es: "provincia"
-      latitude: 43.0964584
-      longitude: -89.50088
+      latitude: -16.77611111
+      longitude: 178.60111111
       cities:
         []
     -
@@ -59,8 +70,8 @@
       iso3166_2: "FJ-C"
       type: "division"
       type_es: "división"
-      latitude: 34.0440066
-      longitude: -118.2472738
+      latitude: -18
+      longitude: 178.33333333
       cities:
         -
           name: "Naitasiri"
@@ -79,10 +90,6 @@
           latitude: -18.16667
           longitude: 178
         -
-          name: "Suva"
-          latitude: -18.14161
-          longitude: 178.44149
-        -
           name: "Tailevu"
           latitude: -17.83333
           longitude: 178.5
@@ -93,8 +100,8 @@
       iso3166_2: "FJ-E"
       type: "division"
       type_es: "división"
-      latitude: 32.8094305
-      longitude: -117.1289937
+      latitude: -18.5
+      longitude: 180
       cities:
         -
           name: "Kadavu"
@@ -104,10 +111,6 @@
           name: "Lau"
           latitude: -18.20488
           longitude: -178.79251
-        -
-          name: "Levuka"
-          latitude: -18.06667
-          longitude: 179.31667
         -
           name: "Lomaiviti"
           latitude: -17.66667
@@ -130,10 +133,13 @@
       iso3166_2: "FJ-05"
       type: "province"
       type_es: "provincia"
-      latitude: 31.6687015
-      longitude: -106.3955763
+      latitude: -18.33333333
+      longitude: -178.5
       cities:
-        []
+        -
+          name: "Tubou"
+          latitude: -18.23652
+          longitude: -178.81232
     -
       name: "Lomaiviti"
       native: "Lomaiviti"
@@ -144,7 +150,10 @@
       latitude: -17.709
       longitude: 179.091
       cities:
-        []
+        -
+          name: "Levuka"
+          latitude: -18.06667
+          longitude: 179.31667
     -
       name: "Macuata"
       native: "Mute"
@@ -155,7 +164,10 @@
       latitude: -16.4864922
       longitude: 179.2847251
       cities:
-        []
+        -
+          name: "Labasa"
+          latitude: -16.4332
+          longitude: 179.36451
     -
       name: "Nadroga-Navosa"
       native: "Grahoga-navos"
@@ -166,7 +178,10 @@
       latitude: -17.9865278
       longitude: 177.658113
       cities:
-        []
+        -
+          name: "Sigatoka"
+          latitude: -18.14307
+          longitude: 177.50691
     -
       name: "Naitasiri"
       native: "I have it"
@@ -177,7 +192,10 @@
       latitude: -17.8975754
       longitude: 178.2071598
       cities:
-        []
+        -
+          name: "Nasinu"
+          latitude: -18.07051
+          longitude: 178.51313
     -
       name: "Namosi"
       native: "Nomis"
@@ -208,10 +226,6 @@
           latitude: -16.66667
           longitude: 179.41667
         -
-          name: "Labasa"
-          latitude: -16.4332
-          longitude: 179.36451
-        -
           name: "Macuata"
           latitude: -16.5
           longitude: 179.25
@@ -222,10 +236,13 @@
       iso3166_2: "FJ-11"
       type: "province"
       type_es: "provincia"
-      latitude: 37.1003153
-      longitude: -95.6744246
+      latitude: -17.5
+      longitude: 178.16666667
       cities:
-        []
+        -
+          name: "Vaileka"
+          latitude: -17.37894
+          longitude: 178.15329
     -
       name: "Rewa"
       native: "Rewa"
@@ -233,10 +250,17 @@
       iso3166_2: "FJ-12"
       type: "province"
       type_es: "provincia"
-      latitude: 34.7923517
-      longitude: -82.3609264
+      latitude: -18.08333333
+      longitude: 178.33333333
       cities:
-        []
+        -
+          name: "Lami"
+          latitude: -18.11094
+          longitude: 178.40943
+        -
+          name: "Suva"
+          latitude: -18.14161
+          longitude: 178.44149
     -
       name: "Rotuma"
       native: "Rotum"
@@ -277,25 +301,13 @@
       iso3166_2: "FJ-W"
       type: "division"
       type_es: "división"
-      latitude: 42.9662198
-      longitude: -78.7021134
+      latitude: -18
+      longitude: 177.5
       cities:
-        -
-          name: "Ba"
-          latitude: -17.5343
-          longitude: 177.67407
         -
           name: "Ba Province"
           latitude: -17.66667
           longitude: 177.66667
-        -
-          name: "Lautoka"
-          latitude: -17.61686
-          longitude: 177.45049
-        -
-          name: "Nadi"
-          latitude: -17.80309
-          longitude: 177.41617
         -
           name: "Nandronga and Navosa"
           latitude: -18

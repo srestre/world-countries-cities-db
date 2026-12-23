@@ -30,6 +30,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (130037, 'Port Elizabeth', 3388, 188, 13.01102, -61.23548),
 (130036, 'Layou', 3386, 188, 13.20175, -61.27014),
 (130032, 'Chateaubelair', 3387, 188, 13.29069, -61.24043),
+(165726, 'Calliaqua', 3384, 188, 13.12867, -61.19178),
 (130034, 'Kingstown', 3384, 188, 13.15527, -61.22742),
 (130035, 'Kingstown Park', 3384, 188, 13.15924, -61.23161),
 (130029, 'Barrouallie', 3385, 188, 13.23676, -61.27275);

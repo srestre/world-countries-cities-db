@@ -59,6 +59,18 @@
           name: "Nohiyai Shughnon"
           latitude: 37.70004
           longitude: 72.16748
+        -
+          name: "Qalaikhumb"
+          latitude: 38.45373
+          longitude: 70.78902
+        -
+          name: "Roshtqal’a"
+          latitude: 37.25827
+          longitude: 71.82591
+        -
+          name: "Rŭshon"
+          latitude: 37.94487
+          longitude: 71.55745
     -
       name: "Khatlon"
       native: "Вилоят"
@@ -73,6 +85,18 @@
           name: "Abdurahmoni Jomí"
           latitude: 37.94636
           longitude: 68.80878
+        -
+          name: "Baljuvon"
+          latitude: 38.30838
+          longitude: 69.67672
+        -
+          name: "Balkh"
+          latitude: 37.58823
+          longitude: 68.65886
+        -
+          name: "Bokhtar"
+          latitude: 37.83399
+          longitude: 68.78186
         -
           name: "Boshchorbogh"
           latitude: 37.52027
@@ -106,13 +130,13 @@
           latitude: 37.49167
           longitude: 68.53106
         -
+          name: "Khovaling"
+          latitude: 38.34194
+          longitude: 69.97531
+        -
           name: "Kirov"
           latitude: 37.81908
           longitude: 68.85905
-        -
-          name: "Kolkhozobod"
-          latitude: 37.58823
-          longitude: 68.65886
         -
           name: "Kŭlob"
           latitude: 37.91459
@@ -142,6 +166,10 @@
           latitude: 38.38917
           longitude: 69.32272
         -
+          name: "Obikiik"
+          latitude: 38.16033
+          longitude: 68.66605
+        -
           name: "Orzu"
           latitude: 37.5582
           longitude: 68.81952
@@ -149,10 +177,6 @@
           name: "Panj"
           latitude: 37.23634
           longitude: 69.09911
-        -
-          name: "Qŭrghonteppa"
-          latitude: 37.83399
-          longitude: 68.78186
         -
           name: "Shahritus"
           latitude: 37.26206
@@ -178,8 +202,8 @@
           latitude: 38.31408
           longitude: 69.03784
     -
-      name: "Nohiyahoi Tobei Jumhurí "
-      native: "Nohiyahoi Tobei Jumhurí "
+      name: "Nohiyahoi Tobei Jumhurí"
+      native: "Nohiyahoi Tobei Jumhurí"
       code: "RA"
       iso3166_2: "TJ-RA"
       type: "districts under republic administration"
@@ -248,7 +272,7 @@
           latitude: 38.75
           longitude: 68.75
     -
-      name: "Sughd "
+      name: "Sughd"
       native: "Суғд"
       code: "SU"
       iso3166_2: "TJ-SU"
@@ -270,13 +294,21 @@
           latitude: 40.52286
           longitude: 69.33307
         -
-          name: "Chkalov"
+          name: "Buston"
           latitude: 40.23417
           longitude: 69.69481
+        -
+          name: "Dalyoni Bolo"
+          latitude: 39.74897
+          longitude: 68.99566
         -
           name: "Ghafurov"
           latitude: 40.21571
           longitude: 69.72867
+        -
+          name: "Guliston"
+          latitude: 40.26598
+          longitude: 69.79585
         -
           name: "Isfara"
           latitude: 40.12649
@@ -286,7 +318,11 @@
           latitude: 39.9142
           longitude: 69.00328
         -
-          name: "Khŭjand"
+          name: "Istiqlol"
+          latitude: 40.57017
+          longitude: 69.64175
+        -
+          name: "Khujand"
           latitude: 40.28256
           longitude: 69.62216
         -
@@ -345,10 +381,6 @@
           name: "Shŭrob"
           latitude: 40.04605
           longitude: 70.54117
-        -
-          name: "Taboshar"
-          latitude: 40.57017
-          longitude: 69.64175
         -
           name: "Vorukh"
           latitude: 39.85125

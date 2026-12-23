@@ -145,7 +145,14 @@
       latitude: 10.742172
       longitude: -11.106486
       cities:
-        []
+        -
+          name: "Bissikrima"
+          latitude: 10.85
+          longitude: -10.93333
+        -
+          name: "Dabola"
+          latitude: 10.7433
+          longitude: -11.10778
     -
       name: "Dalaba"
       native: "Délinquant"
@@ -200,7 +207,10 @@
       latitude: 10.042493
       longitude: -10.740824
       cities:
-        []
+        -
+          name: "Faranah"
+          latitude: 10.04036
+          longitude: -10.74343
     -
       name: "Forécariah"
       native: "Florécariah"
@@ -384,7 +394,10 @@
       latitude: 9.192389
       longitude: -10.098269
       cities:
-        []
+        -
+          name: "Kissidougou"
+          latitude: 9.1848
+          longitude: -10.09987
     -
       name: "Koubia"
       native: "Koubia"
@@ -417,7 +430,10 @@
       latitude: 10.6489229
       longitude: -9.8850586
       cities:
-        []
+        -
+          name: "Douako"
+          latitude: 9.73333
+          longitude: -10.18333
     -
       name: "Labé"
       native: "Labé"
@@ -591,8 +607,8 @@
           longitude: -10.1336
         -
           name: "Lola"
-          latitude: 7.83333
-          longitude: -8.33333
+          latitude: 7.8
+          longitude: -8.53333
         -
           name: "Macenta"
           latitude: 8.5

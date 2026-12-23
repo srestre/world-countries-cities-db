@@ -34,6 +34,10 @@
           latitude: 40.33069
           longitude: 44.07233
         -
+          name: "Alagyaz"
+          latitude: 40.68082
+          longitude: 44.28797
+        -
           name: "Aparan"
           latitude: 40.59323
           longitude: 44.3589
@@ -41,6 +45,10 @@
           name: "Aragats"
           latitude: 40.48889
           longitude: 44.3529
+        -
+          name: "Arevut"
+          latitude: 40.36394
+          longitude: 43.81025
         -
           name: "Arteni"
           latitude: 40.2973
@@ -74,6 +82,10 @@
           latitude: 40.30011
           longitude: 44.16107
         -
+          name: "Metsadzor"
+          latitude: 40.38036
+          longitude: 44.04591
+        -
           name: "Nor Yerznka"
           latitude: 40.30011
           longitude: 44.38892
@@ -85,6 +97,10 @@
           name: "Sasunik"
           latitude: 40.25012
           longitude: 44.34448
+        -
+          name: "Shamiram"
+          latitude: 40.27654
+          longitude: 44.09846
         -
           name: "Shenavan"
           latitude: 40.48328
@@ -131,6 +147,10 @@
           name: "Ararat"
           latitude: 39.83069
           longitude: 44.70569
+        -
+          name: "Arbat’"
+          latitude: 40.13892
+          longitude: 44.40289
         -
           name: "Arevabuyr"
           latitude: 40.03607
@@ -204,6 +224,10 @@
           latitude: 40.01984
           longitude: 44.58376
         -
+          name: "Geghanist"
+          latitude: 40.14587
+          longitude: 44.43048
+        -
           name: "Getazat"
           latitude: 40.03844
           longitude: 44.56369
@@ -231,6 +255,10 @@
           name: "Jrahovit"
           latitude: 40.0473
           longitude: 44.4751
+        -
+          name: "Jrashen"
+          latitude: 40.05275
+          longitude: 44.51259
         -
           name: "Lusarrat"
           latitude: 39.87403
@@ -370,10 +398,6 @@
           latitude: 40.04169
           longitude: 44.14728
         -
-          name: "Arbat’"
-          latitude: 40.13892
-          longitude: 44.40289
-        -
           name: "Arevashat"
           latitude: 40.14447
           longitude: 44.37512
@@ -422,6 +446,10 @@
           latitude: 40.22229
           longitude: 44.27228
         -
+          name: "Ferik"
+          latitude: 40.1874
+          longitude: 44.20952
+        -
           name: "Gay"
           latitude: 40.08444
           longitude: 44.30528
@@ -429,10 +457,6 @@
           name: "Geghakert"
           latitude: 40.18516
           longitude: 44.24331
-        -
-          name: "Geghanist"
-          latitude: 40.14587
-          longitude: 44.43048
         -
           name: "Getashen"
           latitude: 40.04449
@@ -490,7 +514,7 @@
           latitude: 40.13068
           longitude: 44.08069
         -
-          name: "Musalerr"
+          name: "Musaler"
           latitude: 40.1557
           longitude: 44.37793
         -
@@ -600,7 +624,7 @@
           latitude: 40.31472
           longitude: 45.11139
         -
-          name: "Gavarr"
+          name: "Gavar"
           latitude: 40.35398
           longitude: 45.12386
         -
@@ -692,6 +716,10 @@
           latitude: 40.57549
           longitude: 45.39769
         -
+          name: "Vardadzor"
+          latitude: 40.18701
+          longitude: 45.19212
+        -
           name: "Vardenik"
           latitude: 40.13348
           longitude: 45.44311
@@ -711,6 +739,10 @@
           name: "Yeranos"
           latitude: 40.20428
           longitude: 45.19209
+        -
+          name: "Zovaber"
+          latitude: 40.56671
+          longitude: 44.79028
     -
       name: "Kotayk"
       native: "Կոտայք"
@@ -766,6 +798,10 @@
           latitude: 40.31417
           longitude: 44.59333
         -
+          name: "Charentsavan"
+          latitude: 40.40289
+          longitude: 44.64447
+        -
           name: "Dzoraghbyur"
           latitude: 40.20412
           longitude: 44.6415
@@ -774,7 +810,7 @@
           latitude: 40.39447
           longitude: 44.6861
         -
-          name: "Garrni"
+          name: "Garni"
           latitude: 40.11931
           longitude: 44.73442
         -
@@ -794,7 +830,7 @@
           latitude: 40.27789
           longitude: 44.66388
         -
-          name: "Lerrnanist"
+          name: "Lernanist"
           latitude: 40.46676
           longitude: 44.79249
         -
@@ -818,7 +854,11 @@
           latitude: 40.26672
           longitude: 44.65832
         -
-          name: "Prroshyan"
+          name: "Nor Hachn"
+          latitude: 40.30296
+          longitude: 44.58314
+        -
+          name: "Proshyan"
           latitude: 40.24731
           longitude: 44.41949
         -
@@ -838,17 +878,13 @@
           latitude: 40.32507
           longitude: 44.48608
         -
-          name: "Zarr"
+          name: "Zar"
           latitude: 40.25848
           longitude: 44.73328
         -
           name: "Zoravan"
           latitude: 40.35553
           longitude: 44.52228
-        -
-          name: "Zovaber"
-          latitude: 40.56671
-          longitude: 44.79028
     -
       name: "Lori"
       native: "Լոռի"
@@ -911,6 +947,10 @@
           name: "Jrashen"
           latitude: 40.79028
           longitude: 44.18664
+        -
+          name: "Lermontovo"
+          latitude: 40.75843
+          longitude: 44.63401
         -
           name: "Lerrnants’k’"
           latitude: 40.79532
@@ -1038,6 +1078,10 @@
           latitude: 40.78276
           longitude: 43.80583
         -
+          name: "Artik"
+          latitude: 40.61918
+          longitude: 43.97207
+        -
           name: "Azatan"
           latitude: 40.71959
           longitude: 43.82727
@@ -1156,6 +1200,10 @@
           latitude: 39.46405
           longitude: 45.97047
         -
+          name: "Kajaran"
+          latitude: 39.15091
+          longitude: 46.15673
+        -
           name: "Kapan"
           latitude: 39.20755
           longitude: 46.40576
@@ -1175,6 +1223,10 @@
           name: "Shinuhayr"
           latitude: 39.4367
           longitude: 46.31787
+        -
+          name: "Sisian"
+          latitude: 39.52191
+          longitude: 46.02696
         -
           name: "Tegh"
           latitude: 39.55826
@@ -1300,7 +1352,7 @@
           latitude: 39.74731
           longitude: 45.4057
         -
-          name: "Rrind"
+          name: "Rind"
           latitude: 39.76111
           longitude: 45.17792
         -
@@ -1346,17 +1398,9 @@
           latitude: 40.15289
           longitude: 44.4389
         -
-          name: "Jrashen"
-          latitude: 40.05275
-          longitude: 44.51259
-        -
           name: "K’anak’erravan"
           latitude: 40.24739
           longitude: 44.53511
-        -
-          name: "Vardadzor"
-          latitude: 40.18701
-          longitude: 45.19212
         -
           name: "Yerevan"
           latitude: 40.18111
@@ -1405,6 +1449,10 @@
           latitude: 40.37444
           longitude: 49.68194
         -
+          name: "Hokmali"
+          latitude: 40.43111
+          longitude: 49.73722
+        -
           name: "Khirdalan"
           latitude: 40.44808
           longitude: 49.75502
@@ -1427,7 +1475,7 @@
       longitude: 46.9324013
       cities:
         -
-          name: "Ağdam"
+          name: "Aghdam"
           latitude: 39.99096
           longitude: 46.92736
     -
@@ -1437,8 +1485,8 @@
       iso3166_2: "AZ-AGS"
       type: "district"
       type_es: "distrito"
-      latitude: 40.1672967
-      longitude: 46.0857252
+      latitude: 40.63333333
+      longitude: 47.46666667
       cities:
         -
           name: "Ağdaş"
@@ -1455,7 +1503,7 @@
       longitude: 47.4607462
       cities:
         -
-          name: "Agdzhabedy"
+          name: "Aghjabadi"
           latitude: 40.05015
           longitude: 47.45937
         -
@@ -1526,7 +1574,10 @@
       latitude: 39.1507613
       longitude: 45.4485368
       cities:
-        []
+        -
+          name: "Nehram"
+          latitude: 39.11597
+          longitude: 45.46168
     -
       name: "Baku"
       native: "Bakı"
@@ -1582,7 +1633,7 @@
           latitude: 40.37444
           longitude: 50.08528
         -
-          name: "Khodzhi-Gasan"
+          name: "Khojasan"
           latitude: 40.41293
           longitude: 49.76904
         -
@@ -1590,7 +1641,7 @@
           latitude: 40.30446
           longitude: 49.6236
         -
-          name: "Lökbatan"
+          name: "Lokbatan"
           latitude: 40.3256
           longitude: 49.73376
         -
@@ -1748,13 +1799,13 @@
       longitude: 46.0150705
       cities:
         -
+          name: "Dashkasan"
+          latitude: 40.52393
+          longitude: 46.08186
+        -
           name: "Verkhniy Dashkesan"
           latitude: 40.49357
           longitude: 46.07175
-        -
-          name: "Yukhary-Dashkesan"
-          latitude: 40.52393
-          longitude: 46.08186
     -
       name: "Fizuli"
       native: "Fizuli"
@@ -1766,7 +1817,7 @@
       longitude: 47.3806998
       cities:
         -
-          name: "Fizuli"
+          name: "Fuzuli"
           latitude: 39.60094
           longitude: 47.14529
         -
@@ -1810,7 +1861,7 @@
           latitude: 40.57626
           longitude: 45.63727
         -
-          name: "Kyadabek"
+          name: "Gadabay"
           latitude: 40.57055
           longitude: 45.81229
         -
@@ -1828,7 +1879,7 @@
       longitude: 48.9941676
       cities:
         -
-          name: "Qobustan"
+          name: "Gobustan"
           latitude: 40.5336
           longitude: 48.92819
     -
@@ -1874,7 +1925,7 @@
       longitude: 46.321095
       cities:
         -
-          name: "Yelenendorf"
+          name: "Goygol"
           latitude: 40.58584
           longitude: 46.3189
     -
@@ -1952,13 +2003,13 @@
       longitude: 48.5100604
       cities:
         -
+          name: "Göytəpə"
+          latitude: 39.11998
+          longitude: 48.59383
+        -
           name: "Jalilabad"
           latitude: 39.20963
           longitude: 48.49186
-        -
-          name: "Prishibinskoye"
-          latitude: 39.11998
-          longitude: 48.59383
     -
       name: "Julfa"
       native: "Ciyərli"
@@ -1981,7 +2032,7 @@
       longitude: 46.0364872
       cities:
         -
-          name: "Kerbakhiar"
+          name: "Kalbajar"
           latitude: 40.10984
           longitude: 46.04446
         -
@@ -2046,7 +2097,7 @@
           latitude: 40.85785
           longitude: 48.9354
         -
-          name: "Khyzy"
+          name: "Khizi"
           latitude: 40.90847
           longitude: 49.07481
         -
@@ -2064,8 +2115,8 @@
       iso3166_2: "AZ-XCI"
       type: "district"
       type_es: "distrito"
-      latitude: 38.7584727
-      longitude: 48.8564302
+      latitude: 39.9
+      longitude: 46.78333333
       cities:
         -
           name: "Askyaran"
@@ -2197,7 +2248,7 @@
       longitude: 47.0496015
       cities:
         -
-          name: "Mingelchaur"
+          name: "Mingachevir"
           latitude: 40.76395
           longitude: 47.05953
     -
@@ -2247,17 +2298,21 @@
           latitude: 39.44167
           longitude: 45.28333
         -
-          name: "Culfa"
-          latitude: 38.95397
-          longitude: 45.62961
-        -
           name: "Deste"
           latitude: 38.88375
           longitude: 45.90963
         -
+          name: "Givrag"
+          latitude: 39.39939
+          longitude: 45.11513
+        -
           name: "Heydarabad"
           latitude: 39.72286
           longitude: 44.84846
+        -
+          name: "Julfa"
+          latitude: 38.95397
+          longitude: 45.62961
         -
           name: "Julfa Rayon"
           latitude: 39.16667
@@ -2275,17 +2330,13 @@
           latitude: 39.08333
           longitude: 45.91667
         -
-          name: "Qıvraq"
-          latitude: 39.39939
-          longitude: 45.11513
-        -
-          name: "Şahbuz"
-          latitude: 39.40722
-          longitude: 45.57389
-        -
           name: "Sedarak"
           latitude: 39.71427
           longitude: 44.88455
+        -
+          name: "Shahbuz"
+          latitude: 39.40722
+          longitude: 45.57389
         -
           name: "Shahbuz Rayon"
           latitude: 39.41667
@@ -2368,7 +2419,7 @@
       longitude: 47.8213377
       cities:
         -
-          name: "Qutqashen"
+          name: "Qabala"
           latitude: 40.98247
           longitude: 47.84909
     -
@@ -2408,7 +2459,7 @@
       longitude: 45.2528833
       cities:
         -
-          name: "Qazax"
+          name: "Gazakh"
           latitude: 41.09246
           longitude: 45.36561
     -
@@ -2541,7 +2592,7 @@
           latitude: 40.93972
           longitude: 46.37889
         -
-          name: "Samux"
+          name: "Samukh"
           latitude: 40.76485
           longitude: 46.40868
     -
@@ -2634,7 +2685,7 @@
           latitude: 40.81243
           longitude: 46.25938
         -
-          name: "Shamkhor"
+          name: "Şəmkir"
           latitude: 40.82975
           longitude: 46.0178
     -
@@ -2673,7 +2724,7 @@
       longitude: 46.7511501
       cities:
         -
-          name: "Shushi"
+          name: "Shusha"
           latitude: 39.76006
           longitude: 46.74989
     -
@@ -2731,7 +2782,7 @@
           latitude: 40.21127
           longitude: 46.82135
         -
-          name: "Terter"
+          name: "Tartar"
           latitude: 40.34201
           longitude: 46.93161
     -
@@ -2756,6 +2807,10 @@
           name: "Dondar Quşçu"
           latitude: 40.9539
           longitude: 45.61942
+        -
+          name: "Govlar"
+          latitude: 40.94595
+          longitude: 45.73175
         -
           name: "Qaraxanlı"
           latitude: 41.04358
@@ -3043,6 +3098,10 @@
           latitude: 43.10547
           longitude: 40.62067
         -
+          name: "Gulripshi"
+          latitude: 42.93057
+          longitude: 41.10257
+        -
           name: "Kelasuri"
           latitude: 42.97877
           longitude: 41.07067
@@ -3131,6 +3190,10 @@
       longitude: 41.9828262
       cities:
         -
+          name: "Chokhatauri"
+          latitude: 42.01896
+          longitude: 42.23945
+        -
           name: "Lanchkhuti"
           latitude: 42.09027
           longitude: 42.03239
@@ -3197,6 +3260,10 @@
           latitude: 42.0898
           longitude: 43.08662
         -
+          name: "Terjola"
+          latitude: 42.18058
+          longitude: 42.9776
+        -
           name: "Tqibuli"
           latitude: 42.35121
           longitude: 42.99874
@@ -3227,17 +3294,21 @@
           latitude: 42.03111
           longitude: 45.2075
         -
+          name: "Dedoplistsqaro"
+          latitude: 41.46566
+          longitude: 46.10385
+        -
           name: "Gurjaani"
           latitude: 41.74292
           longitude: 45.80111
         -
+          name: "Kvareli"
+          latitude: 41.95493
+          longitude: 45.81716
+        -
           name: "Lagodekhi"
           latitude: 41.82681
           longitude: 46.27667
-        -
-          name: "Qvareli"
-          latitude: 41.95493
-          longitude: 45.81716
         -
           name: "Sagarejo"
           latitude: 41.73397
@@ -3305,13 +3376,13 @@
           latitude: 41.38333
           longitude: 44.85
         -
-          name: "Naghvarevi"
-          latitude: 41.35272
-          longitude: 44.76178
-        -
           name: "Rust’avi"
           latitude: 41.54949
           longitude: 44.99323
+        -
+          name: "Shaumiani"
+          latitude: 41.35272
+          longitude: 44.76178
         -
           name: "T’et’ri Tsqaro"
           latitude: 41.54448
@@ -3342,6 +3413,10 @@
           name: "Akhalgori"
           latitude: 42.12597
           longitude: 44.48333
+        -
+          name: "Dusheti"
+          latitude: 42.08642
+          longitude: 44.695
         -
           name: "Dzegvi"
           latitude: 41.84569
@@ -3396,6 +3471,10 @@
           name: "Oni"
           latitude: 42.57944
           longitude: 43.4425
+        -
+          name: "Tsageri"
+          latitude: 42.64534
+          longitude: 42.76911
     -
       name: "Samegrelo-Zemo Svaneti"
       native: "სამეგრელო-ზემო სვანეთი"
@@ -3539,6 +3618,10 @@
           latitude: 42.06667
           longitude: 44.11667
         -
+          name: "Kareli"
+          latitude: 42.0215
+          longitude: 43.89553
+        -
           name: "Kaspi"
           latitude: 41.9252
           longitude: 44.42568
@@ -3612,6 +3695,10 @@
           latitude: 33.34913
           longitude: 43.78599
         -
+          name: "Al Qā’im"
+          latitude: 34.39251
+          longitude: 40.98945
+        -
           name: "Ar Ruţbah"
           latitude: 33.03718
           longitude: 40.28586
@@ -3668,7 +3755,7 @@
           latitude: 32.0643
           longitude: 45.24743
         -
-          name: "Ad Dīwānīyah"
+          name: "Al Diwaniyah"
           latitude: 31.99289
           longitude: 44.92552
         -
@@ -3705,6 +3792,10 @@
           name: "Imam Qasim"
           latitude: 32.29799
           longitude: 44.68282
+        -
+          name: "Nāḩiyat al Iskandarīyah"
+          latitude: 32.8873
+          longitude: 44.34619
         -
           name: "Nāḩīyat Saddat al Hindīyah"
           latitude: 32.71557
@@ -4026,9 +4117,17 @@
           latitude: 33.75403
           longitude: 44.60518
         -
+          name: "Habhab"
+          latitude: 33.78406
+          longitude: 44.50659
+        -
           name: "Khāliş"
           latitude: 33.80809
           longitude: 44.53343
+        -
+          name: "Khānaqīn"
+          latitude: 34.3482
+          longitude: 45.39065
         -
           name: "Kifrī"
           latitude: 34.68963
@@ -4064,6 +4163,10 @@
           latitude: 36.86709
           longitude: 42.98845
         -
+          name: "Simele"
+          latitude: 36.85833
+          longitude: 42.8501
+        -
           name: "Sīnah"
           latitude: 36.80851
           longitude: 43.03935
@@ -4086,13 +4189,25 @@
           latitude: 36.1907
           longitude: 44.00947
         -
+          name: "Choman"
+          latitude: 36.63665
+          longitude: 44.8882
+        -
           name: "Erbil"
           latitude: 36.18333
           longitude: 44.01193
         -
+          name: "Khasnahzān"
+          latitude: 36.2009
+          longitude: 44.14235
+        -
           name: "Koysinceq"
           latitude: 36.08289
           longitude: 44.62873
+        -
+          name: "Mexmur"
+          latitude: 35.77622
+          longitude: 43.57974
         -
           name: "Ruwāndiz"
           latitude: 36.61207
@@ -4105,6 +4220,20 @@
           name: "Soran"
           latitude: 36.6532
           longitude: 44.54407
+    -
+      name: "Halabja"
+      native: "حلبجة"
+      code: "HA"
+      iso3166_2: null
+      type: "governorate"
+      type_es: "gobernación"
+      latitude: 35.2
+      longitude: 46
+      cities:
+        -
+          name: "Halabja"
+          latitude: 35.17778
+          longitude: 45.98611
     -
       name: "Iqlim Kurdistan"
       native: "ھەرێمی کوردستان"
@@ -4145,9 +4274,17 @@
       longitude: 44.0311953
       cities:
         -
+          name: "Dāqūq"
+          latitude: 35.13923
+          longitude: 44.44907
+        -
           name: "Kirkuk"
           latitude: 35.46806
           longitude: 44.39222
+        -
+          name: "Tāzah Khūrmātū"
+          latitude: 35.30236
+          longitude: 44.32637
     -
       name: "Maysan"
       native: "ميسان"
@@ -4245,6 +4382,10 @@
       longitude: 43.6446504
       cities:
         -
+          name: "Ad Dawr"
+          latitude: 34.45597
+          longitude: 43.79341
+        -
           name: "Ad Dujayl"
           latitude: 33.84667
           longitude: 44.23444
@@ -4279,21 +4420,37 @@
       longitude: 45.435202
       cities:
         -
-          name: "As Sulaymānīyah"
-          latitude: 35.56496
-          longitude: 45.4329
-        -
           name: "Baynjiwayn"
           latitude: 35.62054
           longitude: 45.94908
         -
-          name: "Ḩalabjah"
-          latitude: 35.17778
-          longitude: 45.98611
+          name: "Derbendîxan"
+          latitude: 35.11207
+          longitude: 45.68663
         -
           name: "Jamjamāl"
           latitude: 35.53356
           longitude: 44.8343
+        -
+          name: "Kelar"
+          latitude: 34.62805
+          longitude: 45.31852
+        -
+          name: "Mawet"
+          latitude: 35.90123
+          longitude: 45.41422
+        -
+          name: "Rānyah"
+          latitude: 36.25511
+          longitude: 44.88239
+        -
+          name: "Seyid Sadiq"
+          latitude: 35.35278
+          longitude: 45.86682
+        -
+          name: "Sulaymaniyah"
+          latitude: 35.56496
+          longitude: 45.4329
     -
       name: "Wasit"
       native: "واسط"
@@ -4316,6 +4473,10 @@
           name: "Al Kūt"
           latitude: 32.5128
           longitude: 45.81817
+        -
+          name: "An Nu‘mānīyah"
+          latitude: 32.55621
+          longitude: 45.41293
         -
           name: "Aş Şuwayrah"
           latitude: 32.92556
@@ -4348,8 +4509,8 @@
       iso3166_2: "IL-M"
       type: "district"
       type_es: "distrito"
-      latitude: -25.348206
-      longitude: -57.569615
+      latitude: 31.93333333
+      longitude: 34.86666667
       cities:
         -
           name: "Bet Dagan"
@@ -4363,6 +4524,10 @@
           name: "Bnei Ayish"
           latitude: 31.78333
           longitude: 34.75
+        -
+          name: "El‘ad"
+          latitude: 32.05108
+          longitude: 34.95704
         -
           name: "Elyakhin"
           latitude: 32.40793
@@ -4404,13 +4569,13 @@
           latitude: 31.98793
           longitude: 34.8516
         -
-          name: "Kefar Yona"
-          latitude: 32.31669
-          longitude: 34.93507
-        -
           name: "Kfar Saba"
           latitude: 32.175
           longitude: 34.90694
+        -
+          name: "Kfar Yona"
+          latitude: 32.31669
+          longitude: 34.93507
         -
           name: "Lapid"
           latitude: 31.91764
@@ -4452,7 +4617,7 @@
           latitude: 32.3147
           longitude: 34.89617
         -
-          name: "Pardesiyya"
+          name: "Pardesiya"
           latitude: 32.30577
           longitude: 34.90911
         -
@@ -4522,9 +4687,17 @@
       longitude: 34.9800992
       cities:
         -
+          name: "‘Ara-‘Ar‘ara"
+          latitude: 32.49565
+          longitude: 35.09261
+        -
           name: "Atlit"
           latitude: 32.68889
           longitude: 34.94236
+        -
+          name: "Bāqa el Gharbīya"
+          latitude: 32.42061
+          longitude: 35.04266
         -
           name: "Caesarea"
           latitude: 32.51888
@@ -4550,9 +4723,17 @@
           latitude: 32.7615
           longitude: 35.11402
         -
+          name: "Kafr Qari‘"
+          latitude: 32.50527
+          longitude: 35.05215
+        -
           name: "Nesher"
           latitude: 32.76622
           longitude: 35.04425
+        -
+          name: "Pardés H̱anna Karkur"
+          latitude: 32.47408
+          longitude: 34.97781
         -
           name: "Qiryat Ata"
           latitude: 32.81149
@@ -4581,6 +4762,10 @@
           name: "Umm el Faḥm"
           latitude: 32.51725
           longitude: 35.15349
+        -
+          name: "Zikhron Ya‘aqov"
+          latitude: 32.56883
+          longitude: 34.95427
     -
       name: "Jerusalem"
       native: "Jerusalem"
@@ -4600,10 +4785,6 @@
           latitude: 31.73072
           longitude: 34.99293
         -
-          name: "Har Adar"
-          latitude: 31.82754
-          longitude: 35.13093
-        -
           name: "Jerusalem"
           latitude: 31.76904
           longitude: 35.21633
@@ -4611,10 +4792,6 @@
           name: "Mevasseret Ẕiyyon"
           latitude: 31.80186
           longitude: 35.15072
-        -
-          name: "Modiin Ilit"
-          latitude: 31.93221
-          longitude: 35.04416
         -
           name: "West Jerusalem"
           latitude: 31.78199
@@ -4742,11 +4919,11 @@
           latitude: 33.08607
           longitude: 35.11348
         -
-          name: "Kefar Tavor"
+          name: "Kfar Tavor"
           latitude: 32.68655
           longitude: 35.42118
         -
-          name: "Kefar Weradim"
+          name: "Kfar Vradim"
           latitude: 32.99385
           longitude: 35.27793
         -
@@ -4762,7 +4939,7 @@
           latitude: 32.88984
           longitude: 35.40703
         -
-          name: "Metulla"
+          name: "Metula"
           latitude: 33.27918
           longitude: 35.5795
         -
@@ -4793,6 +4970,10 @@
           name: "Nein"
           latitude: 32.63063
           longitude: 35.34885
+        -
+          name: "Nof HaGalil"
+          latitude: 32.70816
+          longitude: 35.32469
         -
           name: "Pasuta"
           latitude: 33.04895
@@ -4830,13 +5011,13 @@
           latitude: 32.89443
           longitude: 35.36931
         -
-          name: "Shelomi"
-          latitude: 33.07216
-          longitude: 35.14452
-        -
           name: "Shibli"
           latitude: 32.69464
           longitude: 35.39252
+        -
+          name: "Shlomi"
+          latitude: 33.07216
+          longitude: 35.14452
         -
           name: "Sūlam"
           latitude: 32.60606
@@ -4857,6 +5038,10 @@
           name: "Yavne’el"
           latitude: 32.70619
           longitude: 35.50435
+        -
+          name: "Yoqne‘am ‘Illit"
+          latitude: 32.64661
+          longitude: 35.09202
     -
       name: "Southern"
       native: "Southern"
@@ -4896,6 +5081,18 @@
           latitude: 29.55805
           longitude: 34.94821
         -
+          name: "H̱ura"
+          latitude: 31.30084
+          longitude: 34.93606
+        -
+          name: "Kiryat Gat"
+          latitude: 31.60998
+          longitude: 34.76422
+        -
+          name: "Kuseifa"
+          latitude: 31.24535
+          longitude: 35.0931
+        -
           name: "Lehavim"
           latitude: 31.37284
           longitude: 34.81619
@@ -4916,15 +5113,15 @@
           latitude: 31.3141
           longitude: 34.62025
         -
-          name: "Qiryat Gat"
-          latitude: 31.60998
-          longitude: 34.76422
+          name: "Qiryat Mal’akhi"
+          latitude: 31.72888
+          longitude: 34.74632
         -
           name: "Rahat"
           latitude: 31.39547
           longitude: 34.75699
         -
-          name: "Sederot"
+          name: "Sderot"
           latitude: 31.525
           longitude: 34.59693
         -
@@ -4978,9 +5175,13 @@
           latitude: 32.05043
           longitude: 34.75224
         -
-          name: "Kefar Shemaryahu"
+          name: "Kfar Shmaryahu"
           latitude: 32.18529
           longitude: 34.82082
+        -
+          name: "Kiryat Ono"
+          latitude: 32.06124
+          longitude: 34.85618
         -
           name: "Or Yehuda"
           latitude: 32.02923
@@ -5071,6 +5272,10 @@
           latitude: 32.01071
           longitude: 35.89802
         -
+          name: "Al Juwayyidah"
+          latitude: 31.88715
+          longitude: 35.93144
+        -
           name: "Amman"
           latitude: 31.95522
           longitude: 35.94503
@@ -5134,6 +5339,14 @@
           name: "As Salţ"
           latitude: 32.03917
           longitude: 35.72722
+        -
+          name: "Dayr ‘Allā"
+          latitude: 32.19571
+          longitude: 35.62161
+        -
+          name: "Māḩiş"
+          latitude: 31.98646
+          longitude: 35.76987
         -
           name: "Yarqā"
           latitude: 31.97583
@@ -5341,6 +5554,10 @@
           latitude: 31.16368
           longitude: 35.76204
         -
+          name: "Qīr Moāv"
+          latitude: 31.18248
+          longitude: 35.69999
+        -
           name: "Safi"
           latitude: 31.03608
           longitude: 35.46544
@@ -5378,10 +5595,6 @@
           name: "Petra"
           latitude: 30.32096
           longitude: 35.47895
-        -
-          name: "Qīr Moāv"
-          latitude: 31.18248
-          longitude: 35.69999
     -
       name: "Madaba"
       native: "مادبا"
@@ -5392,6 +5605,10 @@
       latitude: 31.7196097
       longitude: 35.7932754
       cities:
+        -
+          name: "Dhībān"
+          latitude: 31.49889
+          longitude: 35.78287
         -
           name: "Mādabā"
           latitude: 31.71599
@@ -5697,6 +5914,10 @@
       longitude: 36.3134617
       cities:
         -
+          name: "Aarsâl"
+          latitude: 34.17944
+          longitude: 36.42083
+        -
           name: "Baalbek"
           latitude: 34.00583
           longitude: 36.21806
@@ -5704,6 +5925,14 @@
           name: "Caza de Baalbek"
           latitude: 34.09822
           longitude: 36.27157
+        -
+          name: "Chmistâr"
+          latitude: 33.96472
+          longitude: 36.0175
+        -
+          name: "El Hermel"
+          latitude: 34.39417
+          longitude: 36.38472
     -
       name: "Beirut"
       native: "بير"
@@ -5751,9 +5980,17 @@
       longitude: 36.092
       cities:
         -
+          name: "Aley"
+          latitude: 33.80528
+          longitude: 35.6
+        -
           name: "Baabda"
           latitude: 33.83389
           longitude: 35.54417
+        -
+          name: "Beït ed Dîne"
+          latitude: 33.69417
+          longitude: 35.58083
         -
           name: "Bhamdoun"
           latitude: 33.795
@@ -5763,13 +6000,13 @@
           latitude: 33.80861
           longitude: 35.65972
         -
+          name: "Byblos"
+          latitude: 34.12111
+          longitude: 35.64806
+        -
           name: "Caza de Baabda"
           latitude: 33.84592
           longitude: 35.66791
-        -
-          name: "Jbaïl"
-          latitude: 34.12111
-          longitude: 35.64806
         -
           name: "Jounieh"
           latitude: 33.98083
@@ -5801,7 +6038,11 @@
           latitude: 33.40729
           longitude: 35.48169
         -
-          name: "Marjayoûn"
+          name: "Hasbaya"
+          latitude: 33.39778
+          longitude: 35.685
+        -
+          name: "Marjayoun"
           latitude: 33.36028
           longitude: 35.59111
         -
@@ -5819,17 +6060,25 @@
       longitude: 36.092
       cities:
         -
+          name: "Amioûn"
+          latitude: 34.3
+          longitude: 35.80889
+        -
           name: "Batroûn"
           latitude: 34.25528
           longitude: 35.65806
         -
-          name: "Bcharré"
+          name: "Bsharri"
           latitude: 34.25083
           longitude: 36.01056
         -
           name: "Tripoli"
           latitude: 34.43352
           longitude: 35.84415
+        -
+          name: "Zghartā"
+          latitude: 34.39739
+          longitude: 35.89493
     -
       name: "South"
       native: "جنوب"
@@ -5837,8 +6086,8 @@
       iso3166_2: "LB-JA"
       type: "governorate"
       type_es: "gobernación"
-      latitude: 34.4115339
-      longitude: -81.204814
+      latitude: 33.55
+      longitude: 35.38333333
       cities:
         -
           name: "En Nâqoûra"
@@ -5848,6 +6097,10 @@
           name: "Ghazieh"
           latitude: 33.5175
           longitude: 35.36889
+        -
+          name: "Jezzine"
+          latitude: 33.54167
+          longitude: 35.58444
         -
           name: "Sidon"
           latitude: 33.55751
@@ -6101,7 +6354,7 @@
           latitude: 23.67027
           longitude: 58.18911
 -
-  name: "Palestinian Territory Occupied"
+  name: "Palestine"
   name_es: "Palestina"
   native: "فلسطين"
   iso2: "PS"
@@ -6368,7 +6621,7 @@
           latitude: 32.3852361
           longitude: 35.3028793
     -
-      name: "Jericho "
+      name: "Jericho"
       native: "أريحا"
       code: "JRH"
       iso3166_2: "PS-JRH"
@@ -6421,8 +6674,12 @@
           longitude: 35.1802353
         -
           name: "East Jerusalem"
-          latitude: 31.7965043
-          longitude: 35.0105434
+          latitude: 31.78336
+          longitude: 35.23388
+        -
+          name: "Har Adar"
+          latitude: 31.82754
+          longitude: 35.13093
         -
           name: "Hizma"
           latitude: 31.8364954
@@ -6583,8 +6840,8 @@
       cities:
         -
           name: "Al Qarya as Suwaydiya"
-          latitude: 31.3231655
-          longitude: 34.2015753
+          latitude: 31.32363
+          longitude: 34.22078
         -
           name: "Al-Bayuk"
           latitude: 31.2634786
@@ -6647,6 +6904,10 @@
           name: "Kharbatha al-Misbah"
           latitude: 31.8853003
           longitude: 35.0514733
+        -
+          name: "Modiin Ilit"
+          latitude: 31.93221
+          longitude: 35.04416
         -
           name: "Ni'lin"
           latitude: 31.9468773
@@ -7049,10 +7310,6 @@
           latitude: 30.11713
           longitude: 40.38925
         -
-          name: "Tabarjal"
-          latitude: 30.5
-          longitude: 38.2167
-        -
           name: "Ţubarjal"
           latitude: 30.49987
           longitude: 38.21603
@@ -7158,10 +7415,6 @@
           name: "Al Wuday"
           latitude: 24.1789
           longitude: 39.5481
-        -
-          name: "Al-Jafr"
-          latitude: 25.41666667
-          longitude: 49.61666667
         -
           name: "Al-Ula"
           latitude: 26.60853
@@ -7337,10 +7590,6 @@
           latitude: 25.86944
           longitude: 43.4973
         -
-          name: "Buraidah"
-          latitude: 26.33333333
-          longitude: 43.96666667
-        -
           name: "Buraydah"
           latitude: 26.32599
           longitude: 43.97497
@@ -7386,6 +7635,10 @@
           name: "Al Qahab"
           latitude: 18.9256
           longitude: 41.955
+        -
+          name: "Bīshah"
+          latitude: 20.00054
+          longitude: 42.6052
         -
           name: "Khamis Mushait"
           latitude: 18.3
@@ -7485,9 +7738,9 @@
           latitude: 26.583333
           longitude: 49.983333
         -
-          name: "Al-Awjam"
-          latitude: 26.5583
-          longitude: 49.9503
+          name: "Al-Jafr"
+          latitude: 25.41666667
+          longitude: 49.61666667
         -
           name: "As Saffānīyah"
           latitude: 27.97083
@@ -7508,10 +7761,6 @@
           name: "Dhahran"
           latitude: 26.28864
           longitude: 50.11396
-        -
-          name: "Ha'il"
-          latitude: 27.51666667
-          longitude: 41.68333333
         -
           name: "Hafar Al-Batin"
           latitude: 28.43279
@@ -7587,9 +7836,9 @@
           latitude: 26.92333
           longitude: 42.02889
         -
-          name: "Hail"
-          latitude: 27.52188
-          longitude: 41.69007
+          name: "Ha'il"
+          latitude: 27.51666667
+          longitude: 41.68333333
         -
           name: "Hait"
           latitude: 27.10194
@@ -8715,6 +8964,10 @@
           latitude: 28.3998
           longitude: 36.57151
         -
+          name: "Taymā’"
+          latitude: 27.62233
+          longitude: 38.53882
+        -
           name: "Umm Lajj"
           latitude: 25.02126
           longitude: 37.2685
@@ -8988,6 +9241,10 @@
           latitude: 32.52013
           longitude: 36.48256
         -
+          name: "Dā‘il"
+          latitude: 32.75355
+          longitude: 36.13076
+        -
           name: "Dar‘ā"
           latitude: 32.61889
           longitude: 36.10213
@@ -9260,7 +9517,7 @@
           latitude: 36.13865
           longitude: 36.45244
         -
-          name: "Sarāqib"
+          name: "Saraqib"
           latitude: 35.86447
           longitude: 36.80591
         -
@@ -9285,6 +9542,10 @@
           name: "Al-Haffah"
           latitude: 35.59687
           longitude: 36.11198
+        -
+          name: "Burj Islām"
+          latitude: 35.67396
+          longitude: 35.80259
         -
           name: "Jablah"
           latitude: 35.36211
@@ -9406,6 +9667,10 @@
           latitude: 33.43757
           longitude: 36.07888
         -
+          name: "Şaḩnāyā"
+          latitude: 33.42531
+          longitude: 36.22552
+        -
           name: "Şaydnāyā"
           latitude: 33.69473
           longitude: 36.37146
@@ -9413,6 +9678,10 @@
           name: "Yabrūd"
           latitude: 33.96921
           longitude: 36.65729
+        -
+          name: "Zākīyah"
+          latitude: 33.33406
+          longitude: 36.1588
     -
       name: "Tartus"
       native: "طرطوس"
@@ -9427,6 +9696,10 @@
           name: "Ad Duraykīsh"
           latitude: 34.89514
           longitude: 36.14303
+        -
+          name: "Ash Shaykh Badr"
+          latitude: 34.99174
+          longitude: 36.0835
         -
           name: "Bāniyās"
           latitude: 35.18188
@@ -9540,8 +9813,8 @@
           longitude: 35.79949
         -
           name: "Yüreğir"
-          latitude: 36.99205
-          longitude: 35.45402
+          latitude: 36.97439
+          longitude: 35.35916
     -
       name: "Adıyaman"
       native: "Adıyaman"
@@ -9552,6 +9825,10 @@
       latitude: 37.78936
       longitude: 38.3141101
       cities:
+        -
+          name: "Adıyaman"
+          latitude: 37.76441
+          longitude: 38.27629
         -
           name: "Besni"
           latitude: 37.69278
@@ -9572,10 +9849,6 @@
           name: "Kâhta"
           latitude: 37.78552
           longitude: 38.6237
-        -
-          name: "Merkez"
-          latitude: 37.74454
-          longitude: 38.26801
         -
           name: "Samsat"
           latitude: 37.58194
@@ -9598,6 +9871,10 @@
       latitude: 38.6852729
       longitude: 30.6427411
       cities:
+        -
+          name: "Afyonkarahisar"
+          latitude: 38.75805556
+          longitude: 30.53861111
         -
           name: "Başmakçı"
           latitude: 37.89722
@@ -9650,10 +9927,6 @@
           name: "Kızılören"
           latitude: 38.25806
           longitude: 30.15167
-        -
-          name: "Merkez"
-          latitude: 38.79698
-          longitude: 30.51951
         -
           name: "Sandıklı"
           latitude: 38.46472
@@ -9727,6 +10000,10 @@
           latitude: 38.87484
           longitude: 33.91674
         -
+          name: "Aksaray"
+          latitude: 38.3686
+          longitude: 34.0297
+        -
           name: "Eskil"
           latitude: 38.41158
           longitude: 33.41994
@@ -9738,10 +10015,6 @@
           name: "Güzelyurt"
           latitude: 38.27722
           longitude: 34.37194
-        -
-          name: "Merkez"
-          latitude: 38.3706
-          longitude: 34.02843
         -
           name: "Ortaköy"
           latitude: 38.73728
@@ -9765,6 +10038,10 @@
       longitude: 35.8329148
       cities:
         -
+          name: "Amasya"
+          latitude: 40.65333
+          longitude: 35.83306
+        -
           name: "Göynücek"
           latitude: 40.39917
           longitude: 35.525
@@ -9776,10 +10053,6 @@
           name: "Hamamözü"
           latitude: 40.79539
           longitude: 35.03367
-        -
-          name: "Merkez"
-          latitude: 40.61939
-          longitude: 35.87016
         -
           name: "Merzifon"
           latitude: 40.88348
@@ -9808,8 +10081,8 @@
           longitude: 33.08614
         -
           name: "Altındağ"
-          latitude: 40.0011
-          longitude: 32.97022
+          latitude: 39.96673
+          longitude: 32.92254
         -
           name: "Ankara"
           latitude: 39.9034367
@@ -10132,8 +10405,8 @@
           longitude: 28.05167
         -
           name: "Kuşadası"
-          latitude: 37.86014
-          longitude: 27.25713
+          latitude: 37.8632398
+          longitude: 27.266873
         -
           name: "Kuyucak"
           latitude: 37.9133
@@ -10170,8 +10443,8 @@
           longitude: 27.88639
         -
           name: "Ayvalık"
-          latitude: 39.31927
-          longitude: 26.69341
+          latitude: 39.31666667
+          longitude: 26.7
         -
           name: "Balya"
           latitude: 39.74861
@@ -10281,6 +10554,10 @@
       longitude: 41.2573924
       cities:
         -
+          name: "Batman"
+          latitude: 37.88738
+          longitude: 41.13221
+        -
           name: "Beşiri"
           latitude: 37.91573
           longitude: 41.2865
@@ -10296,10 +10573,6 @@
           name: "Kozluk"
           latitude: 38.19249
           longitude: 41.48705
-        -
-          name: "Merkez"
-          latitude: 37.84362
-          longitude: 41.18341
         -
           name: "Sason"
           latitude: 38.32767
@@ -10429,6 +10702,10 @@
           latitude: 38.7489
           longitude: 42.48007
         -
+          name: "Bitlis"
+          latitude: 38.40115
+          longitude: 42.10784
+        -
           name: "Güroymak"
           latitude: 38.5758
           longitude: 42.01558
@@ -10436,10 +10713,6 @@
           name: "Hizan"
           latitude: 38.22498
           longitude: 42.4183
-        -
-          name: "Merkez"
-          latitude: 38.31702
-          longitude: 42.10065
         -
           name: "Mutki"
           latitude: 38.40624
@@ -10517,6 +10790,10 @@
           latitude: 37.45917
           longitude: 30.595
         -
+          name: "Burdur"
+          latitude: 37.71666667
+          longitude: 30.28333333
+        -
           name: "Çavdır"
           latitude: 37.16483
           longitude: 29.69937
@@ -10537,10 +10814,6 @@
           latitude: 37.35222
           longitude: 30.06306
         -
-          name: "Merkez"
-          latitude: 37.62762
-          longitude: 30.20408
-        -
           name: "Tefenni"
           latitude: 37.30968
           longitude: 29.77538
@@ -10558,6 +10831,10 @@
       latitude: 40.1825734
       longitude: 29.0675039
       cities:
+        -
+          name: "Bursa"
+          latitude: 40.19559
+          longitude: 29.06013
         -
           name: "Büyükorhan"
           latitude: 39.78223
@@ -10616,16 +10893,16 @@
           longitude: 29.30889
         -
           name: "Osmangazi"
-          latitude: 40.15644
-          longitude: 29.08753
+          latitude: 40.19671
+          longitude: 29.05935
         -
           name: "Yenişehir"
           latitude: 40.26444
           longitude: 29.65306
         -
           name: "Yıldırım"
-          latitude: 40.19567
-          longitude: 29.0364
+          latitude: 40.18851
+          longitude: 29.10974
     -
       name: "Çanakkale"
       native: "Çanakkale"
@@ -10656,6 +10933,10 @@
           name: "Çan"
           latitude: 40.03328
           longitude: 27.05236
+        -
+          name: "Çanakkale"
+          latitude: 40.15552
+          longitude: 26.41271
         -
           name: "Eceabat"
           latitude: 40.18416
@@ -10764,6 +11045,10 @@
           name: "Boğazkale"
           latitude: 40.03031
           longitude: 34.61745
+        -
+          name: "Çorum"
+          latitude: 40.54889
+          longitude: 34.95333
         -
           name: "Dodurga"
           latitude: 40.85489
@@ -10906,8 +11191,8 @@
       cities:
         -
           name: "Bağlar"
-          latitude: 37.91068
-          longitude: 40.22627
+          latitude: 37.91375
+          longitude: 40.20584
         -
           name: "Bismil"
           latitude: 37.84514
@@ -10928,6 +11213,10 @@
           name: "Dicle"
           latitude: 38.36571
           longitude: 40.0645
+        -
+          name: "Diyarbakır"
+          latitude: 37.91363
+          longitude: 40.21721
         -
           name: "Eğil"
           latitude: 38.25748
@@ -11087,6 +11376,10 @@
           latitude: 38.56866
           longitude: 38.81634
         -
+          name: "Elazığ"
+          latitude: 38.66666667
+          longitude: 39.21666667
+        -
           name: "Karakoçan"
           latitude: 38.95178
           longitude: 40.02706
@@ -11102,10 +11395,6 @@
           name: "Maden"
           latitude: 38.39354
           longitude: 39.67252
-        -
-          name: "Merkez"
-          latitude: 38.6679
-          longitude: 39.21567
         -
           name: "Palu"
           latitude: 38.69135
@@ -11182,6 +11471,10 @@
           name: "Çat"
           latitude: 39.61055
           longitude: 40.97851
+        -
+          name: "Erzurum"
+          latitude: 39.90861
+          longitude: 41.27694
         -
           name: "Hınıs"
           latitude: 39.35766
@@ -11331,6 +11624,10 @@
           latitude: 37.42559
           longitude: 37.78175
         -
+          name: "Gaziantep"
+          latitude: 37.05944
+          longitude: 37.3825
+        -
           name: "İslahiye"
           latitude: 36.96528
           longitude: 36.70972
@@ -11405,6 +11702,10 @@
           latitude: 41.06436
           longitude: 39.14274
         -
+          name: "Giresun"
+          latitude: 40.9
+          longitude: 38.41666667
+        -
           name: "Görele"
           latitude: 41.03083
           longitude: 39.00306
@@ -11416,10 +11717,6 @@
           name: "Keşap"
           latitude: 40.91387
           longitude: 38.51442
-        -
-          name: "Merkez"
-          latitude: 40.8266
-          longitude: 38.36085
         -
           name: "Piraziz"
           latitude: 40.92244
@@ -11447,6 +11744,10 @@
       longitude: 39.384968
       cities:
         -
+          name: "Gümüşhane"
+          latitude: 40.46001
+          longitude: 39.47176
+        -
           name: "Kelkit"
           latitude: 40.12682
           longitude: 39.43424
@@ -11458,10 +11759,6 @@
           name: "Kürtün"
           latitude: 40.69516
           longitude: 39.09468
-        -
-          name: "Merkez"
-          latitude: 40.46843
-          longitude: 39.67441
         -
           name: "Şiran"
           latitude: 40.19064
@@ -11528,8 +11825,8 @@
           longitude: 36.19489
         -
           name: "Defne"
-          latitude: 36.23739
-          longitude: 36.16364
+          latitude: 36.1951853
+          longitude: 36.1476639
         -
           name: "Dörtyol"
           latitude: 36.83917
@@ -11586,8 +11883,8 @@
           longitude: 44.519167
         -
           name: "Karakoyunlu"
-          latitude: 39.87036
-          longitude: 43.63014
+          latitude: 39.97058
+          longitude: 44.17678
         -
           name: "Merkez"
           latitude: 39.92371
@@ -11762,8 +12059,8 @@
           longitude: 28.6825162
         -
           name: "Kadıköy"
-          latitude: 40.98229
-          longitude: 29.09032
+          latitude: 40.97882
+          longitude: 29.08268
         -
           name: "Kâğıthane"
           latitude: 41.08319
@@ -11774,8 +12071,8 @@
           longitude: 29.2119
         -
           name: "Küçükçekmece"
-          latitude: 41.06947
-          longitude: 28.76983
+          latitude: 40.99104
+          longitude: 28.77123
         -
           name: "Maltepe"
           latitude: 40.9589
@@ -11802,16 +12099,16 @@
           longitude: 28.1989
         -
           name: "Şişli"
-          latitude: 41.12514
-          longitude: 29.00013
+          latitude: 41.06046
+          longitude: 28.98717
         -
           name: "Sultanbeyli"
           latitude: 40.95264
           longitude: 29.26797
         -
           name: "Sultangazi"
-          latitude: 41.21792
-          longitude: 28.7174
+          latitude: 41.10652
+          longitude: 28.86847
         -
           name: "Tuzla"
           latitude: 40.86368
@@ -11844,8 +12141,8 @@
           longitude: 27.04375
         -
           name: "Balçova"
-          latitude: 38.37302
-          longitude: 27.08714
+          latitude: 38.39201
+          longitude: 27.04258
         -
           name: "Bayındır"
           latitude: 38.21741
@@ -12458,8 +12755,8 @@
       cities:
         -
           name: "Başiskele"
-          latitude: 40.64574
-          longitude: 29.90015
+          latitude: 40.7129276
+          longitude: 29.9286975
         -
           name: "Çayırova"
           latitude: 40.82784
@@ -12482,8 +12779,8 @@
           longitude: 29.43068
         -
           name: "Gölcük"
-          latitude: 40.70323
-          longitude: 29.87216
+          latitude: 40.71501
+          longitude: 29.81824
         -
           name: "İzmit"
           latitude: 40.77521
@@ -12744,8 +13041,8 @@
           longitude: 37.92882
         -
           name: "Kale"
-          latitude: 39.03333
-          longitude: 38
+          latitude: 38.41538
+          longitude: 38.77092
         -
           name: "Kuluncak"
           latitude: 38.87656
@@ -13045,9 +13342,9 @@
           latitude: 39.1465
           longitude: 42.53536
         -
-          name: "Merkez"
-          latitude: 38.83793
-          longitude: 41.48332
+          name: "Muş"
+          latitude: 38.73163
+          longitude: 41.48482
         -
           name: "Varto"
           latitude: 39.17375
@@ -13087,9 +13384,9 @@
           latitude: 39.23204
           longitude: 34.85585
         -
-          name: "Merkez"
-          latitude: 38.60039
-          longitude: 34.68537
+          name: "Nevşehir"
+          latitude: 38.625
+          longitude: 34.71222222
         -
           name: "Ürgüp"
           latitude: 38.57342
@@ -13395,6 +13692,10 @@
       longitude: 35.9683338
       cities:
         -
+          name: "19 Mayıs"
+          latitude: 41.51188
+          longitude: 36.07298
+        -
           name: "Alaçam"
           latitude: 41.61563
           longitude: 35.60632
@@ -13438,10 +13739,6 @@
           name: "Ladik"
           latitude: 40.91056
           longitude: 35.89194
-        -
-          name: "Ondokuzmayıs"
-          latitude: 41.51188
-          longitude: 36.07298
         -
           name: "Salıpazarı"
           latitude: 41.09352
@@ -13490,16 +13787,16 @@
           longitude: 40.05
         -
           name: "Eyyübiye"
-          latitude: 37.21434
-          longitude: 38.79358
+          latitude: 37.1483185
+          longitude: 38.7829952
         -
           name: "Halfeti"
           latitude: 37.24529
           longitude: 37.86874
         -
           name: "Haliliye"
-          latitude: 37.14144
-          longitude: 38.79599
+          latitude: 37.1674869
+          longitude: 38.7955597
         -
           name: "Harran"
           latitude: 36.86
@@ -13510,8 +13807,8 @@
           longitude: 38.95505
         -
           name: "Karaköprü"
-          latitude: 37.18029
-          longitude: 38.81109
+          latitude: 37.20361
+          longitude: 38.79944
         -
           name: "Siverek"
           latitude: 37.75503
@@ -13574,8 +13871,8 @@
       cities:
         -
           name: "Ayancık"
-          latitude: 41.95
-          longitude: 34.583333
+          latitude: 41.94472
+          longitude: 34.58611
         -
           name: "Boyabat"
           latitude: 41.46889
@@ -13594,16 +13891,16 @@
           longitude: 34.91838
         -
           name: "Gerze"
-          latitude: 41.81
-          longitude: 35.19027778
-        -
-          name: "Merkez"
-          latitude: 41.91835
-          longitude: 35.00687
+          latitude: 41.76666667
+          longitude: 35.16666667
         -
           name: "Saraydüzü"
           latitude: 41.33722222
           longitude: 34.85361111
+        -
+          name: "Sinop"
+          latitude: 42.02683
+          longitude: 35.16253
         -
           name: "Türkeli"
           latitude: 41.94777778
@@ -13663,13 +13960,13 @@
           latitude: 40.30184
           longitude: 37.82336
         -
-          name: "Merkez"
-          latitude: 39.71613
-          longitude: 36.97695
-        -
           name: "Şarkışla"
           latitude: 39.35186
           longitude: 36.40976
+        -
+          name: "Sivas"
+          latitude: 39.71613
+          longitude: 36.97695
         -
           name: "Suşehri"
           latitude: 40.16005
@@ -13744,8 +14041,8 @@
           longitude: 27.8
         -
           name: "Ergene"
-          latitude: 40.85953
-          longitude: 27.27081
+          latitude: 41.1877355
+          longitude: 27.7677796
         -
           name: "Hayrabolu"
           latitude: 41.21311
@@ -13778,6 +14075,10 @@
           name: "Süleymanpaşa"
           latitude: 40.9799
           longitude: 27.30377
+        -
+          name: "Tekirdağ"
+          latitude: 40.9781
+          longitude: 27.51101
     -
       name: "Tokat"
       native: "Tokat"
@@ -13896,8 +14197,8 @@
           longitude: 40.25918
         -
           name: "Ortahisar"
-          latitude: 40.88029
-          longitude: 39.88998
+          latitude: 41
+          longitude: 39.7167
         -
           name: "Şalpazarı"
           latitude: 40.93826
@@ -13941,10 +14242,6 @@
           latitude: 39.01783
           longitude: 39.60064
         -
-          name: "Merkez"
-          latitude: 39.17114
-          longitude: 39.5557
-        -
           name: "Nazımiye"
           latitude: 39.17952
           longitude: 39.82805
@@ -13960,6 +14257,10 @@
           name: "Pülümür"
           latitude: 39.48662
           longitude: 39.89874
+        -
+          name: "Tunceli"
+          latitude: 39.09921
+          longitude: 39.54351
     -
       name: "Uşak"
       native: "Uşak"
@@ -13983,10 +14284,6 @@
           latitude: 38.32083
           longitude: 29.53028
         -
-          name: "Merkez"
-          latitude: 38.68463
-          longitude: 29.29455
-        -
           name: "Sivaslı"
           latitude: 38.49944
           longitude: 29.68361
@@ -13994,6 +14291,10 @@
           name: "Ulubey"
           latitude: 38.41987
           longitude: 29.29129
+        -
+          name: "Uşak"
+          latitude: 38.68333333
+          longitude: 29.4
     -
       name: "Van"
       native: "Van"
@@ -14038,8 +14339,8 @@
           longitude: 43.40991
         -
           name: "İpekyolu"
-          latitude: 38.49041
-          longitude: 43.3469
+          latitude: 38.490264
+          longitude: 43.397307
         -
           name: "Muradiye"
           latitude: 38.97889
@@ -14056,6 +14357,10 @@
           name: "Tuşba"
           latitude: 38.521178
           longitude: 43.349093
+        -
+          name: "Van"
+          latitude: 38.49457
+          longitude: 43.38323
     -
       name: "Yalova"
       native: "Yalova"
@@ -14083,13 +14388,13 @@
           latitude: 40.64538
           longitude: 29.1245
         -
-          name: "Merkez"
-          latitude: 40.65501
-          longitude: 29.27693
-        -
           name: "Termal"
           latitude: 40.61381
           longitude: 29.18049
+        -
+          name: "Yalova"
+          latitude: 40.65501
+          longitude: 29.27693
     -
       name: "Yozgat"
       native: "Yozgat"
@@ -14195,7 +14500,7 @@
           latitude: 41.43194
           longitude: 31.74583
         -
-          name: "Merkez"
+          name: "Zonguldak"
           latitude: 41.45139
           longitude: 31.79305
 -
@@ -14242,6 +14547,14 @@
           latitude: 23.65745
           longitude: 53.72225
         -
+          name: "Al Raha"
+          latitude: 24.4447
+          longitude: 54.5772
+        -
+          name: "Al Reem Island"
+          latitude: 24.4964
+          longitude: 54.4072
+        -
           name: "Bani Yas City"
           latitude: 24.30978
           longitude: 54.62944
@@ -14269,6 +14582,14 @@
           name: "Ruwais"
           latitude: 24.11028
           longitude: 52.73056
+        -
+          name: "Saadiyat Island"
+          latitude: 24.5422
+          longitude: 54.4372
+        -
+          name: "Yas Island"
+          latitude: 24.4965
+          longitude: 54.6036
         -
           name: "Zayed City"
           latitude: 23.65416
@@ -14306,9 +14627,49 @@
       longitude: 55.2924146
       cities:
         -
+          name: "Al Awir"
+          latitude: 25.1667
+          longitude: 55.5333
+        -
+          name: "Al Barsha"
+          latitude: 25.1055
+          longitude: 55.2086
+        -
+          name: "Bur Dubai"
+          latitude: 25.2616
+          longitude: 55.2974
+        -
+          name: "Business Bay"
+          latitude: 25.1855
+          longitude: 55.2662
+        -
+          name: "Deira"
+          latitude: 25.2744
+          longitude: 55.316
+        -
           name: "Dubai"
           latitude: 25.0657
           longitude: 55.17128
+        -
+          name: "Dubai Marina"
+          latitude: 25.0805
+          longitude: 55.1403
+        -
+          name: "Ḩattā"
+          latitude: 24.80073
+          longitude: 56.12726
+        -
+          name: "Jebel Ali"
+          latitude: 24.9926
+          longitude: 55.0612
+        -
+          name: "Jumeirah"
+          latitude: 25.2048
+          longitude: 55.236
+        -
+          name: "Naif"
+          latitude: 25.2748
+          longitude: 55.3055
     -
       name: "Fujairah"
       native: "فجيرة"
@@ -14320,17 +14681,13 @@
       longitude: 56.3355085
       cities:
         -
-          name: "Dibba Al Fujairah"
+          name: "Dibba Al-Fujairah"
           latitude: 25.5858
           longitude: 56.24792
         -
           name: "Dibba Al-Fujairah"
           latitude: 25.59246
           longitude: 56.26176
-        -
-          name: "Dibba Al-Hisn"
-          latitude: 25.61955
-          longitude: 56.27291
         -
           name: "Fujairah"
           latitude: 25.11641
@@ -14376,9 +14733,13 @@
           latitude: 24.95536
           longitude: 55.7682
         -
+          name: "Dibba Al-Hisn"
+          latitude: 25.61955
+          longitude: 56.27291
+        -
           name: "Kalba"
-          latitude: 24.99816
-          longitude: 56.27207
+          latitude: 25.0513
+          longitude: 56.35422
         -
           name: "Khor Fakkan"
           latitude: 25.33966
@@ -14676,6 +15037,10 @@
           name: "Al Ḩudaydah"
           latitude: 14.79781
           longitude: 42.95452
+        -
+          name: "Al Luḩayyah"
+          latitude: 15.70309
+          longitude: 42.69093
         -
           name: "Al Mansuriyah"
           latitude: 14.6903
@@ -15053,6 +15418,10 @@
           latitude: 14.7331
           longitude: 44.3143
         -
+          name: "Ma‘bar"
+          latitude: 14.79395
+          longitude: 44.29354
+        -
           name: "Maghirib Ans"
           latitude: 14.4653
           longitude: 44.1233
@@ -15123,6 +15492,10 @@
           latitude: 15.1841
           longitude: 50.3133
         -
+          name: "As Salāsil"
+          latitude: 16.47959
+          longitude: 48.83153
+        -
           name: "As Sawm"
           latitude: 15.998
           longitude: 49.6686
@@ -15138,6 +15511,10 @@
           name: "Brom Mayfa"
           latitude: 14.3423
           longitude: 48.7281
+        -
+          name: "Burūm"
+          latitude: 14.36361
+          longitude: 48.97972
         -
           name: "Daw'an"
           latitude: 15.0507
@@ -15167,6 +15544,10 @@
           latitude: 12.18576
           longitude: 52.23332
         -
+          name: "Minwakh"
+          latitude: 16.80035
+          longitude: 48.10854
+        -
           name: "Mukalla"
           latitude: 14.54248
           longitude: 49.12424
@@ -15190,6 +15571,10 @@
           name: "Shibam"
           latitude: 15.8703
           longitude: 48.6534
+        -
+          name: "Şīf"
+          latitude: 15.31389
+          longitude: 48.33
         -
           name: "Suḩayl Shibām"
           latitude: 15.91448
@@ -15535,6 +15920,10 @@
           latitude: 15.1249
           longitude: 45.2868
         -
+          name: "Asdās"
+          latitude: 15.76601
+          longitude: 45.08151
+        -
           name: "Bidbadah"
           latitude: 15.3981
           longitude: 44.7473
@@ -15721,6 +16110,10 @@
           latitude: 15.50253
           longitude: 44.18158
         -
+          name: "Al Madīd"
+          latitude: 15.64453
+          longitude: 44.47337
+        -
           name: "Arhab"
           latitude: 15.7995
           longitude: 44.2466
@@ -15741,6 +16134,10 @@
           latitude: 15.215
           longitude: 44.0498
         -
+          name: "Bayt Marrān"
+          latitude: 15.69312
+          longitude: 44.2053
+        -
           name: "Bilad Ar Rus"
           latitude: 15.0351
           longitude: 44.2514
@@ -15757,9 +16154,21 @@
           latitude: 15.2749
           longitude: 44.7686
         -
+          name: "Mafḩaq"
+          latitude: 15.10162
+          longitude: 43.90304
+        -
           name: "Manakhah"
           latitude: 15.0717
           longitude: 43.6862
+        -
+          name: "Matnah"
+          latitude: 15.25333
+          longitude: 44.02472
+        -
+          name: "Matwaḩ"
+          latitude: 15.0676
+          longitude: 43.64213
         -
           name: "Nihm"
           latitude: 15.7516
@@ -15893,7 +16302,7 @@
           latitude: 12.68958
           longitude: 53.48709
         -
-          name: "Qulensya Wa Abd Al Kuri"
+          name: "Qulensya Wa Abd Al Kuri District"
           latitude: 12.55479
           longitude: 53.58671
     -
@@ -15946,6 +16355,10 @@
           name: "At Ta‘izzīyah"
           latitude: 13.69479
           longitude: 44.00941
+        -
+          name: "At Turbah"
+          latitude: 13.2127
+          longitude: 44.12415
         -
           name: "Dhubab"
           latitude: 12.9659

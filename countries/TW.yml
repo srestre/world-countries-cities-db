@@ -21,7 +21,7 @@
   states:
     -
       name: "Changhua"
-      native: "Changhua"
+      native: "彰化縣"
       code: "CHA"
       iso3166_2: "TW-CHA"
       type: "county"
@@ -30,16 +30,112 @@
       longitude: 120.5444667
       cities:
         -
+          name: "Beidou Township"
+          latitude: 23.86667
+          longitude: 120.53333
+        -
           name: "Changhua"
-          latitude: 23.95361
-          longitude: 120.49083
+          latitude: 24.06666667
+          longitude: 120.53333333
+        -
+          name: "Chutang Township"
+          latitude: 23.8528
+          longitude: 120.411
+        -
+          name: "Dacheng Township"
+          latitude: 23.86666667
+          longitude: 120.31666667
+        -
+          name: "Dacun Township"
+          latitude: 23.99111111
+          longitude: 120.53944444
+        -
+          name: "Erhlin Township"
+          latitude: 23.9229
+          longitude: 120.409
+        -
+          name: "Erhshui Township"
+          latitude: 23.81666667
+          longitude: 120.61666667
+        -
+          name: "Fangyuan Township"
+          latitude: 23.925
+          longitude: 120.31583333
+        -
+          name: "Fenyuan Township"
+          latitude: 24.0154
+          longitude: 120.627
+        -
+          name: "Fuxing Township"
+          latitude: 24.03333
+          longitude: 120.43333
+        -
+          name: "Hemei Township"
+          latitude: 24.11666667
+          longitude: 120.5
+        -
+          name: "Hsichou Township"
+          latitude: 23.8511
+          longitude: 120.4986667
+        -
+          name: "Hsiushui Township"
+          latitude: 24.03333333
+          longitude: 120.5
+        -
+          name: "Huatan Township"
+          latitude: 24.03333333
+          longitude: 120.55
+        -
+          name: "Lukang Township"
+          latitude: 24.08333
+          longitude: 120.45
+        -
+          name: "Pitou Township"
+          latitude: 23.88333333
+          longitude: 120.46666667
+        -
+          name: "Pusin Township"
+          latitude: 23.9523
+          longitude: 120.535
+        -
+          name: "Puyan Township"
+          latitude: 23.9961
+          longitude: 120.462
+        -
+          name: "Shenkang Township"
+          latitude: 24.1648
+          longitude: 120.489
+        -
+          name: "Shetou Township"
+          latitude: 23.91666667
+          longitude: 120.6
+        -
+          name: "Tianwei Township"
+          latitude: 23.9
+          longitude: 120.51666667
+        -
+          name: "Tianzhong Township"
+          latitude: 23.85
+          longitude: 120.58333
+        -
+          name: "Xianxi Township"
+          latitude: 24.1375
+          longitude: 120.46916667
+        -
+          name: "Xihu Township"
+          latitude: 23.9594
+          longitude: 120.48
+        -
+          name: "Yongchin Township"
+          latitude: 23.93333333
+          longitude: 120.53333333
         -
           name: "Yuanlin"
           latitude: 23.95671
           longitude: 120.57608
     -
       name: "Chiayi"
-      native: "Chiayi"
+      native: "嘉義市"
       code: "CYI"
       iso3166_2: "TW-CYI"
       type: "city"
@@ -52,9 +148,17 @@
           latitude: 23.47722
           longitude: 120.44527
         -
+          name: "East District"
+          latitude: 23.4889
+          longitude: 120.477
+        -
           name: "Pizitou"
           latitude: 23.48556
           longitude: 120.44472
+        -
+          name: "West District"
+          latitude: 23.4837
+          longitude: 120.422
     -
       name: "Chiayi County"
       native: "嘉義縣"
@@ -66,24 +170,80 @@
       longitude: 120.641875
       cities:
         -
+          name: "Alishan Township"
+          latitude: 23.35
+          longitude: 120.8
+        -
           name: "Budai"
           latitude: 23.36
           longitude: 120.17
-        -
-          name: "Chiayi"
-          latitude: 23.46333
-          longitude: 120.58166
         -
           name: "Dalin"
           latitude: 23.59888889
           longitude: 120.47
         -
+          name: "Dapu Township"
+          latitude: 23.29455556
+          longitude: 120.59372222
+        -
+          name: "Dongshi Township"
+          latitude: 23.4666
+          longitude: 120.179
+        -
+          name: "Fanlu Township"
+          latitude: 23.43333
+          longitude: 120.6
+        -
+          name: "Lioujiao Township"
+          latitude: 23.51666667
+          longitude: 120.26666667
+        -
+          name: "Lucao Township"
+          latitude: 23.4133
+          longitude: 120.309
+        -
+          name: "Meishan Township"
+          latitude: 23.55
+          longitude: 120.63333
+        -
           name: "Minxiong"
           latitude: 23.550399
           longitude: 120.445696
+        -
+          name: "Puzi City"
+          latitude: 23.4611
+          longitude: 120.242
+        -
+          name: "Shueishang Township"
+          latitude: 23.4319
+          longitude: 120.415
+        -
+          name: "Taibao City"
+          latitude: 23.48333333
+          longitude: 120.33333333
+        -
+          name: "Xikou Township"
+          latitude: 23.5947
+          longitude: 120.395
+        -
+          name: "Xingang Township"
+          latitude: 23.55
+          longitude: 120.35
+        -
+          name: "Yizhu Township"
+          latitude: 23.3565
+          longitude: 120.224
+        -
+          name: "Zhongpu Township"
+          latitude: 23.4082
+          longitude: 120.534
+        -
+          name: "Zhuqi Township"
+          latitude: 23.5065
+          longitude: 120.602
     -
       name: "Hsinchu"
-      native: "Hsinchu"
+      native: "新竹市"
       code: "HSZ"
       iso3166_2: "TW-HSZ"
       type: "city"
@@ -92,9 +252,21 @@
       longitude: 120.9674798
       cities:
         -
+          name: "East District"
+          latitude: 24.7959
+          longitude: 120.993
+        -
           name: "Hsinchu"
-          latitude: 24.67416
-          longitude: 121.16111
+          latitude: 24.80361
+          longitude: 120.96861
+        -
+          name: "North District"
+          latitude: 24.828
+          longitude: 120.948
+        -
+          name: "Xiangshan District"
+          latitude: 24.7746
+          longitude: 120.926
     -
       name: "Hsinchu County"
       native: "新竹縣"
@@ -106,20 +278,60 @@
       longitude: 121.01472222
       cities:
         -
-          name: "Hsinchu"
-          latitude: 24.80361
-          longitude: 120.96861
+          name: "Baoshan Township"
+          latitude: 24.74279167
+          longitude: 120.99910278
+        -
+          name: "Beipu Township"
+          latitude: 24.66388889
+          longitude: 121.06805556
+        -
+          name: "Emei Township"
+          latitude: 24.68333333
+          longitude: 121
+        -
+          name: "Guanxi Township"
+          latitude: 24.78333333
+          longitude: 121.18333333
+        -
+          name: "Hengshan Township"
+          latitude: 24.7166619
+          longitude: 121.141266
         -
           name: "Hukou"
           latitude: 24.9
           longitude: 121.05
         -
+          name: "Jianshi Township"
+          latitude: 24.61283333
+          longitude: 121.29622222
+        -
+          name: "Qionglin Township"
+          latitude: 24.76666667
+          longitude: 121.1
+        -
+          name: "Wufeng Township"
+          latitude: 24.63333333
+          longitude: 121.11666667
+        -
+          name: "Xinfeng Township"
+          latitude: 24.91666667
+          longitude: 121
+        -
+          name: "Xinpu Township"
+          latitude: 24.8478
+          longitude: 121.096
+        -
           name: "Zhubei"
           latitude: 24.83333333
           longitude: 121.01194444
+        -
+          name: "Zhudong Township"
+          latitude: 24.73661111
+          longitude: 121.09157778
     -
       name: "Hualien"
-      native: "Hualien"
+      native: "花蓮縣"
       code: "HUA"
       iso3166_2: "TW-HUA"
       type: "county"
@@ -128,12 +340,60 @@
       longitude: 121.6015714
       cities:
         -
+          name: "Fengbin Township"
+          latitude: 23.58333
+          longitude: 121.48333
+        -
+          name: "Fenglin Township"
+          latitude: 23.75
+          longitude: 121.43333333
+        -
+          name: "Fuli Township"
+          latitude: 23.13333333
+          longitude: 121.28333333
+        -
+          name: "Guangfu Township"
+          latitude: 23.63506389
+          longitude: 121.42276111
+        -
           name: "Hualien"
-          latitude: 23.78166
-          longitude: 121.39333
+          latitude: 23.97222222
+          longitude: 121.60638889
+        -
+          name: "Ji'an Township"
+          latitude: 23.95
+          longitude: 121.57222222
+        -
+          name: "Ruisui Township"
+          latitude: 23.51667
+          longitude: 121.4
+        -
+          name: "Shoufeng Township"
+          latitude: 23.86666667
+          longitude: 121.51666667
+        -
+          name: "Wanrong Township"
+          latitude: 23.73333
+          longitude: 121.31667
+        -
+          name: "Xincheng Township"
+          latitude: 24.08333
+          longitude: 121.6
+        -
+          name: "Xiulin Township"
+          latitude: 24.1
+          longitude: 121.48333
+        -
+          name: "Yuli Township"
+          latitude: 23.38333
+          longitude: 121.35
+        -
+          name: "Zhuoxi Township"
+          latitude: 23.33333333
+          longitude: 121.28333333
     -
       name: "Kaohsiung"
-      native: "Kaohsiung"
+      native: "高雄市"
       code: "KHH"
       iso3166_2: "TW-KHH"
       type: "special municipality"
@@ -142,12 +402,164 @@
       longitude: 120.3120375
       cities:
         -
+          name: "Alian District"
+          latitude: 22.88333333
+          longitude: 120.33333333
+        -
+          name: "Cianjhen District"
+          latitude: 22.6006
+          longitude: 120.315
+        -
+          name: "Cianjin District"
+          latitude: 22.6288
+          longitude: 120.295
+        -
+          name: "Ciaotou District"
+          latitude: 22.7518
+          longitude: 120.301
+        -
+          name: "Cieding District"
+          latitude: 22.90678611
+          longitude: 120.18260278
+        -
+          name: "Cijin District"
+          latitude: 22.587406
+          longitude: 120.28789
+        -
+          name: "Cishan District"
+          latitude: 22.868
+          longitude: 120.474
+        -
+          name: "Daliao District"
+          latitude: 22.5963
+          longitude: 120.414
+        -
+          name: "Dashe District"
+          latitude: 22.7431
+          longitude: 120.371
+        -
+          name: "Dashu District"
+          latitude: 22.69338889
+          longitude: 120.43308333
+        -
+          name: "Fongshan District"
+          latitude: 22.63333333
+          longitude: 120.35
+        -
+          name: "Gangshan District"
+          latitude: 22.8
+          longitude: 120.28333333
+        -
+          name: "Gushan District"
+          latitude: 22.64888889
+          longitude: 120.2725
+        -
+          name: "Hunei District"
+          latitude: 22.895
+          longitude: 120.225
+        -
+          name: "Jiasian District"
+          latitude: 23.08333333
+          longitude: 120.58333333
+        -
           name: "Kaohsiung"
           latitude: 22.61626
           longitude: 120.31333
+        -
+          name: "Lingya District"
+          latitude: 22.6236
+          longitude: 120.317
+        -
+          name: "Linyuan District"
+          latitude: 22.5071324
+          longitude: 120.3949024
+        -
+          name: "Liouguei District"
+          latitude: 22.997
+          longitude: 120.648
+        -
+          name: "Luzhu District"
+          latitude: 22.855
+          longitude: 120.265
+        -
+          name: "Maolin District"
+          latitude: 22.9274
+          longitude: 120.746
+        -
+          name: "Meinong District"
+          latitude: 22.9
+          longitude: 120.54
+        -
+          name: "Mituo District"
+          latitude: 22.7801
+          longitude: 120.24
+        -
+          name: "Namasia District"
+          latitude: 23.2716
+          longitude: 120.726
+        -
+          name: "Nanzih District"
+          latitude: 22.7268
+          longitude: 120.2975
+        -
+          name: "Neimen District"
+          latitude: 22.9518
+          longitude: 120.468
+        -
+          name: "Niaosong District"
+          latitude: 22.6612
+          longitude: 120.372
+        -
+          name: "Renwu District"
+          latitude: 22.697
+          longitude: 120.358
+        -
+          name: "Sanmin District"
+          latitude: 22.6562
+          longitude: 120.327
+        -
+          name: "Shanlin District"
+          latitude: 23.0004
+          longitude: 120.563
+        -
+          name: "Siaogang District"
+          latitude: 22.5544
+          longitude: 120.36
+        -
+          name: "Sinsing District"
+          latitude: 22.62472222
+          longitude: 120.30130556
+        -
+          name: "Taoyuan District"
+          latitude: 23.2388
+          longitude: 120.834
+        -
+          name: "Tianliao District"
+          latitude: 22.8651
+          longitude: 120.39
+        -
+          name: "Yanchao District"
+          latitude: 22.7893
+          longitude: 120.369
+        -
+          name: "Yancheng District"
+          latitude: 22.624666
+          longitude: 120.286795
+        -
+          name: "Yongan District"
+          latitude: 22.8227
+          longitude: 120.227
+        -
+          name: "Zihguan District"
+          latitude: 22.7491
+          longitude: 120.255
+        -
+          name: "Zuoying District"
+          latitude: 22.6822
+          longitude: 120.294
     -
       name: "Keelung"
-      native: "Keelung"
+      native: "基隆市"
       code: "KEE"
       iso3166_2: "TW-KEE"
       type: "city"
@@ -155,10 +567,37 @@
       latitude: 25.1317232
       longitude: 121.744652
       cities:
-        []
+        -
+          name: "Anle District"
+          latitude: 25.1513
+          longitude: 121.703
+        -
+          name: "Nuannuan District"
+          latitude: 25.0875
+          longitude: 121.748
+        -
+          name: "Qidu District"
+          latitude: 25.1117
+          longitude: 121.685
+        -
+          name: "Ren-ai District"
+          latitude: 25.1203
+          longitude: 121.743
+        -
+          name: "Xinyi District"
+          latitude: 25.1286
+          longitude: 121.773
+        -
+          name: "Zhongshan District"
+          latitude: 25.1519
+          longitude: 121.729
+        -
+          name: "Zhongzheng District"
+          latitude: 25.1478
+          longitude: 121.772
     -
       name: "Kinmen"
-      native: "Kinmen"
+      native: "金門縣"
       code: "KIN"
       iso3166_2: "TW-KIN"
       type: "county"
@@ -171,12 +610,28 @@
           latitude: 24.43415
           longitude: 118.31712
         -
-          name: "Kinmen"
-          latitude: 24.45333
-          longitude: 118.38861
+          name: "Jinhu Township"
+          latitude: 24.437691
+          longitude: 118.427993
+        -
+          name: "Jinning Township"
+          latitude: 24.45672
+          longitude: 118.334506
+        -
+          name: "Jinsha Township"
+          latitude: 24.481109
+          longitude: 118.427993
+        -
+          name: "Lieyu Township"
+          latitude: 24.42805556
+          longitude: 118.235
+        -
+          name: "Wuqiu Township"
+          latitude: 24.98333333
+          longitude: 119.45
     -
       name: "Lienchiang"
-      native: "Lienchiang"
+      native: "連江縣"
       code: "LIE"
       iso3166_2: "TW-LIE"
       type: "county"
@@ -185,16 +640,24 @@
       longitude: 119.9519756
       cities:
         -
-          name: "Lienchiang"
-          latitude: 26.37004
-          longitude: 120.49545
+          name: "Beigan Township"
+          latitude: 26.22361111
+          longitude: 119.98916667
+        -
+          name: "Dongyin Township"
+          latitude: 26.37666667
+          longitude: 120.50666667
+        -
+          name: "Juguang Township"
+          latitude: 25.964
+          longitude: 119.959
         -
           name: "Nangan"
           latitude: 26.15039
           longitude: 119.93284
     -
       name: "Miaoli"
-      native: "Miaoli"
+      native: "苗栗縣"
       code: "MIA"
       iso3166_2: "TW-MIA"
       type: "county"
@@ -203,12 +666,80 @@
       longitude: 120.8214265
       cities:
         -
+          name: "Dahu Township"
+          latitude: 24.4
+          longitude: 120.85
+        -
+          name: "Gongguan Township"
+          latitude: 24.5053
+          longitude: 120.845
+        -
+          name: "Houlong Township"
+          latitude: 24.61666667
+          longitude: 120.76666667
+        -
           name: "Miaoli"
-          latitude: 24.48972
-          longitude: 120.90638
+          latitude: 24.57
+          longitude: 120.82
+        -
+          name: "Nanzhuang Township"
+          latitude: 24.56666667
+          longitude: 121.01666667
+        -
+          name: "Sanwan Township"
+          latitude: 24.632
+          longitude: 120.937
+        -
+          name: "Sanyi Township"
+          latitude: 24.41666667
+          longitude: 120.76666667
+        -
+          name: "Shitan Township"
+          latitude: 24.53333333
+          longitude: 120.91666667
+        -
+          name: "Tai-an Township"
+          latitude: 24.41666667
+          longitude: 121.06666667
+        -
+          name: "Tongluo Township"
+          latitude: 24.48333333
+          longitude: 120.78333333
+        -
+          name: "Tongxiao Township"
+          latitude: 24.48333333
+          longitude: 120.7
+        -
+          name: "Toufen City"
+          latitude: 24.68333333
+          longitude: 120.91666667
+        -
+          name: "Touwu Township"
+          latitude: 24.56666667
+          longitude: 120.86666667
+        -
+          name: "Xihu Township"
+          latitude: 24.55
+          longitude: 120.75
+        -
+          name: "Yuanli Township"
+          latitude: 24.41666667
+          longitude: 120.68333333
+        -
+          name: "Zaoqiao Township"
+          latitude: 24.63333333
+          longitude: 120.86666667
+        -
+          name: "Zhunan Township"
+          latitude: 24.68333333
+          longitude: 120.88333333
+        -
+          name: "Zhuolan Township"
+          latitude: 24.33333333
+          longitude: 120.85
     -
       name: "Nantou"
-      native: "Nantou"
+      native: "南投縣"
       code: "NAN"
       iso3166_2: "TW-NAN"
       type: "county"
@@ -217,24 +748,64 @@
       longitude: 120.6909167
       cities:
         -
+          name: "Caotun Township"
+          latitude: 23.98333333
+          longitude: 120.73333333
+        -
+          name: "Guosing Township"
+          latitude: 24.01666667
+          longitude: 120.85
+        -
+          name: "Jhongliao Township"
+          latitude: 23.91666667
+          longitude: 120.78333333
+        -
+          name: "Jhushan Township"
+          latitude: 23.68888889
+          longitude: 120.72888889
+        -
+          name: "Jiji Township"
+          latitude: 23.82861111
+          longitude: 120.78638889
+        -
           name: "Lugu"
           latitude: 23.74639
           longitude: 120.7525
         -
+          name: "Mingjian Township"
+          latitude: 23.85
+          longitude: 120.66666667
+        -
           name: "Nantou"
-          latitude: 23.83419
-          longitude: 120.92704
+          latitude: 23.91666667
+          longitude: 120.68333333
         -
           name: "Puli"
           latitude: 23.96639
           longitude: 120.96952
+        -
+          name: "Ren-ai Township"
+          latitude: 24.02527778
+          longitude: 121.13111111
+        -
+          name: "Shueili Township"
+          latitude: 23.81666667
+          longitude: 120.85
+        -
+          name: "Sinyi Township"
+          latitude: 23.6624
+          longitude: 121.016
+        -
+          name: "Yuchih Township"
+          latitude: 23.88333333
+          longitude: 120.91666667
         -
           name: "Zhongxing New Village"
           latitude: 23.95908
           longitude: 120.68516
     -
       name: "New Taipei"
-      native: "New Taipei"
+      native: "新北市"
       code: "NWT"
       iso3166_2: "TW-NWT"
       type: "special municipality"
@@ -242,10 +813,129 @@
       latitude: 25.011997
       longitude: 121.4656619
       cities:
-        []
+        -
+          name: "Bali District"
+          latitude: 25.15
+          longitude: 121.4
+        -
+          name: "Banqiao"
+          latitude: 25.01427
+          longitude: 121.46719
+        -
+          name: "Gongliao District"
+          latitude: 25.01666667
+          longitude: 121.9
+        -
+          name: "Jinshan District"
+          latitude: 25.21667
+          longitude: 121.6
+        -
+          name: "Jiufen"
+          latitude: 25.10957
+          longitude: 121.84424
+        -
+          name: "Linkou District"
+          latitude: 25.1
+          longitude: 121.35
+        -
+          name: "Luzhou District"
+          latitude: 25.08333333
+          longitude: 121.46666667
+        -
+          name: "Pinglin District"
+          latitude: 24.92444444
+          longitude: 121.72666667
+        -
+          name: "Pingxi District"
+          latitude: 25.025797
+          longitude: 121.739144
+        -
+          name: "Ruifang District"
+          latitude: 25.11666667
+          longitude: 121.8
+        -
+          name: "Sanchong District"
+          latitude: 25.0613433
+          longitude: 121.4943695
+        -
+          name: "Sanxia District"
+          latitude: 24.88333
+          longitude: 121.4
+        -
+          name: "Sanzhi District"
+          latitude: 25.23666667
+          longitude: 121.52527778
+        -
+          name: "Shenkeng District"
+          latitude: 25
+          longitude: 121.61667
+        -
+          name: "Shiding District"
+          latitude: 24.95
+          longitude: 121.63333
+        -
+          name: "Shimen District"
+          latitude: 25.26667
+          longitude: 121.56667
+        -
+          name: "Shuangxi District"
+          latitude: 25.00972222
+          longitude: 121.83416667
+        -
+          name: "Shulin District"
+          latitude: 24.98333
+          longitude: 121.4
+        -
+          name: "Taishan District"
+          latitude: 25.05
+          longitude: 121.41667
+        -
+          name: "Tamsui District"
+          latitude: 25.16666667
+          longitude: 121.43333333
+        -
+          name: "Tucheng District"
+          latitude: 24.9667
+          longitude: 121.433
+        -
+          name: "Wanli District"
+          latitude: 25.18333
+          longitude: 121.63333
+        -
+          name: "Wugu District"
+          latitude: 25.0809347
+          longitude: 121.436348
+        -
+          name: "Wulai District"
+          latitude: 24.86666667
+          longitude: 121.55
+        -
+          name: "Xindian District"
+          latitude: 24.95
+          longitude: 121.53333333
+        -
+          name: "Xinzhuang District"
+          latitude: 25.03333333
+          longitude: 121.45
+        -
+          name: "Xizhi District"
+          latitude: 25.06666667
+          longitude: 121.66666667
+        -
+          name: "Yingge District"
+          latitude: 24.95
+          longitude: 121.33333
+        -
+          name: "Yonghe District"
+          latitude: 25.0075
+          longitude: 121.51638889
+        -
+          name: "Zhonghe District"
+          latitude: 24.99722222
+          longitude: 121.50416667
     -
       name: "Penghu"
-      native: "Penghu"
+      native: "澎湖縣"
       code: "PEN"
       iso3166_2: "TW-PEN"
       type: "county"
@@ -254,16 +944,32 @@
       longitude: 119.5664543
       cities:
         -
+          name: "Baisha Township"
+          latitude: 23.66339167
+          longitude: 119.59236111
+        -
+          name: "Cimei Township"
+          latitude: 23.21138889
+          longitude: 119.43166667
+        -
+          name: "Huxi Township"
+          latitude: 23.58333333
+          longitude: 119.66666667
+        -
           name: "Magong"
           latitude: 23.5654
           longitude: 119.58627
         -
-          name: "Penghu"
-          latitude: 23.57111
-          longitude: 119.61138
+          name: "Wangan Township"
+          latitude: 23.35805555
+          longitude: 119.49722222
+        -
+          name: "Xiyu Township"
+          latitude: 23.60861111
+          longitude: 119.51138889
     -
       name: "Pingtung"
-      native: "Pingtung"
+      native: "屏東縣"
       code: "PIF"
       iso3166_2: "TW-PIF"
       type: "county"
@@ -272,20 +978,140 @@
       longitude: 120.4915677
       cities:
         -
+          name: "Changjhih Township"
+          latitude: 22.7
+          longitude: 120.55
+        -
+          name: "Chaojhou Township"
+          latitude: 22.53333333
+          longitude: 120.55
+        -
+          name: "Checheng Township"
+          latitude: 22.08333333
+          longitude: 120.75
+        -
+          name: "Chunrih Township"
+          latitude: 22.38333333
+          longitude: 120.7
+        -
           name: "Donggang"
           latitude: 22.46515
           longitude: 120.44927
+        -
+          name: "Fangliao Township"
+          latitude: 22.4
+          longitude: 120.6
+        -
+          name: "Fangshan Township"
+          latitude: 22.25638889
+          longitude: 120.65833333
+        -
+          name: "Gaoshu Township"
+          latitude: 22.8
+          longitude: 120.58333333
         -
           name: "Hengchun"
           latitude: 22.00417
           longitude: 120.74389
         -
+          name: "Jhutian Township"
+          latitude: 22.59416667
+          longitude: 120.53416667
+        -
+          name: "Jiadong Township"
+          latitude: 22.4305
+          longitude: 120.547
+        -
+          name: "Jiuru Township"
+          latitude: 22.73333333
+          longitude: 120.48333333
+        -
+          name: "Kanding Township"
+          latitude: 22.51666667
+          longitude: 120.48333333
+        -
+          name: "Laiyi Township"
+          latitude: 22.5
+          longitude: 120.68333333
+        -
+          name: "Ligang Township"
+          latitude: 22.8
+          longitude: 120.5
+        -
+          name: "Linbian Township"
+          latitude: 22.43333333
+          longitude: 120.51666667
+        -
+          name: "Linluo Township"
+          latitude: 22.65194444
+          longitude: 120.52916667
+        -
+          name: "Liouciou Township"
+          latitude: 22.34166667
+          longitude: 120.36944444
+        -
+          name: "Majia Township"
+          latitude: 22.6783
+          longitude: 120.665
+        -
+          name: "Manjhou Township"
+          latitude: 22.05
+          longitude: 120.83333333
+        -
+          name: "Mudan Township"
+          latitude: 22.15
+          longitude: 120.8
+        -
+          name: "Nanjhou Township"
+          latitude: 22.4789
+          longitude: 120.516
+        -
+          name: "Neipu Township"
+          latitude: 22.65
+          longitude: 120.5875
+        -
           name: "Pingtung"
-          latitude: 22.49555
-          longitude: 120.61444
+          latitude: 22.67611111
+          longitude: 120.49416667
+        -
+          name: "Sandimen Township"
+          latitude: 22.71666667
+          longitude: 120.65
+        -
+          name: "Shinyuan Township"
+          latitude: 22.51666667
+          longitude: 120.45
+        -
+          name: "Shizi Township"
+          latitude: 22.201775
+          longitude: 120.705438
+        -
+          name: "Sinpi Township"
+          latitude: 22.48333333
+          longitude: 120.58333333
+        -
+          name: "Taiwu Township"
+          latitude: 22.6
+          longitude: 120.68333333
+        -
+          name: "Wandan Township"
+          latitude: 22.58333333
+          longitude: 120.46666667
+        -
+          name: "Wanluan Township"
+          latitude: 22.58333333
+          longitude: 120.58333333
+        -
+          name: "Wutai Township"
+          latitude: 22.76666667
+          longitude: 120.8
+        -
+          name: "Yenpu Township"
+          latitude: 22.73333333
+          longitude: 120.56666667
     -
       name: "Taichung"
-      native: "Taichung"
+      native: "臺中市"
       code: "TXG"
       iso3166_2: "TW-TXG"
       type: "special municipality"
@@ -294,12 +1120,128 @@
       longitude: 120.6478282
       cities:
         -
+          name: "Beitun District"
+          latitude: 24.18042778
+          longitude: 120.74661389
+        -
+          name: "Central District"
+          latitude: 24.142
+          longitude: 120.68
+        -
+          name: "Da'an District"
+          latitude: 24.3652
+          longitude: 120.59
+        -
+          name: "Dadu District"
+          latitude: 24.15366
+          longitude: 120.54096
+        -
+          name: "Dajia District"
+          latitude: 24.3471
+          longitude: 120.623
+        -
+          name: "Dali District"
+          latitude: 24.09166667
+          longitude: 120.69166667
+        -
+          name: "Daya District"
+          latitude: 24.21666667
+          longitude: 120.65
+        -
+          name: "Dongshi District"
+          latitude: 24.25869444
+          longitude: 120.82816667
+        -
+          name: "East District"
+          latitude: 24.1373
+          longitude: 120.697
+        -
+          name: "Fengyuan District"
+          latitude: 24.25
+          longitude: 120.71666667
+        -
+          name: "Heping District"
+          latitude: 24.26666667
+          longitude: 121.15
+        -
+          name: "Houli District"
+          latitude: 24.31667
+          longitude: 120.7
+        -
+          name: "Longjing District"
+          latitude: 24.21
+          longitude: 120.518
+        -
+          name: "Nantun District"
+          latitude: 24.1416
+          longitude: 120.638
+        -
+          name: "North District"
+          latitude: 24.1576
+          longitude: 120.681
+        -
+          name: "Qingshui District"
+          latitude: 24.27361
+          longitude: 120.58
+        -
+          name: "Shalu District"
+          latitude: 24.23722
+          longitude: 120.56028
+        -
+          name: "Shengang District"
+          latitude: 24.259
+          longitude: 120.663
+        -
+          name: "Shigang District"
+          latitude: 24.2662
+          longitude: 120.785
+        -
+          name: "South District"
+          latitude: 24.1216
+          longitude: 120.665
+        -
           name: "Taichung"
           latitude: 24.1469
           longitude: 120.6839
+        -
+          name: "Taiping District"
+          latitude: 24.11667
+          longitude: 120.76667
+        -
+          name: "Tanzi District"
+          latitude: 24.21611
+          longitude: 120.70611
+        -
+          name: "Waipu District"
+          latitude: 24.3299
+          longitude: 120.654
+        -
+          name: "West District"
+          latitude: 24.1445
+          longitude: 120.665
+        -
+          name: "Wufeng District"
+          latitude: 24.06666667
+          longitude: 120.7
+        -
+          name: "Wuqi District"
+          latitude: 24.2576
+          longitude: 120.529
+        -
+          name: "Wuri District"
+          latitude: 24.0887
+          longitude: 120.632
+        -
+          name: "Xinshe District"
+          latitude: 24.2643
+          longitude: 120.8
+        -
+          name: "Xitun District"
+          latitude: 24.1829
+          longitude: 120.626
     -
       name: "Tainan"
-      native: "Tainan"
+      native: "臺南市"
       code: "TNN"
       iso3166_2: "TW-TNN"
       type: "special municipality"
@@ -308,16 +1250,160 @@
       longitude: 120.184982
       cities:
         -
+          name: "Anding District"
+          latitude: 23.09555556
+          longitude: 120.22222222
+        -
+          name: "Annan District"
+          latitude: 23.04730278
+          longitude: 120.18468055
+        -
+          name: "Anping District"
+          latitude: 22.99347778
+          longitude: 120.16485278
+        -
+          name: "Baihe District"
+          latitude: 23.36666667
+          longitude: 120.45
+        -
+          name: "Beimen District"
+          latitude: 23.28333333
+          longitude: 120.13333333
+        -
+          name: "Cigu District"
+          latitude: 23.13333333
+          longitude: 120.11666667
+        -
+          name: "Danei District"
+          latitude: 23.15
+          longitude: 120.38333333
+        -
+          name: "Dongshan District"
+          latitude: 23.2852
+          longitude: 120.433
+        -
+          name: "Eastern District"
+          latitude: 22.9857
+          longitude: 120.226
+        -
+          name: "Guanmiao District"
+          latitude: 22.95966
+          longitude: 120.32776
+        -
+          name: "Guantian District"
+          latitude: 23.2
+          longitude: 120.33333333
+        -
+          name: "Gueiren District"
+          latitude: 22.96666667
+          longitude: 120.28333333
+        -
+          name: "Houbi District"
+          latitude: 23.3627
+          longitude: 120.349
+        -
+          name: "Jiali District"
+          latitude: 23.17
+          longitude: 120.178
+        -
+          name: "Jiangjyun District"
+          latitude: 23.2
+          longitude: 120.11666667
+        -
+          name: "Lioujia District"
+          latitude: 23.224
+          longitude: 120.377
+        -
+          name: "Liouying District"
+          latitude: 23.28333333
+          longitude: 120.35
+        -
+          name: "Longci District"
+          latitude: 22.96666667
+          longitude: 120.38333333
+        -
+          name: "Madou District"
+          latitude: 23.18333333
+          longitude: 120.24833333
+        -
+          name: "Nanhua District"
+          latitude: 23.11666667
+          longitude: 120.55
+        -
+          name: "Nansi District"
+          latitude: 23.18333333
+          longitude: 120.51666667
+        -
+          name: "North District"
+          latitude: 23.0109
+          longitude: 120.207
+        -
+          name: "Rende District"
+          latitude: 22.95
+          longitude: 120.23333333
+        -
+          name: "Shanhua District"
+          latitude: 23.15
+          longitude: 120.28333333
+        -
+          name: "Shanshang District"
+          latitude: 23.1
+          longitude: 120.36666667
+        -
+          name: "Sigang District"
+          latitude: 23.13333333
+          longitude: 120.2
+        -
+          name: "Sinhua District"
+          latitude: 23.03833333
+          longitude: 120.31083333
+        -
+          name: "Sinshih District"
+          latitude: 23.08333333
+          longitude: 120.26666667
+        -
+          name: "Sinying District"
+          latitude: 23.3
+          longitude: 120.28333333
+        -
+          name: "South District"
+          latitude: 22.9616
+          longitude: 120.191
+        -
+          name: "Syuejia District"
+          latitude: 23.25
+          longitude: 120.18333333
+        -
           name: "Tainan"
           latitude: 22.99083
           longitude: 120.21333
         -
+          name: "West Central District"
+          latitude: 22.9965
+          longitude: 120.194
+        -
+          name: "Xiaying District"
+          latitude: 23.22905555
+          longitude: 120.26455556
+        -
+          name: "Yanshuei District"
+          latitude: 23.3
+          longitude: 120.23305556
+        -
+          name: "Yongkang District"
+          latitude: 23.03333333
+          longitude: 120.25
+        -
           name: "Yujing"
           latitude: 23.12493
           longitude: 120.46138
+        -
+          name: "Zuojhen District"
+          latitude: 23.03333
+          longitude: 120.4
     -
       name: "Taipei"
-      native: "Taipei"
+      native: "臺北市"
       code: "TPE"
       iso3166_2: "TW-TPE"
       type: "special municipality"
@@ -326,20 +1412,60 @@
       longitude: 121.5654177
       cities:
         -
-          name: "Banqiao"
-          latitude: 25.01427
-          longitude: 121.46719
+          name: "Beitou District"
+          latitude: 25.1167
+          longitude: 121.5
         -
-          name: "Jiufen"
-          latitude: 25.10957
-          longitude: 121.84424
+          name: "Da'an District"
+          latitude: 25.02638889
+          longitude: 121.53444444
+        -
+          name: "Datong District"
+          latitude: 25.05972222
+          longitude: 121.51416667
+        -
+          name: "Nangang District"
+          latitude: 25.05331389
+          longitude: 121.60740833
+        -
+          name: "Neihu District"
+          latitude: 25.08333
+          longitude: 121.58333
+        -
+          name: "Shilin District"
+          latitude: 25.0833
+          longitude: 121.517
+        -
+          name: "Songshan District"
+          latitude: 25.0592
+          longitude: 121.559
         -
           name: "Taipei"
           latitude: 25.04776
           longitude: 121.53185
+        -
+          name: "Wanhua District"
+          latitude: 25.0333
+          longitude: 121.483
+        -
+          name: "Wenshan District"
+          latitude: 24.98972222
+          longitude: 121.57222222
+        -
+          name: "Xinyi District"
+          latitude: 25.0287521
+          longitude: 121.5548064
+        -
+          name: "Zhongshan District"
+          latitude: 25.06888889
+          longitude: 121.53305556
+        -
+          name: "Zhongzheng District"
+          latitude: 25.03166667
+          longitude: 121.51638889
     -
       name: "Taitung"
-      native: "Taitung"
+      native: "臺東縣"
       code: "TTT"
       iso3166_2: "TW-TTT"
       type: "county"
@@ -348,12 +1474,72 @@
       longitude: 121.1456538
       cities:
         -
+          name: "Beinan Township"
+          latitude: 22.78333333
+          longitude: 121.11666667
+        -
+          name: "Changbin Township"
+          latitude: 23.31666667
+          longitude: 121.45
+        -
+          name: "Chenggong Township"
+          latitude: 23.11666667
+          longitude: 121.35
+        -
+          name: "Chihshang Township"
+          latitude: 23.1
+          longitude: 121.21666667
+        -
+          name: "Daren Township"
+          latitude: 22.36666667
+          longitude: 120.81666667
+        -
+          name: "Dawu Township"
+          latitude: 22.36666667
+          longitude: 120.9
+        -
+          name: "Donghe Township"
+          latitude: 22.9748
+          longitude: 121.2983
+        -
+          name: "Guanshan Township"
+          latitude: 23.01805556
+          longitude: 121.19388889
+        -
+          name: "Haiduan Township"
+          latitude: 23.13333333
+          longitude: 121.03333333
+        -
+          name: "Jinfeng Township"
+          latitude: 22.6
+          longitude: 120.96666667
+        -
+          name: "Lanyu Township"
+          latitude: 22.04638889
+          longitude: 121.53833333
+        -
+          name: "Luye Township"
+          latitude: 22.9525
+          longitude: 121.163
+        -
+          name: "Lyudao Township"
+          latitude: 22.66666667
+          longitude: 121.48333333
+        -
+          name: "Taimali Township"
+          latitude: 22.58333333
+          longitude: 120.98333333
+        -
           name: "Taitung"
-          latitude: 22.88361
-          longitude: 121.04833
+          latitude: 22.75833333
+          longitude: 121.14444444
+        -
+          name: "Yanping Township"
+          latitude: 22.9
+          longitude: 120.98333333
     -
       name: "Taoyuan"
-      native: "Taoyuan"
+      native: "桃園市"
       code: "TAO"
       iso3166_2: "TW-TAO"
       type: "special municipality"
@@ -362,16 +1548,60 @@
       longitude: 121.3009798
       cities:
         -
+          name: "Bade District"
+          latitude: 24.95761944
+          longitude: 121.29878333
+        -
           name: "Daxi"
           latitude: 24.88373
           longitude: 121.29043
         -
+          name: "Dayuan District"
+          latitude: 25.06666667
+          longitude: 121.2
+        -
+          name: "Fuxing District"
+          latitude: 24.715
+          longitude: 121.355
+        -
+          name: "Guanyin District"
+          latitude: 25.03333333
+          longitude: 121.1
+        -
+          name: "Guishan District"
+          latitude: 25.03333333
+          longitude: 121.35
+        -
+          name: "Longtan District"
+          latitude: 24.84444444
+          longitude: 121.20527778
+        -
+          name: "Luzhu District"
+          latitude: 25.06666667
+          longitude: 121.28333333
+        -
+          name: "Pingzhen District"
+          latitude: 24.94388889
+          longitude: 121.21611111
+        -
           name: "Taoyuan"
           latitude: 24.895
           longitude: 121.24611
+        -
+          name: "Xinwu District"
+          latitude: 24.98333333
+          longitude: 121.06666667
+        -
+          name: "Yangmei District"
+          latitude: 24.91666667
+          longitude: 121.11666667
+        -
+          name: "Zhongli District"
+          latitude: 24.95694444
+          longitude: 121.22361111
     -
       name: "Yilan"
-      native: "Yilan"
+      native: "宜蘭縣"
       code: "ILA"
       iso3166_2: "TW-ILA"
       type: "county"
@@ -380,12 +1610,56 @@
       longitude: 121.7631149
       cities:
         -
+          name: "Datong Township"
+          latitude: 24.67716667
+          longitude: 121.60902778
+        -
+          name: "Dongshan Township"
+          latitude: 24.65
+          longitude: 121.76
+        -
+          name: "Jiaoxi Township"
+          latitude: 24.81666667
+          longitude: 121.73333333
+        -
+          name: "Luodong Township"
+          latitude: 24.67668333
+          longitude: 121.766925
+        -
+          name: "Nan'ao Township"
+          latitude: 24.46666667
+          longitude: 121.8
+        -
+          name: "Sanxing Township"
+          latitude: 24.6659634
+          longitude: 121.6532292
+        -
+          name: "Su'ao Township"
+          latitude: 24.59166667
+          longitude: 121.85333333
+        -
+          name: "Toucheng Township"
+          latitude: 24.9
+          longitude: 121.85
+        -
+          name: "Wujie Township"
+          latitude: 24.7
+          longitude: 121.78333333
+        -
           name: "Yilan"
-          latitude: 24.5425
-          longitude: 121.63361
+          latitude: 24.75
+          longitude: 121.75
+        -
+          name: "Yuanshan Township"
+          latitude: 24.75
+          longitude: 121.68333333
+        -
+          name: "Zhuangwei Township"
+          latitude: 24.7702
+          longitude: 121.802
     -
       name: "Yunlin"
-      native: "Yunlin"
+      native: "雲林縣"
       code: "YUN"
       iso3166_2: "TW-YUN"
       type: "county"
@@ -394,10 +1668,82 @@
       longitude: 120.5245511
       cities:
         -
+          name: "Baojhong Township"
+          latitude: 23.71666667
+          longitude: 120.3
+        -
+          name: "Beigang Township"
+          latitude: 23.5701
+          longitude: 120.30162
+        -
+          name: "Cihtong Township"
+          latitude: 23.76667
+          longitude: 120.53333
+        -
+          name: "Dongshih Township"
+          latitude: 23.7
+          longitude: 120.25
+        -
           name: "Douliu"
           latitude: 23.70944
           longitude: 120.54333
         -
-          name: "Yunlin"
-          latitude: 23.70701
-          longitude: 120.38481
+          name: "Dounan Township"
+          latitude: 23.68333333
+          longitude: 120.48333333
+        -
+          name: "Erlun Township"
+          latitude: 23.78333
+          longitude: 120.4
+        -
+          name: "Gukeng Township"
+          latitude: 23.65
+          longitude: 120.56666667
+        -
+          name: "Huwei Township"
+          latitude: 23.72
+          longitude: 120.435
+        -
+          name: "Kouhu Township"
+          latitude: 23.5763
+          longitude: 120.173
+        -
+          name: "Linnei Township"
+          latitude: 23.75
+          longitude: 120.61667
+        -
+          name: "Lunbei Township"
+          latitude: 23.78333
+          longitude: 120.33333
+        -
+          name: "Mailiao Township"
+          latitude: 23.78333
+          longitude: 120.25
+        -
+          name: "Shueilin Township"
+          latitude: 23.5662
+          longitude: 120.234
+        -
+          name: "Sihhu Township"
+          latitude: 23.65
+          longitude: 120.2
+        -
+          name: "Siluo Township"
+          latitude: 23.78333
+          longitude: 120.45
+        -
+          name: "Taihsi Township"
+          latitude: 23.71667
+          longitude: 120.2
+        -
+          name: "Tapi Township"
+          latitude: 23.6494
+          longitude: 120.425
+        -
+          name: "Tuku Township"
+          latitude: 23.7
+          longitude: 120.35
+        -
+          name: "Yuanchang Township"
+          latitude: 23.642
+          longitude: 120.323

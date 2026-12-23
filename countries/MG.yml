@@ -45,10 +45,6 @@
           latitude: -18.81667
           longitude: 49.06667
         -
-          name: "Andovoranto"
-          latitude: -18.95443
-          longitude: 49.1094
-        -
           name: "Mahanoro"
           latitude: -19.9
           longitude: 48.8
@@ -61,17 +57,9 @@
           latitude: -20.05
           longitude: 48.11667
         -
-          name: "Toamasina"
-          latitude: -18.1492
-          longitude: 49.40234
-        -
           name: "Toamasina I"
           latitude: -18.13863
           longitude: 49.39203
-        -
-          name: "Toamasina II"
-          latitude: -17.94053
-          longitude: 49.14608
         -
           name: "Vohibinany"
           latitude: -17.35
@@ -108,7 +96,18 @@
       latitude: -18.1553985
       longitude: 49.4098352
       cities:
-        []
+        -
+          name: "Andovoranto"
+          latitude: -18.95443
+          longitude: 49.1094
+        -
+          name: "Toamasina"
+          latitude: -18.1492
+          longitude: 49.40234
+        -
+          name: "Toamasina II"
+          latitude: -17.94053
+          longitude: 49.14608
     -
       name: "Toliara"
       native: "Toliara"

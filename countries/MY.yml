@@ -38,6 +38,10 @@
           latitude: 1.8548
           longitude: 102.9325
         -
+          name: "Bukit Gambir"
+          latitude: 2.211
+          longitude: 102.6546
+        -
           name: "Buloh Kasap"
           latitude: 2.5536
           longitude: 102.764
@@ -118,9 +122,21 @@
           latitude: 2.0442
           longitude: 102.5689
         -
+          name: "Pagoh"
+          latitude: 2.1495
+          longitude: 102.7704
+        -
           name: "Parit Raja"
           latitude: 1.8681
           longitude: 103.1124
+        -
+          name: "Parit Sulung"
+          latitude: 1.976
+          longitude: 102.8835
+        -
+          name: "Pasir Gudang"
+          latitude: 1.462
+          longitude: 103.9053
         -
           name: "Pekan Nenas"
           latitude: 1.51
@@ -176,6 +192,10 @@
           latitude: 5.72743
           longitude: 100.50876
         -
+          name: "Changloon"
+          latitude: 6.43422
+          longitude: 100.43133
+        -
           name: "Gurun"
           latitude: 5.81717
           longitude: 100.47381
@@ -212,13 +232,25 @@
           latitude: 6.35608
           longitude: 99.78375
         -
+          name: "Lunas"
+          latitude: 5.43058
+          longitude: 100.53012
+        -
           name: "Padang Mat Sirat"
           latitude: 6.35423
           longitude: 99.73404
         -
+          name: "Pantai Cenang"
+          latitude: 6.29369
+          longitude: 99.72786
+        -
           name: "Sungai Petani"
           latitude: 5.647
           longitude: 100.48772
+        -
+          name: "Tokai"
+          latitude: 6.02867
+          longitude: 100.40691
     -
       name: "Kelantan"
       native: "Kelantan"
@@ -257,6 +289,10 @@
           name: "Tumpat"
           latitude: 6.19775
           longitude: 102.17098
+        -
+          name: "Wakaf Baharu"
+          latitude: 6.11667
+          longitude: 102.2
     -
       name: "Kuala Lumpur"
       native: "Kuala Lumpur"
@@ -311,6 +347,10 @@
           name: "Bukit Rambai"
           latitude: 2.2594
           longitude: 102.1838
+        -
+          name: "Durian Tunggal"
+          latitude: 2.3125
+          longitude: 102.2805
         -
           name: "Kampong Masjid Tanah"
           latitude: 2.35
@@ -374,6 +414,10 @@
           latitude: 2.53718
           longitude: 101.80571
         -
+          name: "Rompin"
+          latitude: 2.7083
+          longitude: 102.5047
+        -
           name: "Seremban"
           latitude: 2.7297
           longitude: 101.9381
@@ -416,7 +460,7 @@
           latitude: 3.8077
           longitude: 103.326
         -
-          name: "Mentekab"
+          name: "Mentakab"
           latitude: 3.4854
           longitude: 102.3484
         -
@@ -462,6 +506,10 @@
           latitude: 5.41123
           longitude: 100.33543
         -
+          name: "Jawi"
+          latitude: 5.21525
+          longitude: 100.49211
+        -
           name: "Juru"
           latitude: 5.31201
           longitude: 100.44229
@@ -505,6 +553,10 @@
           name: "Telaga Batu"
           latitude: 5.46667
           longitude: 100.23333
+        -
+          name: "Val Dor"
+          latitude: 5.25198
+          longitude: 100.49046
     -
       name: "Perak"
       native: "Perak"
@@ -528,6 +580,10 @@
           latitude: 4.11667
           longitude: 101.28333
         -
+          name: "Hutan Melintang"
+          latitude: 3.8766
+          longitude: 100.9328
+        -
           name: "Ipoh"
           latitude: 4.5841
           longitude: 101.0829
@@ -536,9 +592,9 @@
           latitude: 4.3
           longitude: 101.15
         -
-          name: "Kampong Dungun"
-          latitude: 3.21667
-          longitude: 101.31667
+          name: "Kamunting"
+          latitude: 4.88333
+          longitude: 100.73333
         -
           name: "Kuala Kangsar"
           latitude: 4.76667
@@ -548,13 +604,25 @@
           latitude: 4.2323
           longitude: 100.6298
         -
+          name: "Padang Rengas"
+          latitude: 4.76667
+          longitude: 100.85
+        -
           name: "Pantai Remis"
           latitude: 4.4557
           longitude: 100.6288
         -
+          name: "Parit"
+          latitude: 4.48333
+          longitude: 100.91667
+        -
           name: "Parit Buntar"
           latitude: 5.12671
           longitude: 100.49316
+        -
+          name: "Seri Manjung"
+          latitude: 4.1987
+          longitude: 100.67
         -
           name: "Simpang Empat"
           latitude: 4.95
@@ -589,10 +657,6 @@
           name: "Kuala Perlis"
           latitude: 6.4
           longitude: 100.13333
-        -
-          name: "Pantai Cenang"
-          latitude: 6.29369
-          longitude: 99.72786
     -
       name: "Putrajaya"
       native: "Putrajaya"
@@ -646,6 +710,10 @@
           latitude: 5.9749
           longitude: 116.0724
         -
+          name: "Kuala Penyu"
+          latitude: 5.5714
+          longitude: 115.5984
+        -
           name: "Kudat"
           latitude: 6.88732
           longitude: 116.82364
@@ -692,6 +760,10 @@
       longitude: 112.9547283
       cities:
         -
+          name: "Betong"
+          latitude: 1.4
+          longitude: 111.51667
+        -
           name: "Bintulu"
           latitude: 3.16667
           longitude: 113.03333
@@ -699,6 +771,18 @@
           name: "Data Kakus"
           latitude: 2.65465
           longitude: 113.62249
+        -
+          name: "Engkilili"
+          latitude: 1.13864
+          longitude: 111.66665
+        -
+          name: "Julau"
+          latitude: 2.01667
+          longitude: 111.91667
+        -
+          name: "Kanowit"
+          latitude: 2.1
+          longitude: 112.15
         -
           name: "Kapit"
           latitude: 1.99546
@@ -724,6 +808,10 @@
           latitude: 2.65671
           longitude: 114.73675
         -
+          name: "Lundu"
+          latitude: 1.67439
+          longitude: 109.85171
+        -
           name: "Marudi"
           latitude: 4.18333
           longitude: 114.31667
@@ -736,6 +824,14 @@
           latitude: 2.89435
           longitude: 112.09145
         -
+          name: "Pakan"
+          latitude: 1.88333
+          longitude: 111.68333
+        -
+          name: "Saratok"
+          latitude: 1.73333
+          longitude: 111.33333
+        -
           name: "Sarikei"
           latitude: 2.11667
           longitude: 111.51667
@@ -747,6 +843,10 @@
           name: "Simanggang"
           latitude: 1.24722
           longitude: 111.45278
+        -
+          name: "Tatau"
+          latitude: 2.88333
+          longitude: 112.85
     -
       name: "Selangor"
       native: "Selangor"
@@ -767,8 +867,8 @@
           longitude: 101.76667
         -
           name: "Assam Jawa"
-          latitude: 3.05
-          longitude: 101.65
+          latitude: 3.2998207
+          longitude: 101.2766609
         -
           name: "Bagan Pulau Ketam"
           latitude: 3.01667
@@ -807,8 +907,8 @@
           longitude: 101.684038
         -
           name: "Beranang"
-          latitude: 2.984
-          longitude: 101.819
+          latitude: 2.88333333
+          longitude: 101.86666667
         -
           name: "Bestari Jaya"
           latitude: 3.377953
@@ -819,12 +919,16 @@
           longitude: 101.93
         -
           name: "Bukit Rotan"
-          latitude: 3.45
-          longitude: 101.25
+          latitude: 3.3
+          longitude: 101.31666667
         -
           name: "Cyberjaya"
           latitude: 2.92
           longitude: 101.65
+        -
+          name: "Elmina"
+          latitude: 3.18523
+          longitude: 101.52461
         -
           name: "Gombak"
           latitude: 3.27425
@@ -845,6 +949,10 @@
           name: "Kampong Baharu Balakong"
           latitude: 3.03333
           longitude: 101.75
+        -
+          name: "Kampong Dungun"
+          latitude: 3.21667
+          longitude: 101.31667
         -
           name: "Kampung Baru Subang"
           latitude: 3.15
@@ -875,8 +983,8 @@
           longitude: 101.25
         -
           name: "Kuala Sungai Buloh"
-          latitude: 3.22
-          longitude: 101.57
+          latitude: 3.2699073
+          longitude: 101.2898621
         -
           name: "Kuang"
           latitude: 3.2594
@@ -887,8 +995,8 @@
           longitude: 101.519
         -
           name: "Lagong"
-          latitude: 3.15
-          longitude: 101.4
+          latitude: 3.2620644
+          longitude: 101.6358505
         -
           name: "Meru"
           latitude: 3.08
@@ -899,8 +1007,8 @@
           longitude: 101.62
         -
           name: "Padang Jawa"
-          latitude: 3.03
-          longitude: 101.58
+          latitude: 3.05
+          longitude: 101.48333333
         -
           name: "Pandamaran"
           latitude: 3.01
@@ -983,16 +1091,16 @@
           longitude: 100.9867
         -
           name: "Sungai Buaya"
-          latitude: 3.36
-          longitude: 101.62
+          latitude: 3.3745734
+          longitude: 101.5293861
         -
           name: "Sungai Burong"
-          latitude: 3.45
-          longitude: 101.23
+          latitude: 3.4611392
+          longitude: 101.1187376
         -
           name: "Sungai Choh"
-          latitude: 3.25
-          longitude: 101.65
+          latitude: 3.344267
+          longitude: 101.588006
         -
           name: "Sungai Pelek"
           latitude: 2.65
@@ -1007,8 +1115,8 @@
           longitude: 101.2
         -
           name: "Sungai Tengi"
-          latitude: 3.28
-          longitude: 101.47
+          latitude: 3.6523633
+          longitude: 101.3970768
         -
           name: "Taman Melawati"
           latitude: 3.27
@@ -1023,12 +1131,12 @@
           longitude: 101.5629
         -
           name: "Teluk Datok"
-          latitude: 3
-          longitude: 101.39
+          latitude: 2.81850278
+          longitude: 101.526225
         -
           name: "Ulu Yam"
-          latitude: 3.4
-          longitude: 101.55
+          latitude: 3.45
+          longitude: 101.63333333
     -
       name: "Terengganu"
       native: "Terengganu"

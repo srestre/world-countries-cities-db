@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS cities (
 );
 
 INSERT INTO countries (id, name, name_es, iso2, iso3, region, region_es, subregion, subregion_es, capital, currency, latitude, longitude, emoji) VALUES
-(36, 'Burundi', 'Burundi', 'BI', 'BDI', 'Africa', 'África', 'Eastern Africa', 'África Oriental', 'Bujumbura', 'BIF', -3.5, 30, '🇧🇮');
+(36, 'Burundi', 'Burundi', 'BI', 'BDI', 'Africa', 'África', 'Eastern Africa', 'África Oriental', 'Gitega', 'BIF', -3.5, 30, '🇧🇮');
 
 INSERT INTO states (id, name, native, country_id, country_code, state_code, type, type_es, latitude, longitude) VALUES
 (3196, 'Bubanza', 'Bubanza', 36, 'BI', 'BB', 'province', 'provincia', -3.1112787, 29.3828358),

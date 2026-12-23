@@ -21,7 +21,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 (1209, 'Guanacaste', 'Guanacaste', 53, 'CR', 'G', 'province', 'provincia', 10.3788441, -85.4338287),
 (1212, 'Heredia', 'Heredia', 53, 'CR', 'H', 'province', 'provincia', 10.3767813, -84.0139721),
 (1213, 'Limón', 'Limón', 53, 'CR', 'L', 'province', 'provincia', 9.9896398, -83.0332417),
-(1210, 'Puntarenas', 'Puntarenas', 53, 'CR', 'P', 'province', 'provincia', 9.0953279, -84.2003038),
+(1210, 'Puntarenas', 'Puntarenas', 53, 'CR', 'P', 'province', 'provincia', 9.97794, -84.83068),
 (1214, 'San José', 'San José', 53, 'CR', 'SJ', 'province', 'provincia', 9.9325427, -84.0795782);
 
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
@@ -51,8 +51,8 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (21766, 'San Rafael', 1215, 53, 10.06403, -84.47281),
 (21770, 'San Ramón', 1215, 53, 10.08718, -84.47044),
 (21777, 'Santiago', 1215, 53, 10.02275, -84.4442),
+(21796, 'Sarchí', 1215, 53, 10.18721, -84.3029),
 (21795, 'Upala', 1215, 53, 10.85, -85.16667),
-(21796, 'Valverde Vega', 1215, 53, 10.18721, -84.3029),
 (21798, 'Zarcero', 1215, 53, 10.2, -84.4),
 (21645, 'Alvarado', 1211, 53, 9.93333, -83.8),
 (21659, 'Cartago', 1211, 53, 9.86444, -83.91944),

@@ -38,6 +38,10 @@ countries:
             latitude: 22.80517
             longitude: -82.58392
           -
+            name: "Alquízar"
+            latitude: 22.80666667
+            longitude: -82.58277778
+          -
             name: "Artemisa"
             latitude: 22.81667
             longitude: -82.75944
@@ -54,6 +58,14 @@ countries:
             latitude: 22.97944
             longitude: -82.92214
           -
+            name: "Caimito"
+            latitude: 22.9575
+            longitude: -82.59638889
+          -
+            name: "Candelaria"
+            latitude: 22.74388889
+            longitude: -82.95805556
+          -
             name: "Candelaria"
             latitude: 22.74057
             longitude: -82.95912
@@ -65,6 +77,10 @@ countries:
             name: "Güira de Melena"
             latitude: 22.79613
             longitude: -82.50667
+          -
+            name: "Güira de Melena"
+            latitude: 22.80194444
+            longitude: -82.50472222
           -
             name: "Mariel"
             latitude: 22.98931
@@ -116,6 +132,10 @@ countries:
             latitude: 21.38083
             longitude: -77.91694
           -
+            name: "Carlos Manuel de Céspedes"
+            latitude: 21.57666667
+            longitude: -78.2775
+          -
             name: "El Caney"
             latitude: 21.3
             longitude: -78.48333
@@ -124,6 +144,10 @@ countries:
             latitude: 21.85139
             longitude: -78.11725
           -
+            name: "Esmeralda"
+            latitude: 21.85611111
+            longitude: -78.11138889
+          -
             name: "Florida"
             latitude: 21.52536
             longitude: -78.22579
@@ -131,6 +155,10 @@ countries:
             name: "Guáimaro"
             latitude: 21.05222
             longitude: -77.3499
+          -
+            name: "Guáimaro"
+            latitude: 21.05888889
+            longitude: -77.34777778
           -
             name: "Jimaguayú"
             latitude: 21.24224
@@ -148,6 +176,10 @@ countries:
             latitude: 21.55
             longitude: -77.26667
           -
+            name: "Najasa"
+            latitude: 21.08361111
+            longitude: -77.74722222
+          -
             name: "Nuevitas"
             latitude: 21.54585
             longitude: -77.26504
@@ -156,9 +188,17 @@ countries:
             latitude: 20.71633
             longitude: -77.99816
           -
+            name: "Santa Cruz del Sur"
+            latitude: 20.71176111
+            longitude: -77.9986
+          -
             name: "Sibanicú"
             latitude: 21.23631
             longitude: -77.52561
+          -
+            name: "Sierra de Cubitas"
+            latitude: 21.73305556
+            longitude: -77.77055556
           -
             name: "Vertientes"
             latitude: 21.25817
@@ -178,6 +218,10 @@ countries:
             latitude: 21.68216
             longitude: -78.62567
           -
+            name: "Bolivia"
+            latitude: 22.075
+            longitude: -78.35027778
+          -
             name: "Chambas"
             latitude: 22.19534
             longitude: -78.9123
@@ -193,6 +237,14 @@ countries:
             name: "Florencia"
             latitude: 22.1461
             longitude: -78.97328
+          -
+            name: "Gaspar"
+            latitude: 21.73956
+            longitude: -78.54449
+          -
+            name: "Majagua"
+            latitude: 21.92444444
+            longitude: -78.99055556
           -
             name: "Morón"
             latitude: 22.10774
@@ -232,6 +284,10 @@ countries:
             latitude: 22.3852
             longitude: -80.84792
           -
+            name: "Aguada de Pasajeros"
+            latitude: 22.38472222
+            longitude: -80.84611111
+          -
             name: "Cienfuegos"
             latitude: 22.14957
             longitude: -80.44662
@@ -239,6 +295,10 @@ countries:
             name: "Cruces"
             latitude: 22.34203
             longitude: -80.27021
+          -
+            name: "Cruces"
+            latitude: 22.34194444
+            longitude: -80.27611111
           -
             name: "Cumanayagua"
             latitude: 22.15247
@@ -263,6 +323,10 @@ countries:
             name: "Rodas"
             latitude: 22.34184
             longitude: -80.55596
+          -
+            name: "Rodas"
+            latitude: 22.34277778
+            longitude: -80.55527778
       -
         name: "Granma"
         native: "Granma"
@@ -281,6 +345,14 @@ countries:
             name: "Bayamo"
             latitude: 20.37417
             longitude: -76.64361
+          -
+            name: "Buey Arriba"
+            latitude: 20.17361111
+            longitude: -76.74944444
+          -
+            name: "Campechuela"
+            latitude: 20.23333333
+            longitude: -77.27916667
           -
             name: "Campechuela"
             latitude: 20.23329
@@ -322,6 +394,10 @@ countries:
             latitude: 20.04698
             longitude: -77.58089
           -
+            name: "Pilón"
+            latitude: 19.90553
+            longitude: -77.32152
+          -
             name: "Río Cauto"
             latitude: 20.55971
             longitude: -76.91673
@@ -329,6 +405,10 @@ countries:
             name: "Yara"
             latitude: 20.27465
             longitude: -76.95132
+          -
+            name: "Yara"
+            latitude: 20.27666667
+            longitude: -76.94694444
       -
         name: "Guantánamo"
         native: "Guantánamo"
@@ -343,6 +423,18 @@ countries:
             name: "Baracoa"
             latitude: 20.34711
             longitude: -74.49624
+          -
+            name: "Baracoa"
+            latitude: 20.34443889
+            longitude: -74.49556111
+          -
+            name: "Caimanera"
+            latitude: 19.99076944
+            longitude: -75.15196111
+          -
+            name: "El Salvador"
+            latitude: 20.20944444
+            longitude: -75.22305556
           -
             name: "Guantánamo"
             latitude: 20.14444
@@ -363,6 +455,10 @@ countries:
             name: "San Antonio del Sur"
             latitude: 20.05564
             longitude: -74.8075
+          -
+            name: "Yateras"
+            latitude: 20.35
+            longitude: -74.92444444
       -
         name: "Havana"
         native: "la Habana"
@@ -394,6 +490,14 @@ countries:
             latitude: 23.10861
             longitude: -82.37778
           -
+            name: "Cojímar"
+            latitude: 23.16481
+            longitude: -82.30116
+          -
+            name: "Cotorro"
+            latitude: 23.02611111
+            longitude: -82.2475
+          -
             name: "Diez de Octubre"
             latitude: 23.0881
             longitude: -82.3597
@@ -413,6 +517,22 @@ countries:
             name: "La Habana Vieja"
             latitude: 23.13028
             longitude: -82.35306
+          -
+            name: "La Lisa"
+            latitude: 23.02472222
+            longitude: -82.46305556
+          -
+            name: "Marianao"
+            latitude: 23.083333
+            longitude: -82.433333
+          -
+            name: "Playa"
+            latitude: 23.094167
+            longitude: -82.448889
+          -
+            name: "Plaza de la Revolución"
+            latitude: 23.12444444
+            longitude: -82.38611111
           -
             name: "Regla"
             latitude: 23.125
@@ -436,6 +556,14 @@ countries:
         longitude: -75.7891978
         cities:
           -
+            name: "Antilla"
+            latitude: 20.82752481
+            longitude: -75.73996329
+          -
+            name: "Báguanos"
+            latitude: 20.75214155
+            longitude: -76.02615771
+          -
             name: "Banes"
             latitude: 20.96116
             longitude: -75.722
@@ -447,6 +575,10 @@ countries:
             name: "Cueto"
             latitude: 20.64855
             longitude: -75.92967
+          -
+            name: "Frank País"
+            latitude: 20.66472222
+            longitude: -75.28138889
           -
             name: "Gibara"
             latitude: 21.10988
@@ -460,6 +592,10 @@ countries:
             latitude: 20.96917
             longitude: -76.29944
           -
+            name: "Mayarí"
+            latitude: 20.65520918
+            longitude: -75.67637268
+          -
             name: "Moa"
             latitude: 20.65776
             longitude: -74.95075
@@ -471,6 +607,10 @@ countries:
             name: "Municipio de Holguín"
             latitude: 20.91192
             longitude: -76.27057
+          -
+            name: "Rafael Freyre"
+            latitude: 21.03126319
+            longitude: -75.99067826
           -
             name: "Sagua de Tánamo"
             latitude: 20.58269
@@ -524,6 +664,10 @@ countries:
             latitude: 20.96167
             longitude: -76.95111
           -
+            name: "Majibacoa"
+            latitude: 20.91722222
+            longitude: -76.87638889
+          -
             name: "Manatí"
             latitude: 21.3107
             longitude: -76.93403
@@ -531,6 +675,10 @@ countries:
             name: "Puerto Padre"
             latitude: 21.19517
             longitude: -76.60358
+          -
+            name: "Puerto Padre"
+            latitude: 21.195
+            longitude: -76.60166667
       -
         name: "Matanzas"
         native: "Matanzas"
@@ -558,9 +706,17 @@ countries:
             latitude: 23.03661
             longitude: -81.20596
           -
+            name: "Ciénaga de Zapata"
+            latitude: 22.28333333
+            longitude: -81.21666667
+          -
             name: "Colón"
             latitude: 22.72064
             longitude: -80.90492
+          -
+            name: "Colón"
+            latitude: 22.7225
+            longitude: -80.90666667
           -
             name: "Jagüey Grande"
             latitude: 22.52694
@@ -570,9 +726,17 @@ countries:
             latitude: 22.80375
             longitude: -81.19127
           -
+            name: "Jovellanos"
+            latitude: 22.81055556
+            longitude: -81.19805556
+          -
             name: "Limonar"
             latitude: 22.95035
             longitude: -81.41059
+          -
+            name: "Los Arabos"
+            latitude: 22.74
+            longitude: -80.71611111
           -
             name: "Los Arabos"
             latitude: 22.72969
@@ -581,6 +745,10 @@ countries:
             name: "Manguito"
             latitude: 22.58733
             longitude: -80.91451
+          -
+            name: "Martí"
+            latitude: 22.95222222
+            longitude: -80.91666667
           -
             name: "Martí"
             latitude: 22.94714
@@ -602,13 +770,25 @@ countries:
             latitude: 22.72709
             longitude: -81.28963
           -
+            name: "Pedro Betancourt"
+            latitude: 22.73027778
+            longitude: -81.29083333
+          -
             name: "Perico"
             latitude: 22.76987
             longitude: -81.0183
           -
+            name: "Perico"
+            latitude: 22.77527778
+            longitude: -81.01527778
+          -
             name: "Unión de Reyes"
             latitude: 22.79505
             longitude: -81.53617
+          -
+            name: "Unión de Reyes"
+            latitude: 22.80027778
+            longitude: -81.53722222
           -
             name: "Varadero"
             latitude: 23.15678
@@ -628,6 +808,10 @@ countries:
             latitude: 22.71794
             longitude: -82.28965
           -
+            name: "Batabanó"
+            latitude: 22.71666944
+            longitude: -82.28333056
+          -
             name: "Bejucal"
             latitude: 22.92861
             longitude: -82.38861
@@ -643,6 +827,10 @@ countries:
             name: "Jaruco"
             latitude: 23.04419
             longitude: -82.00919
+          -
+            name: "Jaruco"
+            latitude: 23.04277778
+            longitude: -82.00944444
           -
             name: "La Salud"
             latitude: 22.87199
@@ -660,6 +848,14 @@ countries:
             latitude: 22.78821
             longitude: -82.15113
           -
+            name: "Nueva Paz"
+            latitude: 22.76666667
+            longitude: -81.75
+          -
+            name: "Quivicán"
+            latitude: 22.82472222
+            longitude: -82.35583333
+          -
             name: "Quivicán"
             latitude: 22.82313
             longitude: -82.35558
@@ -668,6 +864,10 @@ countries:
             latitude: 22.96139
             longitude: -82.15111
           -
+            name: "San Nicolás"
+            latitude: 22.78194444
+            longitude: -81.90694444
+          -
             name: "San Nicolás de Bari"
             latitude: 22.78444
             longitude: -81.91333
@@ -675,6 +875,10 @@ countries:
             name: "Santa Cruz del Norte"
             latitude: 23.15424
             longitude: -81.92556
+          -
+            name: "Santa Cruz del Norte"
+            latitude: 23.15555556
+            longitude: -81.92666667
       -
         name: "Pinar del Río"
         native: "Pinar del Río"
@@ -702,6 +906,10 @@ countries:
             latitude: 22.29058
             longitude: -84.28599
           -
+            name: "Mantua"
+            latitude: 22.29083333
+            longitude: -84.2875
+          -
             name: "Minas de Matahambre"
             latitude: 22.58691
             longitude: -83.94551
@@ -726,6 +934,10 @@ countries:
             latitude: 22.41667
             longitude: -83.69667
           -
+            name: "Pinar del Río"
+            latitude: 22.41222222
+            longitude: -83.67194444
+          -
             name: "Puerto Esperanza"
             latitude: 22.77041
             longitude: -83.73138
@@ -734,13 +946,29 @@ countries:
             latitude: 22.64667
             longitude: -83.36972
           -
+            name: "San Juan y Martínez"
+            latitude: 22.26666667
+            longitude: -83.83333333
+          -
             name: "San Luis"
             latitude: 22.27898
             longitude: -83.75956
           -
+            name: "San Luis"
+            latitude: 22.28277778
+            longitude: -83.76805556
+          -
+            name: "Sandino"
+            latitude: 22.08150411
+            longitude: -84.20402531
+          -
             name: "Viñales"
             latitude: 22.61892
             longitude: -83.70694
+          -
+            name: "Viñales"
+            latitude: 22.61527778
+            longitude: -83.71583333
       -
         name: "Sancti Spíritus"
         native: "Espíritu santo"
@@ -759,6 +987,10 @@ countries:
             name: "Condado"
             latitude: 21.8767
             longitude: -79.84014
+          -
+            name: "Fomento"
+            latitude: 22.10527778
+            longitude: -79.72027778
           -
             name: "Fomento"
             latitude: 22.10475
@@ -796,6 +1028,10 @@ countries:
             latitude: 21.92972
             longitude: -79.4425
           -
+            name: "Taguasco"
+            latitude: 22.005
+            longitude: -79.265
+          -
             name: "Topes de Collantes"
             latitude: 21.91524
             longitude: -80.01929
@@ -807,6 +1043,10 @@ countries:
             name: "Yaguajay"
             latitude: 22.32691
             longitude: -79.23567
+          -
+            name: "Yaguajay"
+            latitude: 22.33027778
+            longitude: -79.23694444
           -
             name: "Zaza del Medio"
             latitude: 21.99712
@@ -830,6 +1070,10 @@ countries:
             latitude: 20.0485
             longitude: -75.94579
           -
+            name: "Mella"
+            latitude: 20.36944444
+            longitude: -75.91111111
+          -
             name: "Municipio de Palma Soriano"
             latitude: 20.20897
             longitude: -76.05776
@@ -849,6 +1093,18 @@ countries:
             name: "Santiago de Cuba"
             latitude: 20.02083
             longitude: -75.82667
+          -
+            name: "Segundo Frente"
+            latitude: 20.41194444
+            longitude: -75.52861111
+          -
+            name: "Songo-La Maya"
+            latitude: 20.17333333
+            longitude: -75.64638889
+          -
+            name: "Tercer Frente"
+            latitude: 20.17194444
+            longitude: -76.3275
       -
         name: "Villa Clara"
         native: "Villa Clara"
@@ -876,9 +1132,17 @@ countries:
             latitude: 22.6493
             longitude: -80.04935
           -
+            name: "Cifuentes"
+            latitude: 22.62083333
+            longitude: -80.06611111
+          -
             name: "Corralillo"
             latitude: 22.98212
             longitude: -80.58556
+          -
+            name: "Corralillo"
+            latitude: 22.98555556
+            longitude: -80.58305556
           -
             name: "Encrucijada"
             latitude: 22.61802
@@ -912,6 +1176,10 @@ countries:
             latitude: 22.78816
             longitude: -80.25226
           -
+            name: "Quemado de Güines"
+            latitude: 22.79
+            longitude: -80.25611111
+          -
             name: "Rancho Veloz"
             latitude: 22.88042
             longitude: -80.39098
@@ -920,9 +1188,21 @@ countries:
             latitude: 22.37266
             longitude: -80.15046
           -
+            name: "Ranchuelo"
+            latitude: 22.33583333
+            longitude: -80.11305556
+          -
+            name: "Remedios"
+            latitude: 22.49222222
+            longitude: -79.54583333
+          -
             name: "Sagua la Grande"
             latitude: 22.80667
             longitude: -80.07556
+          -
+            name: "Sagua la Grande"
+            latitude: 22.80861111
+            longitude: -80.07111111
           -
             name: "Santa Clara"
             latitude: 22.40694
@@ -931,6 +1211,10 @@ countries:
             name: "Santo Domingo"
             latitude: 22.58677
             longitude: -80.24261
+          -
+            name: "Santo Domingo"
+            latitude: 22.58333333
+            longitude: -80.23833333
   -
     name: "Dominican Republic"
     name_es: "República Dominicana"
@@ -2356,8 +2640,8 @@ countries:
         cities:
           -
             name: "Barceloneta"
-            latitude: 41.3801061
-            longitude: 2.1896957
+            latitude: 18.45055556
+            longitude: -66.53861111
       -
         name: "Barranquitas"
         native: "Barranquita"
@@ -2396,6 +2680,10 @@ countries:
         latitude: 18.0866265
         longitude: -67.1457347
         cities:
+          -
+            name: "Boquerón Cabo Rojo"
+            latitude: 18.02691
+            longitude: -67.16907
           -
             name: "Cabo Rojo"
             latitude: 18.0866265
@@ -2566,8 +2854,8 @@ countries:
         cities:
           -
             name: "Corozal"
-            latitude: 18.4030802
-            longitude: -88.3967536
+            latitude: 18.30416667
+            longitude: -66.32777778
       -
         name: "Culebra"
         native: "Culebra"
@@ -2594,8 +2882,8 @@ countries:
         cities:
           -
             name: "Dorado"
-            latitude: 43.1480556
-            longitude: -77.5772222
+            latitude: 18.45888889
+            longitude: -66.26777778
       -
         name: "Fajardo"
         native: "Fajardo"
@@ -2622,8 +2910,8 @@ countries:
         cities:
           -
             name: "Florida"
-            latitude: 27.6648274
-            longitude: -81.5157535
+            latitude: 18.37333333
+            longitude: -66.56
       -
         name: "Guánica"
         native: "Guánica"
@@ -2748,8 +3036,8 @@ countries:
         cities:
           -
             name: "Isabela"
-            latitude: 16.9753758
-            longitude: 121.8107079
+            latitude: 18.51305556
+            longitude: -67.07
       -
         name: "Jayuya"
         native: "Jayuya"
@@ -2818,8 +3106,8 @@ countries:
         cities:
           -
             name: "Lares"
-            latitude: 34.0250802
-            longitude: -118.4594593
+            latitude: 18.295
+            longitude: -66.87861111
       -
         name: "Las Marías"
         native: "Las Marías"
@@ -2832,8 +3120,8 @@ countries:
         cities:
           -
             name: "Las Marías"
-            latitude: 35.8382238
-            longitude: -78.6103566
+            latitude: 18.25138889
+            longitude: -66.99333333
       -
         name: "Las Piedras"
         native: "Las Piedras"
@@ -3084,8 +3372,8 @@ countries:
         cities:
           -
             name: "Río Grande"
-            latitude: 28.81063826
-            longitude: -101.8353878
+            latitude: 18.38027778
+            longitude: -65.83138889
       -
         name: "Sabana Grande"
         native: "Sabana Grande"
@@ -3112,8 +3400,8 @@ countries:
         cities:
           -
             name: "Salinas"
-            latitude: 36.6777372
-            longitude: -121.6555013
+            latitude: 18.01722222
+            longitude: -66.25361111
       -
         name: "San Germán"
         native: "San Germán"
@@ -3138,6 +3426,10 @@ countries:
         latitude: 18.384239
         longitude: -66.05344
         cities:
+          -
+            name: "Río Piedras"
+            latitude: 18.39972222
+            longitude: -66.05
           -
             name: "San Juan"
             latitude: 18.463203
@@ -3168,8 +3460,8 @@ countries:
         cities:
           -
             name: "San Sebastián"
-            latitude: 43.318334
-            longitude: -1.9812313
+            latitude: 18.33722222
+            longitude: -66.99055556
       -
         name: "Santa Isabel"
         native: "Santa Isabel"
@@ -3662,6 +3954,10 @@ countries:
             latitude: 19.67525
             longitude: -71.89691
           -
+            name: "Terrier Rouge"
+            latitude: 19.63634
+            longitude: -71.95483
+          -
             name: "Trou du Nord"
             latitude: 19.61668
             longitude: -72.02442
@@ -3769,6 +4065,10 @@ countries:
             name: "Carrefour"
             latitude: 18.54114
             longitude: -72.39922
+          -
+            name: "Cité Soleil"
+            latitude: 18.58028
+            longitude: -72.33806
           -
             name: "Cornillon"
             latitude: 18.67546
@@ -4225,10 +4525,6 @@ countries:
             latitude: 17.7462
             longitude: -77.18772
           -
-            name: "Porus"
-            latitude: 18.05202
-            longitude: -77.40007
-          -
             name: "Race Course"
             latitude: 17.84019
             longitude: -77.28223
@@ -4592,8 +4888,8 @@ countries:
         cities:
           -
             name: "Alligator Pond"
-            latitude: 17.88369
-            longitude: -77.56068
+            latitude: 17.86932
+            longitude: -77.56769
           -
             name: "Asia/Pratville"
             latitude: 17.91584
@@ -5976,10 +6272,6 @@ countries:
             name: "Accompong"
             latitude: 18.22985
             longitude: -77.74816
-          -
-            name: "Alligator Pond"
-            latitude: 17.86932
-            longitude: -77.56769
           -
             name: "Balaclava"
             latitude: 18.17228
@@ -7532,6 +7824,10 @@ countries:
         longitude: -61.5793555
         cities:
           -
+            name: "Diego Martin"
+            latitude: 10.72081
+            longitude: -61.56616
+          -
             name: "Petit Valley"
             latitude: 10.69974
             longitude: -61.54717
@@ -7539,17 +7835,6 @@ countries:
             name: "Ward of Diego Martin"
             latitude: 10.7
             longitude: -61.58333
-      -
-        name: "Eastern Tobago"
-        native: "Eastern Tobago"
-        code: "ETO"
-        iso3166_2: "TT-ETO"
-        type: "region"
-        type_es: "región"
-        latitude: 11.2832232
-        longitude: -60.6925066
-        cities:
-          []
       -
         name: "Penal-Debe"
         native: "Criminal-Debe"
@@ -7732,17 +8017,6 @@ countries:
             name: "Tunapuna"
             latitude: 10.65245
             longitude: -61.38878
-      -
-        name: "Western Tobago"
-        native: "Western Tobago"
-        code: "WTO"
-        iso3166_2: "TT-WTO"
-        type: "region"
-        type_es: "región"
-        latitude: 11.1572885
-        longitude: -60.8165013
-        cities:
-          []
   -
     name: "The Bahamas"
     name_es: "Bahamas"
@@ -8722,7 +8996,10 @@ countries:
         latitude: 17.2391544
         longitude: -62.6424082
         cities:
-          []
+          -
+            name: "Basseterre"
+            latitude: 17.2955
+            longitude: -62.72499
       -
         name: "Saint George Gingerland"
         native: "Saint George Gingerland"
@@ -11021,6 +11298,10 @@ countries:
         longitude: -61.1878512
         cities:
           -
+            name: "Calliaqua"
+            latitude: 13.12867
+            longitude: -61.19178
+          -
             name: "Kingstown"
             latitude: 13.15527
             longitude: -61.22742
@@ -11180,4 +11461,7 @@ countries:
         latitude: 17.066357
         longitude: -61.7061957
         cities:
-          []
+          -
+            name: "Freetown"
+            latitude: 17.04791
+            longitude: -61.70332

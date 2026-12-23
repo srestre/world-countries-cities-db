@@ -52,13 +52,9 @@
       longitude: 18.7800729
       cities:
         -
-          name: "Gemena"
-          latitude: 3.25651
-          longitude: 19.77234
-        -
-          name: "Lisala"
-          latitude: 2.15127
-          longitude: 21.51672
+          name: "Basankusu"
+          latitude: 1.22095
+          longitude: 19.80205
         -
           name: "Lukolela"
           latitude: -1.06046
@@ -78,6 +74,14 @@
       longitude: 27.8432804
       cities:
         -
+          name: "Kambove"
+          latitude: -10.87352
+          longitude: 26.59746
+        -
+          name: "Kipushi"
+          latitude: -11.76097
+          longitude: 27.25135
+        -
           name: "Likasi"
           latitude: -10.98303
           longitude: 26.7384
@@ -85,6 +89,10 @@
           name: "Lubumbashi"
           latitude: -11.66089
           longitude: 27.47938
+        -
+          name: "Pweto"
+          latitude: -8.46604
+          longitude: 28.90079
     -
       name: "Haut-Lomami"
       native: "Haut-Lomami"
@@ -103,6 +111,10 @@
           name: "Kamina"
           latitude: -8.73508
           longitude: 24.99798
+        -
+          name: "Mulongo"
+          latitude: -7.83486
+          longitude: 26.99852
     -
       name: "Haut-Uélé"
       native: "Haut-Uélé"
@@ -175,7 +187,10 @@
       latitude: -5.9046896
       longitude: 21.4334417
       cities:
-        []
+        -
+          name: "Kananga"
+          latitude: -5.89624
+          longitude: 22.41659
     -
       name: "Kasaï Oriental"
       native: "Kasaï Oriental"
@@ -187,17 +202,13 @@
       longitude: 23.5998111
       cities:
         -
-          name: "Gandajika"
-          latitude: -6.74504
-          longitude: 23.95328
-        -
-          name: "Kabinda"
-          latitude: -6.13791
-          longitude: 24.48179
-        -
           name: "Mbuji-Mayi"
           latitude: -6.13603
           longitude: 23.58979
+        -
+          name: "Miabi"
+          latitude: -6.22149
+          longitude: 23.39254
     -
       name: "Kinshasa"
       native: "Kinshasa"
@@ -230,6 +241,10 @@
           name: "Kasangulu"
           latitude: -4.5833
           longitude: 15.16554
+        -
+          name: "Kimpese"
+          latitude: -5.5615
+          longitude: 14.43159
         -
           name: "Matadi"
           latitude: -5.83861
@@ -279,6 +294,14 @@
           latitude: -4.54437
           longitude: 18.60364
         -
+          name: "Dibaya-Lubwe"
+          latitude: -4.15869
+          longitude: 19.8619
+        -
+          name: "Idiofa"
+          latitude: -4.96589
+          longitude: 19.59151
+        -
           name: "Kikwit"
           latitude: -5.04098
           longitude: 18.81619
@@ -297,6 +320,14 @@
       longitude: 24.4577962
       cities:
         -
+          name: "Gandajika"
+          latitude: -6.74504
+          longitude: 23.95328
+        -
+          name: "Kabinda"
+          latitude: -6.13791
+          longitude: 24.48179
+        -
           name: "Lubao"
           latitude: -5.38771
           longitude: 25.74885
@@ -314,6 +345,10 @@
       latitude: -10.7027809
       longitude: 25.4657979
       cities:
+        -
+          name: "Fungurume"
+          latitude: -10.61771
+          longitude: 26.32107
         -
           name: "Kasaji"
           latitude: -10.38342
@@ -381,9 +416,17 @@
       longitude: 21.4861221
       cities:
         -
+          name: "Binga"
+          latitude: 2.37351
+          longitude: 20.49769
+        -
           name: "Bumba"
           latitude: 2.18771
           longitude: 22.46827
+        -
+          name: "Lisala"
+          latitude: 2.15127
+          longitude: 21.51672
     -
       name: "Nord-Kivu"
       native: "Nord-Kivu"
@@ -406,6 +449,14 @@
           name: "Goma"
           latitude: -1.67409
           longitude: 29.22845
+        -
+          name: "Kanyobagonga"
+          latitude: -0.69978
+          longitude: 29.17181
+        -
+          name: "Rutshuru"
+          latitude: -1.18666
+          longitude: 29.44669
         -
           name: "Sake"
           latitude: -1.57386
@@ -487,6 +538,10 @@
           latitude: 1.50695
           longitude: 21.0726
         -
+          name: "Gemena"
+          latitude: 3.25651
+          longitude: 19.77234
+        -
           name: "Libenge"
           latitude: 3.65332
           longitude: 18.63566
@@ -512,6 +567,14 @@
           name: "Kongolo"
           latitude: -5.38532
           longitude: 27.00029
+        -
+          name: "Manono"
+          latitude: -7.29862
+          longitude: 27.39894
+        -
+          name: "Nyunzu"
+          latitude: -5.95609
+          longitude: 28.01649
     -
       name: "Tshopo"
       native: "Tshopo"

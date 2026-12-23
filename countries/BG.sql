@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS cities (
 );
 
 INSERT INTO countries (id, name, name_es, iso2, iso3, region, region_es, subregion, subregion_es, capital, currency, latitude, longitude, emoji) VALUES
-(34, 'Bulgaria', 'Bulgaria', 'BG', 'BGR', 'Europe', 'Europa', 'Eastern Europe', 'Europa Oriental', 'Sofia', 'BGN', 43, 25, '🇧🇬');
+(34, 'Bulgaria', 'Bulgaria', 'BG', 'BGR', 'Europe', 'Europa', 'Eastern Europe', 'Europa Oriental', 'Sofia', 'EUR', 43, 25, '🇧🇬');
 
 INSERT INTO states (id, name, native, country_id, country_code, state_code, type, type_es, latitude, longitude) VALUES
 (4699, 'Blagoevgrad', 'Благоевград', 34, 'BG', '01', 'district', 'distrito', 42.0111077, 23.0906457),

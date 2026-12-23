@@ -30,6 +30,10 @@
       longitude: -65.723231
       cities:
         -
+          name: "La Esmeralda"
+          latitude: 3.17453
+          longitude: -65.54517
+        -
           name: "Maroa"
           latitude: 2.7188
           longitude: -67.56046
@@ -80,9 +84,17 @@
           latitude: 9.30571
           longitude: -64.35841
         -
+          name: "Clarines"
+          latitude: 9.93991
+          longitude: -65.16517
+        -
           name: "El Tigre"
           latitude: 8.88902
           longitude: -64.2527
+        -
+          name: "Guanta"
+          latitude: 10.23453
+          longitude: -64.59708
         -
           name: "Municipio José Gregorio Monagas"
           latitude: 7.73874
@@ -103,6 +115,14 @@
           name: "San José de Guanipa"
           latitude: 8.88724
           longitude: -64.16512
+        -
+          name: "San Mateo"
+          latitude: 9.74004
+          longitude: -64.54937
+        -
+          name: "Valle de Guanape"
+          latitude: 9.90999
+          longitude: -65.67405
     -
       name: "Apure"
       native: "Apure"
@@ -114,9 +134,33 @@
       longitude: -68.8202025
       cities:
         -
+          name: "Achaguas"
+          latitude: 7.77917
+          longitude: -68.22373
+        -
+          name: "Biruaca"
+          latitude: 7.84483
+          longitude: -67.51679
+        -
+          name: "Bruzual"
+          latitude: 8.05052
+          longitude: -69.33257
+        -
+          name: "Elorza"
+          latitude: 7.06088
+          longitude: -69.49765
+        -
+          name: "Guasdualito"
+          latitude: 7.24241
+          longitude: -70.73235
+        -
           name: "San Fernando de Apure"
           latitude: 7.8726693
           longitude: -67.4819328
+        -
+          name: "San Juan de Payara"
+          latitude: 7.64636
+          longitude: -67.6072
     -
       name: "Aragua"
       native: "Aragua"
@@ -128,9 +172,21 @@
       longitude: -67.0839257
       cities:
         -
+          name: "Barbacoas"
+          latitude: 9.47855
+          longitude: -66.97458
+        -
           name: "Cagua"
           latitude: 10.18634
           longitude: -67.45935
+        -
+          name: "Camatagua"
+          latitude: 9.78762
+          longitude: -66.90619
+        -
+          name: "El Consejo"
+          latitude: 10.23777
+          longitude: -67.27008
         -
           name: "El Limón"
           latitude: 10.30589
@@ -148,6 +204,10 @@
           latitude: 10.23535
           longitude: -67.59113
         -
+          name: "Ocumare de la Costa"
+          latitude: 10.46127
+          longitude: -67.76872
+        -
           name: "Palo Negro"
           latitude: 10.17389
           longitude: -67.54194
@@ -155,6 +215,14 @@
           name: "San Mateo"
           latitude: 10.21302
           longitude: -67.42365
+        -
+          name: "San Sebastián"
+          latitude: 9.94108
+          longitude: -67.17183
+        -
+          name: "Santa Cruz"
+          latitude: 10.18
+          longitude: -67.51184
         -
           name: "Santa Rita"
           latitude: 10.2054
@@ -182,6 +250,10 @@
           latitude: 8.5931
           longitude: -70.2261
         -
+          name: "Arismendi"
+          latitude: 8.47974
+          longitude: -68.36996
+        -
           name: "Barinas"
           latitude: 8.62261
           longitude: -70.20749
@@ -190,9 +262,29 @@
           latitude: 8.76171
           longitude: -70.41199
         -
+          name: "Barrancas"
+          latitude: 8.76962
+          longitude: -70.11086
+        -
+          name: "Ciudad Bolivia"
+          latitude: 8.35304
+          longitude: -70.57121
+        -
           name: "Municipio Barinas"
           latitude: 8.61497
           longitude: -70.19852
+        -
+          name: "Sabaneta"
+          latitude: 8.75234
+          longitude: -69.93351
+        -
+          name: "Santa Bárbara"
+          latitude: 7.81348
+          longitude: -71.17788
+        -
+          name: "Socopó"
+          latitude: 8.23062
+          longitude: -70.82198
     -
       name: "Bolívar"
       native: "Bolívar"
@@ -204,6 +296,10 @@
       longitude: -66.1109318
       cities:
         -
+          name: "Caicara del Orinoco"
+          latitude: 7.63501
+          longitude: -66.16815
+        -
           name: "Ciudad Bolívar"
           latitude: 8.12923
           longitude: -63.54086
@@ -212,6 +308,22 @@
           latitude: 8.35122
           longitude: -62.64102
         -
+          name: "Ciudad Piar"
+          latitude: 7.45209
+          longitude: -63.31992
+        -
+          name: "El Dorado"
+          latitude: 6.71581
+          longitude: -61.63738
+        -
+          name: "Guasipati"
+          latitude: 7.47702
+          longitude: -61.89666
+        -
+          name: "Maripa"
+          latitude: 7.41584
+          longitude: -65.19034
+        -
           name: "Municipio Padre Pedro Chien"
           latitude: 8.02455
           longitude: -61.88187
@@ -219,6 +331,10 @@
           name: "Santa Elena de Uairén"
           latitude: 4.60226
           longitude: -61.11025
+        -
+          name: "Tumeremo"
+          latitude: 7.29861
+          longitude: -61.50497
         -
           name: "Upata"
           latitude: 8.0162
@@ -233,6 +349,10 @@
       latitude: 10.2137258
       longitude: -68.0396345
       cities:
+        -
+          name: "Bejuma"
+          latitude: 10.17383
+          longitude: -68.25892
         -
           name: "Guacara"
           latitude: 10.22609
@@ -250,13 +370,25 @@
           latitude: 10.29532
           longitude: -67.7177
         -
+          name: "Miranda"
+          latitude: 10.15077
+          longitude: -68.39325
+        -
           name: "Morón"
           latitude: 10.48715
           longitude: -68.20078
         -
+          name: "Naguanagua"
+          latitude: 10.25604
+          longitude: -68.01649
+        -
           name: "Puerto Cabello"
           latitude: 10.47306
           longitude: -68.0125
+        -
+          name: "San Diego"
+          latitude: 10.26057
+          longitude: -67.95363
         -
           name: "San Joaquín"
           latitude: 10.26061
@@ -284,9 +416,25 @@
       longitude: -68.3590546
       cities:
         -
+          name: "Cojedes"
+          latitude: 9.62232
+          longitude: -68.91805
+        -
+          name: "El Baúl"
+          latitude: 8.96225
+          longitude: -68.29511
+        -
+          name: "El Pao"
+          latitude: 9.63926
+          longitude: -68.12917
+        -
           name: "San Carlos"
           latitude: 9.66124
           longitude: -68.58268
+        -
+          name: "Tinaco"
+          latitude: 9.69894
+          longitude: -68.43273
         -
           name: "Tinaquillo"
           latitude: 9.91861
@@ -301,6 +449,14 @@
       latitude: 8.9414599
       longitude: -61.3403273
       cities:
+        -
+          name: "Curiapo"
+          latitude: 8.58057
+          longitude: -60.99778
+        -
+          name: "Pedernales"
+          latitude: 9.971
+          longitude: -62.252
         -
           name: "Tucupita"
           latitude: 9.05806
@@ -338,6 +494,10 @@
           latitude: 11.4045
           longitude: -69.67344
         -
+          name: "La Vela de Coro"
+          latitude: 11.46077
+          longitude: -69.5657
+        -
           name: "Municipio Los Taques"
           latitude: 11.82308
           longitude: -70.25353
@@ -345,6 +505,14 @@
           name: "Municipio Miranda"
           latitude: 11.31667
           longitude: -69.86667
+        -
+          name: "Pedregal"
+          latitude: 11.02142
+          longitude: -70.12106
+        -
+          name: "Pueblo Nuevo"
+          latitude: 11.94788
+          longitude: -69.92306
         -
           name: "Punta Cardón"
           latitude: 11.65806
@@ -354,9 +522,28 @@
           latitude: 11.69152
           longitude: -70.19918
         -
+          name: "San Juan de los Cayos"
+          latitude: 11.17203
+          longitude: -68.4128
+        -
           name: "Tucacas"
           latitude: 10.79006
           longitude: -68.32564
+        -
+          name: "Urumaco"
+          latitude: 11.19996
+          longitude: -70.25543
+    -
+      name: "Federal Dependencies"
+      native: "Venezuela"
+      code: "W"
+      iso3166_2: "VE-W"
+      type: "federal dependency"
+      type_es: "dependencia federal"
+      latitude: 8.0018709
+      longitude: -66.1109318
+      cities:
+        []
     -
       name: "Guárico"
       native: "Guárico"
@@ -376,9 +563,25 @@
           latitude: 8.92416
           longitude: -67.42929
         -
+          name: "Chaguaramas"
+          latitude: 9.33754
+          longitude: -66.25282
+        -
+          name: "El Socorro"
+          latitude: 8.99352
+          longitude: -65.74247
+        -
+          name: "Ortiz"
+          latitude: 9.62168
+          longitude: -67.29047
+        -
           name: "San Juan de los Morros"
           latitude: 9.91152
           longitude: -67.35381
+        -
+          name: "Santa María de Ipire"
+          latitude: 8.81556
+          longitude: -65.3225
         -
           name: "Valle de La Pascua"
           latitude: 9.21554
@@ -447,6 +650,10 @@
           name: "Quíbor"
           latitude: 9.92866
           longitude: -69.6201
+        -
+          name: "Sarare"
+          latitude: 9.78129
+          longitude: -69.1633
     -
       name: "Mérida"
       native: "Mérida"
@@ -458,6 +665,14 @@
       longitude: -71.3043439
       cities:
         -
+          name: "Bailadores"
+          latitude: 8.25347
+          longitude: -71.82818
+        -
+          name: "Canaguá"
+          latitude: 8.12489
+          longitude: -71.46041
+        -
           name: "Ejido"
           latitude: 8.54665
           longitude: -71.24087
@@ -466,9 +681,21 @@
           latitude: 8.6135
           longitude: -71.65702
         -
+          name: "La Azulita"
+          latitude: 8.71364
+          longitude: -71.44421
+        -
+          name: "Lagunillas"
+          latitude: 8.50457
+          longitude: -71.3894
+        -
           name: "Mérida"
           latitude: 8.58972
           longitude: -71.15611
+        -
+          name: "Mucuchíes"
+          latitude: 8.74921
+          longitude: -70.91978
         -
           name: "Mucumpiz"
           latitude: 8.41667
@@ -477,6 +704,30 @@
           name: "Municipio Libertador"
           latitude: 8.33333
           longitude: -71.11667
+        -
+          name: "Nueva Bolivia"
+          latitude: 9.14007
+          longitude: -71.09143
+        -
+          name: "Santa Cruz de Mora"
+          latitude: 8.39925
+          longitude: -71.64082
+        -
+          name: "Santa Elena de Arenales"
+          latitude: 8.82062
+          longitude: -71.46572
+        -
+          name: "Santo Domingo"
+          latitude: 8.86052
+          longitude: -70.6948
+        -
+          name: "Tabay"
+          latitude: 8.6317
+          longitude: -71.07833
+        -
+          name: "Timotes"
+          latitude: 8.98224
+          longitude: -70.73926
     -
       name: "Miranda"
       native: "Miranda"
@@ -516,6 +767,10 @@
           latitude: 10.16245
           longitude: -66.88248
         -
+          name: "Cúpira"
+          latitude: 10.16128
+          longitude: -65.70013
+        -
           name: "El Cafetal"
           latitude: 10.46541
           longitude: -66.82951
@@ -532,6 +787,10 @@
           latitude: 10.474
           longitude: -66.54241
         -
+          name: "Higuerote"
+          latitude: 10.48287
+          longitude: -66.10096
+        -
           name: "La Dolorita"
           latitude: 10.4883
           longitude: -66.78608
@@ -544,6 +803,10 @@
           latitude: 10.34447
           longitude: -67.04325
         -
+          name: "Mamporal"
+          latitude: 10.36556
+          longitude: -66.13391
+        -
           name: "Ocumare del Tuy"
           latitude: 10.1182
           longitude: -66.77513
@@ -555,6 +818,18 @@
           name: "San Antonio de Los Altos"
           latitude: 10.38853
           longitude: -66.95179
+        -
+          name: "San Francisco de Yare"
+          latitude: 10.17793
+          longitude: -66.74649
+        -
+          name: "San José de Barlovento"
+          latitude: 10.30125
+          longitude: -65.99053
+        -
+          name: "Santa Lucía"
+          latitude: 10.30494
+          longitude: -66.65998
         -
           name: "Santa Teresa del Tuy"
           latitude: 10.23291
@@ -569,6 +844,22 @@
       latitude: 9.3437846
       longitude: -63.1589318
       cities:
+        -
+          name: "Aragua"
+          latitude: 9.97026
+          longitude: -63.48727
+        -
+          name: "Barrancas"
+          latitude: 8.6989
+          longitude: -62.19656
+        -
+          name: "Caicara"
+          latitude: 9.81755
+          longitude: -63.61331
+        -
+          name: "Caripe"
+          latitude: 10.17335
+          longitude: -63.50048
         -
           name: "Caripito"
           latitude: 10.11135
@@ -585,6 +876,14 @@
           name: "Municipio Uracoa"
           latitude: 8.9996
           longitude: -62.35164
+        -
+          name: "Punta de Mata"
+          latitude: 9.69131
+          longitude: -63.60921
+        -
+          name: "Santa Bárbara"
+          latitude: 9.60745
+          longitude: -63.60938
     -
       name: "Nueva Esparta"
       native: "Nueva Esparta"
@@ -596,6 +895,10 @@
       longitude: -64.0975447
       cities:
         -
+          name: "Boca de Río"
+          latitude: 10.96712
+          longitude: -64.17951
+        -
           name: "Juan Griego"
           latitude: 11.08172
           longitude: -63.96549
@@ -604,9 +907,37 @@
           latitude: 11.03333
           longitude: -63.86278
         -
+          name: "La Guardia"
+          latitude: 10.99742
+          longitude: -64.0181
+        -
+          name: "La Plaza Paraguachi"
+          latitude: 11.10783
+          longitude: -63.85537
+        -
+          name: "Pampatar"
+          latitude: 11.00085
+          longitude: -63.79298
+        -
           name: "Porlamar"
           latitude: 10.95771
           longitude: -63.86971
+        -
+          name: "Punta de Piedras"
+          latitude: 10.90123
+          longitude: -64.0969
+        -
+          name: "San Juan Bautista"
+          latitude: 11.01243
+          longitude: -63.94412
+        -
+          name: "San Pedro de Coche"
+          latitude: 10.78153
+          longitude: -63.99636
+        -
+          name: "Santa Ana"
+          latitude: 11.06831
+          longitude: -63.92256
     -
       name: "Portuguesa"
       native: "portugués"
@@ -626,6 +957,10 @@
           latitude: 9.58144
           longitude: -69.23851
         -
+          name: "El Playón"
+          latitude: 9.10049
+          longitude: -69.04564
+        -
           name: "Guanare"
           latitude: 9.04183
           longitude: -69.74206
@@ -644,21 +979,69 @@
       longitude: -63.5649999
       cities:
         -
+          name: "Araya"
+          latitude: 10.57998
+          longitude: -64.25548
+        -
+          name: "Cariaco"
+          latitude: 10.49682
+          longitude: -63.55286
+        -
           name: "Carúpano"
           latitude: 10.66516
           longitude: -63.25387
+        -
+          name: "Casanay"
+          latitude: 10.5042
+          longitude: -63.41729
         -
           name: "Cumaná"
           latitude: 10.45397
           longitude: -64.18256
         -
+          name: "Cumanacoa"
+          latitude: 10.25056
+          longitude: -63.91938
+        -
+          name: "El Pilar"
+          latitude: 10.54782
+          longitude: -63.15424
+        -
           name: "Güiria"
           latitude: 10.57721
           longitude: -62.29841
         -
+          name: "Irapa"
+          latitude: 10.57006
+          longitude: -62.58204
+        -
+          name: "Marigüitar"
+          latitude: 10.44789
+          longitude: -63.90161
+        -
           name: "Municipio Valdez"
           latitude: 10.57945
           longitude: -62.30029
+        -
+          name: "Río Caribe"
+          latitude: 10.6977
+          longitude: -63.10871
+        -
+          name: "San Antonio del Golfo"
+          latitude: 10.44198
+          longitude: -63.78874
+        -
+          name: "San José de Aerocuar"
+          latitude: 10.59973
+          longitude: -63.32852
+        -
+          name: "Tunapuy"
+          latitude: 10.5748
+          longitude: -63.10751
+        -
+          name: "Yaguaraparo"
+          latitude: 10.56839
+          longitude: -62.82628
     -
       name: "Táchira"
       native: "Táchira"
@@ -670,9 +1053,29 @@
       longitude: -72.0205763
       cities:
         -
+          name: "Capacho Viejo"
+          latitude: 7.82893
+          longitude: -72.31942
+        -
           name: "Colón"
           latitude: 8.03125
           longitude: -72.26053
+        -
+          name: "Coloncito"
+          latitude: 8.32611
+          longitude: -72.08742
+        -
+          name: "Cordero"
+          latitude: 7.85665
+          longitude: -72.18146
+        -
+          name: "Delicias"
+          latitude: 7.56552
+          longitude: -72.4479
+        -
+          name: "El Cobre"
+          latitude: 8.03431
+          longitude: -72.05777
         -
           name: "La Fría"
           latitude: 8.21523
@@ -682,9 +1085,25 @@
           latitude: 8.13316
           longitude: -71.9839
         -
+          name: "Michelena"
+          latitude: 7.95642
+          longitude: -72.24235
+        -
           name: "Municipio José María Vargas"
           latitude: 8.03514
           longitude: -72.05675
+        -
+          name: "Palmira"
+          latitude: 7.8375
+          longitude: -72.22794
+        -
+          name: "Pregonero"
+          latitude: 8.01909
+          longitude: -71.76595
+        -
+          name: "Queniquea"
+          latitude: 7.91849
+          longitude: -72.01612
         -
           name: "Rubio"
           latitude: 7.70131
@@ -698,9 +1117,25 @@
           latitude: 7.76694
           longitude: -72.225
         -
+          name: "San Rafael del Piñal"
+          latitude: 7.52987
+          longitude: -71.95922
+        -
+          name: "San Simón"
+          latitude: 8.35018
+          longitude: -71.85114
+        -
+          name: "Santa Ana"
+          latitude: 7.6429
+          longitude: -72.27636
+        -
           name: "Táriba"
           latitude: 7.8188
           longitude: -72.22427
+        -
+          name: "Ureña"
+          latitude: 7.92162
+          longitude: -72.44396
     -
       name: "Trujillo"
       native: "Trujillo"
@@ -716,6 +1151,18 @@
           latitude: 9.25385
           longitude: -70.25105
         -
+          name: "El Dividive"
+          latitude: 9.4751
+          longitude: -70.73493
+        -
+          name: "La Quebrada"
+          latitude: 9.15522
+          longitude: -70.57702
+        -
+          name: "Motatán"
+          latitude: 9.39182
+          longitude: -70.59061
+        -
           name: "Municipio Pampanito"
           latitude: 9.41147
           longitude: -70.49592
@@ -724,6 +1171,14 @@
           latitude: 9.30756
           longitude: -70.58965
         -
+          name: "Sabana de Mendoza"
+          latitude: 9.43494
+          longitude: -70.77495
+        -
+          name: "Santa Isabel"
+          latitude: 9.63163
+          longitude: -70.80837
+        -
           name: "Trujillo"
           latitude: 9.36583
           longitude: -70.43694
@@ -731,17 +1186,6 @@
           name: "Valera"
           latitude: 9.31778
           longitude: -70.60361
-    -
-      name: "Venezuela"
-      native: "Venezuela"
-      code: "W"
-      iso3166_2: "VE-W"
-      type: "federal dependency"
-      type_es: "dependencia federal"
-      latitude: 8.0018709
-      longitude: -66.1109318
-      cities:
-        []
     -
       name: "Yaracuy"
       native: "Yaracuy"
@@ -753,9 +1197,17 @@
       longitude: -68.7014018
       cities:
         -
+          name: "Aroa"
+          latitude: 10.43949
+          longitude: -68.89496
+        -
           name: "Chivacoa"
           latitude: 10.15951
           longitude: -68.89453
+        -
+          name: "Guama"
+          latitude: 10.26638
+          longitude: -68.81986
         -
           name: "Municipio Independencia"
           latitude: 10.33472
@@ -765,6 +1217,10 @@
           latitude: 10.15039
           longitude: -68.56478
         -
+          name: "Sabana de Parra"
+          latitude: 10.12111
+          longitude: -69.03639
+        -
           name: "San Felipe"
           latitude: 10.33991
           longitude: -68.74247
@@ -772,6 +1228,10 @@
           name: "Yaritagua"
           latitude: 10.08081
           longitude: -69.1242
+        -
+          name: "Yumare"
+          latitude: 10.59703
+          longitude: -68.67328
     -
       name: "Zulia"
       native: "Zulia"
@@ -783,13 +1243,33 @@
       longitude: -71.8641307
       cities:
         -
+          name: "Bobures"
+          latitude: 9.24173
+          longitude: -71.17506
+        -
           name: "Cabimas"
           latitude: 10.39907
           longitude: -71.45206
         -
+          name: "Casigua El Cubo"
+          latitude: 8.74602
+          longitude: -72.51889
+        -
           name: "Ciudad Ojeda"
           latitude: 10.20161
           longitude: -71.3148
+        -
+          name: "Concepción"
+          latitude: 10.4119
+          longitude: -71.68919
+        -
+          name: "Encontrados"
+          latitude: 9.05983
+          longitude: -72.2346
+        -
+          name: "La Concepción"
+          latitude: 10.61919
+          longitude: -71.83814
         -
           name: "La Villa del Rosario"
           latitude: 10.3258
@@ -799,6 +1279,10 @@
           latitude: 10.13008
           longitude: -71.25946
         -
+          name: "Los Puertos de Altagracia"
+          latitude: 10.71492
+          longitude: -71.52168
+        -
           name: "Machiques"
           latitude: 10.06077
           longitude: -72.55212
@@ -807,9 +1291,17 @@
           latitude: 10.66663
           longitude: -71.61245
         -
+          name: "Pueblo Nuevo El Chivo"
+          latitude: 8.96249
+          longitude: -71.60754
+        -
           name: "San Carlos del Zulia"
           latitude: 9.00098
           longitude: -71.92683
+        -
+          name: "San Rafael"
+          latitude: 10.96205
+          longitude: -71.73034
         -
           name: "Santa Rita"
           latitude: 10.53642

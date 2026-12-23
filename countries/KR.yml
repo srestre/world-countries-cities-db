@@ -116,6 +116,10 @@
           latitude: 35.88566
           longitude: 128.63296
         -
+          name: "Gunwi-gun"
+          latitude: 36.16995
+          longitude: 128.64705
+        -
           name: "Hwawŏn"
           latitude: 35.80167
           longitude: 128.50083
@@ -123,6 +127,10 @@
           name: "Jung-gu"
           latitude: 35.86678
           longitude: 128.59538
+        -
+          name: "Kunwi"
+          latitude: 36.23472
+          longitude: 128.57278
         -
           name: "Seo-gu"
           latitude: 35.87465
@@ -163,7 +171,7 @@
           longitude: 127.327
     -
       name: "Gangwon"
-      native: "강원도"
+      native: "강원특별자치도"
       code: "42"
       iso3166_2: "KR-42"
       type: "special self-governing province"
@@ -180,7 +188,7 @@
           latitude: 37.87472
           longitude: 127.73417
         -
-          name: "Chuncheon-si"
+          name: "Chuncheon"
           latitude: 37.88048
           longitude: 127.72776
         -
@@ -227,6 +235,10 @@
           name: "Jeongseon-gun"
           latitude: 37.38911
           longitude: 128.72995
+        -
+          name: "Jumunjin"
+          latitude: 37.89139
+          longitude: 128.82583
         -
           name: "Kosong"
           latitude: 38.37881
@@ -291,28 +303,6 @@
           name: "Yangyang-gun"
           latitude: 38.06215
           longitude: 128.61471
-    -
-      name: "Gwangju"
-      native: "광주"
-      code: "29"
-      iso3166_2: "KR-29"
-      type: "metropolitan city"
-      type_es: "ciudad metropolitana"
-      latitude: 35.1595454
-      longitude: 126.8526012
-      cities:
-        -
-          name: "Gwangju"
-          latitude: 35.15472
-          longitude: 126.91556
-        -
-          name: "Gwangsan-gu"
-          latitude: 35.16158
-          longitude: 126.8081
-        -
-          name: "Masan"
-          latitude: 35.12725
-          longitude: 126.83149
     -
       name: "Gyeonggi"
       native: "경기도"
@@ -388,7 +378,7 @@
           latitude: 37.54
           longitude: 127.20556
         -
-          name: "Hanam-si"
+          name: "Hanam"
           latitude: 37.53895
           longitude: 127.2125
         -
@@ -424,7 +414,7 @@
           latitude: 37.15222
           longitude: 127.07056
         -
-          name: "Osan-si"
+          name: "Osan"
           latitude: 37.1623
           longitude: 127.05246
         -
@@ -472,7 +462,7 @@
           latitude: 37.83311
           longitude: 127.06169
         -
-          name: "Yangju-si"
+          name: "Yangju"
           latitude: 37.81732
           longitude: 127.046
         -
@@ -484,7 +474,7 @@
           latitude: 37.4888
           longitude: 127.49222
         -
-          name: "Yeoju-si"
+          name: "Yeoju"
           latitude: 37.29562
           longitude: 127.63668
         -
@@ -547,6 +537,168 @@
           name: "Seogwipo"
           latitude: 33.25333
           longitude: 126.56181
+    -
+      name: "Jeonnam-Gwangju Integrated Special City"
+      native: "전남광주통합특별시"
+      code: "12"
+      iso3166_2: "KR-12"
+      type: "integrated special city"
+      type_es: "integrated special city"
+      latitude: 35.15472
+      longitude: 126.91556
+      cities:
+        -
+          name: "Beolgyo"
+          latitude: 34.84897
+          longitude: 127.34052
+        -
+          name: "Boseong-gun"
+          latitude: 34.84622
+          longitude: 127.22189
+        -
+          name: "Damyang-gun"
+          latitude: 35.33976
+          longitude: 126.99125
+        -
+          name: "Gangjin-gun"
+          latitude: 34.61787
+          longitude: 126.76758
+        -
+          name: "Goheung-gun"
+          latitude: 34.58333
+          longitude: 127.33333
+        -
+          name: "Gokseong-gun"
+          latitude: 35.21449
+          longitude: 127.2628
+        -
+          name: "Gurye-gun"
+          latitude: 35.23616
+          longitude: 127.50129
+        -
+          name: "Gwangju"
+          latitude: 35.15472
+          longitude: 126.91556
+        -
+          name: "Gwangsan-gu"
+          latitude: 35.16158
+          longitude: 126.8081
+        -
+          name: "Gwangyang"
+          latitude: 34.9414
+          longitude: 127.69569
+        -
+          name: "Gwangyang-si"
+          latitude: 35.04007
+          longitude: 127.60949
+        -
+          name: "Haenam"
+          latitude: 34.57111
+          longitude: 126.59889
+        -
+          name: "Haenam-gun"
+          latitude: 34.54047
+          longitude: 126.5187
+        -
+          name: "Hampyeong-gun"
+          latitude: 35.14988
+          longitude: 126.53337
+        -
+          name: "Hwasun"
+          latitude: 35.06125
+          longitude: 126.98746
+        -
+          name: "Hwasun-gun"
+          latitude: 35.00468
+          longitude: 127.02648
+        -
+          name: "Jangheung-gun"
+          latitude: 34.70555
+          longitude: 126.94905
+        -
+          name: "Jangseong-gun"
+          latitude: 35.32734
+          longitude: 126.76817
+        -
+          name: "Jindo-gun"
+          latitude: 34.41958
+          longitude: 126.22599
+        -
+          name: "Kurye"
+          latitude: 35.20944
+          longitude: 127.46444
+        -
+          name: "Kwangyang"
+          latitude: 34.97528
+          longitude: 127.58917
+        -
+          name: "Masan"
+          latitude: 35.12725
+          longitude: 126.83149
+        -
+          name: "Mokpo"
+          latitude: 34.81282
+          longitude: 126.39181
+        -
+          name: "Mokpo-si"
+          latitude: 34.81226
+          longitude: 126.39179
+        -
+          name: "Muan"
+          latitude: 34.99014
+          longitude: 126.47899
+        -
+          name: "Muan-gun"
+          latitude: 34.95642
+          longitude: 126.44041
+        -
+          name: "Naju"
+          latitude: 35.0292
+          longitude: 126.7175
+        -
+          name: "Naju-si"
+          latitude: 35.05683
+          longitude: 126.67362
+        -
+          name: "Sinan"
+          latitude: 34.8262
+          longitude: 126.10863
+        -
+          name: "Sinan-gun"
+          latitude: 34.83107
+          longitude: 126.09872
+        -
+          name: "Suncheon"
+          latitude: 34.9505
+          longitude: 127.48784
+        -
+          name: "Suncheon-si"
+          latitude: 34.97162
+          longitude: 127.46096
+        -
+          name: "Wando-gun"
+          latitude: 34.31182
+          longitude: 126.73845
+        -
+          name: "Yeongam"
+          latitude: 34.80059
+          longitude: 126.69669
+        -
+          name: "Yeongam-gun"
+          latitude: 34.7979
+          longitude: 126.62651
+        -
+          name: "Yeonggwang"
+          latitude: 35.27814
+          longitude: 126.51181
+        -
+          name: "Yeonggwang-gun"
+          latitude: 35.28711
+          longitude: 126.43616
+        -
+          name: "Yeosu"
+          latitude: 34.76062
+          longitude: 127.66215
     -
       name: "North Chungcheong"
       native: "충청북도"
@@ -629,12 +781,12 @@
       cities:
         -
           name: "Andong"
-          latitude: 36.56636
-          longitude: 128.72275
-        -
-          name: "Andong-si"
           latitude: 36.56667
           longitude: 128.71667
+        -
+          name: "Andong"
+          latitude: 36.56636
+          longitude: 128.72275
         -
           name: "Bonghwa-gun"
           latitude: 36.88951
@@ -660,7 +812,7 @@
           latitude: 36.12176
           longitude: 128.11981
         -
-          name: "Gimcheon-si"
+          name: "Gimcheon"
           latitude: 36.14481
           longitude: 128.11157
         -
@@ -671,10 +823,6 @@
           name: "Gumi-si"
           latitude: 36.21009
           longitude: 128.35442
-        -
-          name: "Gunwi-gun"
-          latitude: 36.16995
-          longitude: 128.64705
         -
           name: "Gyeongju"
           latitude: 35.84278
@@ -696,15 +844,11 @@
           latitude: 36.24083
           longitude: 128.2975
         -
-          name: "Kunwi"
-          latitude: 36.23472
-          longitude: 128.57278
-        -
           name: "Mungyeong"
           latitude: 36.59458
           longitude: 128.19946
         -
-          name: "Mungyeong-si"
+          name: "Mungyeong"
           latitude: 36.58755
           longitude: 128.18624
         -
@@ -765,11 +909,11 @@
           longitude: 129.35162
     -
       name: "North Jeolla"
-      native: "전라북도"
+      native: "전북특별자치도"
       code: "45"
       iso3166_2: "KR-45"
-      type: "province"
-      type_es: "provincia"
+      type: "special self-governing province"
+      type_es: "provincia autónoma especial"
       latitude: 35.8198999
       longitude: 127.109
       cities:
@@ -830,7 +974,7 @@
           latitude: 35.82194
           longitude: 127.14889
         -
-          name: "Jeonju-si"
+          name: "Jeonju"
           latitude: 35.83333
           longitude: 127.15
         -
@@ -1096,7 +1240,7 @@
           latitude: 36.78167
           longitude: 126.45222
         -
-          name: "Seosan-si"
+          name: "Seosan"
           latitude: 36.78518
           longitude: 126.46568
         -
@@ -1237,156 +1381,6 @@
           name: "Yangsan"
           latitude: 35.34199
           longitude: 129.03358
-    -
-      name: "South Jeolla"
-      native: "전라남도"
-      code: "46"
-      iso3166_2: "KR-46"
-      type: "province"
-      type_es: "provincia"
-      latitude: 34.8159
-      longitude: 126.4629
-      cities:
-        -
-          name: "Beolgyo"
-          latitude: 34.84897
-          longitude: 127.34052
-        -
-          name: "Boseong-gun"
-          latitude: 34.84622
-          longitude: 127.22189
-        -
-          name: "Damyang-gun"
-          latitude: 35.33976
-          longitude: 126.99125
-        -
-          name: "Gangjin-gun"
-          latitude: 34.61787
-          longitude: 126.76758
-        -
-          name: "Goheung-gun"
-          latitude: 34.58333
-          longitude: 127.33333
-        -
-          name: "Gokseong-gun"
-          latitude: 35.21449
-          longitude: 127.2628
-        -
-          name: "Gurye-gun"
-          latitude: 35.23616
-          longitude: 127.50129
-        -
-          name: "Gwangyang"
-          latitude: 34.9414
-          longitude: 127.69569
-        -
-          name: "Gwangyang-si"
-          latitude: 35.04007
-          longitude: 127.60949
-        -
-          name: "Haenam"
-          latitude: 34.57111
-          longitude: 126.59889
-        -
-          name: "Haenam-gun"
-          latitude: 34.54047
-          longitude: 126.5187
-        -
-          name: "Hampyeong-gun"
-          latitude: 35.14988
-          longitude: 126.53337
-        -
-          name: "Hwasun"
-          latitude: 35.06125
-          longitude: 126.98746
-        -
-          name: "Hwasun-gun"
-          latitude: 35.00468
-          longitude: 127.02648
-        -
-          name: "Jangheung-gun"
-          latitude: 34.70555
-          longitude: 126.94905
-        -
-          name: "Jangseong-gun"
-          latitude: 35.32734
-          longitude: 126.76817
-        -
-          name: "Jindo-gun"
-          latitude: 34.41958
-          longitude: 126.22599
-        -
-          name: "Kurye"
-          latitude: 35.20944
-          longitude: 127.46444
-        -
-          name: "Kwangyang"
-          latitude: 34.97528
-          longitude: 127.58917
-        -
-          name: "Mokpo"
-          latitude: 34.81282
-          longitude: 126.39181
-        -
-          name: "Mokpo-si"
-          latitude: 34.81226
-          longitude: 126.39179
-        -
-          name: "Muan"
-          latitude: 34.99014
-          longitude: 126.47899
-        -
-          name: "Muan-gun"
-          latitude: 34.95642
-          longitude: 126.44041
-        -
-          name: "Naju"
-          latitude: 35.0292
-          longitude: 126.7175
-        -
-          name: "Naju-si"
-          latitude: 35.05683
-          longitude: 126.67362
-        -
-          name: "Sinan"
-          latitude: 34.8262
-          longitude: 126.10863
-        -
-          name: "Sinan-gun"
-          latitude: 34.83107
-          longitude: 126.09872
-        -
-          name: "Suncheon"
-          latitude: 34.9505
-          longitude: 127.48784
-        -
-          name: "Suncheon-si"
-          latitude: 34.97162
-          longitude: 127.46096
-        -
-          name: "Wando-gun"
-          latitude: 34.31182
-          longitude: 126.73845
-        -
-          name: "Yeongam"
-          latitude: 34.80059
-          longitude: 126.69669
-        -
-          name: "Yeongam-gun"
-          latitude: 34.7979
-          longitude: 126.62651
-        -
-          name: "Yeonggwang"
-          latitude: 35.27814
-          longitude: 126.51181
-        -
-          name: "Yeonggwang-gun"
-          latitude: 35.28711
-          longitude: 126.43616
-        -
-          name: "Yeosu"
-          latitude: 34.76062
-          longitude: 127.66215
     -
       name: "Ulsan"
       native: "울산"

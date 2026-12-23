@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS cities (
 );
 
 INSERT INTO countries (id, name, name_es, iso2, iso3, region, region_es, subregion, subregion_es, capital, currency, latitude, longitude, emoji) VALUES
-(169, 'Palestinian Territory Occupied', 'Palestina', 'PS', 'PSE', 'Asia', 'Asia', 'Western Asia', 'Asia Occidental', 'East Jerusalem', 'ILS', 31.9, 35.2, '🇵🇸');
+(169, 'Palestine', 'Palestina', 'PS', 'PSE', 'Asia', 'Asia', 'Western Asia', 'Asia Occidental', 'East Jerusalem', 'ILS', 31.9, 35.2, '🇵🇸');
 
 INSERT INTO states (id, name, native, country_id, country_code, state_code, type, type_es, latitude, longitude) VALUES
 (5118, 'Bethlehem', 'بيت لحم', 169, 'PS', 'BTH', 'governorate', 'gobernación', 31.7053996, 35.1936877),
@@ -21,7 +21,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 (5120, 'Gaza', 'غزة', 169, 'PS', 'GZA', 'governorate', 'gobernación', 31.4872397, 34.149989),
 (5121, 'Hebron', 'الخليل', 169, 'PS', 'HBN', 'governorate', 'gobernación', 31.5326001, 35.0639475),
 (5122, 'Jenin', 'جنين', 169, 'PS', 'JEN', 'governorate', 'gobernación', 32.4263761, 35.0856887),
-(5123, 'Jericho ', 'أريحا', 169, 'PS', 'JRH', 'governorate', 'gobernación', 31.9676425, 35.1354279),
+(5123, 'Jericho', 'أريحا', 169, 'PS', 'JRH', 'governorate', 'gobernación', 31.9676425, 35.1354279),
 (5124, 'Jerusalem (Quds)', 'القدس', 169, 'PS', 'JEM', 'governorate', 'gobernación', 31.8020328, 34.9599664),
 (5125, 'Khan Yunis', 'خان يونس', 169, 'PS', 'KYS', 'governorate', 'gobernación', 31.3298766, 34.2254833),
 (5126, 'Nablus', 'نابلس', 169, 'PS', 'NBS', 'governorate', 'gobernación', 32.2243755, 35.2064793),
@@ -91,7 +91,8 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (154006, 'Beit ''Anan', 5124, 169, 31.8510993, 35.0911193),
 (154005, 'Biddu', 5124, 169, 31.8344582, 35.0744173),
 (154007, 'Bir Nabala', 5124, 169, 31.8512163, 35.1802353),
-(154002, 'East Jerusalem', 5124, 169, 31.7965043, 35.0105434),
+(154002, 'East Jerusalem', 5124, 169, 31.78336, 35.23388),
+(57475, 'Har Adar', 5124, 169, 31.82754, 35.13093),
 (154008, 'Hizma', 5124, 169, 31.8364954, 35.2426313),
 (154009, 'Kafr Aqab', 5124, 169, 31.8747227, 35.21724),
 (154011, 'Qalandiya', 5124, 169, 31.8616313, 35.1873143),
@@ -119,7 +120,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (154032, 'Hableh', 5128, 169, 32.1638782, 34.9576803),
 (154034, 'Kafr Thulth', 5128, 169, 32.1528332, 35.0246903),
 (154033, 'Qalqilya', 5128, 169, 32.1960491, 34.9609133),
-(154037, 'Al Qarya as Suwaydiya', 5129, 169, 31.3231655, 34.2015753),
+(154037, 'Al Qarya as Suwaydiya', 5129, 169, 31.32363, 34.22078),
 (154035, 'Al-Bayuk', 5129, 169, 31.2634786, 34.2609813),
 (154036, 'Al-Mawasi', 5129, 169, 31.3484496, 34.2355363),
 (154038, 'Rafah', 5129, 169, 31.2968145, 34.2228823),
@@ -133,6 +134,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (154047, 'Deir Dibwan', 5130, 169, 31.9112393, 35.2483883),
 (154048, 'Deir Jarir', 5130, 169, 31.9656463, 35.2731763),
 (154049, 'Kharbatha al-Misbah', 5130, 169, 31.8853003, 35.0514733),
+(57514, 'Modiin Ilit', 5130, 169, 31.93221, 35.04416),
 (154051, 'Ni''lin', 5130, 169, 31.9468773, 35.0008613),
 (154041, 'Ramallah', 5130, 169, 31.9074171, 35.164682),
 (154043, 'Rawabi', 5130, 169, 32.0102157, 35.1712941),

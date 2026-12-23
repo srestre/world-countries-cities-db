@@ -42,6 +42,14 @@
           latitude: 23.65745
           longitude: 53.72225
         -
+          name: "Al Raha"
+          latitude: 24.4447
+          longitude: 54.5772
+        -
+          name: "Al Reem Island"
+          latitude: 24.4964
+          longitude: 54.4072
+        -
           name: "Bani Yas City"
           latitude: 24.30978
           longitude: 54.62944
@@ -69,6 +77,14 @@
           name: "Ruwais"
           latitude: 24.11028
           longitude: 52.73056
+        -
+          name: "Saadiyat Island"
+          latitude: 24.5422
+          longitude: 54.4372
+        -
+          name: "Yas Island"
+          latitude: 24.4965
+          longitude: 54.6036
         -
           name: "Zayed City"
           latitude: 23.65416
@@ -106,9 +122,49 @@
       longitude: 55.2924146
       cities:
         -
+          name: "Al Awir"
+          latitude: 25.1667
+          longitude: 55.5333
+        -
+          name: "Al Barsha"
+          latitude: 25.1055
+          longitude: 55.2086
+        -
+          name: "Bur Dubai"
+          latitude: 25.2616
+          longitude: 55.2974
+        -
+          name: "Business Bay"
+          latitude: 25.1855
+          longitude: 55.2662
+        -
+          name: "Deira"
+          latitude: 25.2744
+          longitude: 55.316
+        -
           name: "Dubai"
           latitude: 25.0657
           longitude: 55.17128
+        -
+          name: "Dubai Marina"
+          latitude: 25.0805
+          longitude: 55.1403
+        -
+          name: "Ḩattā"
+          latitude: 24.80073
+          longitude: 56.12726
+        -
+          name: "Jebel Ali"
+          latitude: 24.9926
+          longitude: 55.0612
+        -
+          name: "Jumeirah"
+          latitude: 25.2048
+          longitude: 55.236
+        -
+          name: "Naif"
+          latitude: 25.2748
+          longitude: 55.3055
     -
       name: "Fujairah"
       native: "فجيرة"
@@ -120,17 +176,13 @@
       longitude: 56.3355085
       cities:
         -
-          name: "Dibba Al Fujairah"
+          name: "Dibba Al-Fujairah"
           latitude: 25.5858
           longitude: 56.24792
         -
           name: "Dibba Al-Fujairah"
           latitude: 25.59246
           longitude: 56.26176
-        -
-          name: "Dibba Al-Hisn"
-          latitude: 25.61955
-          longitude: 56.27291
         -
           name: "Fujairah"
           latitude: 25.11641
@@ -176,9 +228,13 @@
           latitude: 24.95536
           longitude: 55.7682
         -
+          name: "Dibba Al-Hisn"
+          latitude: 25.61955
+          longitude: 56.27291
+        -
           name: "Kalba"
-          latitude: 24.99816
-          longitude: 56.27207
+          latitude: 25.0513
+          longitude: 56.35422
         -
           name: "Khor Fakkan"
           latitude: 25.33966

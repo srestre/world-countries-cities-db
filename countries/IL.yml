@@ -26,8 +26,8 @@
       iso3166_2: "IL-M"
       type: "district"
       type_es: "distrito"
-      latitude: -25.348206
-      longitude: -57.569615
+      latitude: 31.93333333
+      longitude: 34.86666667
       cities:
         -
           name: "Bet Dagan"
@@ -41,6 +41,10 @@
           name: "Bnei Ayish"
           latitude: 31.78333
           longitude: 34.75
+        -
+          name: "El‘ad"
+          latitude: 32.05108
+          longitude: 34.95704
         -
           name: "Elyakhin"
           latitude: 32.40793
@@ -82,13 +86,13 @@
           latitude: 31.98793
           longitude: 34.8516
         -
-          name: "Kefar Yona"
-          latitude: 32.31669
-          longitude: 34.93507
-        -
           name: "Kfar Saba"
           latitude: 32.175
           longitude: 34.90694
+        -
+          name: "Kfar Yona"
+          latitude: 32.31669
+          longitude: 34.93507
         -
           name: "Lapid"
           latitude: 31.91764
@@ -130,7 +134,7 @@
           latitude: 32.3147
           longitude: 34.89617
         -
-          name: "Pardesiyya"
+          name: "Pardesiya"
           latitude: 32.30577
           longitude: 34.90911
         -
@@ -200,9 +204,17 @@
       longitude: 34.9800992
       cities:
         -
+          name: "‘Ara-‘Ar‘ara"
+          latitude: 32.49565
+          longitude: 35.09261
+        -
           name: "Atlit"
           latitude: 32.68889
           longitude: 34.94236
+        -
+          name: "Bāqa el Gharbīya"
+          latitude: 32.42061
+          longitude: 35.04266
         -
           name: "Caesarea"
           latitude: 32.51888
@@ -228,9 +240,17 @@
           latitude: 32.7615
           longitude: 35.11402
         -
+          name: "Kafr Qari‘"
+          latitude: 32.50527
+          longitude: 35.05215
+        -
           name: "Nesher"
           latitude: 32.76622
           longitude: 35.04425
+        -
+          name: "Pardés H̱anna Karkur"
+          latitude: 32.47408
+          longitude: 34.97781
         -
           name: "Qiryat Ata"
           latitude: 32.81149
@@ -259,6 +279,10 @@
           name: "Umm el Faḥm"
           latitude: 32.51725
           longitude: 35.15349
+        -
+          name: "Zikhron Ya‘aqov"
+          latitude: 32.56883
+          longitude: 34.95427
     -
       name: "Jerusalem"
       native: "Jerusalem"
@@ -278,10 +302,6 @@
           latitude: 31.73072
           longitude: 34.99293
         -
-          name: "Har Adar"
-          latitude: 31.82754
-          longitude: 35.13093
-        -
           name: "Jerusalem"
           latitude: 31.76904
           longitude: 35.21633
@@ -289,10 +309,6 @@
           name: "Mevasseret Ẕiyyon"
           latitude: 31.80186
           longitude: 35.15072
-        -
-          name: "Modiin Ilit"
-          latitude: 31.93221
-          longitude: 35.04416
         -
           name: "West Jerusalem"
           latitude: 31.78199
@@ -420,11 +436,11 @@
           latitude: 33.08607
           longitude: 35.11348
         -
-          name: "Kefar Tavor"
+          name: "Kfar Tavor"
           latitude: 32.68655
           longitude: 35.42118
         -
-          name: "Kefar Weradim"
+          name: "Kfar Vradim"
           latitude: 32.99385
           longitude: 35.27793
         -
@@ -440,7 +456,7 @@
           latitude: 32.88984
           longitude: 35.40703
         -
-          name: "Metulla"
+          name: "Metula"
           latitude: 33.27918
           longitude: 35.5795
         -
@@ -471,6 +487,10 @@
           name: "Nein"
           latitude: 32.63063
           longitude: 35.34885
+        -
+          name: "Nof HaGalil"
+          latitude: 32.70816
+          longitude: 35.32469
         -
           name: "Pasuta"
           latitude: 33.04895
@@ -508,13 +528,13 @@
           latitude: 32.89443
           longitude: 35.36931
         -
-          name: "Shelomi"
-          latitude: 33.07216
-          longitude: 35.14452
-        -
           name: "Shibli"
           latitude: 32.69464
           longitude: 35.39252
+        -
+          name: "Shlomi"
+          latitude: 33.07216
+          longitude: 35.14452
         -
           name: "Sūlam"
           latitude: 32.60606
@@ -535,6 +555,10 @@
           name: "Yavne’el"
           latitude: 32.70619
           longitude: 35.50435
+        -
+          name: "Yoqne‘am ‘Illit"
+          latitude: 32.64661
+          longitude: 35.09202
     -
       name: "Southern"
       native: "Southern"
@@ -574,6 +598,18 @@
           latitude: 29.55805
           longitude: 34.94821
         -
+          name: "H̱ura"
+          latitude: 31.30084
+          longitude: 34.93606
+        -
+          name: "Kiryat Gat"
+          latitude: 31.60998
+          longitude: 34.76422
+        -
+          name: "Kuseifa"
+          latitude: 31.24535
+          longitude: 35.0931
+        -
           name: "Lehavim"
           latitude: 31.37284
           longitude: 34.81619
@@ -594,15 +630,15 @@
           latitude: 31.3141
           longitude: 34.62025
         -
-          name: "Qiryat Gat"
-          latitude: 31.60998
-          longitude: 34.76422
+          name: "Qiryat Mal’akhi"
+          latitude: 31.72888
+          longitude: 34.74632
         -
           name: "Rahat"
           latitude: 31.39547
           longitude: 34.75699
         -
-          name: "Sederot"
+          name: "Sderot"
           latitude: 31.525
           longitude: 34.59693
         -
@@ -656,9 +692,13 @@
           latitude: 32.05043
           longitude: 34.75224
         -
-          name: "Kefar Shemaryahu"
+          name: "Kfar Shmaryahu"
           latitude: 32.18529
           longitude: 34.82082
+        -
+          name: "Kiryat Ono"
+          latitude: 32.06124
+          longitude: 34.85618
         -
           name: "Or Yehuda"
           latitude: 32.02923

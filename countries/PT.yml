@@ -167,6 +167,10 @@
           longitude: -25.71848
         -
           name: "Ribeira Grande"
+          latitude: 37.81666667
+          longitude: -25.51666667
+        -
+          name: "Ribeira Grande"
           latitude: 38.51667
           longitude: -28.7
         -
@@ -549,6 +553,10 @@
           name: "Cuba"
           latitude: 38.21972
           longitude: -7.92114
+        -
+          name: "Ferreira do Alentejo"
+          latitude: 38.05888889
+          longitude: -8.11555556
         -
           name: "Ferreira do Alentejo"
           latitude: 38.05
@@ -987,6 +995,10 @@
       latitude: 39.8266322
       longitude: -7.4919318
       cities:
+        -
+          name: "Alcains"
+          latitude: 39.91540278
+          longitude: -7.46107778
         -
           name: "Aldeia de Joanes"
           latitude: 40.13905
@@ -1500,10 +1512,6 @@
           latitude: 40.45916667
           longitude: -7.165
         -
-          name: "Agualva"
-          latitude: 38.77004444
-          longitude: -9.29881111
-        -
           name: "Águas Belas"
           latitude: 40.37472222
           longitude: -7.16694444
@@ -1512,29 +1520,9 @@
           latitude: 40.81726
           longitude: -7.54431
         -
-          name: "Ajuda"
-          latitude: 38.7075
-          longitude: -9.19833333
-        -
           name: "Albardo"
           latitude: 40.51145
           longitude: -7.13028
-        -
-          name: "Alcabideche"
-          latitude: 38.73361111
-          longitude: -9.40916667
-        -
-          name: "Alcains"
-          latitude: 39.91540278
-          longitude: -7.46107778
-        -
-          name: "Alcântara"
-          latitude: 38.70638889
-          longitude: -9.17416667
-        -
-          name: "Alcoentre"
-          latitude: 39.20861111
-          longitude: -8.95944444
         -
           name: "Aldeia da Ponte"
           latitude: 40.41348889
@@ -1552,14 +1540,6 @@
           latitude: 40.32333333
           longitude: -6.84805556
         -
-          name: "Aldeia Galega da Merceana"
-          latitude: 39.08222222
-          longitude: -9.11194444
-        -
-          name: "Aldeia Gavinha"
-          latitude: 39.08444444
-          longitude: -9.09638889
-        -
           name: "Aldeia Nova Miranda do Douro"
           latitude: 40.72584
           longitude: -7.42384
@@ -1576,41 +1556,13 @@
           latitude: 40.46861111
           longitude: -7.59805556
         -
-          name: "Alenquer"
-          latitude: 39.05
-          longitude: -9.01666667
-        -
           name: "Alfaiates"
           latitude: 40.39111111
           longitude: -6.91333333
         -
-          name: "Alfornelos"
-          latitude: 38.76333333
-          longitude: -9.20638889
-        -
-          name: "Algés"
-          latitude: 38.69949722
-          longitude: -9.22927222
-        -
           name: "Algodres"
           latitude: 40.9525
           longitude: -7.05472222
-        -
-          name: "Alguber"
-          latitude: 39.27583333
-          longitude: -9.01888889
-        -
-          name: "Algueirão–Mem Martins"
-          latitude: 38.79411389
-          longitude: -9.34510833
-        -
-          name: "Almargem"
-          latitude: 38.84472222
-          longitude: -9.27305556
-        -
-          name: "Almargem do Bispo"
-          latitude: 38.8475
-          longitude: -9.27138889
         -
           name: "Almeida"
           latitude: 40.7307
@@ -1624,14 +1576,6 @@
           latitude: 40.86027778
           longitude: -6.84861111
         -
-          name: "Alto do Pina"
-          latitude: 38.74027778
-          longitude: -9.12805556
-        -
-          name: "Alvalade"
-          latitude: 38.74694444
-          longitude: -9.13611111
-        -
           name: "Alvendre"
           latitude: 40.585
           longitude: -7.25833333
@@ -1640,41 +1584,17 @@
           latitude: 40.70055556
           longitude: -7.2175
         -
-          name: "Alverca do Ribatejo"
-          latitude: 38.89866111
-          longitude: -9.03947778
-        -
           name: "Alvoco da Serra"
           latitude: 40.29555556
           longitude: -7.67027778
-        -
-          name: "Amadora"
-          latitude: 38.75
-          longitude: -9.23333333
-        -
-          name: "Ameixoeira"
-          latitude: 38.78777778
-          longitude: -9.1525
         -
           name: "Amoreira"
           latitude: 40.58805556
           longitude: -7.01555556
         -
-          name: "Anjos"
-          latitude: 38.72388889
-          longitude: -9.13638889
-        -
-          name: "Apelação"
-          latitude: 38.815
-          longitude: -9.13249
-        -
           name: "Arcozelo"
           latitude: 40.54055556
           longitude: -7.62722222
-        -
-          name: "Arranhó"
-          latitude: 38.95371667
-          longitude: -9.13497778
         -
           name: "Arrifana"
           latitude: 40.56972222
@@ -1684,14 +1604,6 @@
           latitude: 40.66
           longitude: -7.03305556
         -
-          name: "Aveiras de Baixo"
-          latitude: 39.11138889
-          longitude: -8.86916667
-        -
-          name: "Aveiras de Cima"
-          latitude: 39.13769444
-          longitude: -8.89995556
-        -
           name: "Avelãs da Ribeira"
           latitude: 40.67773
           longitude: -7.21492
@@ -1700,45 +1612,17 @@
           latitude: 40.93111111
           longitude: -7.31666667
         -
-          name: "Azambuja"
-          latitude: 39.06666667
-          longitude: -8.86666667
-        -
-          name: "Azambuja (town)"
-          latitude: 39.07027778
-          longitude: -8.86833333
-        -
-          name: "Azenhas do Mar"
-          latitude: 38.84055556
-          longitude: -9.46
-        -
           name: "Azevo"
           latitude: 40.85166667
           longitude: -7.13138889
-        -
-          name: "Azueira"
-          latitude: 39.00653
-          longitude: -9.27475
         -
           name: "Baraçal"
           latitude: 40.39357
           longitude: -7.08522
         -
-          name: "Barcarena"
-          latitude: 38.7325
-          longitude: -9.28
-        -
           name: "Barreira"
           latitude: 40.91111111
           longitude: -7.18638889
-        -
-          name: "Beato"
-          latitude: 38.73472222
-          longitude: -9.10583333
-        -
-          name: "Belas"
-          latitude: 38.76666667
-          longitude: -9.26666667
         -
           name: "Bendada"
           latitude: 40.37083333
@@ -1748,113 +1632,29 @@
           latitude: 40.44027778
           longitude: -7.27638889
         -
-          name: "Benfica"
-          latitude: 38.75111111
-          longitude: -9.20222222
-        -
           name: "Bismula"
           latitude: 40.44694444
           longitude: -6.96444444
-        -
-          name: "Bobadela"
-          latitude: 38.80663
-          longitude: -9.09731
         -
           name: "Bouça Cova"
           latitude: 40.70464
           longitude: -7.2383
         -
-          name: "Brandoa"
-          latitude: 38.76611111
-          longitude: -9.21444444
-        -
-          name: "Bucelas"
-          latitude: 38.9
-          longitude: -9.11666667
-        -
-          name: "Buraca"
-          latitude: 38.74222222
-          longitude: -9.20944444
-        -
-          name: "Cabanas de Torres"
-          latitude: 39.15631
-          longitude: -9.06328
-        -
           name: "Cabeça"
           latitude: 40.31916667
           longitude: -7.73527778
-        -
-          name: "Cacem"
-          latitude: 38.77042
-          longitude: -9.30809
-        -
-          name: "Cachoeiras"
-          latitude: 38.98583333
-          longitude: -9.01638889
-        -
-          name: "Cadafais"
-          latitude: 39.00444444
-          longitude: -9.00416667
         -
           name: "Cadafaz"
           latitude: 40.58472222
           longitude: -7.36194444
         -
-          name: "Cadaval"
-          latitude: 38.158597
-          longitude: -6.9698438
-        -
-          name: "Calhandriz"
-          latitude: 38.925
-          longitude: -9.06777778
-        -
-          name: "Campelos"
-          latitude: 39.2
-          longitude: -9.23333333
-        -
-          name: "Campo Grande"
-          latitude: 38.75694444
-          longitude: -9.15361111
-        -
-          name: "Campolide"
-          latitude: 38.72638889
-          longitude: -9.16333333
-        -
-          name: "Caneças"
-          latitude: 38.81666667
-          longitude: -9.23333333
-        -
           name: "Carapito"
           latitude: 40.76759
           longitude: -7.45447
         -
-          name: "Carcavelos"
-          latitude: 38.6922
-          longitude: -9.33327
-        -
-          name: "Cardosas"
-          latitude: 38.97722222
-          longitude: -9.04083333
-        -
-          name: "Carmões"
-          latitude: 39.05777778
-          longitude: -9.13416667
-        -
-          name: "Carnaxide"
-          latitude: 38.72666667
-          longitude: -9.24166667
-        -
           name: "Carnicães"
           latitude: 40.73333333
           longitude: -7.31833333
-        -
-          name: "Carnide"
-          latitude: 38.76083333
-          longitude: -9.18361111
-        -
-          name: "Carnota"
-          latitude: 39.03361111
-          longitude: -9.07166667
         -
           name: "Carragozela"
           latitude: 40.40572
@@ -1864,21 +1664,9 @@
           latitude: 40.56194444
           longitude: -7.48694444
         -
-          name: "Carregado"
-          latitude: 39.02334
-          longitude: -8.9645
-        -
           name: "Carvalhal"
           latitude: 40.88361111
           longitude: -7.28361111
-        -
-          name: "Carvoeira"
-          latitude: 39.08055556
-          longitude: -9.16222222
-        -
-          name: "Casal de Cambra"
-          latitude: 38.80236
-          longitude: -9.23188
         -
           name: "Casal de Cinza"
           latitude: 40.54416667
@@ -1896,10 +1684,6 @@
           latitude: 40.57472222
           longitude: -7.07944444
         -
-          name: "Castanheira do Ribatejo"
-          latitude: 38.98333333
-          longitude: -8.96666667
-        -
           name: "Casteição"
           latitude: 40.88083333
           longitude: -7.32583333
@@ -1907,10 +1691,6 @@
           name: "Casteleiro"
           latitude: 40.30222222
           longitude: -7.23166667
-        -
-          name: "Castelo (Lisbon)"
-          latitude: 38.71361111
-          longitude: -9.13333333
         -
           name: "Castelo Bom"
           latitude: 40.62027778
@@ -1932,10 +1712,6 @@
           latitude: 40.58472222
           longitude: -7.28666667
         -
-          name: "Caxias"
-          latitude: 38.7
-          longitude: -9.28333333
-        -
           name: "Cedovim"
           latitude: 41.03333333
           longitude: -7.31666667
@@ -1943,10 +1719,6 @@
           name: "Celorico da Beira"
           latitude: 40.63333333
           longitude: -7.4
-        -
-          name: "Cercal"
-          latitude: 39.23388889
-          longitude: -8.99833333
         -
           name: "Cerdeira"
           latitude: 40.51416667
@@ -1956,17 +1728,9 @@
           latitude: 40.72944444
           longitude: -7.22361111
         -
-          name: "Charneca"
-          latitude: 38.78527778
-          longitude: -9.145
-        -
           name: "Chãs"
           latitude: 40.98972222
           longitude: -7.17027778
-        -
-          name: "Cheleiros"
-          latitude: 38.88972222
-          longitude: -9.32888889
         -
           name: "Codesseiro"
           latitude: 40.65111111
@@ -1975,14 +1739,6 @@
           name: "Cogula"
           latitude: 40.81277778
           longitude: -7.26138889
-        -
-          name: "Colares"
-          latitude: 38.80206
-          longitude: -9.46305
-        -
-          name: "Coração de Jesus"
-          latitude: 38.72416667
-          longitude: -9.145
         -
           name: "Coriscada"
           latitude: 40.86197
@@ -2012,21 +1768,9 @@
           latitude: 40.8275
           longitude: -7.23972222
         -
-          name: "Cruz Quebrada - Dafundo"
-          latitude: 38.70611111
-          longitude: -9.25055556
-        -
           name: "Custoias"
           latitude: 41.10527778
           longitude: -7.32083333
-        -
-          name: "Damaia"
-          latitude: 38.74527778
-          longitude: -9.21833333
-        -
-          name: "Dois Portos"
-          latitude: 39.0384
-          longitude: -9.18556
         -
           name: "Dornelas"
           latitude: 40.73105
@@ -2035,18 +1779,6 @@
           name: "Eirado"
           latitude: 40.77333333
           longitude: -7.49
-        -
-          name: "Encarnação"
-          latitude: 39.03333333
-          longitude: -9.36805556
-        -
-          name: "Enxara do Bispo"
-          latitude: 38.99194444
-          longitude: -9.24083333
-        -
-          name: "Ericeira"
-          latitude: 38.96277778
-          longitude: -9.41527778
         -
           name: "Ervas Tenras"
           latitude: 40.74055556
@@ -2064,21 +1796,9 @@
           latitude: 40.56055556
           longitude: -7.31027778
         -
-          name: "Falagueira"
-          latitude: 38.75903
-          longitude: -9.21988
-        -
           name: "Famalicão"
           latitude: 40.44361111
           longitude: -7.37722222
-        -
-          name: "Famões"
-          latitude: 38.78333333
-          longitude: -9.21666667
-        -
-          name: "Fanhões"
-          latitude: 38.88111111
-          longitude: -9.1525
         -
           name: "Fernão Joanes"
           latitude: 40.48694444
@@ -2092,10 +1812,6 @@
           latitude: 40.9
           longitude: -6.96666667
         -
-          name: "Figueira do Guincho"
-          latitude: 38.75
-          longitude: -9.46666667
-        -
           name: "Figueiró da Granja"
           latitude: 40.62805556
           longitude: -7.49916667
@@ -2103,10 +1819,6 @@
           name: "Figueiró da Serra"
           latitude: 40.54055556
           longitude: -7.48888889
-        -
-          name: "Figueiros"
-          latitude: 39.27946
-          longitude: -9.05083
         -
           name: "Fóios"
           latitude: 40.28666667
@@ -2119,10 +1831,6 @@
           name: "Folhadosa"
           latitude: 40.37944444
           longitude: -7.78472222
-        -
-          name: "Fontanelas"
-          latitude: 38.85
-          longitude: -9.43333333
         -
           name: "Fonte Longa"
           latitude: 41.01305556
@@ -2140,10 +1848,6 @@
           latitude: 40.61666667
           longitude: -7.53333333
         -
-          name: "Forte da Casa"
-          latitude: 38.87391
-          longitude: -9.05216
-        -
           name: "Freches"
           latitude: 40.73166667
           longitude: -7.34638889
@@ -2151,10 +1855,6 @@
           name: "Freineda"
           latitude: 40.58305556
           longitude: -6.89111111
-        -
-          name: "Freiria"
-          latitude: 39.02739
-          longitude: -9.31995
         -
           name: "Freixeda do Torrão"
           latitude: 40.89027778
@@ -2171,10 +1871,6 @@
           name: "Freixo de Numão"
           latitude: 41.06666667
           longitude: -7.21666667
-        -
-          name: "Frielas"
-          latitude: 38.82583333
-          longitude: -9.14444444
         -
           name: "Gagos"
           latitude: 40.58388889
@@ -2196,14 +1892,6 @@
           latitude: 40.5
           longitude: -7.6
         -
-          name: "Graça"
-          latitude: 38.71722222
-          longitude: -9.13083333
-        -
-          name: "Gradil"
-          latitude: 38.98222222
-          longitude: -9.28083333
-        -
           name: "Gradiz"
           latitude: 40.85944444
           longitude: -7.52861111
@@ -2223,10 +1911,6 @@
           name: "Horta"
           latitude: 41.06777778
           longitude: -7.31055556
-        -
-          name: "Igreja Nova"
-          latitude: 38.91694444
-          longitude: -9.31944444
         -
           name: "Infias"
           latitude: 40.63
@@ -2268,10 +1952,6 @@
           latitude: 40.48361111
           longitude: -7.71638889
         -
-          name: "Lamas"
-          latitude: 39.21114
-          longitude: -9.06151
-        -
           name: "Lamegal"
           latitude: 40.665
           longitude: -7.07972222
@@ -2279,10 +1959,6 @@
           name: "Lameiras"
           latitude: 40.71138889
           longitude: -7.10444444
-        -
-          name: "Lapa"
-          latitude: 38.71189
-          longitude: -9.16007
         -
           name: "Lapa Dos Dinheiros"
           latitude: 40.37888889
@@ -2304,22 +1980,6 @@
           latitude: 40.31666667
           longitude: -7.68333333
         -
-          name: "Loures"
-          latitude: 38.83333333
-          longitude: -9.16666667
-        -
-          name: "Lourinhã"
-          latitude: 39.25
-          longitude: -9.31666667
-        -
-          name: "Lousa"
-          latitude: 38.89171
-          longitude: -9.20972
-        -
-          name: "Lumiar"
-          latitude: 38.76527778
-          longitude: -9.15861111
-        -
           name: "Maçainhas"
           latitude: 40.53666667
           longitude: -7.3025
@@ -2331,18 +1991,6 @@
           name: "Maceira"
           latitude: 40.68555556
           longitude: -7.47166667
-        -
-          name: "Maçussa"
-          latitude: 39.19472222
-          longitude: -8.86722222
-        -
-          name: "Madalena"
-          latitude: 38.71
-          longitude: -9.13472222
-        -
-          name: "Mafra"
-          latitude: 38.93333333
-          longitude: -9.33333333
         -
           name: "Malcata"
           latitude: 40.2999
@@ -2356,10 +2004,6 @@
           latitude: 40.76
           longitude: -6.86666667
         -
-          name: "Malveira"
-          latitude: 38.93059
-          longitude: -9.26165
-        -
           name: "Mangualde da Serra"
           latitude: 40.46638889
           longitude: -7.62166667
@@ -2367,10 +2011,6 @@
           name: "Manigoto"
           latitude: 40.70833333
           longitude: -7.07583333
-        -
-          name: "Manique do Intendente"
-          latitude: 39.22111111
-          longitude: -8.89361111
         -
           name: "Manteigas"
           latitude: 40.4
@@ -2388,41 +2028,13 @@
           latitude: 40.46861111
           longitude: -7.11416667
         -
-          name: "Marteleira"
-          latitude: 39.21305556
-          longitude: -9.28333333
-        -
-          name: "Mártires"
-          latitude: 38.70861111
-          longitude: -9.14166667
-        -
-          name: "Marvila"
-          latitude: 38.74527778
-          longitude: -9.10416667
-        -
-          name: "Massamá"
-          latitude: 38.75564
-          longitude: -9.28427
-        -
           name: "Mata de Lobos"
           latitude: 40.91691
           longitude: -6.88804
         -
-          name: "Matacães"
-          latitude: 39.09277778
-          longitude: -9.21222222
-        -
           name: "Matança"
           latitude: 40.67888889
           longitude: -7.52888889
-        -
-          name: "Maxial"
-          latitude: 39.14301
-          longitude: -9.16898
-        -
-          name: "Meca"
-          latitude: 39.08972222
-          longitude: -9.02555556
         -
           name: "Mêda"
           latitude: 40.96666667
@@ -2436,33 +2048,13 @@
           latitude: 40.51944444
           longitude: -7.53361111
         -
-          name: "Mercês"
-          latitude: 38.71611111
-          longitude: -9.14888889
-        -
           name: "Mesquitela"
           latitude: 40.58805556
           longitude: -7.48944444
         -
-          name: "Milharado"
-          latitude: 38.94722222
-          longitude: -9.19916667
-        -
-          name: "Mina"
-          latitude: 38.76166667
-          longitude: -9.23611111
-        -
           name: "Minhocal"
           latitude: 40.68944444
           longitude: -7.34666667
-        -
-          name: "Mira-Sintra"
-          latitude: 38.78417
-          longitude: -9.30148
-        -
-          name: "Miragaia"
-          latitude: 39.23583333
-          longitude: -9.265
         -
           name: "Miuzela"
           latitude: 40.51055556
@@ -2483,22 +2075,6 @@
           name: "Moita"
           latitude: 40.3
           longitude: -7.1975
-        -
-          name: "Moledo"
-          latitude: 39.28388889
-          longitude: -9.25722222
-        -
-          name: "Monte Abraão"
-          latitude: 38.7584
-          longitude: -9.26527
-        -
-          name: "Monte Redondo"
-          latitude: 39.115
-          longitude: -9.20444444
-        -
-          name: "Montelavar"
-          latitude: 38.86968
-          longitude: -9.31581
         -
           name: "Moreira de Rei"
           latitude: 40.83915
@@ -2532,65 +2108,17 @@
           latitude: 40.51722222
           longitude: -7.60972222
         -
-          name: "Nossa Senhora de Fátima"
-          latitude: 38.73916667
-          longitude: -9.15083333
-        -
           name: "Numão"
           latitude: 41.0975
           longitude: -7.29111111
-        -
-          name: "Odivelas"
-          latitude: 38.8
-          longitude: -9.18333333
-        -
-          name: "Odivelas Municipality"
-          latitude: 38.79705
-          longitude: -9.19108
-        -
-          name: "Oeiras"
-          latitude: 38.69704444
-          longitude: -9.30165278
-        -
-          name: "Oeiras e São Julião da Barra"
-          latitude: 38.69722222
-          longitude: -9.30833333
-        -
-          name: "Olhalvo"
-          latitude: 39.09861111
-          longitude: -9.06388889
-        -
-          name: "Olival de Basto"
-          latitude: 38.79083333
-          longitude: -9.16722222
-        -
-          name: "Olival do Basto"
-          latitude: 38.79083333
-          longitude: -9.16611111
-        -
-          name: "Ota"
-          latitude: 39.11
-          longitude: -8.98972222
-        -
-          name: "Outeiro da Cabeça"
-          latitude: 39.19222222
-          longitude: -9.18222222
         -
           name: "Outeiro de Gatos"
           latitude: 40.95222222
           longitude: -7.30222222
         -
-          name: "Paço de Arcos"
-          latitude: 38.695
-          longitude: -9.29361111
-        -
           name: "Paços da Serra"
           latitude: 40.45972222
           longitude: -7.65055556
-        -
-          name: "Painho"
-          latitude: 39.30222222
-          longitude: -9.04944444
         -
           name: "Pala"
           latitude: 40.76305556
@@ -2612,17 +2140,9 @@
           latitude: 40.48635
           longitude: -7.79454
         -
-          name: "Parede"
-          latitude: 38.69328
-          longitude: -9.35695
-        -
           name: "Pega"
           latitude: 40.42861111
           longitude: -7.14444444
-        -
-          name: "Pena"
-          latitude: 38.72138889
-          longitude: -9.14
         -
           name: "Pena Lobo"
           latitude: 40.39277778
@@ -2636,33 +2156,13 @@
           latitude: 40.86636
           longitude: -7.06814
         -
-          name: "Penha de França"
-          latitude: 38.73
-          longitude: -9.13166667
-        -
           name: "Pêra do Moço"
           latitude: 40.61305556
           longitude: -7.20972222
         -
-          name: "Peral"
-          latitude: 39.26166667
-          longitude: -9.07444444
-        -
           name: "Pereiro"
           latitude: 40.735
           longitude: -7.01305556
-        -
-          name: "Pereiro de Palhacana"
-          latitude: 39.04277778
-          longitude: -9.10888889
-        -
-          name: "Pêro Moniz"
-          latitude: 39.22138889
-          longitude: -9.12361111
-        -
-          name: "Pero Pinheiro"
-          latitude: 38.8399
-          longitude: -9.32066
         -
           name: "Peva"
           latitude: 40.66472222
@@ -2692,25 +2192,9 @@
           latitude: 40.64305556
           longitude: -7.13805556
         -
-          name: "Ponte do Rol"
-          latitude: 39.09277778
-          longitude: -9.31916667
-        -
-          name: "Pontinha"
-          latitude: 38.777
-          longitude: -9.20377
-        -
-          name: "Portela"
-          latitude: 38.78277778
-          longitude: -9.11111111
-        -
           name: "Porto da Carne"
           latitude: 40.60527778
           longitude: -7.29222222
-        -
-          name: "Porto Salvo"
-          latitude: 38.71722222
-          longitude: -9.29916667
         -
           name: "Pousada"
           latitude: 40.54722222
@@ -2720,14 +2204,6 @@
           latitude: 40.41222222
           longitude: -7.17916667
         -
-          name: "Póvoa de Santa Iria"
-          latitude: 38.86111111
-          longitude: -9.06444444
-        -
-          name: "Póvoa de Santo Adrião"
-          latitude: 38.80016
-          longitude: -9.16395
-        -
           name: "Póvoa do Concelho"
           latitude: 40.75972222
           longitude: -7.26638889
@@ -2736,14 +2212,6 @@
           latitude: 40.56138889
           longitude: -7.37666667
         -
-          name: "Prazeres"
-          latitude: 38.70888889
-          longitude: -9.16888889
-        -
-          name: "Prior Velho"
-          latitude: 38.79194444
-          longitude: -9.12083333
-        -
           name: "Prova"
           latitude: 40.9125
           longitude: -7.34194444
@@ -2751,10 +2219,6 @@
           name: "Quadrazais"
           latitude: 40.32472222
           longitude: -6.99833333
-        -
-          name: "Queijas"
-          latitude: 38.72236
-          longitude: -9.26593
         -
           name: "Queiriz"
           latitude: 40.73596
@@ -2771,14 +2235,6 @@
           name: "Rabaçal"
           latitude: 40.8625
           longitude: -7.24941
-        -
-          name: "Ramada"
-          latitude: 38.80361111
-          longitude: -9.19111111
-        -
-          name: "Ramalhal"
-          latitude: 39.14472222
-          longitude: -9.23222222
         -
           name: "Ramela"
           latitude: 40.47777778
@@ -2800,10 +2256,6 @@
           latitude: 40.64027778
           longitude: -7.35361111
         -
-          name: "Reboleira"
-          latitude: 38.75083333
-          longitude: -9.23027778
-        -
           name: "Reboleiro"
           latitude: 40.8325
           longitude: -7.41888889
@@ -2812,10 +2264,6 @@
           latitude: 40.42361111
           longitude: -6.91111111
         -
-          name: "Reguengo Grande"
-          latitude: 39.28722222
-          longitude: -9.21472222
-        -
           name: "Reigada"
           latitude: 40.80444444
           longitude: -6.94805556
@@ -2823,14 +2271,6 @@
           name: "Rendo"
           latitude: 40.37972222
           longitude: -7.04444444
-        -
-          name: "Ribafria"
-          latitude: 39.06194444
-          longitude: -9.09472222
-        -
-          name: "Ribamar"
-          latitude: 39.2025
-          longitude: -9.3325
         -
           name: "Ribamondego"
           latitude: 40.56805556
@@ -2844,10 +2284,6 @@
           latitude: 40.80777778
           longitude: -7.39361111
         -
-          name: "Rio de Mouro"
-          latitude: 38.76889
-          longitude: -9.33273
-        -
           name: "Rio Torto"
           latitude: 40.50916667
           longitude: -7.65694444
@@ -2855,10 +2291,6 @@
           name: "Rochoso"
           latitude: 40.51638889
           longitude: -7.09333333
-        -
-          name: "Runa"
-          latitude: 39.06527778
-          longitude: -9.20888889
         -
           name: "Ruvina"
           latitude: 40.415
@@ -2871,14 +2303,6 @@
           name: "Sabugueiro"
           latitude: 40.40194444
           longitude: -7.63972222
-        -
-          name: "Sacavém"
-          latitude: 38.79442
-          longitude: -9.10533
-        -
-          name: "Sacramento"
-          latitude: 38.71222222
-          longitude: -9.14
         -
           name: "Safurdão"
           latitude: 40.63694444
@@ -2900,21 +2324,9 @@
           latitude: 40.35805556
           longitude: -7.78277778
         -
-          name: "Santa Bárbara"
-          latitude: 39.21
-          longitude: -9.31388889
-        -
-          name: "Santa Catarina"
-          latitude: 38.71138889
-          longitude: -9.14805556
-        -
           name: "Santa Comba"
           latitude: 40.45055556
           longitude: -7.71472222
-        -
-          name: "Santa Engrácia"
-          latitude: 38.71916667
-          longitude: -9.11972222
         -
           name: "Santa Eufémia"
           latitude: 40.79833333
@@ -2924,41 +2336,9 @@
           latitude: 40.41439
           longitude: -7.78717
         -
-          name: "Santa Iria da Azóia"
-          latitude: 38.84629
-          longitude: -9.08748
-        -
-          name: "Santa Iria de Azoia"
-          latitude: 38.84638889
-          longitude: -9.08805556
-        -
-          name: "Santa Isabel"
-          latitude: 38.71861111
-          longitude: -9.15833333
-        -
-          name: "Santa Justa"
-          latitude: 38.71555556
-          longitude: -9.13638889
-        -
           name: "Santa Maria"
           latitude: 40.42388889
           longitude: -7.52138889
-        -
-          name: "Santa Maria de Belém"
-          latitude: 38.69911
-          longitude: -9.20867
-        -
-          name: "Santa Maria do Castelo e São Miguel"
-          latitude: 39.10864
-          longitude: -9.23907
-        -
-          name: "Santa Maria dos Olivais"
-          latitude: 38.76989
-          longitude: -9.12073
-        -
-          name: "Santa Maria e São Miguel"
-          latitude: 38.80083333
-          longitude: -9.37944444
         -
           name: "Santa Marinha"
           latitude: 40.45027778
@@ -2972,157 +2352,29 @@
           latitude: 40.42388889
           longitude: -7.72916667
         -
-          name: "Santiago dos Velhos"
-          latitude: 38.94166667
-          longitude: -9.10361111
-        -
-          name: "Santo Antão do Tojal"
-          latitude: 38.85361111
-          longitude: -9.14305556
-        -
-          name: "Santo António dos Cavaleiros"
-          latitude: 38.81166667
-          longitude: -9.16111111
-        -
-          name: "Santo Condestável"
-          latitude: 38.71527778
-          longitude: -9.16694444
-        -
-          name: "Santo Estêvão"
-          latitude: 39.04222222
-          longitude: -9.01583333
-        -
-          name: "Santo Estêvão das Galés"
-          latitude: 38.89008
-          longitude: -9.25066
-        -
-          name: "Santo Isidoro"
-          latitude: 38.99361111
-          longitude: -9.39861111
-        -
-          name: "Santo Quintino"
-          latitude: 39.00611111
-          longitude: -9.14972222
-        -
-          name: "Santos-o-Velho"
-          latitude: 38.70694444
-          longitude: -9.15638889
-        -
           name: "São Bartolomeu"
           latitude: 40.3718846
           longitude: -7.0992084
-        -
-          name: "São Bartolomeu dos Galegos"
-          latitude: 39.27583333
-          longitude: -9.27944444
-        -
-          name: "São Brás"
-          latitude: 38.7675
-          longitude: -9.23305556
-        -
-          name: "São Cristóvão e São Lourenço"
-          latitude: 38.71277778
-          longitude: -9.13555556
-        -
-          name: "São Domingos de Benfica"
-          latitude: 38.74361111
-          longitude: -9.17
-        -
-          name: "São Domingos de Rana"
-          latitude: 38.70123
-          longitude: -9.3276
-        -
-          name: "São Francisco Xavier"
-          latitude: 38.70722222
-          longitude: -9.21722222
-        -
-          name: "São João"
-          latitude: 38.72888889
-          longitude: -9.12277778
-        -
-          name: "São João da Talha"
-          latitude: 38.82583333
-          longitude: -9.09222222
-        -
-          name: "São João das Lampas"
-          latitude: 38.87
-          longitude: -9.42111111
-        -
-          name: "São João de Brito"
-          latitude: 38.755
-          longitude: -9.13777778
-        -
-          name: "São João de Deus"
-          latitude: 38.74027778
-          longitude: -9.13777778
-        -
-          name: "São João Dos Montes"
-          latitude: 38.95166
-          longitude: -9.05449
-        -
-          name: "São Jorge de Arroios"
-          latitude: 38.72888889
-          longitude: -9.13888889
-        -
-          name: "São José"
-          latitude: 38.71805556
-          longitude: -9.1425
         -
           name: "São Julião"
           latitude: 40.48757
           longitude: -7.59498
         -
-          name: "São Julião do Tojal"
-          latitude: 38.85805556
-          longitude: -9.13555556
-        -
-          name: "São Mamede"
-          latitude: 38.72023
-          longitude: -9.15298
-        -
-          name: "São Marcos"
-          latitude: 38.75624
-          longitude: -9.29731
-        -
           name: "São Martinho"
           latitude: 40.44305556
           longitude: -7.67194444
-        -
-          name: "São Miguel"
-          latitude: 38.71111111
-          longitude: -9.12944444
         -
           name: "São Miguel da Guarda"
           latitude: 40.55555556
           longitude: -7.24611111
         -
-          name: "São Miguel de Alcainça"
-          latitude: 38.92111111
-          longitude: -9.29583333
-        -
-          name: "São Nicolau"
-          latitude: 38.7075
-          longitude: -9.13666667
-        -
           name: "São Paio"
           latitude: 40.51527778
           longitude: -7.58222222
         -
-          name: "São Paulo"
-          latitude: 38.7076
-          longitude: -9.14707
-        -
           name: "São Pedro"
           latitude: 40.63222222
           longitude: -7.38138889
-        -
-          name: "São Pedro da Cadeira"
-          latitude: 39.06972222
-          longitude: -9.37166667
-        -
-          name: "São Pedro de Penaferrim"
-          latitude: 38.76947
-          longitude: -9.38963
         -
           name: "São Pedro de Rio Seco"
           latitude: 40.66194444
@@ -3132,21 +2384,9 @@
           latitude: 40.40194444
           longitude: -7.71694444
         -
-          name: "São Sebastião da Pedreira"
-          latitude: 38.73083333
-          longitude: -9.14916667
-        -
           name: "São Vicente"
           latitude: 40.53979
           longitude: -7.23536
-        -
-          name: "São Vicente de Fora"
-          latitude: 38.71583333
-          longitude: -9.12416667
-        -
-          name: "Sapataria"
-          latitude: 38.97188
-          longitude: -9.20195
         -
           name: "Sazes da Beira"
           latitude: 40.34888889
@@ -3168,6 +2408,10 @@
           latitude: 40.42027778
           longitude: -7.70333333
         -
+          name: "Seia"
+          latitude: 40.42203
+          longitude: -7.70245
+        -
           name: "Seixas"
           latitude: 41.11196
           longitude: -7.25251
@@ -3184,33 +2428,13 @@
           latitude: 40.83714
           longitude: -7.49803
         -
-          name: "Silveira"
-          latitude: 39.11111111
-          longitude: -9.36416667
-        -
-          name: "Sobral da Abelheira"
-          latitude: 38.99833333
-          longitude: -9.32916667
-        -
           name: "Sobral da Serra"
           latitude: 40.61916667
           longitude: -7.27972222
         -
-          name: "Sobral de Monte Agraço"
-          latitude: 39.01666667
-          longitude: -9.15
-        -
           name: "Sobral Pichorro"
           latitude: 40.69073
           longitude: -7.45598
-        -
-          name: "Sobralinho"
-          latitude: 38.9175
-          longitude: -9.02611111
-        -
-          name: "Socorro"
-          latitude: 38.71666667
-          longitude: -9.13444444
         -
           name: "Sortelha"
           latitude: 40.33138889
@@ -3244,10 +2468,6 @@
           latitude: 40.86611111
           longitude: -7.35416667
         -
-          name: "Terrugem"
-          latitude: 38.85111111
-          longitude: -9.37472222
-        -
           name: "Torre do Terrenho"
           latitude: 40.88888889
           longitude: -7.35944444
@@ -3255,10 +2475,6 @@
           name: "Torres"
           latitude: 40.74833333
           longitude: -7.31916667
-        -
-          name: "Torres Vedras"
-          latitude: 39.08333333
-          longitude: -9.26666667
         -
           name: "Torrozelo"
           latitude: 40.38611111
@@ -3280,21 +2496,9 @@
           latitude: 40.42234
           longitude: -7.82175
         -
-          name: "Triana"
-          latitude: 39.06988
-          longitude: -8.9866
-        -
           name: "Trinta"
           latitude: 40.50444444
           longitude: -7.35527778
-        -
-          name: "Turcifal"
-          latitude: 39.03578
-          longitude: -9.26017
-        -
-          name: "Unhos"
-          latitude: 38.82583333
-          longitude: -9.12138889
         -
           name: "Valbom"
           latitude: 40.78055556
@@ -3323,10 +2527,6 @@
           name: "Vale de Estrela"
           latitude: 40.49944444
           longitude: -7.30777778
-        -
-          name: "Vale do Paraíso"
-          latitude: 39.11555556
-          longitude: -8.88583333
         -
           name: "Vale do Seixo"
           latitude: 40.79291
@@ -3364,33 +2564,9 @@
           latitude: 40.6525
           longitude: -7.29
         -
-          name: "Venda do Pinheiro"
-          latitude: 38.92527778
-          longitude: -9.23222222
-        -
-          name: "Venda Nova"
-          latitude: 38.75422
-          longitude: -9.21452
-        -
-          name: "Venteira"
-          latitude: 38.75944444
-          longitude: -9.24111111
-        -
-          name: "Ventosa"
-          latitude: 39.12694444
-          longitude: -9.08416667
-        -
-          name: "Vermelha"
-          latitude: 39.27277778
-          longitude: -9.10555556
-        -
           name: "Vermiosa"
           latitude: 40.82722222
           longitude: -6.8775
-        -
-          name: "Vialonga"
-          latitude: 38.87094
-          longitude: -9.06823
         -
           name: "Vide"
           latitude: 40.29444444
@@ -3440,33 +2616,17 @@
           latitude: 40.72392
           longitude: -7.26206
         -
-          name: "Vila Franca de Xira"
-          latitude: 38.95
-          longitude: -8.98333333
-        -
           name: "Vila Franca do Deão"
           latitude: 40.65277778
           longitude: -7.24222222
-        -
-          name: "Vila Franca do Rosário"
-          latitude: 38.97472222
-          longitude: -9.25611111
         -
           name: "Vila Garcia"
           latitude: 40.79414
           longitude: -7.23318
         -
-          name: "Vila Nova da Rainha"
-          latitude: 39.03722222
-          longitude: -8.93361111
-        -
           name: "Vila Nova de Foz Côa"
           latitude: 41.08333333
           longitude: -7.13333333
-        -
-          name: "Vila Nova de São Pedro"
-          latitude: 39.2198
-          longitude: -8.84037
         -
           name: "Vila Nova de Tazem"
           latitude: 40.5025
@@ -3483,14 +2643,6 @@
           name: "Vila Verde"
           latitude: 40.4574545
           longitude: -7.7882888
-        -
-          name: "Vila Verde dos Francos"
-          latitude: 39.15444444
-          longitude: -9.11333333
-        -
-          name: "Vilar"
-          latitude: 39.18671
-          longitude: -9.10687
         -
           name: "Vilar de Amargo"
           latitude: 40.94636
@@ -3511,10 +2663,6 @@
           name: "Vilares"
           latitude: 40.72062
           longitude: -7.28348
-        -
-          name: "Vimeiro"
-          latitude: 39.17777778
-          longitude: -9.31777778
         -
           name: "Vinhó"
           latitude: 40.49583333
@@ -3728,17 +2876,45 @@
           latitude: 39.14416
           longitude: -9.01853
         -
+          name: "Agualva"
+          latitude: 38.77004444
+          longitude: -9.29881111
+        -
+          name: "Ajuda"
+          latitude: 38.7075
+          longitude: -9.19833333
+        -
           name: "Alcabideche"
           latitude: 38.73366
           longitude: -9.40928
+        -
+          name: "Alcântara"
+          latitude: 38.70638889
+          longitude: -9.17416667
         -
           name: "Alcoentre"
           latitude: 39.20857
           longitude: -8.95953
         -
+          name: "Aldeia Galega da Merceana"
+          latitude: 39.08222222
+          longitude: -9.11194444
+        -
+          name: "Aldeia Gavinha"
+          latitude: 39.08444444
+          longitude: -9.09638889
+        -
           name: "Alenquer"
           latitude: 39.05315
           longitude: -9.00928
+        -
+          name: "Alenquer"
+          latitude: 39.05
+          longitude: -9.01666667
+        -
+          name: "Alfornelos"
+          latitude: 38.76333333
+          longitude: -9.20638889
         -
           name: "Alfragide"
           latitude: 38.7318267
@@ -3748,9 +2924,21 @@
           latitude: 38.70245
           longitude: -9.22936
         -
+          name: "Algés"
+          latitude: 38.69949722
+          longitude: -9.22927222
+        -
+          name: "Alguber"
+          latitude: 39.27583333
+          longitude: -9.01888889
+        -
           name: "Algueirão"
           latitude: 38.8023512
           longitude: -9.3418438
+        -
+          name: "Algueirão–Mem Martins"
+          latitude: 38.79411389
+          longitude: -9.34510833
         -
           name: "Alhandra"
           latitude: 38.9239304
@@ -3760,17 +2948,49 @@
           latitude: 38.84485
           longitude: -9.27315
         -
+          name: "Almargem do Bispo"
+          latitude: 38.8475
+          longitude: -9.27138889
+        -
+          name: "Alto do Pina"
+          latitude: 38.74027778
+          longitude: -9.12805556
+        -
           name: "Alvalade"
           latitude: 38.75328
           longitude: -9.14397
+        -
+          name: "Alvalade"
+          latitude: 38.74694444
+          longitude: -9.13611111
+        -
+          name: "Alverca do Ribatejo"
+          latitude: 38.89866111
+          longitude: -9.03947778
         -
           name: "Amadora"
           latitude: 38.75382
           longitude: -9.23083
         -
+          name: "Amadora"
+          latitude: 38.75
+          longitude: -9.23333333
+        -
+          name: "Ameixoeira"
+          latitude: 38.78777778
+          longitude: -9.1525
+        -
+          name: "Anjos"
+          latitude: 38.72388889
+          longitude: -9.13638889
+        -
           name: "Apelação"
           latitude: 38.81387
           longitude: -9.13225
+        -
+          name: "Apelação"
+          latitude: 38.815
+          longitude: -9.13249
         -
           name: "Arranhó"
           latitude: 38.95378
@@ -3780,6 +3000,10 @@
           latitude: 38.98303
           longitude: -9.07763
         -
+          name: "Aveiras de Baixo"
+          latitude: 39.11138889
+          longitude: -8.86916667
+        -
           name: "Aveiras de Cima"
           latitude: 39.13796
           longitude: -8.89932
@@ -3788,9 +3012,25 @@
           latitude: 39.07029
           longitude: -8.86822
         -
+          name: "Azambuja"
+          latitude: 39.06666667
+          longitude: -8.86666667
+        -
+          name: "Azenhas do Mar"
+          latitude: 38.84055556
+          longitude: -9.46
+        -
+          name: "Azueira"
+          latitude: 39.00653
+          longitude: -9.27475
+        -
           name: "Barcarena"
           latitude: 38.73245
           longitude: -9.28
+        -
+          name: "Beato"
+          latitude: 38.73472222
+          longitude: -9.10583333
         -
           name: "Beato António"
           latitude: 38.73327
@@ -3800,33 +3040,81 @@
           latitude: 38.7767
           longitude: -9.26353
         -
+          name: "Belas"
+          latitude: 38.76666667
+          longitude: -9.26666667
+        -
           name: "Benfica"
           latitude: 38.75087
           longitude: -9.20282
+        -
+          name: "Benfica"
+          latitude: 38.75111111
+          longitude: -9.20222222
         -
           name: "Bobadela"
           latitude: 38.80774
           longitude: -9.09925
         -
+          name: "Bobadela"
+          latitude: 38.80663
+          longitude: -9.09731
+        -
+          name: "Brandoa"
+          latitude: 38.76611111
+          longitude: -9.21444444
+        -
           name: "Bucelas"
           latitude: 38.90193
           longitude: -9.11885
+        -
+          name: "Bucelas"
+          latitude: 38.9
+          longitude: -9.11666667
+        -
+          name: "Buraca"
+          latitude: 38.74222222
+          longitude: -9.20944444
         -
           name: "Cabanas de Torres"
           latitude: 39.15581
           longitude: -9.06588
         -
+          name: "Cabanas de Torres"
+          latitude: 39.15631
+          longitude: -9.06328
+        -
           name: "Cacém"
           latitude: 38.76698
           longitude: -9.29793
+        -
+          name: "Cacem"
+          latitude: 38.77042
+          longitude: -9.30809
+        -
+          name: "Cachoeiras"
+          latitude: 38.98583333
+          longitude: -9.01638889
         -
           name: "Cadafais"
           latitude: 39.00461
           longitude: -9.00419
         -
+          name: "Cadafais"
+          latitude: 39.00444444
+          longitude: -9.00416667
+        -
           name: "Cadaval"
           latitude: 39.242859
           longitude: -9.1026628
+        -
+          name: "Cadaval"
+          latitude: 39.24621
+          longitude: -9.06738
+        -
+          name: "Calhandriz"
+          latitude: 38.925
+          longitude: -9.06777778
         -
           name: "Camarate"
           latitude: 38.7979738
@@ -3836,21 +3124,73 @@
           latitude: 39.19678
           longitude: -9.23519
         -
+          name: "Campelos"
+          latitude: 39.2
+          longitude: -9.23333333
+        -
+          name: "Campo Grande"
+          latitude: 38.75694444
+          longitude: -9.15361111
+        -
+          name: "Campolide"
+          latitude: 38.72638889
+          longitude: -9.16333333
+        -
           name: "Caneças"
           latitude: 38.81321
           longitude: -9.22679
+        -
+          name: "Caneças"
+          latitude: 38.81666667
+          longitude: -9.23333333
         -
           name: "Carcavelos"
           latitude: 38.69105
           longitude: -9.32215
         -
+          name: "Carcavelos"
+          latitude: 38.6922
+          longitude: -9.33327
+        -
+          name: "Cardosas"
+          latitude: 38.97722222
+          longitude: -9.04083333
+        -
+          name: "Carmões"
+          latitude: 39.05777778
+          longitude: -9.13416667
+        -
           name: "Carnaxide"
           latitude: 38.72706
           longitude: -9.24671
         -
+          name: "Carnaxide"
+          latitude: 38.72666667
+          longitude: -9.24166667
+        -
+          name: "Carnide"
+          latitude: 38.76083333
+          longitude: -9.18361111
+        -
+          name: "Carnota"
+          latitude: 39.03361111
+          longitude: -9.07166667
+        -
           name: "Carregado"
           latitude: 39.02362
           longitude: -8.97692
+        -
+          name: "Carregado"
+          latitude: 39.02334
+          longitude: -8.9645
+        -
+          name: "Carvoeira"
+          latitude: 39.08055556
+          longitude: -9.16222222
+        -
+          name: "Casal de Cambra"
+          latitude: 38.80236
+          longitude: -9.23188
         -
           name: "Cascais"
           latitude: 38.6968919
@@ -3860,17 +3200,69 @@
           latitude: 38.99298
           longitude: -8.97346
         -
+          name: "Castanheira do Ribatejo"
+          latitude: 38.98333333
+          longitude: -8.96666667
+        -
+          name: "Castelo (Lisbon)"
+          latitude: 38.71361111
+          longitude: -9.13333333
+        -
           name: "Caxias"
           latitude: 38.70314
           longitude: -9.27666
+        -
+          name: "Caxias"
+          latitude: 38.7
+          longitude: -9.28333333
+        -
+          name: "Cercal"
+          latitude: 39.23388889
+          longitude: -8.99833333
         -
           name: "Charneca"
           latitude: 38.78351
           longitude: -9.14348
         -
+          name: "Charneca"
+          latitude: 38.78527778
+          longitude: -9.145
+        -
+          name: "Cheleiros"
+          latitude: 38.88972222
+          longitude: -9.32888889
+        -
           name: "Colares"
           latitude: 38.79921
           longitude: -9.44691
+        -
+          name: "Colares"
+          latitude: 38.80206
+          longitude: -9.46305
+        -
+          name: "Coração de Jesus"
+          latitude: 38.72416667
+          longitude: -9.145
+        -
+          name: "Cruz Quebrada - Dafundo"
+          latitude: 38.70611111
+          longitude: -9.25055556
+        -
+          name: "Damaia"
+          latitude: 38.74527778
+          longitude: -9.21833333
+        -
+          name: "Dois Portos"
+          latitude: 39.0384
+          longitude: -9.18556
+        -
+          name: "Encarnação"
+          latitude: 39.03333333
+          longitude: -9.36805556
+        -
+          name: "Enxara do Bispo"
+          latitude: 38.99194444
+          longitude: -9.24083333
         -
           name: "Ericeira"
           latitude: 38.96275
@@ -3880,13 +3272,65 @@
           latitude: 38.7095707
           longitude: -9.3901368
         -
+          name: "Falagueira"
+          latitude: 38.75903
+          longitude: -9.21988
+        -
           name: "Famões"
           latitude: 38.78804
           longitude: -9.21033
         -
+          name: "Famões"
+          latitude: 38.78333333
+          longitude: -9.21666667
+        -
+          name: "Fanhões"
+          latitude: 38.88111111
+          longitude: -9.1525
+        -
+          name: "Figueira do Guincho"
+          latitude: 38.75
+          longitude: -9.46666667
+        -
+          name: "Figueiros"
+          latitude: 39.27946
+          longitude: -9.05083
+        -
           name: "Fontanelas"
           latitude: 38.84806
           longitude: -9.43942
+        -
+          name: "Forte da Casa"
+          latitude: 38.87391
+          longitude: -9.05216
+        -
+          name: "Freiria"
+          latitude: 39.02739
+          longitude: -9.31995
+        -
+          name: "Frielas"
+          latitude: 38.82583333
+          longitude: -9.14444444
+        -
+          name: "Graça"
+          latitude: 38.71722222
+          longitude: -9.13083333
+        -
+          name: "Gradil"
+          latitude: 38.98222222
+          longitude: -9.28083333
+        -
+          name: "Igreja Nova"
+          latitude: 38.91694444
+          longitude: -9.31944444
+        -
+          name: "Lamas"
+          latitude: 39.21114
+          longitude: -9.06151
+        -
+          name: "Lapa"
+          latitude: 38.71189
+          longitude: -9.16007
         -
           name: "Linda-a-Velha"
           latitude: 38.7114041
@@ -3900,9 +3344,29 @@
           latitude: 38.83091
           longitude: -9.16845
         -
+          name: "Loures"
+          latitude: 38.83333333
+          longitude: -9.16666667
+        -
           name: "Lourinhã"
           latitude: 39.24745
           longitude: -9.31194
+        -
+          name: "Lousa"
+          latitude: 38.89171
+          longitude: -9.20972
+        -
+          name: "Lumiar"
+          latitude: 38.76527778
+          longitude: -9.15861111
+        -
+          name: "Maçussa"
+          latitude: 39.19472222
+          longitude: -8.86722222
+        -
+          name: "Madalena"
+          latitude: 38.71
+          longitude: -9.13472222
         -
           name: "Mafra"
           latitude: 38.94107
@@ -3912,9 +3376,45 @@
           latitude: 38.93213
           longitude: -9.25779
         -
+          name: "Malveira"
+          latitude: 38.93059
+          longitude: -9.26165
+        -
+          name: "Manique do Intendente"
+          latitude: 39.22111111
+          longitude: -8.89361111
+        -
+          name: "Marteleira"
+          latitude: 39.21305556
+          longitude: -9.28333333
+        -
+          name: "Mártires"
+          latitude: 38.70861111
+          longitude: -9.14166667
+        -
+          name: "Marvila"
+          latitude: 38.74527778
+          longitude: -9.10416667
+        -
+          name: "Massamá"
+          latitude: 38.75564
+          longitude: -9.28427
+        -
           name: "Massamá"
           latitude: 38.75279
           longitude: -9.2811
+        -
+          name: "Matacães"
+          latitude: 39.09277778
+          longitude: -9.21222222
+        -
+          name: "Maxial"
+          latitude: 39.14301
+          longitude: -9.16898
+        -
+          name: "Meca"
+          latitude: 39.08972222
+          longitude: -9.02555556
         -
           name: "Meca"
           latitude: 39.08178
@@ -3924,57 +3424,165 @@
           latitude: 38.793577
           longitude: -9.34399
         -
+          name: "Mercês"
+          latitude: 38.71611111
+          longitude: -9.14888889
+        -
           name: "Milharado"
           latitude: 38.94732
           longitude: -9.19914
+        -
+          name: "Mina"
+          latitude: 38.76166667
+          longitude: -9.23611111
+        -
+          name: "Mira-Sintra"
+          latitude: 38.78417
+          longitude: -9.30148
+        -
+          name: "Miragaia"
+          latitude: 39.23583333
+          longitude: -9.265
         -
           name: "Moita dos Ferreiros"
           latitude: 39.2482312
           longitude: -9.2235577
         -
+          name: "Moledo"
+          latitude: 39.28388889
+          longitude: -9.25722222
+        -
+          name: "Monte Abraão"
+          latitude: 38.7584
+          longitude: -9.26527
+        -
           name: "Monte Estoril"
           latitude: 38.7036008
           longitude: -9.406441
+        -
+          name: "Monte Redondo"
+          latitude: 39.115
+          longitude: -9.20444444
+        -
+          name: "Montelavar"
+          latitude: 38.86968
+          longitude: -9.31581
         -
           name: "Moscavide e Portela"
           latitude: 38.78273
           longitude: -9.1109563
         -
+          name: "Nossa Senhora de Fátima"
+          latitude: 38.73916667
+          longitude: -9.15083333
+        -
           name: "Odivelas"
           latitude: 38.79269
           longitude: -9.1838
+        -
+          name: "Odivelas Municipality"
+          latitude: 38.79705
+          longitude: -9.19108
         -
           name: "Oeiras"
           latitude: 38.71371
           longitude: -9.26832
         -
+          name: "Oeiras e São Julião da Barra"
+          latitude: 38.69722222
+          longitude: -9.30833333
+        -
+          name: "Olhalvo"
+          latitude: 39.09861111
+          longitude: -9.06388889
+        -
           name: "Olivais"
           latitude: 38.76994
           longitude: -9.10674
         -
-          name: "Olival do Basto"
+          name: "Olival Basto"
           latitude: 38.79079
           longitude: -9.16621
+        -
+          name: "Olival de Basto"
+          latitude: 38.79083333
+          longitude: -9.16722222
+        -
+          name: "Ota"
+          latitude: 39.11
+          longitude: -8.98972222
         -
           name: "Ota"
           latitude: 39.11199
           longitude: -8.99105
         -
+          name: "Outeiro da Cabeça"
+          latitude: 39.19222222
+          longitude: -9.18222222
+        -
+          name: "Paço de Arcos"
+          latitude: 38.695
+          longitude: -9.29361111
+        -
           name: "Paço de Arcos"
           latitude: 38.69569
           longitude: -9.29143
+        -
+          name: "Painho"
+          latitude: 39.30222222
+          longitude: -9.04944444
+        -
+          name: "Parede"
+          latitude: 38.69328
+          longitude: -9.35695
         -
           name: "Parede"
           latitude: 38.69282
           longitude: -9.35412
         -
+          name: "Pena"
+          latitude: 38.72138889
+          longitude: -9.14
+        -
+          name: "Penha de França"
+          latitude: 38.73
+          longitude: -9.13166667
+        -
+          name: "Peral"
+          latitude: 39.26166667
+          longitude: -9.07444444
+        -
+          name: "Pereiro de Palhacana"
+          latitude: 39.04277778
+          longitude: -9.10888889
+        -
+          name: "Pêro Moniz"
+          latitude: 39.22138889
+          longitude: -9.12361111
+        -
+          name: "Pero Pinheiro"
+          latitude: 38.8399
+          longitude: -9.32066
+        -
           name: "Pero Pinheiro"
           latitude: 38.85783
           longitude: -9.32352
         -
+          name: "Ponte do Rol"
+          latitude: 39.09277778
+          longitude: -9.31916667
+        -
+          name: "Pontinha"
+          latitude: 38.777
+          longitude: -9.20377
+        -
           name: "Pontinha"
           latitude: 38.76771
           longitude: -9.19935
+        -
+          name: "Portela"
+          latitude: 38.78277778
+          longitude: -9.11111111
         -
           name: "Porto Salvo"
           latitude: 38.72293
@@ -3987,6 +3595,18 @@
           name: "Póvoa de Santo Adrião"
           latitude: 38.8
           longitude: -9.16667
+        -
+          name: "Póvoa de Santo Adrião"
+          latitude: 38.80016
+          longitude: -9.16395
+        -
+          name: "Prazeres"
+          latitude: 38.70888889
+          longitude: -9.16888889
+        -
+          name: "Prior Velho"
+          latitude: 38.79194444
+          longitude: -9.12083333
         -
           name: "Prior Velho"
           latitude: 38.79174
@@ -4004,25 +3624,141 @@
           latitude: 38.80368
           longitude: -9.1877
         -
+          name: "Ramada"
+          latitude: 38.80361111
+          longitude: -9.19111111
+        -
+          name: "Ramalhal"
+          latitude: 39.14472222
+          longitude: -9.23222222
+        -
+          name: "Reboleira"
+          latitude: 38.75083333
+          longitude: -9.23027778
+        -
+          name: "Reguengo Grande"
+          latitude: 39.28722222
+          longitude: -9.21472222
+        -
+          name: "Ribafria"
+          latitude: 39.06194444
+          longitude: -9.09472222
+        -
+          name: "Ribamar"
+          latitude: 39.2025
+          longitude: -9.3325
+        -
+          name: "Rio de Mouro"
+          latitude: 38.76889
+          longitude: -9.33273
+        -
           name: "Rio de Mouro"
           latitude: 38.76613
           longitude: -9.32804
+        -
+          name: "Runa"
+          latitude: 39.06527778
+          longitude: -9.20888889
+        -
+          name: "Sacavém"
+          latitude: 38.79442
+          longitude: -9.10533
         -
           name: "Sacavém"
           latitude: 38.79202
           longitude: -9.10801
         -
+          name: "Sacramento"
+          latitude: 38.71222222
+          longitude: -9.14
+        -
+          name: "Santa Bárbara"
+          latitude: 39.21
+          longitude: -9.31388889
+        -
+          name: "Santa Catarina"
+          latitude: 38.71138889
+          longitude: -9.14805556
+        -
+          name: "Santa Engrácia"
+          latitude: 38.71916667
+          longitude: -9.11972222
+        -
           name: "Santa Iria da Azóia"
           latitude: 38.8411
           longitude: -9.09908
+        -
+          name: "Santa Iria de Azoia"
+          latitude: 38.84638889
+          longitude: -9.08805556
+        -
+          name: "Santa Isabel"
+          latitude: 38.71861111
+          longitude: -9.15833333
+        -
+          name: "Santa Justa"
+          latitude: 38.71555556
+          longitude: -9.13638889
+        -
+          name: "Santa Maria de Belém"
+          latitude: 38.69911
+          longitude: -9.20867
+        -
+          name: "Santa Maria do Castelo e São Miguel"
+          latitude: 39.10864
+          longitude: -9.23907
+        -
+          name: "Santa Maria dos Olivais"
+          latitude: 38.76989
+          longitude: -9.12073
+        -
+          name: "Santa Maria e São Miguel"
+          latitude: 38.80083333
+          longitude: -9.37944444
+        -
+          name: "Santiago dos Velhos"
+          latitude: 38.94166667
+          longitude: -9.10361111
+        -
+          name: "Santo Antão do Tojal"
+          latitude: 38.85361111
+          longitude: -9.14305556
         -
           name: "Santo Antão do Tojal"
           latitude: 38.85151
           longitude: -9.13975
         -
+          name: "Santo António dos Cavaleiros"
+          latitude: 38.81166667
+          longitude: -9.16111111
+        -
+          name: "Santo Condestável"
+          latitude: 38.71527778
+          longitude: -9.16694444
+        -
+          name: "Santo Estêvão"
+          latitude: 39.04222222
+          longitude: -9.01583333
+        -
+          name: "Santo Estêvão das Galés"
+          latitude: 38.89008
+          longitude: -9.25066
+        -
+          name: "Santo Isidoro"
+          latitude: 38.99361111
+          longitude: -9.39861111
+        -
           name: "Santo Isidoro"
           latitude: 38.99593
           longitude: -9.3994
+        -
+          name: "Santo Quintino"
+          latitude: 39.00611111
+          longitude: -9.14972222
+        -
+          name: "Santos-o-Velho"
+          latitude: 38.70694444
+          longitude: -9.15638889
         -
           name: "Santos-o-Velho"
           latitude: 38.7069
@@ -4032,9 +3768,37 @@
           latitude: 39.2909037
           longitude: -9.2795868
         -
+          name: "São Bartolomeu dos Galegos"
+          latitude: 39.27583333
+          longitude: -9.27944444
+        -
+          name: "São Brás"
+          latitude: 38.7675
+          longitude: -9.23305556
+        -
+          name: "São Cristóvão e São Lourenço"
+          latitude: 38.71277778
+          longitude: -9.13555556
+        -
+          name: "São Domingos de Benfica"
+          latitude: 38.74361111
+          longitude: -9.17
+        -
           name: "São Domingos de Rana"
           latitude: 38.70194
           longitude: -9.34083
+        -
+          name: "São Francisco Xavier"
+          latitude: 38.70722222
+          longitude: -9.21722222
+        -
+          name: "São João"
+          latitude: 38.72888889
+          longitude: -9.12277778
+        -
+          name: "São João da Talha"
+          latitude: 38.82583333
+          longitude: -9.09222222
         -
           name: "São João da Talha"
           latitude: 38.82378
@@ -4044,13 +3808,81 @@
           latitude: 38.87376
           longitude: -9.39842
         -
+          name: "São João das Lampas"
+          latitude: 38.87
+          longitude: -9.42111111
+        -
+          name: "São João de Brito"
+          latitude: 38.755
+          longitude: -9.13777778
+        -
+          name: "São João de Deus"
+          latitude: 38.74027778
+          longitude: -9.13777778
+        -
+          name: "São João Dos Montes"
+          latitude: 38.95166
+          longitude: -9.05449
+        -
           name: "São João dos Montes"
           latitude: 38.93944
           longitude: -9.01892
         -
+          name: "São Jorge de Arroios"
+          latitude: 38.72888889
+          longitude: -9.13888889
+        -
+          name: "São José"
+          latitude: 38.71805556
+          longitude: -9.1425
+        -
+          name: "São Julião do Tojal"
+          latitude: 38.85805556
+          longitude: -9.13555556
+        -
+          name: "São Mamede"
+          latitude: 38.72023
+          longitude: -9.15298
+        -
+          name: "São Marcos"
+          latitude: 38.75624
+          longitude: -9.29731
+        -
+          name: "São Miguel"
+          latitude: 38.71111111
+          longitude: -9.12944444
+        -
+          name: "São Miguel de Alcainça"
+          latitude: 38.92111111
+          longitude: -9.29583333
+        -
+          name: "São Nicolau"
+          latitude: 38.7075
+          longitude: -9.13666667
+        -
+          name: "São Paulo"
+          latitude: 38.7076
+          longitude: -9.14707
+        -
           name: "São Pedro da Cadeira"
           latitude: 39.06983
           longitude: -9.37174
+        -
+          name: "São Pedro de Penaferrim"
+          latitude: 38.76947
+          longitude: -9.38963
+        -
+          name: "São Sebastião da Pedreira"
+          latitude: 38.73083333
+          longitude: -9.14916667
+        -
+          name: "São Vicente de Fora"
+          latitude: 38.71583333
+          longitude: -9.12416667
+        -
+          name: "Sapataria"
+          latitude: 38.97188
+          longitude: -9.20195
         -
           name: "Silveira"
           latitude: 39.1112
@@ -4060,6 +3892,14 @@
           latitude: 38.8355446
           longitude: -9.3522371
         -
+          name: "Sobral da Abelheira"
+          latitude: 38.99833333
+          longitude: -9.32916667
+        -
+          name: "Sobral de Monte Agraço"
+          latitude: 39.01666667
+          longitude: -9.15
+        -
           name: "Sobral de Monte Agraço"
           latitude: 39.01958
           longitude: -9.15081
@@ -4067,6 +3907,18 @@
           name: "Sobralinho"
           latitude: 38.91703
           longitude: -9.02656
+        -
+          name: "Sobralinho"
+          latitude: 38.9175
+          longitude: -9.02611111
+        -
+          name: "Socorro"
+          latitude: 38.71666667
+          longitude: -9.13444444
+        -
+          name: "Terrugem"
+          latitude: 38.85111111
+          longitude: -9.37472222
         -
           name: "Terrugem"
           latitude: 38.70647
@@ -4076,17 +3928,53 @@
           latitude: 39.09109
           longitude: -9.2586
         -
+          name: "Torres Vedras"
+          latitude: 39.08333333
+          longitude: -9.26666667
+        -
+          name: "Triana"
+          latitude: 39.06988
+          longitude: -8.9866
+        -
+          name: "Turcifal"
+          latitude: 39.03578
+          longitude: -9.26017
+        -
+          name: "Unhos"
+          latitude: 38.82583333
+          longitude: -9.12138889
+        -
           name: "Unhos"
           latitude: 38.81958
           longitude: -9.12007
+        -
+          name: "Vale do Paraíso"
+          latitude: 39.11555556
+          longitude: -8.88583333
+        -
+          name: "Venda do Pinheiro"
+          latitude: 38.92527778
+          longitude: -9.23222222
         -
           name: "Venda do Pinheiro"
           latitude: 38.92365
           longitude: -9.23178
         -
+          name: "Venda Nova"
+          latitude: 38.75422
+          longitude: -9.21452
+        -
+          name: "Venteira"
+          latitude: 38.75944444
+          longitude: -9.24111111
+        -
           name: "Ventosa"
           latitude: 39.12696
           longitude: -9.08423
+        -
+          name: "Vermelha"
+          latitude: 39.27277778
+          longitude: -9.10555556
         -
           name: "Vialonga"
           latitude: 38.87206
@@ -4096,9 +3984,33 @@
           latitude: 38.92137
           longitude: -9.0322
         -
+          name: "Vila Franca do Rosário"
+          latitude: 38.97472222
+          longitude: -9.25611111
+        -
+          name: "Vila Nova da Rainha"
+          latitude: 39.03722222
+          longitude: -8.93361111
+        -
+          name: "Vila Nova de São Pedro"
+          latitude: 39.2198
+          longitude: -8.84037
+        -
           name: "Vila Verde"
           latitude: 38.835186
           longitude: -9.369058
+        -
+          name: "Vila Verde dos Francos"
+          latitude: 39.15444444
+          longitude: -9.11333333
+        -
+          name: "Vilar"
+          latitude: 39.18671
+          longitude: -9.10687
+        -
+          name: "Vimeiro"
+          latitude: 39.17777778
+          longitude: -9.31777778
         -
           name: "Vimeiro"
           latitude: 39.17768
@@ -5038,7 +4950,7 @@
           latitude: 38.18999
           longitude: -8.61197
         -
-          name: "Laranjeira"
+          name: "Laranjeiro"
           latitude: 38.65599
           longitude: -9.15376
         -
@@ -5175,6 +5087,10 @@
           name: "Viana do Castelo"
           latitude: 41.69371
           longitude: -8.83456
+        -
+          name: "Vila Nova de Cerveira"
+          latitude: 41.93333333
+          longitude: -8.73333333
     -
       name: "Vila Real"
       native: "Vila Real"
@@ -5257,6 +5173,10 @@
           name: "Vila Real"
           latitude: 41.30021
           longitude: -7.73985
+        -
+          name: "Vila Real"
+          latitude: 41.29527778
+          longitude: -7.74611111
         -
           name: "Vilela"
           latitude: 41.22511

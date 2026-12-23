@@ -21,7 +21,7 @@
   states:
     -
       name: "Autonomous Republic of Crimea"
-      native: "Автономна Республіка Криму"
+      native: "Автономна Республіка Крим"
       code: "43"
       iso3166_2: "UA-43"
       type: "republic"
@@ -30,33 +30,25 @@
       longitude: 33.9329411
       cities:
         -
-          name: "Abrikosovka"
+          name: "Abrykosivka"
           latitude: 45.10759
           longitude: 35.10139
         -
-          name: "Abrikosovo"
+          name: "Abrykosove"
           latitude: 45.69236
           longitude: 34.10156
         -
-          name: "Aeroflotskiy"
+          name: "Aeroflotskyi"
           latitude: 45.01816
           longitude: 33.99961
         -
-          name: "Agrarnoye"
+          name: "Ahrarne"
           latitude: 45.01596
           longitude: 34.05725
         -
-          name: "Akimovka"
-          latitude: 45.51981
-          longitude: 34.82438
-        -
-          name: "Aleksandrovka"
-          latitude: 45.57654
-          longitude: 34.09947
-        -
-          name: "Alekseyevka"
-          latitude: 45.58194
-          longitude: 33.6298
+          name: "Albat"
+          latitude: 44.629
+          longitude: 33.86895
         -
           name: "Alupka"
           latitude: 44.41808
@@ -66,25 +58,37 @@
           latitude: 44.67728
           longitude: 34.4097
         -
-          name: "Amurskoye"
+          name: "Amurske"
           latitude: 45.27822
           longitude: 34.12823
         -
-          name: "Armyansk"
+          name: "Armiansk"
           latitude: 46.10919
           longitude: 33.69206
         -
-          name: "Aromatnoye"
+          name: "Aromatne"
           latitude: 45.03678
           longitude: 34.39921
         -
-          name: "Azovskoye"
+          name: "Azovske"
           latitude: 45.58604
           longitude: 34.5668
+        -
+          name: "Bahaily"
+          latitude: 45.02688
+          longitude: 33.62956
+        -
+          name: "Bahate"
+          latitude: 45.02933
+          longitude: 34.76732
         -
           name: "Baherove"
           latitude: 45.37417
           longitude: 36.29705
+        -
+          name: "Bakachyk-Kyiat"
+          latitude: 45.019
+          longitude: 34.03049
         -
           name: "Bakhchysarai"
           latitude: 44.75525
@@ -94,143 +98,151 @@
           latitude: 44.75002
           longitude: 33.8633
         -
-          name: "Batal’noye"
+          name: "Batalne"
           latitude: 45.19402
           longitude: 35.61583
-        -
-          name: "Belinskoye"
-          latitude: 45.37465
-          longitude: 36.08212
-        -
-          name: "Beloglinka"
-          latitude: 44.9949
-          longitude: 34.04167
         -
           name: "Belogorskiy rayon"
           latitude: 45.063
           longitude: 34.55675
         -
-          name: "Beregovoye"
+          name: "Berehove"
           latitude: 45.0947
           longitude: 35.43385
         -
-          name: "Berezovka"
+          name: "Berezivka"
           latitude: 45.57471
           longitude: 33.34397
+        -
+          name: "Beshuili-Iliak"
+          latitude: 45.37062
+          longitude: 33.94883
+        -
+          name: "Bielinske"
+          latitude: 45.37465
+          longitude: 36.08212
+        -
+          name: "Biiuk-Onlar"
+          latitude: 45.28866
+          longitude: 34.13521
         -
           name: "Bilohirsk"
           latitude: 45.05462
           longitude: 34.60185
         -
-          name: "Blizhneye"
+          name: "Bilohlynka"
+          latitude: 44.9949
+          longitude: 34.04167
+        -
+          name: "Blyzhnie"
           latitude: 45.05694
           longitude: 35.33056
         -
-          name: "Bogatoye"
-          latitude: 45.02933
-          longitude: 34.76732
-        -
-          name: "Botanicheskoye"
+          name: "Botanichne"
           latitude: 45.78656
           longitude: 33.54856
         -
-          name: "Bratskoye"
+          name: "Bratske"
           latitude: 45.8317
           longitude: 33.92151
         -
-          name: "Chapayevka"
-          latitude: 45.28119
-          longitude: 34.89428
-        -
-          name: "Chaykino"
+          name: "Chaikyne"
           latitude: 45.08223
           longitude: 34.08673
         -
-          name: "Chelyadinovo"
+          name: "Cheliadinove"
           latitude: 45.20729
           longitude: 36.3762
+        -
+          name: "Cherkez-Tobai"
+          latitude: 45.28119
+          longitude: 34.89428
         -
           name: "Chernomorskiy rayon"
           latitude: 45.48798
           longitude: 32.92614
         -
-          name: "Chernomorskoye"
-          latitude: 45.50657
-          longitude: 32.69776
-        -
-          name: "Chernopolye"
-          latitude: 45.04399
-          longitude: 34.63916
-        -
-          name: "Chernovo"
+          name: "Chernove"
           latitude: 45.50833
           longitude: 33.93397
         -
-          name: "Chernozemnoye"
-          latitude: 45.40808
-          longitude: 34.8199
-        -
-          name: "Chernyshevo"
+          name: "Chernyshove"
           latitude: 45.78202
           longitude: 33.42825
         -
-          name: "Chervonoye"
+          name: "Chervone"
           latitude: 45.12294
           longitude: 33.68662
         -
-          name: "Chisten’koye"
-          latitude: 44.88152
-          longitude: 34.04716
-        -
-          name: "Chistopolye"
-          latitude: 45.36541
-          longitude: 36.18312
-        -
-          name: "Chkalovo"
+          name: "Chkalove"
           latitude: 45.60474
           longitude: 34.83395
         -
-          name: "Dachnoye"
+          name: "Chornomorske"
+          latitude: 45.50657
+          longitude: 32.69776
+        -
+          name: "Chornopillia"
+          latitude: 45.04399
+          longitude: 34.63916
+        -
+          name: "Chornozemne"
+          latitude: 45.40808
+          longitude: 34.8199
+        -
+          name: "Chystenke"
+          latitude: 44.88152
+          longitude: 34.04716
+        -
+          name: "Chystopillia"
+          latitude: 45.36541
+          longitude: 36.18312
+        -
+          name: "Dachne"
           latitude: 44.88448
           longitude: 34.98333
         -
-          name: "Dalekoye"
+          name: "Daleke"
           latitude: 45.66006
           longitude: 33.08059
         -
-          name: "Dmitrovka"
+          name: "Der-Emes"
+          latitude: 45.77903
+          longitude: 33.84649
+        -
+          name: "Dmytrivka"
           latitude: 45.48411
           longitude: 35.0588
         -
-          name: "Dneprovka"
+          name: "Dniprovka"
           latitude: 45.71373
           longitude: 34.36256
         -
-          name: "Dobroye"
+          name: "Dobre"
           latitude: 44.86632
           longitude: 34.22661
         -
-          name: "Dobrushino"
+          name: "Dobrushyne"
           latitude: 45.37441
           longitude: 33.36547
         -
-          name: "Dolinnoye"
+          name: "Dolynne"
           latitude: 44.7532
           longitude: 33.77766
         -
-          name: "Donskoye"
+          name: "Donske"
           latitude: 45.04509
           longitude: 34.21413
         -
-          name: "Drofino"
+          name: "Drofyne"
           latitude: 45.28629
           longitude: 34.61589
         -
-          name: "Dubki"
+          name: "Dubky"
           latitude: 44.93581
           longitude: 34.02355
         -
-          name: "Dzhankoy"
+          name: "Dzhankoi"
           latitude: 45.71168
           longitude: 34.39274
         -
@@ -238,11 +250,15 @@
           latitude: 45.78706
           longitude: 34.39197
         -
-          name: "Feodosiya"
+          name: "Dzholman"
+          latitude: 44.88083
+          longitude: 34.20194
+        -
+          name: "Feodosiia"
           latitude: 45.03677
           longitude: 35.37789
         -
-          name: "Filatovka"
+          name: "Filativka"
           latitude: 46.08192
           longitude: 33.7851
         -
@@ -254,83 +270,39 @@
           latitude: 44.39214
           longitude: 33.78798
         -
-          name: "Frunze"
-          latitude: 45.02688
-          longitude: 33.62956
-        -
-          name: "Gaspra"
+          name: "Haspra"
           latitude: 44.43364
           longitude: 34.10297
         -
-          name: "Geroyskoye"
+          name: "Heroiske"
           latitude: 45.13857
           longitude: 33.74675
         -
-          name: "Glazovka"
+          name: "Hlazivka"
           latitude: 45.38792
           longitude: 36.57965
         -
-          name: "Golubinka"
+          name: "Holubynka"
           latitude: 44.59382
           longitude: 33.91521
         -
-          name: "Gornostayevka"
+          name: "Hornostaivka"
           latitude: 45.27819
           longitude: 36.18601
         -
-          name: "Gorodskoy okrug Alushta"
-          latitude: 44.67256
-          longitude: 34.41467
-        -
-          name: "Gorodskoy okrug Armyansk"
-          latitude: 46.10871
-          longitude: 33.69095
-        -
-          name: "Gorodskoy okrug Dzhankoy"
-          latitude: 45.7081
-          longitude: 34.39407
-        -
-          name: "Gorodskoy okrug Feodosiya"
-          latitude: 45.04612
-          longitude: 35.37289
-        -
-          name: "Gorodskoy okrug Krasnoperekopsk"
-          latitude: 45.9533
-          longitude: 33.79669
-        -
-          name: "Gorodskoy okrug Saki"
-          latitude: 45.1278
-          longitude: 33.60134
-        -
-          name: "Gorodskoy okrug Simferopol"
-          latitude: 44.94803
-          longitude: 34.10912
-        -
-          name: "Gorodskoy okrug Sudak"
-          latitude: 44.91667
-          longitude: 35.00202
-        -
-          name: "Gorodskoy okrug Yalta"
-          latitude: 44.49638
-          longitude: 34.16336
-        -
-          name: "Gorodskoy okrug Yevpatoriya"
-          latitude: 45.19559
-          longitude: 33.36342
-        -
-          name: "Gresovskiy"
+          name: "Hresivskyi"
           latitude: 45.00804
           longitude: 34.02657
         -
-          name: "Grishino"
-          latitude: 45.64219
-          longitude: 33.83098
-        -
-          name: "Grushevka"
+          name: "Hrushivka"
           latitude: 45.02281
           longitude: 34.97301
         -
-          name: "Gurzuf"
+          name: "Hryshyne"
+          latitude: 45.64219
+          longitude: 33.83098
+        -
+          name: "Hurzuf"
           latitude: 44.54624
           longitude: 34.27841
         -
@@ -338,57 +310,77 @@
           latitude: 45.11692
           longitude: 34.02188
         -
-          name: "Ilychyovo"
-          latitude: 45.28348
-          longitude: 35.73864
+          name: "Ichki"
+          latitude: 45.34267
+          longitude: 34.92463
         -
-          name: "Ilyichevo"
-          latitude: 45.24524
-          longitude: 35.07127
-        -
-          name: "Ilyinka"
+          name: "Illinka"
           latitude: 45.81784
           longitude: 33.79482
         -
-          name: "Ishun’"
+          name: "Ishun"
           latitude: 45.92403
           longitude: 33.82364
         -
-          name: "Ivanovka"
+          name: "Isliam-Terek"
+          latitude: 45.22967
+          longitude: 35.19987
+        -
+          name: "Ivanivka"
           latitude: 45.072
           longitude: 33.6613
         -
-          name: "Izobil’noye"
-          latitude: 44.70276
-          longitude: 34.35357
-        -
-          name: "Izumrudnoye"
-          latitude: 45.73704
-          longitude: 34.41299
-        -
-          name: "Izyumovka"
+          name: "Iziumivka"
           latitude: 45.04437
           longitude: 35.13717
         -
-          name: "Kalinino"
-          latitude: 45.59521
-          longitude: 34.2203
+          name: "Izobilne"
+          latitude: 44.70276
+          longitude: 34.35357
         -
-          name: "Kalinovka"
+          name: "Izumrudne"
+          latitude: 45.73704
+          longitude: 34.41299
+        -
+          name: "Kaihador"
+          latitude: 44.96401
+          longitude: 35.35576
+        -
+          name: "Kainash"
+          latitude: 45.31572
+          longitude: 34.94756
+        -
+          name: "Kalynivka"
           latitude: 45.31658
           longitude: 35.74643
         -
-          name: "Kamenolomnya"
+          name: "Kamenolomnia"
           latitude: 45.24804
           longitude: 33.41773
         -
-          name: "Kashtanovoye"
+          name: "Kara-Kuiu"
+          latitude: 45.28348
+          longitude: 35.73864
+        -
+          name: "Karakul"
+          latitude: 45.96005
+          longitude: 33.77155
+        -
+          name: "Karsa"
+          latitude: 45.22106
+          longitude: 35.84227
+        -
+          name: "Kashtanove"
           latitude: 44.8321
           longitude: 34.05912
         -
           name: "Kashtany"
           latitude: 44.8676
           longitude: 33.78995
+        -
+          name: "Katyrlez"
+          latitude: 45.38329
+          longitude: 36.43739
         -
           name: "Kerch"
           latitude: 45.3531
@@ -398,23 +390,23 @@
           latitude: 45.35307
           longitude: 36.47414
         -
-          name: "Kholmovka"
+          name: "Kholmivka"
           latitude: 44.6583
           longitude: 33.75456
         -
-          name: "Kirovo"
-          latitude: 45.22106
-          longitude: 35.84227
+          name: "Kindratove"
+          latitude: 45.63125
+          longitude: 34.47387
         -
           name: "Kirovske"
           latitude: 45.15522
           longitude: 35.17696
         -
-          name: "Kirovskoye"
-          latitude: 45.22967
-          longitude: 35.19987
+          name: "Kistochkivka"
+          latitude: 45.31747
+          longitude: 34.67418
         -
-          name: "Klepinino"
+          name: "Klepynine"
           latitude: 45.528
           longitude: 34.18315
         -
@@ -422,387 +414,367 @@
           latitude: 44.96155
           longitude: 35.2466
         -
-          name: "Kol’chugino"
+          name: "Kolchuhyne"
           latitude: 44.94367
           longitude: 33.78865
         -
-          name: "Kol’tsovo"
-          latitude: 45.32807
-          longitude: 33.44992
-        -
-          name: "Kolodeznoye"
+          name: "Kolodiazne"
           latitude: 45.22682
           longitude: 34.33698
         -
-          name: "Koloski"
+          name: "Kolosky"
           latitude: 45.26936
           longitude: 33.29386
         -
-          name: "Komsomol’skoye"
-          latitude: 45.019
-          longitude: 34.03049
-        -
-          name: "Kondratyevo"
-          latitude: 45.63125
-          longitude: 34.47387
-        -
-          name: "Konstantinovka"
-          latitude: 44.85511
-          longitude: 34.12069
+          name: "Koltsove"
+          latitude: 45.32807
+          longitude: 33.44992
         -
           name: "Koreiz"
           latitude: 44.43374
           longitude: 34.08516
         -
-          name: "Kormovoye"
+          name: "Kormove"
           latitude: 45.50001
           longitude: 33.61192
         -
-          name: "Kostochkovka"
-          latitude: 45.31747
-          longitude: 34.67418
+          name: "Kostiantynivka"
+          latitude: 44.85511
+          longitude: 34.12069
         -
-          name: "Kotel’nikovo"
+          name: "Kotelnykove"
           latitude: 45.36584
           longitude: 34.02575
         -
-          name: "Kovyl’noye"
+          name: "Kovylne"
           latitude: 45.69028
           longitude: 33.52775
         -
-          name: "Krasna Zor'ka"
-          latitude: 45.13432
-          longitude: 34.04015
+          name: "Krainie"
+          latitude: 45.22993
+          longitude: 33.83239
         -
-          name: "Krasnaya Polyana"
+          name: "Krasna Poliana"
           latitude: 45.48241
           longitude: 32.9379
         -
-          name: "Krasnoarmeyskoye"
-          latitude: 45.99103
-          longitude: 34.03037
+          name: "Krasna Zorka"
+          latitude: 45.13432
+          longitude: 34.04015
         -
-          name: "Krasnoflotskoye"
-          latitude: 45.31572
-          longitude: 34.94756
+          name: "Krasne"
+          latitude: 45.13999
+          longitude: 34.09452
         -
-          name: "Krasnogorka"
+          name: "Krasnohirka"
           latitude: 45.24513
           longitude: 35.80739
-        -
-          name: "Krasnogvardeyskoye"
-          latitude: 45.50271
-          longitude: 34.30134
         -
           name: "Krasnohvardiiske"
           latitude: 45.4023
           longitude: 34.25464
         -
-          name: "Krasnokamenka"
+          name: "Krasnoiarske"
+          latitude: 45.50661
+          longitude: 33.26641
+        -
+          name: "Krasnokamianka"
           latitude: 44.56383
           longitude: 34.28877
         -
-          name: "Krasnolesye"
+          name: "Krasnolissia"
           latitude: 44.83259
           longitude: 34.23086
-        -
-          name: "Krasnoperekops’k"
-          latitude: 45.95716
-          longitude: 33.7965
         -
           name: "Krasnoperekopsk"
           latitude: 45.96992
           longitude: 33.8799
         -
-          name: "Krasnoyarskoye"
-          latitude: 45.50661
-          longitude: 33.26641
-        -
-          name: "Krasnoye"
-          latitude: 45.13999
-          longitude: 34.09452
-        -
-          name: "Krasnoznamenka"
-          latitude: 45.28676
-          longitude: 34.00036
-        -
           name: "Krasnyi Mak"
           latitude: 44.64218
           longitude: 33.7813
         -
-          name: "Krayneye"
-          latitude: 45.22993
-          longitude: 33.83239
-        -
-          name: "Krest’yanovka"
+          name: "Krestianivka"
           latitude: 45.72268
           longitude: 33.93938
-        -
-          name: "Krinichnoye"
-          latitude: 45.02428
-          longitude: 34.61202
         -
           name: "Krymka"
           latitude: 45.70453
           longitude: 34.18782
         -
-          name: "Krymskaya Roza"
+          name: "Krymska Roza"
           latitude: 45.05776
           longitude: 34.35631
         -
-          name: "Krymskoye"
+          name: "Krymske"
           latitude: 45.18836
           longitude: 33.80106
         -
-          name: "Kuibyshevo"
-          latitude: 44.629
-          longitude: 33.86895
+          name: "Krynychne"
+          latitude: 45.02428
+          longitude: 34.61202
         -
-          name: "Kukushkino"
+          name: "Kuchuk-Alkaly"
+          latitude: 45.86258
+          longitude: 34.3916
+        -
+          name: "Kukushkine"
           latitude: 45.71924
           longitude: 33.3903
         -
-          name: "Kurskoye"
+          name: "Kurman"
+          latitude: 45.50271
+          longitude: 34.30134
+        -
+          name: "Kurske"
           latitude: 45.02908
           longitude: 34.93623
         -
-          name: "L’govskoye"
-          latitude: 45.09801
-          longitude: 34.9577
+          name: "Kyianly"
+          latitude: 45.24524
+          longitude: 35.07127
         -
-          name: "Lekarstvennoye"
-          latitude: 44.94194
-          longitude: 33.82229
+          name: "Kyiat"
+          latitude: 45.74232
+          longitude: 34.06607
+        -
+          name: "Kyr-Bailar"
+          latitude: 45.26844
+          longitude: 34.05023
         -
           name: "Lenine"
           latitude: 45.24693
           longitude: 36.0054
         -
-          name: "Lenino"
-          latitude: 45.29857
-          longitude: 35.77708
-        -
-          name: "Leninskoye"
-          latitude: 45.26844
-          longitude: 34.05023
-        -
-          name: "Lesnovka"
-          latitude: 45.1535
-          longitude: 33.61889
-        -
-          name: "Levadki"
+          name: "Levadky"
           latitude: 44.87083
           longitude: 34.04278
         -
-          name: "Listvennoye"
-          latitude: 45.48086
-          longitude: 34.81087
+          name: "Lhovske"
+          latitude: 45.09801
+          longitude: 34.9577
         -
-          name: "Litvinenkovo"
-          latitude: 45.08648
-          longitude: 34.31107
+          name: "Likarstvenne"
+          latitude: 44.94194
+          longitude: 33.82229
         -
-          name: "Livadia"
+          name: "Lisnivka"
+          latitude: 45.1535
+          longitude: 33.61889
+        -
+          name: "Livadiia"
           latitude: 44.47021
           longitude: 34.14272
         -
-          name: "Lobanovo"
+          name: "Lobanove"
           latitude: 45.77552
           longitude: 34.24236
         -
-          name: "Lozovoye"
+          name: "Lozove"
           latitude: 44.906
           longitude: 34.16414
         -
-          name: "Luchistoye"
+          name: "Luchyste"
           latitude: 44.73646
           longitude: 34.40063
         -
-          name: "Luganskoye"
+          name: "Luhanske"
           latitude: 45.8019
           longitude: 34.23786
         -
-          name: "Lugovoye"
+          name: "Luhove"
           latitude: 45.23469
           longitude: 35.72202
         -
-          name: "Magazinka"
+          name: "Lystvynne"
+          latitude: 45.48086
+          longitude: 34.81087
+        -
+          name: "Lytvynenkove"
+          latitude: 45.08648
+          longitude: 34.31107
+        -
+          name: "Mahazynka"
           latitude: 45.86312
           longitude: 34.04969
         -
-          name: "Malen’koye"
+          name: "Maiske"
+          latitude: 45.59555
+          longitude: 34.55213
+        -
+          name: "Malenke"
           latitude: 45.07585
           longitude: 33.99942
         -
-          name: "Malorechenskoye"
+          name: "Malorichenske"
           latitude: 44.75888
           longitude: 34.55789
         -
-          name: "Maly Mayak"
+          name: "Malyi Maiak"
           latitude: 44.61356
           longitude: 34.36469
         -
-          name: "Mar’yanovka"
-          latitude: 45.44627
-          longitude: 34.29474
-        -
-          name: "Marfovka"
+          name: "Marfivka"
           latitude: 45.19853
           longitude: 36.09144
         -
-          name: "Maryevka"
+          name: "Marianivka"
+          latitude: 45.44627
+          longitude: 34.29474
+        -
+          name: "Marivka"
           latitude: 45.1133
           longitude: 36.23992
         -
-          name: "Maslovo"
-          latitude: 45.79197
-          longitude: 34.36298
-        -
-          name: "Massandra"
+          name: "Masandra"
           latitude: 44.50958
           longitude: 34.18817
         -
-          name: "Mayskoye"
-          latitude: 45.59555
-          longitude: 34.55213
+          name: "Maslove"
+          latitude: 45.79197
+          longitude: 34.36298
         -
           name: "Mazanka"
           latitude: 45.0055
           longitude: 34.25581
         -
-          name: "Medvedevka"
-          latitude: 45.88389
-          longitude: 34.55562
-        -
-          name: "Medvedevo"
+          name: "Medvedeve"
           latitude: 45.38597
           longitude: 33.004
         -
-          name: "Mel’nichnoye"
+          name: "Medvedivka"
+          latitude: 45.88389
+          longitude: 34.55562
+        -
+          name: "Melek-Chesme"
+          latitude: 45.36215
+          longitude: 36.36803
+        -
+          name: "Melnychne"
           latitude: 45.19885
           longitude: 34.42012
         -
-          name: "Mezhvodnoye"
-          latitude: 45.58751
-          longitude: 32.84501
-        -
-          name: "Michurinskoye"
+          name: "Michurinske"
           latitude: 45.0743
           longitude: 34.70672
         -
-          name: "Mikhaylovka"
-          latitude: 45.11325
-          longitude: 33.61071
+          name: "Mizhvodne"
+          latitude: 45.58751
+          longitude: 32.84501
         -
-          name: "Mirnovka"
-          latitude: 45.69083
-          longitude: 34.30966
-        -
-          name: "Mirnoye"
-          latitude: 44.9833
-          longitude: 34.0616
-        -
-          name: "Mirny"
-          latitude: 45.30788
-          longitude: 33.03501
-        -
-          name: "Mitrofanovka"
-          latitude: 45.45114
-          longitude: 34.67883
-        -
-          name: "Mityayevo"
-          latitude: 45.23423
-          longitude: 33.7015
-        -
-          name: "Molochnoye"
+          name: "Molochne"
           latitude: 45.1996
           longitude: 33.22233
         -
-          name: "Molodyozhnoye"
+          name: "Molodizhne"
           latitude: 45.00354
           longitude: 34.05634
         -
-          name: "Morskoye"
+          name: "Morske"
           latitude: 44.82593
           longitude: 34.80314
         -
-          name: "Muromskoye"
+          name: "Muromske"
           latitude: 45.09051
           longitude: 34.849
         -
-          name: "Muskatnoye"
+          name: "Muskatne"
           latitude: 45.46586
           longitude: 34.54316
         -
-          name: "Mysovoe"
+          name: "Mykhailivka"
+          latitude: 45.11325
+          longitude: 33.61071
+        -
+          name: "Mykolaivka"
+          latitude: 44.96213
+          longitude: 33.61061
+        -
+          name: "Myrne"
+          latitude: 44.9833
+          longitude: 34.0616
+        -
+          name: "Myrnivka"
+          latitude: 45.69083
+          longitude: 34.30966
+        -
+          name: "Myrnyi"
+          latitude: 45.30788
+          longitude: 33.03501
+        -
+          name: "Myrza-Koiash"
+          latitude: 45.99103
+          longitude: 34.03037
+        -
+          name: "Mysove"
           latitude: 45.44788
           longitude: 35.83528
         -
-          name: "Nasypnoe"
+          name: "Mytiaieve"
+          latitude: 45.23423
+          longitude: 33.7015
+        -
+          name: "Mytrofanivka"
+          latitude: 45.45114
+          longitude: 34.67883
+        -
+          name: "Naidonivka"
+          latitude: 45.27088
+          longitude: 34.44898
+        -
+          name: "Nasypne"
           latitude: 45.05285
           longitude: 35.29415
         -
-          name: "Naydenovka"
-          latitude: 45.27088
-          longitude: 34.44898
+          name: "Nekrasove"
+          latitude: 45.42453
+          longitude: 34.28545
         -
           name: "Nekrasovka"
           latitude: 45.44085
           longitude: 34.98584
         -
-          name: "Nekrasovo"
-          latitude: 45.42453
-          longitude: 34.28545
-        -
           name: "Nikita"
           latitude: 44.51564
           longitude: 34.2384
-        -
-          name: "Nikolayevka"
-          latitude: 44.96213
-          longitude: 33.61061
-        -
-          name: "Nizhnegorskiy"
-          latitude: 45.44789
-          longitude: 34.73839
         -
           name: "Nizhnegorskiy rayon"
           latitude: 45.4843
           longitude: 34.76798
         -
-          name: "Novoandreyevka"
+          name: "Novoandriivka"
           latitude: 45.19904
           longitude: 34.09384
         -
-          name: "Novoestoniya"
+          name: "Novoestoniia"
           latitude: 45.4996
           longitude: 34.24298
         -
-          name: "Novofedorovka"
+          name: "Novofedorivka"
           latitude: 45.09473
           longitude: 33.57211
         -
-          name: "Novogrigoryevka"
+          name: "Novohryhorivka"
           latitude: 45.452
           longitude: 34.60378
         -
-          name: "Novoivanovka"
+          name: "Novoivanivka"
           latitude: 45.44914
           longitude: 33.09833
         -
-          name: "Novokrymskoye"
+          name: "Novokrymske"
           latitude: 45.78007
           longitude: 34.15543
         -
-          name: "Novonikolayevka"
+          name: "Novomykolaivka"
           latitude: 45.30855
           longitude: 36.05749
         -
-          name: "Novoozyornoye"
+          name: "Novoozerne"
           latitude: 45.38314
           longitude: 33.11715
         -
-          name: "Novopavlovka"
+          name: "Novopavlivka"
           latitude: 45.86634
           longitude: 33.89018
         -
@@ -810,75 +782,75 @@
           latitude: 45.16517
           longitude: 35.25304
         -
-          name: "Novosel’skoye"
-          latitude: 45.50357
-          longitude: 32.7225
-        -
-          name: "Novoselovskoye"
-          latitude: 45.44276
-          longitude: 33.59795
-        -
-          name: "Novostepnoye"
-          latitude: 45.66206
-          longitude: 34.387
-        -
-          name: "Novosyolovka"
+          name: "Novoselivka"
           latitude: 44.99377
           longitude: 33.83525
         -
-          name: "Novozhilovka"
+          name: "Novoselivske"
+          latitude: 45.44276
+          longitude: 33.59795
+        -
+          name: "Novosilske"
+          latitude: 45.50357
+          longitude: 32.7225
+        -
+          name: "Novostepove"
+          latitude: 45.66206
+          longitude: 34.387
+        -
+          name: "Novozhylivka"
           latitude: 45.1596
           longitude: 34.2327
         -
-          name: "Novy Svet"
+          name: "Novyi Svit"
           latitude: 44.83087
           longitude: 34.9137
         -
-          name: "Okhotnikovo"
+          name: "Nyzhnohirskyi"
+          latitude: 45.44789
+          longitude: 34.73839
+        -
+          name: "Okhotnykove"
           latitude: 45.23985
           longitude: 33.59405
         -
-          name: "Okhotskoye"
+          name: "Okhotske"
           latitude: 45.48612
           longitude: 34.86401
         -
-          name: "Oktyabr'skoye"
-          latitude: 45.36215
-          longitude: 36.36803
-        -
-          name: "Oktyabr’skoye"
-          latitude: 45.28866
-          longitude: 34.13521
-        -
-          name: "Okunevka"
+          name: "Okunivka"
           latitude: 45.36855
           longitude: 32.76357
         -
-          name: "Olenevka"
+          name: "Oleksandrivka"
+          latitude: 45.57654
+          longitude: 34.09947
+        -
+          name: "Oleksiivka"
+          latitude: 45.58194
+          longitude: 33.6298
+        -
+          name: "Olenivka"
           latitude: 45.38333
           longitude: 32.53333
         -
-          name: "Ordzhonikidze"
-          latitude: 44.96401
-          longitude: 35.35576
+          name: "Omelianivka"
+          latitude: 45.53287
+          longitude: 34.89624
         -
-          name: "Orekhovo"
+          name: "Orikhove"
           latitude: 45.12944
           longitude: 33.6318
         -
-          name: "Orlovskoye"
+          name: "Orlivske"
           latitude: 45.8107
           longitude: 33.97308
         -
-          name: "Ostanino"
+          name: "Ostanine"
           latitude: 45.32731
           longitude: 35.91295
         -
-          name: "Ostrovskoye"
-          latitude: 45.74232
-          longitude: 34.06607
-        -
-          name: "Pakharevka"
+          name: "Pakharivka"
           latitude: 45.83472
           longitude: 34.16129
         -
@@ -886,51 +858,51 @@
           latitude: 44.578
           longitude: 34.34464
         -
-          name: "Partizanskoye"
+          name: "Partyzanske"
           latitude: 44.83379
           longitude: 34.08465
         -
-          name: "Partizany"
+          name: "Partyzany"
           latitude: 45.14373
           longitude: 35.15509
         -
-          name: "Pereval'noye"
+          name: "Perevalne"
           latitude: 44.84838
           longitude: 34.31271
         -
-          name: "Perovo"
+          name: "Perove"
           latitude: 44.92513
           longitude: 34.05753
+        -
+          name: "Pervomaiske"
+          latitude: 45.71744
+          longitude: 33.85596
         -
           name: "Pervomayskiy rayon"
           latitude: 45.59825
           longitude: 33.83249
         -
-          name: "Pervomayskoye"
-          latitude: 45.71744
-          longitude: 33.85596
-        -
-          name: "Peschanoye"
-          latitude: 44.84342
-          longitude: 33.60921
-        -
-          name: "Petrovka"
+          name: "Petrivka"
           latitude: 45.49776
           longitude: 34.28816
         -
-          name: "Pionerskoye"
-          latitude: 44.88083
-          longitude: 34.20194
+          name: "Piatykhatka"
+          latitude: 45.32347
+          longitude: 34.25516
         -
-          name: "Plodovoye"
+          name: "Pishchane"
+          latitude: 44.84342
+          longitude: 33.60921
+        -
+          name: "Plodove"
           latitude: 44.87156
           longitude: 33.85615
         -
-          name: "Pobednoye"
+          name: "Pobiedne"
           latitude: 45.70109
           longitude: 34.44805
         -
-          name: "Pochetnoye"
+          name: "Pochetne"
           latitude: 45.99495
           longitude: 33.76588
         -
@@ -942,31 +914,15 @@
           latitude: 44.8354
           longitude: 33.96159
         -
-          name: "Pozharskoye"
+          name: "Pozharske"
           latitude: 44.93554
           longitude: 33.87109
         -
-          name: "Pravda"
-          latitude: 45.77903
-          longitude: 33.84649
-        -
-          name: "Primorskiy"
-          latitude: 45.11904
-          longitude: 35.48025
-        -
-          name: "Priozyornoye"
-          latitude: 45.2699
-          longitude: 36.33405
-        -
-          name: "Privetnoye"
-          latitude: 45.11969
-          longitude: 35.0596
-        -
-          name: "Prostornoye"
+          name: "Prostorne"
           latitude: 45.65597
           longitude: 34.69837
         -
-          name: "Prudovoye"
+          name: "Prudove"
           latitude: 44.90424
           longitude: 33.78114
         -
@@ -974,83 +930,87 @@
           latitude: 45.23922
           longitude: 34.70217
         -
-          name: "Pshenichnoye"
+          name: "Prymorskyi"
+          latitude: 45.11904
+          longitude: 35.48025
+        -
+          name: "Pryozerne"
+          latitude: 45.2699
+          longitude: 36.33405
+        -
+          name: "Pryvitne"
+          latitude: 45.11969
+          longitude: 35.0596
+        -
+          name: "Pshenychne"
           latitude: 45.64627
           longitude: 34.83767
         -
-          name: "Pushkino"
+          name: "Pushkine"
           latitude: 45.20373
           longitude: 34.97642
-        -
-          name: "Pyatikhatka"
-          latitude: 45.32347
-          longitude: 34.25516
         -
           name: "Razdol’nenskiy rayon"
           latitude: 45.67086
           longitude: 33.44075
         -
-          name: "Razdol’noye"
-          latitude: 45.77083
-          longitude: 33.48777
-        -
-          name: "Rodnikovo"
-          latitude: 45.04296
-          longitude: 33.95407
-        -
-          name: "Romashkino"
-          latitude: 45.25647
-          longitude: 33.25517
-        -
-          name: "Roshchino"
-          latitude: 45.60916
-          longitude: 34.37992
-        -
-          name: "Roskoshnoye"
-          latitude: 45.65187
-          longitude: 34.11552
-        -
-          name: "Rovnoye"
+          name: "Rivne"
           latitude: 45.35134
           longitude: 34.3523
         -
-          name: "Ruch’i"
+          name: "Rodnykove"
+          latitude: 45.04296
+          longitude: 33.95407
+        -
+          name: "Romashkyne"
+          latitude: 45.25647
+          longitude: 33.25517
+        -
+          name: "Roshchyne"
+          latitude: 45.60916
+          longitude: 34.37992
+        -
+          name: "Rozdolne"
+          latitude: 45.77083
+          longitude: 33.48777
+        -
+          name: "Rozkishne"
+          latitude: 45.65187
+          longitude: 34.11552
+        -
+          name: "Ruchi"
           latitude: 45.78564
           longitude: 33.66093
         -
-          name: "Rusakovka"
+          name: "Rusakivka"
           latitude: 45.12369
           longitude: 34.47458
         -
-          name: "Rybach'e"
+          name: "Rybache"
           latitude: 44.77331
           longitude: 34.59609
         -
-          name: "Sadovoye"
+          name: "Sadove"
           latitude: 45.31037
           longitude: 34.6526
-        -
-          name: "Saki"
-          latitude: 45.13424
-          longitude: 33.59996
         -
           name: "Sakskiy rayon"
           latitude: 45.27799
           longitude: 33.52911
         -
+          name: "Saky"
+          latitude: 45.13424
+          longitude: 33.59996
+        -
           name: "Sary-Bash"
           latitude: 45.57142
           longitude: 33.78728
         -
-          name: "Semisotka"
+          name: "Semysotka"
           latitude: 45.24676
           longitude: 35.565
         -
-          name: "Senokosnoye"
-          latitude: 45.73277
-          longitude: 33.51552
-        -
-          name: "Serebryanka"
+          name: "Serebrianka"
           latitude: 45.63937
           longitude: 33.49632
         -
@@ -1058,25 +1018,25 @@
           latitude: 44.93821
           longitude: 35.158
         -
-          name: "Shchyolkino"
+          name: "Shcholkine"
           latitude: 45.42985
           longitude: 35.8225
         -
-          name: "Shelkovichnoye"
-          latitude: 45.18748
-          longitude: 33.68807
-        -
-          name: "Shirokoye"
-          latitude: 45.20029
-          longitude: 34.05069
-        -
-          name: "Shkol’noye"
+          name: "Shkilne"
           latitude: 45.05758
           longitude: 33.89737
         -
-          name: "Shtormovoye"
+          name: "Shovkovychne"
+          latitude: 45.18748
+          longitude: 33.68807
+        -
+          name: "Shtormove"
           latitude: 45.26717
           longitude: 33.08693
+        -
+          name: "Shyroke"
+          latitude: 45.20029
+          longitude: 34.05069
         -
           name: "Simeiz"
           latitude: 44.40646
@@ -1090,27 +1050,23 @@
           latitude: 44.9569
           longitude: 34.10225
         -
-          name: "Sinitsyno"
-          latitude: 45.23862
-          longitude: 35.24659
+          name: "Sinokisne"
+          latitude: 45.73277
+          longitude: 33.51552
         -
-          name: "Sizovka"
-          latitude: 45.34892
-          longitude: 33.87669
-        -
-          name: "Skalistoye"
+          name: "Skalyste"
           latitude: 44.81686
           longitude: 33.97791
         -
-          name: "Skvortsovo"
+          name: "Skvortsove"
           latitude: 45.07542
           longitude: 33.82084
         -
-          name: "Slavnoye"
+          name: "Slavne"
           latitude: 45.72176
           longitude: 33.23689
         -
-          name: "Slavyanskoye"
+          name: "Slovianske"
           latitude: 45.72768
           longitude: 33.32165
         -
@@ -1118,55 +1074,47 @@
           latitude: 45.08985
           longitude: 33.99887
         -
-          name: "Sokolinoye"
+          name: "Sokolyne"
           latitude: 44.55041
           longitude: 33.95897
         -
-          name: "Solnechnaya Dolina"
+          name: "Soniachna Dolyna"
           latitude: 44.87185
           longitude: 35.10622
         -
-          name: "Solnechnogorskoye"
-          latitude: 44.74722
-          longitude: 34.53999
-        -
-          name: "Solnechnoye"
+          name: "Soniachne"
           latitude: 45.04767
           longitude: 34.0838
         -
-          name: "Sovetskiy"
-          latitude: 45.34267
-          longitude: 34.92463
+          name: "Soniachnohirske"
+          latitude: 44.74722
+          longitude: 34.53999
         -
           name: "Sovietskyi"
           latitude: 45.31516
           longitude: 34.92914
         -
-          name: "Sovkhoznoye"
-          latitude: 45.96005
-          longitude: 33.77155
-        -
-          name: "Stakhanovka"
-          latitude: 45.37062
-          longitude: 33.94883
-        -
-          name: "Stal’noye"
+          name: "Stalne"
           latitude: 45.70814
           longitude: 34.56238
         -
-          name: "Stary Krym"
+          name: "Staryi Krym"
           latitude: 45.02887
           longitude: 35.09174
         -
-          name: "Stepnoye"
+          name: "Staryi Mlyn"
+          latitude: 45.28676
+          longitude: 34.00036
+        -
+          name: "Stepne"
           latitude: 45.65212
           longitude: 33.77441
         -
-          name: "Stolbovoye"
+          name: "Stovpove"
           latitude: 45.3627
           longitude: 33.49584
         -
-          name: "Strogonovka"
+          name: "Strohonivka"
           latitude: 44.9497
           longitude: 34.17924
         -
@@ -1174,95 +1122,107 @@
           latitude: 44.84924
           longitude: 34.97471
         -
-          name: "Susanino"
+          name: "Susanine"
           latitude: 45.49898
           longitude: 33.69854
         -
-          name: "Suvorovo"
+          name: "Suvorove"
           latitude: 46.08865
           longitude: 33.688
         -
-          name: "Suvorovskoye"
+          name: "Suvorovske"
           latitude: 45.25171
           longitude: 33.37194
         -
-          name: "Svetloye"
+          name: "Svitle"
           latitude: 45.6332
           longitude: 34.66264
         -
-          name: "Tabachnoye"
+          name: "Synytsyne"
+          latitude: 45.23862
+          longitude: 35.24659
+        -
+          name: "Syzivka"
+          latitude: 45.34892
+          longitude: 33.87669
+        -
+          name: "Tabachne"
           latitude: 44.90175
           longitude: 33.67638
         -
-          name: "Tankovoye"
+          name: "Tankove"
           latitude: 44.65829
           longitude: 33.80929
         -
-          name: "Tenistoye"
-          latitude: 44.74303
-          longitude: 33.66812
-        -
-          name: "Teplovka"
+          name: "Teplivka"
           latitude: 45.03239
           longitude: 33.69588
         -
-          name: "Tokarevo"
+          name: "Tinyste"
+          latitude: 44.74303
+          longitude: 33.66812
+        -
+          name: "Tokarieve"
           latitude: 45.28367
           longitude: 35.15244
         -
-          name: "Trudovoye"
+          name: "Trudove"
           latitude: 44.99133
           longitude: 34.20311
         -
-          name: "Tselinnoye"
+          name: "Tsilynne"
           latitude: 45.90633
           longitude: 34.18063
         -
-          name: "Tsvetochnoye"
+          name: "Tsvitochne"
           latitude: 45.08655
           longitude: 34.38521
         -
-          name: "Turgenevka"
+          name: "Turhenievka"
           latitude: 44.69747
           longitude: 33.83007
         -
-          name: "Uglovoye"
+          name: "Uhlove"
           latitude: 44.82146
           longitude: 33.60452
+        -
+          name: "Uiutne"
+          latitude: 45.19769
+          longitude: 33.29796
         -
           name: "Ukrainka"
           latitude: 44.8873
           longitude: 34.13973
         -
-          name: "Ukromnoye"
+          name: "Ukromne"
           latitude: 45.04272
           longitude: 34.00312
         -
-          name: "Urozhaynoye"
+          name: "Umiut"
+          latitude: 45.59521
+          longitude: 34.2203
+        -
+          name: "Urozhaine"
           latitude: 45.04522
           longitude: 34.13511
         -
-          name: "Uvarovka"
+          name: "Uvarivka"
           latitude: 45.45108
           longitude: 34.78812
         -
-          name: "Uvarovo"
+          name: "Uvarove"
           latitude: 45.2626
           longitude: 35.66506
         -
-          name: "Uyutnoye"
-          latitude: 45.19769
-          longitude: 33.29796
-        -
-          name: "Vasilyevka"
+          name: "Vasylivka"
           latitude: 45.13938
           longitude: 34.72291
         -
-          name: "Veresayevo"
+          name: "Veresaieve"
           latitude: 45.30551
           longitude: 33.50004
         -
-          name: "Verkhorechye"
+          name: "Verkhorichchia"
           latitude: 44.69738
           longitude: 33.98696
         -
@@ -1270,39 +1230,23 @@
           latitude: 44.85807
           longitude: 34.87952
         -
-          name: "Veselovka"
+          name: "Veselivka"
           latitude: 45.37733
           longitude: 33.21385
         -
-          name: "Vilino"
+          name: "Viline"
           latitude: 44.8456
           longitude: 33.67161
         -
-          name: "Vinnitskoye"
+          name: "Vilne"
+          latitude: 45.5657
+          longitude: 34.3036
+        -
+          name: "Vinnytske"
           latitude: 44.98129
           longitude: 33.7392
         -
-          name: "Vinogradnoye"
-          latitude: 44.48149
-          longitude: 34.12973
-        -
-          name: "Vinogradovo"
-          latitude: 45.39264
-          longitude: 33.64668
-        -
-          name: "Vishennoye"
-          latitude: 45.14509
-          longitude: 34.59691
-        -
-          name: "Vishnyovka"
-          latitude: 45.95966
-          longitude: 33.95289
-        -
-          name: "Vladimirovka"
-          latitude: 45.1476
-          longitude: 33.57583
-        -
-          name: "Vladislavovka"
+          name: "Vladyslavivka"
           latitude: 45.16828
           longitude: 35.37658
         -
@@ -1310,11 +1254,11 @@
           latitude: 45.8699
           longitude: 33.99138
         -
-          name: "Vol’noye"
-          latitude: 45.5657
-          longitude: 34.3036
+          name: "Volodymyrivka"
+          latitude: 45.1476
+          longitude: 33.57583
         -
-          name: "Vorobyovo"
+          name: "Vorobiove"
           latitude: 45.32895
           longitude: 33.24654
         -
@@ -1322,91 +1266,107 @@
           latitude: 45.50999
           longitude: 34.39355
         -
-          name: "Voykovo"
-          latitude: 45.38329
-          longitude: 36.43739
+          name: "Vynohradne"
+          latitude: 44.48149
+          longitude: 34.12973
+        -
+          name: "Vynohradove"
+          latitude: 45.39264
+          longitude: 33.64668
+        -
+          name: "Vyshenne"
+          latitude: 45.14509
+          longitude: 34.59691
+        -
+          name: "Vyshnivka"
+          latitude: 45.95966
+          longitude: 33.95289
+        -
+          name: "Yakymivka"
+          latitude: 45.51981
+          longitude: 34.82438
         -
           name: "Yalta"
           latitude: 44.50218
           longitude: 34.16624
         -
-          name: "Yantarnoye"
+          name: "Yantarne"
           latitude: 45.43473
           longitude: 34.22134
+        -
+          name: "Yany Kapu"
+          latitude: 45.95716
+          longitude: 33.7965
+        -
+          name: "Yarke Pole"
+          latitude: 45.20581
+          longitude: 35.19848
         -
           name: "Yarkoye"
           latitude: 45.6912
           longitude: 34.26323
         -
-          name: "Yarkoye Pole"
-          latitude: 45.20581
-          longitude: 35.19848
-        -
-          name: "Yasnopolyanskoye"
+          name: "Yasnopolianske"
           latitude: 45.94097
           longitude: 34.35262
         -
-          name: "Yemelyanovka"
-          latitude: 45.53287
-          longitude: 34.89624
+          name: "Yedy-Kuiu"
+          latitude: 45.29857
+          longitude: 35.77708
         -
-          name: "Yermakovo"
+          name: "Yermakove"
           latitude: 45.85364
           longitude: 34.48644
         -
-          name: "Yevpatoriya"
+          name: "Yevpatoriia"
           latitude: 45.20091
           longitude: 33.36655
         -
-          name: "Zalesye"
+          name: "Zalissia"
           latitude: 44.88687
           longitude: 34.10168
         -
-          name: "Zaozyornoye"
-          latitude: 45.15816
-          longitude: 33.27866
-        -
-          name: "Zarechnoye"
-          latitude: 44.85048
-          longitude: 34.26426
-        -
-          name: "Zavet-Leninskiy"
-          latitude: 45.86258
-          longitude: 34.3916
-        -
-          name: "Zavetnoye"
-          latitude: 45.32697
-          longitude: 34.80837
-        -
-          name: "Zelenogorskoye"
-          latitude: 45.01249
-          longitude: 34.46848
-        -
-          name: "Zelyonoye"
-          latitude: 44.59583
-          longitude: 34.00921
-        -
-          name: "Zemlyanichnoye"
-          latitude: 44.97444
-          longitude: 34.83553
-        -
-          name: "Zernovoye"
-          latitude: 45.32364
-          longitude: 34.48099
-        -
-          name: "Zheleznodorozhnoye"
+          name: "Zaliznychne"
           latitude: 44.7171
           longitude: 33.80417
         -
-          name: "Zhelyabovka"
+          name: "Zaozerne"
+          latitude: 45.15816
+          longitude: 33.27866
+        -
+          name: "Zarichne"
+          latitude: 44.85048
+          longitude: 34.26426
+        -
+          name: "Zavitne"
+          latitude: 45.32697
+          longitude: 34.80837
+        -
+          name: "Zelene"
+          latitude: 44.59583
+          longitude: 34.00921
+        -
+          name: "Zelenohirske"
+          latitude: 45.01249
+          longitude: 34.46848
+        -
+          name: "Zemlianychne"
+          latitude: 44.97444
+          longitude: 34.83553
+        -
+          name: "Zernove"
+          latitude: 45.32364
+          longitude: 34.48099
+        -
+          name: "Zheliabovka"
           latitude: 45.39877
           longitude: 34.75776
         -
-          name: "Zhemchuzhina"
+          name: "Zhemchuzhyna"
           latitude: 45.27466
           longitude: 34.65778
         -
-          name: "Zhuravki"
+          name: "Zhuravky"
           latitude: 45.12629
           longitude: 35.21513
         -
@@ -1414,43 +1374,47 @@
           latitude: 45.25246
           longitude: 33.64104
         -
-          name: "Zhuravlyovka"
+          name: "Zhuravlivka"
           latitude: 45.1768
           longitude: 33.9968
         -
-          name: "Zimino"
-          latitude: 45.50797
-          longitude: 33.51431
-        -
-          name: "Zolotoye Pole"
+          name: "Zolote Pole"
           latitude: 45.12774
           longitude: 34.99148
         -
-          name: "Zorkino"
+          name: "Zorkine"
           latitude: 45.54762
           longitude: 34.71028
         -
-          name: "Zuya"
+          name: "Zuia"
           latitude: 45.05418
           longitude: 34.32152
         -
-          name: "Zybiny"
+          name: "Zybyny"
           latitude: 45.23674
           longitude: 34.64987
+        -
+          name: "Zymyne"
+          latitude: 45.50797
+          longitude: 33.51431
     -
       name: "Cherkaska"
-      native: "Черкаска"
+      native: "Черкаська область"
       code: "71"
       iso3166_2: "UA-71"
       type: "region"
       type_es: "región"
-      latitude: 48.925097
-      longitude: 37.3759832
+      latitude: 49.44472222
+      longitude: 32.06027778
       cities:
         -
           name: "Babanka"
           latitude: 48.70971
           longitude: 30.44827
+        -
+          name: "Bahacheve"
+          latitude: 49.01502
+          longitude: 31.06211
         -
           name: "Buky"
           latitude: 49.09252
@@ -1459,10 +1423,6 @@
           name: "Cherkasy"
           latitude: 49.42854
           longitude: 32.06207
-        -
-          name: "Chervona Sloboda"
-          latitude: 49.37281
-          longitude: 32.15742
         -
           name: "Chornobay"
           latitude: 49.66644
@@ -1520,7 +1480,7 @@
           latitude: 49.52754
           longitude: 31.73708
         -
-          name: "Nove-Misto"
+          name: "Nove Misto"
           latitude: 48.98113
           longitude: 29.82813
         -
@@ -1531,6 +1491,10 @@
           name: "Shpola"
           latitude: 49.00687
           longitude: 31.39471
+        -
+          name: "Sloboda"
+          latitude: 49.37281
+          longitude: 32.15742
         -
           name: "Smila"
           latitude: 49.22242
@@ -1544,21 +1508,17 @@
           latitude: 48.88877
           longitude: 30.69482
         -
-          name: "Tsibulev"
-          latitude: 49.07907
-          longitude: 29.84727
-        -
           name: "Tsvitkove"
           latitude: 49.15231
           longitude: 31.53739
         -
+          name: "Tsybuliv"
+          latitude: 49.07907
+          longitude: 29.84727
+        -
           name: "Uman"
           latitude: 48.74838
           longitude: 30.22184
-        -
-          name: "Vatutine"
-          latitude: 49.01502
-          longitude: 31.06211
         -
           name: "Verkhniachka"
           latitude: 48.82849
@@ -1580,18 +1540,18 @@
           latitude: 49.66832
           longitude: 32.04047
         -
-          name: "Zvenihorodka"
+          name: "Zvenyhorodka"
           latitude: 49.07866
           longitude: 30.96755
     -
       name: "Chernihivska"
-      native: "Chernihivska"
+      native: "Чернігівська область"
       code: "74"
       iso3166_2: "UA-74"
       type: "region"
       type_es: "región"
-      latitude: 50.4598903
-      longitude: 30.6303119
+      latitude: 51.34
+      longitude: 32.06
       cities:
         -
           name: "Avdiyivka"
@@ -1610,7 +1570,7 @@
           latitude: 51.5716
           longitude: 31.78456
         -
-          name: "Bobrovytsya"
+          name: "Bobrovytsia"
           latitude: 50.74693
           longitude: 31.3948
         -
@@ -1634,19 +1594,19 @@
           latitude: 50.92731
           longitude: 30.76048
         -
-          name: "Dihtyari"
+          name: "Dihtiari"
           latitude: 50.58264
           longitude: 32.77012
         -
-          name: "Dobryanka"
+          name: "Dobrianka"
           latitude: 52.06314
           longitude: 31.18567
         -
-          name: "Horodnya"
+          name: "Horodnia"
           latitude: 51.89085
           longitude: 31.59741
         -
-          name: "Ichnya"
+          name: "Ichnia"
           latitude: 50.86258
           longitude: 32.39425
         -
@@ -1686,7 +1646,7 @@
           latitude: 50.6892
           longitude: 32.32919
         -
-          name: "Lyubech"
+          name: "Liubech"
           latitude: 51.7026
           longitude: 30.65692
         -
@@ -1734,15 +1694,15 @@
           latitude: 52.17827
           longitude: 32.58183
         -
-          name: "Shchors"
-          latitude: 51.81865
-          longitude: 31.94504
-        -
           name: "Snovs'kyy Rayon"
           latitude: 51.83333
           longitude: 32
         -
-          name: "Sosnytsya"
+          name: "Snovsk"
+          latitude: 51.81865
+          longitude: 31.94504
+        -
+          name: "Sosnytsia"
           latitude: 51.52387
           longitude: 32.49985
         -
@@ -1759,13 +1719,13 @@
           longitude: 32.5949
     -
       name: "Chernivetska"
-      native: "Chernivetska"
+      native: "Чернівецька область"
       code: "77"
       iso3166_2: "UA-77"
       type: "region"
       type_es: "región"
-      latitude: 49.8372873
-      longitude: 24.0007866
+      latitude: 48.28
+      longitude: 26.01
       cities:
         -
           name: "Banyliv"
@@ -1776,7 +1736,7 @@
           latitude: 48.17882
           longitude: 25.34855
         -
-          name: "Boyany"
+          name: "Boiany"
           latitude: 48.27077
           longitude: 26.12624
         -
@@ -1788,7 +1748,7 @@
           latitude: 48.31932
           longitude: 25.94104
         -
-          name: "Chudey"
+          name: "Chudei"
           latitude: 48.05247
           longitude: 25.62208
         -
@@ -1808,9 +1768,17 @@
           latitude: 48.58337
           longitude: 25.76871
         -
+          name: "Kelmentsi"
+          latitude: 48.4664
+          longitude: 26.83277
+        -
           name: "Khotyn"
           latitude: 48.50693
           longitude: 26.49121
+        -
+          name: "Kitsman"
+          latitude: 48.43867
+          longitude: 25.76111
         -
           name: "Klishkivtsi"
           latitude: 48.43161
@@ -1828,7 +1796,7 @@
           latitude: 48.21751
           longitude: 26.29133
         -
-          name: "Molodiya"
+          name: "Molodiia"
           latitude: 48.22326
           longitude: 26.02139
         -
@@ -1864,6 +1832,10 @@
           latitude: 48.44747
           longitude: 27.41678
         -
+          name: "Storozhynets"
+          latitude: 48.15938
+          longitude: 25.72144
+        -
           name: "Vashkivtsi"
           latitude: 48.38491
           longitude: 25.51023
@@ -1889,7 +1861,7 @@
           longitude: 25.84369
     -
       name: "Dnipropetrovska"
-      native: "Дніпропетровська"
+      native: "Дніпропетровська область"
       code: "12"
       iso3166_2: "UA-12"
       type: "region"
@@ -1938,13 +1910,9 @@
           latitude: 49.11139
           longitude: 34.73556
         -
-          name: "Kamianske"
+          name: "Kamyanske"
           latitude: 48.51134
           longitude: 34.6021
-        -
-          name: "Kaydaki"
-          latitude: 48.37678
-          longitude: 35.12398
         -
           name: "Krynychky"
           latitude: 48.37551
@@ -1957,6 +1925,10 @@
           name: "Kryvyi Rih"
           latitude: 47.90966
           longitude: 33.38044
+        -
+          name: "Lozuvatka"
+          latitude: 48.0571
+          longitude: 33.28581
         -
           name: "Lykhivka"
           latitude: 48.68735
@@ -2002,10 +1974,6 @@
           latitude: 48.05918
           longitude: 34.60619
         -
-          name: "Ordzhonikidze"
-          latitude: 47.66763
-          longitude: 34.05957
-        -
           name: "Partyzans’ke"
           latitude: 48.5868
           longitude: 34.80948
@@ -2034,6 +2002,14 @@
           latitude: 48.57528
           longitude: 35.1068
         -
+          name: "Pokrov"
+          latitude: 47.66763
+          longitude: 34.05957
+        -
+          name: "Shakhtarske"
+          latitude: 48.3479
+          longitude: 36.39637
+        -
           name: "Sholokhove"
           latitude: 47.69453
           longitude: 34.03119
@@ -2045,6 +2021,10 @@
           name: "Shyroke Raion"
           latitude: 47.66667
           longitude: 33.33333
+        -
+          name: "Smolovivshchina"
+          latitude: 49.0681
+          longitude: 34.43803
         -
           name: "Sofiyivka"
           latitude: 48.04865
@@ -2062,6 +2042,10 @@
           latitude: 48.66667
           longitude: 35.05385
         -
+          name: "Stari Kodaky"
+          latitude: 48.37678
+          longitude: 35.12398
+        -
           name: "Surs’ko-Mykhaylivka"
           latitude: 48.27202
           longitude: 34.72759
@@ -2069,6 +2053,10 @@
           name: "Synel’nykove"
           latitude: 48.32044
           longitude: 35.51792
+        -
+          name: "Ternivka"
+          latitude: 48.52656
+          longitude: 36.07051
         -
           name: "Tomakivka"
           latitude: 47.81569
@@ -2090,6 +2078,10 @@
           latitude: 47.63645
           longitude: 34.81387
         -
+          name: "Vilnohirsk"
+          latitude: 48.48416
+          longitude: 34.01708
+        -
           name: "Vyshchetarasivka"
           latitude: 47.56851
           longitude: 34.88096
@@ -2107,13 +2099,13 @@
           longitude: 33.50374
     -
       name: "Donetska"
-      native: "Donetska"
+      native: "Донецька область"
       code: "14"
       iso3166_2: "UA-14"
       type: "region"
       type_es: "región"
-      latitude: 50.4256138
-      longitude: 30.4564097
+      latitude: 48.14
+      longitude: 37.74
       cities:
         -
           name: "Amvrosiivka"
@@ -2204,6 +2196,10 @@
           latitude: 48.04243
           longitude: 38.14728
         -
+          name: "Khrestivka"
+          latitude: 48.14969
+          longitude: 38.35941
+        -
           name: "Kostiantynivka"
           latitude: 48.5
           longitude: 37.75
@@ -2220,17 +2216,13 @@
           latitude: 48.68204
           longitude: 37.53266
         -
-          name: "Krinichnaya"
+          name: "Krynychna"
           latitude: 48.12899
           longitude: 38.02597
         -
           name: "Kurakhovo"
           latitude: 47.98522
           longitude: 37.2821
-        -
-          name: "Kuteynykove"
-          latitude: 47.81227
-          longitude: 38.28822
         -
           name: "Luhans’ke"
           latitude: 48.44574
@@ -2288,7 +2280,7 @@
           latitude: 48.63526
           longitude: 36.98477
         -
-          name: "Novyy Svit"
+          name: "Novyi Svit"
           latitude: 47.80591
           longitude: 38.02112
         -
@@ -2307,6 +2299,10 @@
           name: "Pokrovsk Raion"
           latitude: 48.25
           longitude: 37.16667
+        -
+          name: "Popova Balka"
+          latitude: 47.81227
+          longitude: 38.28822
         -
           name: "Rodyns’ke"
           latitude: 48.35199
@@ -2328,7 +2324,7 @@
           latitude: 48.14708
           longitude: 37.30032
         -
-          name: "Serebryanka"
+          name: "Serebrianka"
           latitude: 48.91917
           longitude: 38.13494
         -
@@ -2343,6 +2339,10 @@
           name: "Shyroke"
           latitude: 47.95711
           longitude: 38.2316
+        -
+          name: "Siedove"
+          latitude: 47.07678
+          longitude: 38.15602
         -
           name: "Sivers’k"
           latitude: 48.86699
@@ -2368,7 +2368,7 @@
           latitude: 47.75038
           longitude: 38.03051
         -
-          name: "Staryy Krym"
+          name: "Staryi Krym"
           latitude: 47.16146
           longitude: 37.48934
         -
@@ -2376,17 +2376,13 @@
           latitude: 48.11333
           longitude: 38.4925
         -
-          name: "Svetlodarsk"
+          name: "Svitlodarsk"
           latitude: 48.43374
           longitude: 38.22331
         -
           name: "Svyatogorsk"
           latitude: 49.03333
           longitude: 37.56667
-        -
-          name: "Syedove"
-          latitude: 47.07678
-          longitude: 38.15602
         -
           name: "Temriuk"
           latitude: 47.26857
@@ -2424,12 +2420,16 @@
           latitude: 48.23331
           longitude: 38.21137
         -
+          name: "Zalisne"
+          latitude: 48.03104
+          longitude: 38.80934
+        -
           name: "Zuhres"
           latitude: 48.0114
           longitude: 38.26444
     -
       name: "Ivano-Frankivska"
-      native: "Ivano-Frankivska"
+      native: "Івано-Франківська область"
       code: "26"
       iso3166_2: "UA-26"
       type: "region"
@@ -2606,7 +2606,7 @@
           latitude: 48.81526
           longitude: 24.21657
         -
-          name: "Novytsya"
+          name: "Novytsia"
           latitude: 48.96345
           longitude: 24.33542
         -
@@ -2754,11 +2754,11 @@
           latitude: 48.40418
           longitude: 24.93874
         -
-          name: "Yablunytsya"
+          name: "Yablunytsia"
           latitude: 48.31742
           longitude: 24.48448
         -
-          name: "Yamnytsya"
+          name: "Yamnytsia"
           latitude: 48.98972
           longitude: 24.7075
         -
@@ -2774,16 +2774,16 @@
           latitude: 48.47054
           longitude: 25.28571
         -
-          name: "Zahvizdya"
+          name: "Zahvizdia"
           latitude: 48.91836
           longitude: 24.65275
         -
-          name: "Zarichchya"
+          name: "Zarichchia"
           latitude: 48.52144
           longitude: 24.64857
     -
       name: "Kharkivska"
-      native: "Kharkivska"
+      native: "Харківська область"
       code: "63"
       iso3166_2: "UA-63"
       type: "region"
@@ -2800,15 +2800,19 @@
           latitude: 48.9097
           longitude: 37.02051
         -
+          name: "Berestyn"
+          latitude: 49.38009
+          longitude: 35.44186
+        -
           name: "Berezivka"
           latitude: 49.43935
           longitude: 35.70736
         -
-          name: "Bezlyudivka"
+          name: "Bezliudivka"
           latitude: 49.87547
           longitude: 36.26539
         -
-          name: "Blyznyuky"
+          name: "Blyzniuky"
           latitude: 48.85775
           longitude: 36.55505
         -
@@ -2823,10 +2827,6 @@
           name: "Budy"
           latitude: 49.89133
           longitude: 36.02096
-        -
-          name: "Chapayeve"
-          latitude: 49.36625
-          longitude: 35.87486
         -
           name: "Chervonyy Oskil"
           latitude: 49.17906
@@ -2884,10 +2884,6 @@
           latitude: 49.94737
           longitude: 36.03736
         -
-          name: "Krasnohrad"
-          latitude: 49.38009
-          longitude: 35.44186
-        -
           name: "Krasnokuts’k"
           latitude: 50.06602
           longitude: 35.16275
@@ -2904,6 +2900,10 @@
           latitude: 49.71055
           longitude: 37.61517
         -
+          name: "Liubotyn"
+          latitude: 49.94691
+          longitude: 35.92907
+        -
           name: "Lozova"
           latitude: 48.88937
           longitude: 36.31755
@@ -2912,9 +2912,9 @@
           latitude: 49.59769
           longitude: 36.4703
         -
-          name: "Lyubotyn"
-          latitude: 49.94691
-          longitude: 35.92907
+          name: "Lymanivka"
+          latitude: 48.93692
+          longitude: 36.27563
         -
           name: "Mala Danylivka"
           latitude: 50.06354
@@ -2940,10 +2940,6 @@
           latitude: 49.83349
           longitude: 36.54771
         -
-          name: "Panyutyne"
-          latitude: 48.93692
-          longitude: 36.27563
-        -
           name: "Peresichna"
           latitude: 50.02452
           longitude: 35.97871
@@ -2968,7 +2964,7 @@
           latitude: 49.91343
           longitude: 36.17511
         -
-          name: "Prudyanka"
+          name: "Prudianka"
           latitude: 50.23606
           longitude: 36.16835
         -
@@ -2996,17 +2992,21 @@
           latitude: 49.59701
           longitude: 36.52618
         -
+          name: "Slobozhanske"
+          latitude: 49.36625
+          longitude: 35.87486
+        -
           name: "Solonytsivka"
           latitude: 49.99682
           longitude: 36.03464
         -
+          name: "Staryi Saltiv"
+          latitude: 50.07619
+          longitude: 36.78852
+        -
           name: "Staryy Merchyk"
           latitude: 49.98147
           longitude: 35.75904
-        -
-          name: "Staryy Saltiv"
-          latitude: 50.07619
-          longitude: 36.78852
         -
           name: "Studenok"
           latitude: 49.09107
@@ -3024,7 +3024,7 @@
           latitude: 49.82852
           longitude: 36.32691
         -
-          name: "Velykyy Burluk"
+          name: "Velykyi Burluk"
           latitude: 50.0617
           longitude: 37.38373
         -
@@ -3040,7 +3040,7 @@
           latitude: 49.82372
           longitude: 36.50264
         -
-          name: "Vysokyy"
+          name: "Vysokyi"
           latitude: 49.89156
           longitude: 36.12175
         -
@@ -3057,7 +3057,7 @@
           longitude: 35.98179
     -
       name: "Khersonska"
-      native: "Херсонська"
+      native: "Херсонська область"
       code: "65"
       iso3166_2: "UA-65"
       type: "region"
@@ -3090,13 +3090,13 @@
           latitude: 46.36507
           longitude: 33.54027
         -
-          name: "Chornobayivka"
-          latitude: 46.69411
-          longitude: 32.55371
-        -
-          name: "Chornyanka"
+          name: "Chornianka"
           latitude: 46.65222
           longitude: 33.35904
+        -
+          name: "Chornobaivka"
+          latitude: 46.69411
+          longitude: 32.55371
         -
           name: "Chulakivka"
           latitude: 46.35763
@@ -3130,6 +3130,10 @@
           latitude: 46.72082
           longitude: 34.55298
         -
+          name: "Kairy"
+          latitude: 46.94537
+          longitude: 33.70591
+        -
           name: "Kakhovka"
           latitude: 46.81371
           longitude: 33.48698
@@ -3137,10 +3141,6 @@
           name: "Kalanchak"
           latitude: 46.25623
           longitude: 33.2907
-        -
-          name: "Kayiry"
-          latitude: 46.94537
-          longitude: 33.70591
         -
           name: "Kherson"
           latitude: 46.65581
@@ -3194,13 +3194,13 @@
           latitude: 46.84842
           longitude: 34.38044
         -
-          name: "Partyzany"
-          latitude: 46.33383
-          longitude: 34.75314
-        -
           name: "Radens’k"
           latitude: 46.5486
           longitude: 32.92787
+        -
+          name: "Rykove"
+          latitude: 46.33383
+          longitude: 34.75314
         -
           name: "Skadovs’k"
           latitude: 46.1161
@@ -3243,13 +3243,13 @@
           longitude: 32.29892
     -
       name: "Khmelnytska"
-      native: "Кхмельняцька"
+      native: "Хмельницька область"
       code: "68"
       iso3166_2: "UA-68"
       type: "region"
       type_es: "región"
-      latitude: 50.4633192
-      longitude: 30.3831066
+      latitude: 49.53
+      longitude: 26.87
       cities:
         -
           name: "Antoniny"
@@ -3344,10 +3344,6 @@
           latitude: 48.66149
           longitude: 26.56031
         -
-          name: "Smyga"
-          latitude: 50.2391
-          longitude: 25.76575
-        -
           name: "Stara Syniava"
           latitude: 49.60318
           longitude: 27.61909
@@ -3355,6 +3351,18 @@
           name: "Starokostiantyniv"
           latitude: 49.75764
           longitude: 27.20342
+        -
+          name: "Teofipol"
+          latitude: 49.83892
+          longitude: 26.4204
+        -
+          name: "Vinkivtsi"
+          latitude: 49.03403
+          longitude: 27.23135
+        -
+          name: "Volochysk"
+          latitude: 49.53606
+          longitude: 26.20681
         -
           name: "Yarmolyntsi"
           latitude: 49.19236
@@ -3369,7 +3377,7 @@
           longitude: 26.48744
     -
       name: "Kirovohradska"
-      native: "Kirovohradska"
+      native: "Кіровоградська область"
       code: "35"
       iso3166_2: "UA-35"
       type: "region"
@@ -3402,17 +3410,21 @@
           latitude: 48.36935
           longitude: 31.16354
         -
-          name: "Dolyns'ka"
-          latitude: 48.11041
-          longitude: 32.76449
-        -
           name: "Dolyns’kyy Rayon"
           latitude: 48.16327
           longitude: 32.88318
         -
+          name: "Dolynska"
+          latitude: 48.11041
+          longitude: 32.76449
+        -
           name: "Hayvoron"
           latitude: 48.33958
           longitude: 29.86791
+        -
+          name: "Holovanivsk"
+          latitude: 48.3874
+          longitude: 30.45947
         -
           name: "Kapitanivka"
           latitude: 48.91719
@@ -3429,10 +3441,6 @@
           name: "Kropyvnytskyi"
           latitude: 48.5132
           longitude: 32.2597
-        -
-          name: "Lozuvatka"
-          latitude: 48.0571
-          longitude: 33.28581
         -
           name: "Lypnyazhka"
           latitude: 48.44694
@@ -3555,7 +3563,7 @@
           longitude: 32.66472
     -
       name: "Kyiv"
-      native: "Києв"
+      native: "Київ"
       code: "30"
       iso3166_2: "UA-30"
       type: "city"
@@ -3580,10 +3588,6 @@
           latitude: 50.32749
           longitude: 30.5674
         -
-          name: "Kotsyubyns’ke"
-          latitude: 50.48836
-          longitude: 30.32957
-        -
           name: "Kyiv"
           latitude: 50.45466
           longitude: 30.5238
@@ -3595,10 +3599,6 @@
           name: "Podil’s’kyy Rayon"
           latitude: 50.45
           longitude: 30.53333
-        -
-          name: "Prolisky"
-          latitude: 50.39118
-          longitude: 30.78
         -
           name: "Shevchenkivs’kyy Rayon"
           latitude: 50.43333
@@ -3613,7 +3613,7 @@
           longitude: 30.3805
     -
       name: "Kyivska"
-      native: "Київська"
+      native: "Київська область"
       code: "32"
       iso3166_2: "UA-32"
       type: "region"
@@ -3629,6 +3629,10 @@
           name: "Baryshivs’kyy Rayon"
           latitude: 50.36919
           longitude: 31.34896
+        -
+          name: "Berezan"
+          latitude: 50.31073
+          longitude: 31.46768
         -
           name: "Bila Tserkva"
           latitude: 49.80939
@@ -3746,7 +3750,7 @@
           latitude: 49.64237
           longitude: 30.79002
         -
-          name: "Katyuzhanka"
+          name: "Katiuzhanka"
           latitude: 50.80595
           longitude: 30.13763
         -
@@ -3758,7 +3762,7 @@
           latitude: 50.3689
           longitude: 31.12066
         -
-          name: "Klavdiyevo-Tarasove"
+          name: "Klavdiievo-Tarasove"
           latitude: 50.58416
           longitude: 30.01134
         -
@@ -3774,11 +3778,15 @@
           latitude: 50.41661
           longitude: 31.46261
         -
+          name: "Kotsyubyns’ke"
+          latitude: 50.48836
+          longitude: 30.32957
+        -
           name: "Kozhanka"
           latitude: 49.97231
           longitude: 29.76424
         -
-          name: "Krasyatychi"
+          name: "Krasiatychi"
           latitude: 51.07636
           longitude: 29.64899
         -
@@ -3806,13 +3814,13 @@
           latitude: 50.5
           longitude: 29.75
         -
-          name: "Mirovka"
-          latitude: 49.93126
-          longitude: 30.62309
-        -
           name: "Motovylivka"
           latitude: 50.15821
           longitude: 30.07421
+        -
+          name: "Myrivka"
+          latitude: 49.93126
+          longitude: 30.62309
         -
           name: "Myronivka"
           latitude: 49.66007
@@ -3850,6 +3858,10 @@
           latitude: 50.55453
           longitude: 30.64455
         -
+          name: "Prolisky"
+          latitude: 50.39118
+          longitude: 30.78
+        -
           name: "Pukhivka"
           latitude: 50.6097
           longitude: 30.7177
@@ -3862,7 +3874,7 @@
           latitude: 49.75
           longitude: 30.5
         -
-          name: "Roskoshnyy"
+          name: "Rozkishna"
           latitude: 49.37087
           longitude: 30.18471
         -
@@ -3942,7 +3954,7 @@
           latitude: 49.52484
           longitude: 29.91222
         -
-          name: "Voronkov"
+          name: "Voronkiv"
           latitude: 50.22235
           longitude: 30.89967
         -
@@ -3979,7 +3991,7 @@
           longitude: 31.78492
     -
       name: "Luhanska"
-      native: "Luhanska"
+      native: "Луганська область"
       code: "09"
       iso3166_2: "UA-09"
       type: "region"
@@ -3987,6 +3999,10 @@
       latitude: 48.574041
       longitude: 39.307815
       cities:
+        -
+          name: "Aidar"
+          latitude: 49.5464
+          longitude: 39.08987
         -
           name: "Alchevs’k"
           latitude: 48.46893
@@ -4008,7 +4024,7 @@
           latitude: 48.44061
           longitude: 38.732
         -
-          name: "Bayrachky"
+          name: "Bairachky"
           latitude: 48.392
           longitude: 38.60174
         -
@@ -4040,10 +4056,6 @@
           latitude: 48.30003
           longitude: 39.61526
         -
-          name: "Chervonopartyzans’k"
-          latitude: 48.07613
-          longitude: 39.79618
-        -
           name: "Chornukhyne"
           latitude: 48.32339
           longitude: 38.52272
@@ -4060,6 +4072,10 @@
           latitude: 48.56818
           longitude: 38.64352
         -
+          name: "Khrustalnyi"
+          latitude: 48.13954
+          longitude: 38.93715
+        -
           name: "Kirovs’k"
           latitude: 48.63751
           longitude: 38.6428
@@ -4068,17 +4084,13 @@
           latitude: 48.63485
           longitude: 38.64753
         -
-          name: "Klenovyy"
+          name: "Klenovyi"
           latitude: 48.11934
           longitude: 39.4588
         -
-          name: "Krasnyy Kut"
+          name: "Krasnyi Kut"
           latitude: 48.20138
           longitude: 38.79765
-        -
-          name: "Krasnyy Luch"
-          latitude: 48.13954
-          longitude: 38.93715
         -
           name: "Kreminna"
           latitude: 49.0495
@@ -4087,10 +4099,6 @@
           name: "Kripens’kyy"
           latitude: 48.07709
           longitude: 39.058
-        -
-          name: "Lenina"
-          latitude: 48.42944
-          longitude: 39.14556
         -
           name: "Lozno-Oleksandrivka"
           latitude: 49.8391
@@ -4120,6 +4128,10 @@
           latitude: 48.57768
           longitude: 39.71944
         -
+          name: "Mariia"
+          latitude: 48.42944
+          longitude: 39.14556
+        -
           name: "Markivka"
           latitude: 49.5229
           longitude: 39.57055
@@ -4136,17 +4148,13 @@
           latitude: 48.0775
           longitude: 38.90364
         -
-          name: "Molodohvardiys’k"
-          latitude: 48.34511
-          longitude: 39.65244
-        -
-          name: "Novopskov"
-          latitude: 49.5464
-          longitude: 39.08987
-        -
-          name: "Nyzhnya Duvanka"
+          name: "Nyzhnia Duvanka"
           latitude: 49.58464
           longitude: 38.17429
+        -
+          name: "Otamanivka"
+          latitude: 48.34511
+          longitude: 39.65244
         -
           name: "Pavlivka"
           latitude: 49.60864
@@ -4164,7 +4172,7 @@
           latitude: 48.63328
           longitude: 38.37804
         -
-          name: "Pryvillya"
+          name: "Pryvillia"
           latitude: 49.01501
           longitude: 38.30457
         -
@@ -4212,6 +4220,10 @@
           latitude: 49.27832
           longitude: 38.91069
         -
+          name: "Sukhodilsk"
+          latitude: 48.35083
+          longitude: 39.72573
+        -
           name: "Svatove"
           latitude: 49.41029
           longitude: 38.15035
@@ -4248,9 +4260,9 @@
           latitude: 48.39077
           longitude: 39.16284
         -
-          name: "Zalesnoye"
-          latitude: 48.03104
-          longitude: 38.80934
+          name: "Voznesenivka"
+          latitude: 48.07613
+          longitude: 39.79618
         -
           name: "Zoryns’k"
           latitude: 48.41194
@@ -4261,7 +4273,7 @@
           longitude: 38.9375
     -
       name: "Lvivska"
-      native: "Lvivska"
+      native: "Львівська область"
       code: "46"
       iso3166_2: "UA-46"
       type: "region"
@@ -4290,10 +4302,6 @@
           latitude: 49.90467
           longitude: 23.95969
         -
-          name: "Chervonohrad"
-          latitude: 50.39105
-          longitude: 24.23514
-        -
           name: "Demnya"
           latitude: 49.56738
           longitude: 23.94607
@@ -4306,7 +4314,7 @@
           latitude: 49.34991
           longitude: 23.50561
         -
-          name: "Dublyany"
+          name: "Dubliany"
           latitude: 49.90411
           longitude: 24.08637
         -
@@ -4366,7 +4374,7 @@
           latitude: 49.15652
           longitude: 23.87232
         -
-          name: "Mostys'ka"
+          name: "Mostyska"
           latitude: 49.79467
           longitude: 23.15077
         -
@@ -4378,13 +4386,17 @@
           latitude: 49.52372
           longitude: 23.98522
         -
-          name: "Navaria"
+          name: "Navariia"
           latitude: 49.74952
           longitude: 23.92746
         -
           name: "Novoyavorivs'k"
           latitude: 49.93023
           longitude: 23.57357
+        -
+          name: "Novyi Rozdil"
+          latitude: 49.47136
+          longitude: 24.13352
         -
           name: "Novyi Yarychiv"
           latitude: 49.90444
@@ -4398,7 +4410,7 @@
           latitude: 49.96233
           longitude: 24.89336
         -
-          name: "Peremyshlyany"
+          name: "Peremyshliany"
           latitude: 49.66523
           longitude: 24.55846
         -
@@ -4474,6 +4486,10 @@
           latitude: 49.65096
           longitude: 23.87426
         -
+          name: "Sheptytskyi"
+          latitude: 50.39105
+          longitude: 24.23514
+        -
           name: "Shklo"
           latitude: 49.95675
           longitude: 23.54408
@@ -4514,7 +4530,7 @@
           latitude: 49.98001
           longitude: 23.55848
         -
-          name: "Staryy Dobrotvir"
+          name: "Staryi Dobrotvir"
           latitude: 50.23154
           longitude: 24.37701
         -
@@ -4530,7 +4546,7 @@
           latitude: 49.26223
           longitude: 23.85609
         -
-          name: "Sudova Vyshnya"
+          name: "Sudova Vyshnia"
           latitude: 49.78892
           longitude: 23.37218
         -
@@ -4578,6 +4594,10 @@
           latitude: 49.55135
           longitude: 23.10579
         -
+          name: "Vynnyky"
+          latitude: 49.81672
+          longitude: 24.14417
+        -
           name: "Yavoriv"
           latitude: 49.93864
           longitude: 23.38254
@@ -4595,7 +4615,7 @@
           longitude: 24.89436
     -
       name: "Mykolaivska"
-      native: "Mykolaivska"
+      native: "Миколаївська область"
       code: "48"
       iso3166_2: "UA-48"
       type: "region"
@@ -4644,7 +4664,7 @@
           latitude: 48.17059
           longitude: 31.10994
         -
-          name: "Myhiya"
+          name: "Myhiia"
           latitude: 48.03719
           longitude: 30.95153
         -
@@ -4656,7 +4676,7 @@
           latitude: 47.30778
           longitude: 31.78506
         -
-          name: "Novyy Buh"
+          name: "Novyi Buh"
           latitude: 47.69308
           longitude: 32.5216
         -
@@ -4684,6 +4704,10 @@
           latitude: 48.10704
           longitude: 30.88953
         -
+          name: "Pivdennoukrainsk"
+          latitude: 47.81777
+          longitude: 31.18263
+        -
           name: "Rybakivka"
           latitude: 46.61712
           longitude: 31.34995
@@ -4707,13 +4731,9 @@
           name: "Vradiyivka"
           latitude: 47.86195
           longitude: 30.59195
-        -
-          name: "Yuzhnoukrains'k"
-          latitude: 47.81777
-          longitude: 31.18263
     -
       name: "Odeska"
-      native: "Odeska"
+      native: "Одеська область"
       code: "51"
       iso3166_2: "UA-51"
       type: "region"
@@ -4738,9 +4758,9 @@
           latitude: 47.20429
           longitude: 30.9078
         -
-          name: "Berezyne"
-          latitude: 46.22968
-          longitude: 29.20436
+          name: "Bessarabske"
+          latitude: 46.18636
+          longitude: 29.15203
         -
           name: "Bilhorod-Dnistrovskyi"
           latitude: 46.1952
@@ -4754,13 +4774,13 @@
           latitude: 45.68262
           longitude: 28.61487
         -
-          name: "Borodino"
-          latitude: 46.3025
-          longitude: 29.24167
-        -
           name: "Broska"
           latitude: 45.37327
           longitude: 28.783
+        -
+          name: "Budzhak"
+          latitude: 46.3025
+          longitude: 29.24167
         -
           name: "Chornomors’k"
           latitude: 46.30495
@@ -4769,6 +4789,10 @@
           name: "Dmytrivka"
           latitude: 45.97167
           longitude: 28.98639
+        -
+          name: "Dobroslav"
+          latitude: 46.82095
+          longitude: 30.94518
         -
           name: "Fontanka"
           latitude: 46.56646
@@ -4882,6 +4906,10 @@
           latitude: 48.12918
           longitude: 29.73086
         -
+          name: "Pivdenne"
+          latitude: 46.62211
+          longitude: 31.10131
+        -
           name: "Plakhtiyivka"
           latitude: 46.1006
           longitude: 29.72169
@@ -4938,6 +4966,10 @@
           latitude: 47.88694
           longitude: 29.34611
         -
+          name: "Soborne"
+          latitude: 46.22968
+          longitude: 29.20436
+        -
           name: "Starokozache"
           latitude: 46.33722
           longitude: 29.98528
@@ -4949,10 +4981,6 @@
           name: "Stepove"
           latitude: 46.70385
           longitude: 30.07919
-        -
-          name: "Tarutyne"
-          latitude: 46.18636
-          longitude: 29.15203
         -
           name: "Tatarbunary"
           latitude: 45.83731
@@ -4986,11 +5014,7 @@
           latitude: 45.68119
           longitude: 28.57138
         -
-          name: "Yuzhne"
-          latitude: 46.62211
-          longitude: 31.10131
-        -
-          name: "Zagnitkiv"
+          name: "Zahnitkiv"
           latitude: 48.04878
           longitude: 28.89234
         -
@@ -5015,7 +5039,7 @@
           longitude: 29.69672
     -
       name: "Poltavska"
-      native: "Poltavska"
+      native: "Полтавська область"
       code: "53"
       iso3166_2: "UA-53"
       type: "region"
@@ -5024,37 +5048,13 @@
       longitude: 33.7498787
       cities:
         -
-          name: "Abramok"
-          latitude: 50.63694444
-          longitude: 27.9075
-        -
-          name: "Adamivka"
-          latitude: 50.37694444
-          longitude: 27.91527778
-        -
-          name: "Adamove"
-          latitude: 50.83111111
-          longitude: 27.48305556
-        -
-          name: "Agativka"
-          latitude: 49.98611111
-          longitude: 28.605
-        -
           name: "Andriyivka"
           latitude: 49.76293844
           longitude: 34.3003749
         -
-          name: "Andrushivka"
-          latitude: 50.01666667
-          longitude: 29.01666667
-        -
           name: "Autozavodskoy"
           latitude: 49.07173
           longitude: 33.41552
-        -
-          name: "Avratin"
-          latitude: 49.87611111
-          longitude: 27.82638889
         -
           name: "Bairak"
           latitude: 49.72043437
@@ -5064,221 +5064,25 @@
           latitude: 49.82119646
           longitude: 34.33881183
         -
-          name: "Barashi"
-          latitude: 50.71555556
-          longitude: 28.03083333
-        -
-          name: "Bazar"
-          latitude: 51.04388889
-          longitude: 29.29361111
-        -
-          name: "Bekhi"
-          latitude: 51.01972222
-          longitude: 28.69333333
-        -
-          name: "Berdychiv"
-          latitude: 49.89194444
-          longitude: 28.6
-        -
-          name: "Berestivka"
-          latitude: 50.34055556
-          longitude: 27.47611111
-        -
-          name: "Berestovets"
-          latitude: 51.02
-          longitude: 28.87027778
-        -
-          name: "Berezianka"
-          latitude: 49.69194444
-          longitude: 29.45305556
-        -
-          name: "Berezovii Grud"
-          latitude: 50.99666667
-          longitude: 28.35888889
-        -
-          name: "Bereztsi"
-          latitude: 50.50555556
-          longitude: 29.3175
-        -
-          name: "Bicheva"
-          latitude: 49.75055556
-          longitude: 27.77777778
-        -
-          name: "Bigun"
-          latitude: 51.40194444
-          longitude: 28.28277778
-        -
-          name: "Bikiv"
-          latitude: 50.17833333
-          longitude: 29.29638889
-        -
-          name: "Bila Krynytsia"
-          latitude: 50.63638889
-          longitude: 29.46361111
-        -
-          name: "Bilii Bereg"
-          latitude: 50.75638889
-          longitude: 29.47888889
-        -
-          name: "Bilka"
-          latitude: 50.81861111
-          longitude: 28.18777778
-        -
-          name: "Bilylivka"
-          latitude: 49.68
-          longitude: 29.03
-        -
-          name: "Bistrik"
-          latitude: 49.85638889
-          longitude: 28.56638889
-        -
-          name: "Bistriyivka"
-          latitude: 50.47777778
-          longitude: 29.16472222
-        -
           name: "Borisivka"
           latitude: 49.76934347
           longitude: 34.33837579
-        -
-          name: "Broniki"
-          latitude: 50.55361111
-          longitude: 27.80777778
-        -
-          name: "Bronitsia"
-          latitude: 50.94666667
-          longitude: 27.34527778
-        -
-          name: "Bronitska Guta"
-          latitude: 50.93138889
-          longitude: 27.31388889
-        -
-          name: "Brovki Pershi"
-          latitude: 49.93194444
-          longitude: 29.1975
-        -
-          name: "Brusyliv"
-          latitude: 50.28333333
-          longitude: 29.53333333
-        -
-          name: "Buchmany"
-          latitude: 51.07
-          longitude: 28.0425
-        -
-          name: "Buki"
-          latitude: 50.19638889
-          longitude: 28.325
-        -
-          name: "Buldichiv"
-          latitude: 50.11361111
-          longitude: 27.79666667
-        -
-          name: "Buriaki"
-          latitude: 49.81888889
-          longitude: 28.28361111
-        -
-          name: "Burkivtsi"
-          latitude: 49.87888889
-          longitude: 28.04444444
-        -
-          name: "Bykivka"
-          latitude: 50.29277778
-          longitude: 27.98305556
         -
           name: "Chernechii Iar"
           latitude: 49.83543
           longitude: 34.59174
         -
-          name: "Cherniakhiv"
-          latitude: 50.455
-          longitude: 28.66527778
-        -
-          name: "Chervone"
-          latitude: 49.94972222
-          longitude: 28.86861111
-        -
-          name: "Chopovychi"
-          latitude: 50.83333333
-          longitude: 28.9525
-        -
           name: "Chornukhy"
           latitude: 50.26990573
           longitude: 32.94757796
-        -
-          name: "Chudniv"
-          latitude: 50.05277778
-          longitude: 28.09694444
         -
           name: "Chutove"
           latitude: 49.71689367
           longitude: 35.17463951
         -
-          name: "Dashynka"
-          latitude: 50.64944444
-          longitude: 28.395
-        -
-          name: "Davidivka"
-          latitude: 50.52694444
-          longitude: 28.41
-        -
-          name: "Davydky"
-          latitude: 50.94888889
-          longitude: 28.43861111
-        -
-          name: "Denyshi"
-          latitude: 50.21527778
-          longitude: 28.40777778
-        -
-          name: "Derhanivka"
-          latitude: 49.69222222
-          longitude: 29.06333333
-        -
-          name: "Dibrova"
-          latitude: 51.16027778
-          longitude: 27.97277778
-        -
-          name: "Didkovichi"
-          latitude: 51.09972222
-          longitude: 28.83194444
-        -
-          name: "Didovichi"
-          latitude: 50.60916667
-          longitude: 27.35583333
-        -
-          name: "Divochki"
-          latitude: 50.44694444
-          longitude: 28.74972222
-        -
-          name: "Dovbysh"
-          latitude: 50.37223889
-          longitude: 27.989475
-        -
-          name: "Druzhba"
-          latitude: 51.18611111
-          longitude: 27.96611111
-        -
-          name: "Dubivka"
-          latitude: 49.90861111
-          longitude: 28.78444444
-        -
-          name: "Dubnyki"
-          latitude: 50.87416667
-          longitude: 27.34888889
-        -
-          name: "Dubrivka"
-          latitude: 50.28527778
-          longitude: 29.59333333
-        -
-          name: "Dvorishche"
-          latitude: 50.56194444
-          longitude: 28.39777778
-        -
           name: "Dykanka"
           latitude: 49.82223788
           longitude: 34.53408003
-        -
-          name: "Elivka"
-          latitude: 50.72722222
-          longitude: 29.18388889
         -
           name: "Fedorivka"
           latitude: 49.77617039
@@ -5288,89 +5092,13 @@
           latitude: 49.83559723
           longitude: 35.00298408
         -
-          name: "Glinivtsi"
-          latitude: 50.04611111
-          longitude: 28.80416667
-        -
-          name: "Godikha"
-          latitude: 50.19027778
-          longitude: 28.22194444
-        -
-          name: "Golovenka"
-          latitude: 50.15361111
-          longitude: 28.54388889
-        -
-          name: "Golovki"
-          latitude: 50.83972222
-          longitude: 29.13333333
-        -
-          name: "Golubyatin"
-          latitude: 49.855
-          longitude: 29.51361111
-        -
-          name: "Gorbuliv"
-          latitude: 50.5375
-          longitude: 28.92333333
-        -
-          name: "Gordiyivka"
-          latitude: 50.05444444
-          longitude: 27.875
-        -
           name: "Gorianshchina"
           latitude: 49.91185729
           longitude: 34.45818988
         -
-          name: "Gorodkivka"
-          latitude: 49.90972222
-          longitude: 28.99416667
-        -
-          name: "Gorodok"
-          latitude: 49.60027778
-          longitude: 29.195
-        -
-          name: "Gorodske"
-          latitude: 50.3775
-          longitude: 29.16888889
-        -
-          name: "Goropayi"
-          latitude: 50.01388889
-          longitude: 27.83388889
-        -
-          name: "Goshiv"
-          latitude: 51.23916667
-          longitude: 28.71388889
-        -
-          name: "Gromada"
-          latitude: 49.94638889
-          longitude: 27.76222222
-        -
-          name: "Grozyne"
-          latitude: 50.95888889
-          longitude: 28.73055556
-        -
-          name: "Grushki"
-          latitude: 50.49277778
-          longitude: 28.455
-        -
           name: "Gubske"
           latitude: 50.09951906
           longitude: 32.83123218
-        -
-          name: "Gulsk"
-          latitude: 50.51916667
-          longitude: 27.72111111
-        -
-          name: "Gumenniki"
-          latitude: 50.39694444
-          longitude: 28.92666667
-        -
-          name: "Guta-Potiyivka"
-          latitude: 50.69111111
-          longitude: 28.87416667
-        -
-          name: "Guto-Mariatin"
-          latitude: 51.03
-          longitude: 29.41666667
         -
           name: "Hadiach"
           latitude: 50.36666667
@@ -5380,65 +5108,17 @@
           latitude: 49.38856468
           longitude: 33.26320863
         -
-          name: "Holovyne"
-          latitude: 50.4725
-          longitude: 28.82805556
-        -
-          name: "Holubivka"
-          latitude: 49.68097
-          longitude: 29.16059
-        -
           name: "Horishni Plavni"
           latitude: 49.01066008
           longitude: 33.65624556
-        -
-          name: "Horodets"
-          latitude: 51.37
-          longitude: 28.24138889
-        -
-          name: "Horodnytsia"
-          latitude: 50.80944444
-          longitude: 27.31833333
         -
           name: "Hradyzk"
           latitude: 49.23306925
           longitude: 33.13203713
         -
-          name: "Hranitne"
-          latitude: 50.74277778
-          longitude: 29.35222222
-        -
           name: "Hrebinka"
           latitude: 50.11799594
           longitude: 32.43958508
-        -
-          name: "Hryshkivtsi"
-          latitude: 49.93555556
-          longitude: 28.60166667
-        -
-          name: "Iemilivka"
-          latitude: 50.68777778
-          longitude: 28.72805556
-        -
-          name: "Ievgenivka"
-          latitude: 50.63833333
-          longitude: 27.99833333
-        -
-          name: "Irshansk"
-          latitude: 50.71666667
-          longitude: 28.71666667
-        -
-          name: "Ivanivka"
-          latitude: 50.43777778
-          longitude: 27.62944444
-        -
-          name: "Ivankiv"
-          latitude: 50.39611111
-          longitude: 28.56888889
-        -
-          name: "Ivanopil"
-          latitude: 49.85861111
-          longitude: 28.21555556
         -
           name: "Kamiani Potoky"
           latitude: 48.98589514
@@ -5452,17 +5132,9 @@
           latitude: 49.45474986
           longitude: 35.13079636
         -
-          name: "Khodaky"
-          latitude: 50.97805556
-          longitude: 28.80666667
-        -
           name: "Khorol"
           latitude: 49.784031
           longitude: 33.258861
-        -
-          name: "Khoroshiv"
-          latitude: 50.6
-          longitude: 28.45
         -
           name: "Kobeliaky"
           latitude: 49.14736024
@@ -5472,22 +5144,6 @@
           latitude: 49.91143501
           longitude: 34.51172749
         -
-          name: "Korchak"
-          latitude: 50.2125
-          longitude: 28.47638889
-        -
-          name: "Kornyn"
-          latitude: 50.09527778
-          longitude: 29.53583333
-        -
-          name: "Korosten"
-          latitude: 50.95
-          longitude: 28.65
-        -
-          name: "Korostyshiv"
-          latitude: 50.31861111
-          longitude: 29.05916667
-        -
           name: "Kotelva"
           latitude: 50.06832759
           longitude: 34.7592113
@@ -5496,7 +5152,7 @@
           latitude: 49.2155
           longitude: 33.8518
         -
-          name: "Kratova Govtva"
+          name: "Kratova Hovtva"
           latitude: 49.87362868
           longitude: 34.50805284
         -
@@ -5512,14 +5168,6 @@
           latitude: 49.74801949
           longitude: 34.29072744
         -
-          name: "Kupech"
-          latitude: 50.99611111
-          longitude: 28.78472222
-        -
-          name: "Kvitneve"
-          latitude: 49.98472222
-          longitude: 29.51583333
-        -
           name: "Landari"
           latitude: 49.78295521
           longitude: 34.38817299
@@ -5527,22 +5175,6 @@
           name: "Lani"
           latitude: 49.71283212
           longitude: 34.43433283
-        -
-          name: "Lasky"
-          latitude: 51.26555556
-          longitude: 28.95638889
-        -
-          name: "Lazarivka"
-          latitude: 50.3125
-          longitude: 29.58583333
-        -
-          name: "Lisogirka"
-          latitude: 49.75916667
-          longitude: 27.90305556
-        -
-          name: "Liubar"
-          latitude: 49.92138889
-          longitude: 27.75833333
         -
           name: "Lokhvytsia"
           latitude: 50.3610461
@@ -5552,10 +5184,6 @@
           latitude: 50.01856413
           longitude: 32.98686035
         -
-          name: "Luhyny"
-          latitude: 51.06666667
-          longitude: 28.38333333
-        -
           name: "Lutovynivka"
           latitude: 49.23722222
           longitude: 33.905
@@ -5563,10 +5191,6 @@
           name: "Mala Rudka"
           latitude: 49.73993159
           longitude: 34.44651297
-        -
-          name: "Malyn"
-          latitude: 50.76888889
-          longitude: 29.27
         -
           name: "Marchenki"
           latitude: 49.84310165
@@ -5580,57 +5204,17 @@
           latitude: 49.44491715
           longitude: 34.87575392
         -
-          name: "Morozivka"
-          latitude: 50.67138889
-          longitude: 27.45166667
-        -
           name: "Myrhorod"
           latitude: 49.96397912
           longitude: 33.61238091
-        -
-          name: "Myropil"
-          latitude: 50.1075
-          longitude: 27.70583333
-        -
-          name: "Narodychi"
-          latitude: 51.20231667
-          longitude: 29.08139444
         -
           name: "Nedoharky"
           latitude: 49.169215
           longitude: 33.25495
         -
-          name: "Nemyryntsi"
-          latitude: 49.62
-          longitude: 29.05
-        -
-          name: "Nova Borova"
-          latitude: 50.69222222
-          longitude: 28.63666667
-        -
-          name: "Nova Chortoriia"
-          latitude: 50.0283
-          longitude: 27.7081
-        -
-          name: "Novi Bilokorovychi"
-          latitude: 51.0475
-          longitude: 28.05194444
-        -
           name: "Novi Sanzhary"
           latitude: 49.33539098
           longitude: 34.31619855
-        -
-          name: "Novi Vorobyi"
-          latitude: 50.86972222
-          longitude: 29.34333333
-        -
-          name: "Novohrad-Volynskyi"
-          latitude: 50.58333333
-          longitude: 27.63333333
-        -
-          name: "Novoozerianka"
-          latitude: 51.21333333
-          longitude: 28.00194444
         -
           name: "Nyvky"
           latitude: 51.35
@@ -5644,10 +5228,6 @@
           latitude: 49.8859865
           longitude: 34.58571058
         -
-          name: "Olevsk"
-          latitude: 51.22777778
-          longitude: 27.64805556
-        -
           name: "Onatski"
           latitude: 49.88676376
           longitude: 34.46003707
@@ -5660,26 +5240,6 @@
           latitude: 49.79097957
           longitude: 32.7015265
         -
-          name: "Ovruch"
-          latitude: 51.32444444
-          longitude: 28.80805556
-        -
-          name: "Ozerne"
-          latitude: 50.17944444
-          longitude: 28.73611111
-        -
-          name: "Pavoloch"
-          latitude: 49.86916667
-          longitude: 29.44916667
-        -
-          name: "Pershotravensk"
-          latitude: 50.20111111
-          longitude: 27.63388889
-        -
-          name: "Pershotravneve"
-          latitude: 51.38916667
-          longitude: 28.8625
-        -
           name: "Petrenki"
           latitude: 49.7316474
           longitude: 34.33764355
@@ -5688,29 +5248,13 @@
           latitude: 49.85532915
           longitude: 34.63195588
         -
-          name: "Pishchiv"
-          latitude: 50.60555556
-          longitude: 27.31694444
-        -
-          name: "Polianka"
-          latitude: 50.25620278
-          longitude: 27.69518889
-        -
           name: "Poltava"
           latitude: 49.57444444
           longitude: 34.56861111
         -
-          name: "Popilnia"
-          latitude: 49.94583333
-          longitude: 29.45944444
-        -
           name: "Popivka"
           latitude: 49.82284856
           longitude: 34.36835803
-        -
-          name: "Potiivka"
-          latitude: 50.61972222
-          longitude: 28.96444444
         -
           name: "Proni"
           latitude: 49.7862968
@@ -5720,33 +5264,13 @@
           latitude: 50.24059547
           longitude: 32.50929941
         -
-          name: "Radomyshl"
-          latitude: 50.49472222
-          longitude: 29.23333333
-        -
           name: "Reshetylivka"
           latitude: 49.5636
           longitude: 34.0763
         -
-          name: "Rohachi"
-          latitude: 49.64413
-          longitude: 29.36076
-        -
-          name: "Romaniv"
-          latitude: 50.15166667
-          longitude: 27.93916667
-        -
           name: "Romodan"
           latitude: 49.99487495
           longitude: 33.33073071
-        -
-          name: "Ruzhyn (settlement)"
-          latitude: 49.72333333
-          longitude: 29.22138889
-        -
-          name: "Schyschaky"
-          latitude: 49.87689865
-          longitude: 34.00709565
         -
           name: "Semenivka"
           latitude: 49.60167044
@@ -5756,17 +5280,9 @@
           latitude: 50.25413446
           longitude: 33.35250701
         -
-          name: "Shumsk"
-          latitude: 50.11944444
-          longitude: 26.11666667
-        -
-          name: "Slovechne"
-          latitude: 51.38111111
-          longitude: 28.35444444
-        -
-          name: "Smolovivshchina"
-          latitude: 49.0681
-          longitude: 34.43803
+          name: "Shyshaky"
+          latitude: 49.87689865
+          longitude: 34.00709565
         -
           name: "Sokhatska Balka"
           latitude: 49.79953582
@@ -5779,22 +5295,6 @@
           name: "Sudivka"
           latitude: 49.75552151
           longitude: 34.49162461
-        -
-          name: "Tabory"
-          latitude: 50.27833333
-          longitude: 27.5975
-        -
-          name: "Taraschanka"
-          latitude: 50.64583333
-          longitude: 27.515
-        -
-          name: "Topory"
-          latitude: 49.65361111
-          longitude: 29.31333333
-        -
-          name: "Travneve"
-          latitude: 50.42611111
-          longitude: 29.08
         -
           name: "Troiany"
           latitude: 49.84137052
@@ -5816,148 +5316,32 @@
           latitude: 49.79438338
           longitude: 33.72074263
         -
-          name: "Velyki Korovyntsi"
-          latitude: 49.97138889
-          longitude: 28.29472222
-        -
           name: "Velyki Sorochyntsi"
           latitude: 50.02530458
           longitude: 33.94765459
-        -
-          name: "Veresna"
-          latitude: 50.38222222
-          longitude: 27.3075
         -
           name: "Veselivka"
           latitude: 49.7358384
           longitude: 34.49733875
         -
-          name: "Virlya"
-          latitude: 50.34111111
-          longitude: 27.70083333
-        -
           name: "Vodiana Balka"
           latitude: 49.90247078
           longitude: 34.48073506
-        -
-          name: "Yablunets"
-          latitude: 50.8
-          longitude: 28.06666667
-        -
-          name: "Yarun"
-          latitude: 50.54333333
-          longitude: 27.46611111
-        -
-          name: "Yemilchyne"
-          latitude: 50.87083333
-          longitude: 27.80277778
-        -
-          name: "Zabaro-Davidivka"
-          latitude: 50.97027778
-          longitude: 27.45305556
         -
           name: "Zadovga"
           latitude: 49.27884
           longitude: 33.91136
         -
-          name: "Zakrinichchia"
-          latitude: 50.4
-          longitude: 27.28416667
-        -
-          name: "Zalissia"
-          latitude: 51.26444444
-          longitude: 29.19805556
-        -
-          name: "Zaliznia"
-          latitude: 50.15
-          longitude: 28.52222222
-        -
-          name: "Zaluzhne"
-          latitude: 50.23833333
-          longitude: 27.96805556
-        -
-          name: "Zapadnia"
-          latitude: 50.19055556
-          longitude: 29.32916667
-        -
-          name: "Zarichchia"
-          latitude: 49.71111111
-          longitude: 29.22888889
-        -
-          name: "Zarudintsi"
-          latitude: 49.65333333
-          longitude: 29.19222222
-        -
           name: "Zavodske"
           latitude: 50.40019868
           longitude: 33.39081277
         -
-          name: "Zbranki"
-          latitude: 51.29833333
-          longitude: 28.64583333
-        -
-          name: "Zdorovets"
-          latitude: 50.90694444
-          longitude: 27.88611111
-        -
-          name: "Zherdeli"
-          latitude: 49.89888889
-          longitude: 28.97
-        -
-          name: "Zhitintsi"
-          latitude: 49.91388889
-          longitude: 27.57194444
-        -
-          name: "Zhovte"
-          latitude: 50.40444444
-          longitude: 27.82166667
-        -
-          name: "Zhovtii Brid"
-          latitude: 50.28361111
-          longitude: 28.10638889
-        -
-          name: "Zhupanivka"
-          latitude: 50.9275
-          longitude: 28.355
-        -
-          name: "Zhurbintsi"
-          latitude: 49.97944444
-          longitude: 28.71583333
-        -
-          name: "Zhytomyr"
-          latitude: 50.25444444
-          longitude: 28.65777778
-        -
           name: "Zinkiv"
           latitude: 50.20813908
           longitude: 34.36684182
-        -
-          name: "Zlobichi"
-          latitude: 50.85611111
-          longitude: 28.69111111
-        -
-          name: "Zoriane"
-          latitude: 49.64916667
-          longitude: 29.24444444
-        -
-          name: "Zorokiv"
-          latitude: 50.39416667
-          longitude: 28.62388889
-        -
-          name: "Zosimivka"
-          latitude: 50.73888889
-          longitude: 27.64888889
-        -
-          name: "Zubivshchina"
-          latitude: 50.95944444
-          longitude: 28.81722222
-        -
-          name: "Zvizdal"
-          latitude: 51.17386
-          longitude: 29.24655
     -
       name: "Rivnenska"
-      native: "Рівненська"
+      native: "Рівненська область"
       code: "56"
       iso3166_2: "UA-56"
       type: "region"
@@ -6049,6 +5433,10 @@
           name: "Sarny"
           latitude: 51.33795
           longitude: 26.60191
+        -
+          name: "Smyga"
+          latitude: 50.2391
+          longitude: 25.76575
         -
           name: "Tarakaniv"
           latitude: 50.37961
@@ -6161,7 +5549,7 @@
           longitude: 33.70207
     -
       name: "Sumska"
-      native: "Підозра"
+      native: "Сумська область"
       code: "59"
       iso3166_2: "UA-59"
       type: "region"
@@ -6170,11 +5558,11 @@
       longitude: 34.3289305
       cities:
         -
-          name: "Bilopillya"
+          name: "Bilopillia"
           latitude: 51.15016
           longitude: 34.31287
         -
-          name: "Boromlya"
+          name: "Boromlia"
           latitude: 50.61839
           longitude: 34.97042
         -
@@ -6182,13 +5570,13 @@
           latitude: 51.19912
           longitude: 33.83523
         -
-          name: "Druzhba"
-          latitude: 52.04545
-          longitude: 33.94517
-        -
           name: "Hlukhiv"
           latitude: 51.67822
           longitude: 33.9162
+        -
+          name: "Khutir-Mykhailivskyi"
+          latitude: 52.04545
+          longitude: 33.94517
         -
           name: "Konotop"
           latitude: 51.24032
@@ -6218,7 +5606,7 @@
           latitude: 50.63486
           longitude: 35.3134
         -
-          name: "Nedryhayliv"
+          name: "Nedryhailiv"
           latitude: 50.83398
           longitude: 33.87626
         -
@@ -6291,7 +5679,7 @@
           longitude: 34.06729
     -
       name: "Ternopilska"
-      native: "Ternopilska"
+      native: "Тернопільська область"
       code: "61"
       iso3166_2: "UA-61"
       type: "region"
@@ -6303,6 +5691,10 @@
           name: "Belaya"
           latitude: 49.029
           longitude: 25.77059
+        -
+          name: "Berezhany"
+          latitude: 49.45
+          longitude: 24.93333
         -
           name: "Borshchiv"
           latitude: 48.80332
@@ -6316,11 +5708,7 @@
           latitude: 49.01709
           longitude: 25.79804
         -
-          name: "Druzhba"
-          latitude: 49.04251
-          longitude: 25.45055
-        -
-          name: "Hrymayliv"
+          name: "Hrymailiv"
           latitude: 49.33208
           longitude: 26.01112
         -
@@ -6348,7 +5736,7 @@
           latitude: 49.86328
           longitude: 26.09082
         -
-          name: "Mikulintsy"
+          name: "Mykulyntsi"
           latitude: 49.396
           longitude: 25.60518
         -
@@ -6360,7 +5748,7 @@
           latitude: 49.62891
           longitude: 25.32895
         -
-          name: "Petrikov"
+          name: "Petrykiv"
           latitude: 49.53122
           longitude: 25.57901
         -
@@ -6375,6 +5763,10 @@
           name: "Pochaiv"
           latitude: 50.00509
           longitude: 25.51183
+        -
+          name: "Shumsk"
+          latitude: 50.11944444
+          longitude: 26.11666667
         -
           name: "Skala-Podil’s’ka"
           latitude: 48.85149
@@ -6396,7 +5788,11 @@
           latitude: 48.84663
           longitude: 25.72621
         -
-          name: "Velikiye Borki"
+          name: "Trybukhivtsi"
+          latitude: 49.04251
+          longitude: 25.45055
+        -
+          name: "Velyki Birky"
           latitude: 49.52363
           longitude: 25.75753
         -
@@ -6423,19 +5819,15 @@
           name: "Zolotyy Potik"
           latitude: 48.9095
           longitude: 25.33926
-        -
-          name: "Бережани"
-          latitude: 49.45
-          longitude: 24.93333
     -
       name: "Vinnytska"
-      native: "Вінникка"
+      native: "Вінницька область"
       code: "05"
       iso3166_2: "UA-05"
       type: "region"
       type_es: "región"
-      latitude: 50.4195893
-      longitude: 30.4480946
+      latitude: 48.93333333
+      longitude: 28.68333333
       cities:
         -
           name: "Bar"
@@ -6494,7 +5886,7 @@
           latitude: 48.39037
           longitude: 28.41092
         -
-          name: "Kopayhorod"
+          name: "Kopaihorod"
           latitude: 48.85917
           longitude: 27.7969
         -
@@ -6509,6 +5901,10 @@
           name: "Ladyzhyn"
           latitude: 48.68496
           longitude: 29.23679
+        -
+          name: "Lisogirka"
+          latitude: 49.75916667
+          longitude: 27.90305556
         -
           name: "Lityn"
           latitude: 49.32509
@@ -6562,7 +5958,7 @@
           latitude: 49.48126
           longitude: 29.25953
         -
-          name: "Serebriya"
+          name: "Serebriia"
           latitude: 48.45593
           longitude: 27.71923
         -
@@ -6590,7 +5986,7 @@
           latitude: 48.32462
           longitude: 29.14746
         -
-          name: "Tsybulevka"
+          name: "Tsybulivka"
           latitude: 48.38719
           longitude: 29.10288
         -
@@ -6643,7 +6039,7 @@
           longitude: 28.11201
     -
       name: "Volynska"
-      native: "Волонська"
+      native: "Волинська область"
       code: "07"
       iso3166_2: "UA-07"
       type: "region"
@@ -6660,7 +6056,7 @@
           latitude: 50.66365
           longitude: 24.24918
         -
-          name: "Hołoby"
+          name: "Holoby"
           latitude: 51.08651
           longitude: 25.00767
         -
@@ -6720,7 +6116,7 @@
           latitude: 50.72576
           longitude: 24.16265
         -
-          name: "Nuyno"
+          name: "Nuino"
           latitude: 51.54628
           longitude: 24.91018
         -
@@ -6769,7 +6165,7 @@
           longitude: 24.32364
     -
       name: "Zakarpatska"
-      native: "Закарпака"
+      native: "Закарпатська область"
       code: "21"
       iso3166_2: "UA-21"
       type: "region"
@@ -6930,7 +6326,7 @@
           latitude: 48.58333
           longitude: 23.5
         -
-          name: "Mukacheve"
+          name: "Mukachevo"
           latitude: 48.43919
           longitude: 22.71779
         -
@@ -6950,7 +6346,7 @@
           latitude: 48.56101
           longitude: 23.03146
         -
-          name: "Neresnytsya"
+          name: "Neresnytsia"
           latitude: 48.11814
           longitude: 23.76588
         -
@@ -7010,19 +6406,19 @@
           latitude: 48.21018
           longitude: 23.17624
         -
+          name: "Serednie Vodiane"
+          latitude: 47.98159
+          longitude: 23.91041
+        -
           name: "Serednye"
           latitude: 48.54043
           longitude: 22.50696
-        -
-          name: "Serednye Vodyane"
-          latitude: 47.98159
-          longitude: 23.91041
         -
           name: "Solotvyno"
           latitude: 47.94604
           longitude: 23.87035
         -
-          name: "Storozhnytsya"
+          name: "Storozhnytsia"
           latitude: 48.60403
           longitude: 22.23269
         -
@@ -7054,7 +6450,7 @@
           latitude: 48.01179
           longitude: 23.57061
         -
-          name: "Uzhgorod"
+          name: "Uzhhorod"
           latitude: 48.61667
           longitude: 22.3
         -
@@ -7107,7 +6503,7 @@
           longitude: 24.36042
     -
       name: "Zaporizka"
-      native: "Zaporizka"
+      native: "Запорізька область"
       code: "23"
       iso3166_2: "UA-23"
       type: "region"
@@ -7132,10 +6528,6 @@
           latitude: 46.76644
           longitude: 36.79872
         -
-          name: "Chapayevka"
-          latitude: 47.47114
-          longitude: 36.34507
-        -
           name: "Chernihivka"
           latitude: 47.16667
           longitude: 36.25
@@ -7148,17 +6540,13 @@
           latitude: 47.42945
           longitude: 34.61805
         -
-          name: "Energodar"
+          name: "Enerhodar"
           latitude: 47.49865
           longitude: 34.6574
         -
           name: "Hulyaypole"
           latitude: 47.66389
           longitude: 36.25633
-        -
-          name: "Kirove"
-          latitude: 47.65311
-          longitude: 35.69512
         -
           name: "Komysh-Zorya"
           latitude: 47.32755
@@ -7196,7 +6584,7 @@
           latitude: 47.6555
           longitude: 35.25649
         -
-          name: "Matviyivka"
+          name: "Matviivka"
           latitude: 47.07473
           longitude: 35.14444
         -
@@ -7268,11 +6656,15 @@
           latitude: 47.46956
           longitude: 36.97192
         -
+          name: "Tavriiske"
+          latitude: 47.65311
+          longitude: 35.69512
+        -
           name: "Ternuvate"
           latitude: 47.83049
           longitude: 36.12761
         -
-          name: "Terpinnya"
+          name: "Terpinnia"
           latitude: 46.96942
           longitude: 35.421
         -
@@ -7308,9 +6700,13 @@
           latitude: 48
           longitude: 35.41667
         -
-          name: "Vodyane"
+          name: "Vodiane"
           latitude: 47.48746
           longitude: 34.49235
+        -
+          name: "Voskresenka"
+          latitude: 47.47114
+          longitude: 36.34507
         -
           name: "Voznesenka"
           latitude: 46.87165
@@ -7337,14 +6733,30 @@
           longitude: 35.19031
     -
       name: "Zhytomyrska"
-      native: "Чжітоміка"
+      native: "Житомирська область"
       code: "18"
       iso3166_2: "UA-18"
       type: "region"
       type_es: "región"
-      latitude: 50.4561152
-      longitude: 30.3658829
+      latitude: 50.65
+      longitude: 28.52
       cities:
+        -
+          name: "Abramok"
+          latitude: 50.63694444
+          longitude: 27.9075
+        -
+          name: "Adamivka"
+          latitude: 50.37694444
+          longitude: 27.91527778
+        -
+          name: "Adamove"
+          latitude: 50.83111111
+          longitude: 27.48305556
+        -
+          name: "Agativka"
+          latitude: 49.98611111
+          longitude: 28.605
         -
           name: "Andrushivka"
           latitude: 50.02288
@@ -7354,9 +6766,25 @@
           latitude: 50.01709
           longitude: 29.03215
         -
+          name: "Avratin"
+          latitude: 49.87611111
+          longitude: 27.82638889
+        -
           name: "Baranivka"
           latitude: 50.29691
           longitude: 27.6622
+        -
+          name: "Barashi"
+          latitude: 50.71555556
+          longitude: 28.03083333
+        -
+          name: "Bazar"
+          latitude: 51.04388889
+          longitude: 29.29361111
+        -
+          name: "Bekhi"
+          latitude: 51.01972222
+          longitude: 28.69333333
         -
           name: "Berdychiv"
           latitude: 49.89928
@@ -7366,9 +6794,77 @@
           latitude: 49.91667
           longitude: 28.58333
         -
-          name: "Bila Krynytsya"
+          name: "Berestivka"
+          latitude: 50.34055556
+          longitude: 27.47611111
+        -
+          name: "Berestovets"
+          latitude: 51.02
+          longitude: 28.87027778
+        -
+          name: "Berezianka"
+          latitude: 49.69194444
+          longitude: 29.45305556
+        -
+          name: "Berezovii Grud"
+          latitude: 50.99666667
+          longitude: 28.35888889
+        -
+          name: "Bereztsi"
+          latitude: 50.50555556
+          longitude: 29.3175
+        -
+          name: "Bicheva"
+          latitude: 49.75055556
+          longitude: 27.77777778
+        -
+          name: "Bigun"
+          latitude: 51.40194444
+          longitude: 28.28277778
+        -
+          name: "Bikiv"
+          latitude: 50.17833333
+          longitude: 29.29638889
+        -
+          name: "Bila Krynytsia"
           latitude: 50.63982
           longitude: 29.47041
+        -
+          name: "Bilii Bereg"
+          latitude: 50.75638889
+          longitude: 29.47888889
+        -
+          name: "Bilka"
+          latitude: 50.81861111
+          longitude: 28.18777778
+        -
+          name: "Bilylivka"
+          latitude: 49.68
+          longitude: 29.03
+        -
+          name: "Bistrik"
+          latitude: 49.85638889
+          longitude: 28.56638889
+        -
+          name: "Bistriyivka"
+          latitude: 50.47777778
+          longitude: 29.16472222
+        -
+          name: "Broniki"
+          latitude: 50.55361111
+          longitude: 27.80777778
+        -
+          name: "Bronitsia"
+          latitude: 50.94666667
+          longitude: 27.34527778
+        -
+          name: "Bronitska Guta"
+          latitude: 50.93138889
+          longitude: 27.31388889
+        -
+          name: "Brovki Pershi"
+          latitude: 49.93194444
+          longitude: 29.1975
         -
           name: "Brusyliv"
           latitude: 50.28449
@@ -7377,6 +6873,26 @@
           name: "Brusylivs’kyy Rayon"
           latitude: 50.25638
           longitude: 29.48742
+        -
+          name: "Buchmany"
+          latitude: 51.07
+          longitude: 28.0425
+        -
+          name: "Buki"
+          latitude: 50.19638889
+          longitude: 28.325
+        -
+          name: "Buldichiv"
+          latitude: 50.11361111
+          longitude: 27.79666667
+        -
+          name: "Buriaki"
+          latitude: 49.81888889
+          longitude: 28.28361111
+        -
+          name: "Burkivtsi"
+          latitude: 49.87888889
+          longitude: 28.04444444
         -
           name: "Bykivka"
           latitude: 50.29285
@@ -7410,19 +6926,151 @@
           latitude: 50
           longitude: 28.16667
         -
+          name: "Dashynka"
+          latitude: 50.64944444
+          longitude: 28.395
+        -
+          name: "Davidivka"
+          latitude: 50.52694444
+          longitude: 28.41
+        -
+          name: "Davydky"
+          latitude: 50.94888889
+          longitude: 28.43861111
+        -
           name: "Denyshi"
           latitude: 50.21415
           longitude: 28.40395
+        -
+          name: "Derhanivka"
+          latitude: 49.69222222
+          longitude: 29.06333333
+        -
+          name: "Dibrova"
+          latitude: 51.16027778
+          longitude: 27.97277778
+        -
+          name: "Didkovychi"
+          latitude: 51.09972222
+          longitude: 28.83194444
+        -
+          name: "Didovichi"
+          latitude: 50.60916667
+          longitude: 27.35583333
+        -
+          name: "Divochki"
+          latitude: 50.44694444
+          longitude: 28.74972222
         -
           name: "Dovbysh"
           latitude: 50.37332
           longitude: 27.98742
         -
+          name: "Druzhba"
+          latitude: 51.18611111
+          longitude: 27.96611111
+        -
+          name: "Dubivka"
+          latitude: 49.90861111
+          longitude: 28.78444444
+        -
+          name: "Dubnyki"
+          latitude: 50.87416667
+          longitude: 27.34888889
+        -
+          name: "Dubrivka"
+          latitude: 50.28527778
+          longitude: 29.59333333
+        -
+          name: "Dvorishche"
+          latitude: 50.56194444
+          longitude: 28.39777778
+        -
+          name: "Elivka"
+          latitude: 50.72722222
+          longitude: 29.18388889
+        -
+          name: "Glinivtsi"
+          latitude: 50.04611111
+          longitude: 28.80416667
+        -
+          name: "Godikha"
+          latitude: 50.19027778
+          longitude: 28.22194444
+        -
+          name: "Golovenka"
+          latitude: 50.15361111
+          longitude: 28.54388889
+        -
+          name: "Golubyatin"
+          latitude: 49.855
+          longitude: 29.51361111
+        -
+          name: "Gorbuliv"
+          latitude: 50.5375
+          longitude: 28.92333333
+        -
+          name: "Gordiyivka"
+          latitude: 50.05444444
+          longitude: 27.875
+        -
+          name: "Gorodske"
+          latitude: 50.3775
+          longitude: 29.16888889
+        -
+          name: "Goropayi"
+          latitude: 50.01388889
+          longitude: 27.83388889
+        -
+          name: "Goshiv"
+          latitude: 51.23916667
+          longitude: 28.71388889
+        -
+          name: "Gromada"
+          latitude: 49.94638889
+          longitude: 27.76222222
+        -
+          name: "Grozyne"
+          latitude: 50.95888889
+          longitude: 28.73055556
+        -
+          name: "Grushki"
+          latitude: 50.49277778
+          longitude: 28.455
+        -
+          name: "Gumenniki"
+          latitude: 50.39694444
+          longitude: 28.92666667
+        -
+          name: "Guta-Potiyivka"
+          latitude: 50.69111111
+          longitude: 28.87416667
+        -
+          name: "Guto-Mariatin"
+          latitude: 51.03
+          longitude: 29.41666667
+        -
+          name: "Holovky"
+          latitude: 50.83972222
+          longitude: 29.13333333
+        -
           name: "Holovyne"
           latitude: 50.47118
           longitude: 28.8253
         -
-          name: "Horodnytsya"
+          name: "Holubivka"
+          latitude: 49.68097
+          longitude: 29.16059
+        -
+          name: "Horodets"
+          latitude: 51.37
+          longitude: 28.24138889
+        -
+          name: "Horodkivka"
+          latitude: 49.90972222
+          longitude: 28.99416667
+        -
+          name: "Horodnytsia"
           latitude: 50.80697
           longitude: 27.31676
         -
@@ -7430,13 +7078,61 @@
           latitude: 50.59483
           longitude: 29.4607
         -
+          name: "Horodok"
+          latitude: 49.60027778
+          longitude: 29.195
+        -
+          name: "Hranitne"
+          latitude: 50.74277778
+          longitude: 29.35222222
+        -
           name: "Hryshkivtsi"
           latitude: 49.93529
           longitude: 28.60383
         -
+          name: "Hulsk"
+          latitude: 50.51916667
+          longitude: 27.72111111
+        -
+          name: "Iemilivka"
+          latitude: 50.68777778
+          longitude: 28.72805556
+        -
+          name: "Ievgenivka"
+          latitude: 50.63833333
+          longitude: 27.99833333
+        -
+          name: "Irshansk"
+          latitude: 50.71666667
+          longitude: 28.71666667
+        -
+          name: "Ivanivka"
+          latitude: 50.43777778
+          longitude: 27.62944444
+        -
+          name: "Ivankiv"
+          latitude: 50.39611111
+          longitude: 28.56888889
+        -
+          name: "Ivanopil"
+          latitude: 49.85861111
+          longitude: 28.21555556
+        -
+          name: "Khodaky"
+          latitude: 50.97805556
+          longitude: 28.80666667
+        -
           name: "Khoroshiv"
           latitude: 50.66667
           longitude: 28.5
+        -
+          name: "Khoroshiv"
+          latitude: 50.6
+          longitude: 28.45
+        -
+          name: "Korchak"
+          latitude: 50.2125
+          longitude: 28.47638889
         -
           name: "Kornyn"
           latitude: 50.0953
@@ -7453,6 +7149,26 @@
           name: "Korostyshiv Raion"
           latitude: 50.33333
           longitude: 29.08333
+        -
+          name: "Kupech"
+          latitude: 50.99611111
+          longitude: 28.78472222
+        -
+          name: "Kvartsytne"
+          latitude: 51.39287
+          longitude: 28.86837
+        -
+          name: "Kvitneve"
+          latitude: 49.98472222
+          longitude: 29.51583333
+        -
+          name: "Lasky"
+          latitude: 51.26555556
+          longitude: 28.95638889
+        -
+          name: "Lazarivka"
+          latitude: 50.3125
+          longitude: 29.58583333
         -
           name: "Liubar"
           latitude: 49.92045
@@ -7474,6 +7190,14 @@
           latitude: 50.83084
           longitude: 29.19926
         -
+          name: "Morozivka"
+          latitude: 50.67138889
+          longitude: 27.45166667
+        -
+          name: "Myropil"
+          latitude: 50.1075
+          longitude: 27.70583333
+        -
           name: "Narodychi"
           latitude: 51.20286
           longitude: 29.08228
@@ -7482,17 +7206,33 @@
           latitude: 51.25
           longitude: 29.08333
         -
+          name: "Nemyryntsi"
+          latitude: 49.62
+          longitude: 29.05
+        -
           name: "Nova Borova"
           latitude: 50.69296
           longitude: 28.63446
+        -
+          name: "Nova Chortoriia"
+          latitude: 50.0283
+          longitude: 27.7081
         -
           name: "Novi Bilokorovychi"
           latitude: 51.11548
           longitude: 28.05463
         -
-          name: "Novohrad-Volynskyi"
-          latitude: 50.59412
-          longitude: 27.6165
+          name: "Novi Bilokorovychi"
+          latitude: 51.0475
+          longitude: 28.05194444
+        -
+          name: "Novi Vorobyi"
+          latitude: 50.86972222
+          longitude: 29.34333333
+        -
+          name: "Novoozerianka"
+          latitude: 51.21333333
+          longitude: 28.00194444
         -
           name: "Olevs’k"
           latitude: 51.22482
@@ -7510,11 +7250,15 @@
           latitude: 50.17816
           longitude: 28.73384
         -
-          name: "Pershotravneve"
-          latitude: 51.39287
-          longitude: 28.86837
+          name: "Pavoloch"
+          latitude: 49.86916667
+          longitude: 29.44916667
         -
-          name: "Polyanka"
+          name: "Pishchiv"
+          latitude: 50.60555556
+          longitude: 27.31694444
+        -
+          name: "Polianka"
           latitude: 50.25836
           longitude: 27.68809
         -
@@ -7525,6 +7269,14 @@
           name: "Popilnia Raion"
           latitude: 49.91667
           longitude: 29.5
+        -
+          name: "Portselianove"
+          latitude: 50.20111111
+          longitude: 27.63388889
+        -
+          name: "Potiivka"
+          latitude: 50.61972222
+          longitude: 28.96444444
         -
           name: "Pulyny"
           latitude: 50.5
@@ -7538,6 +7290,10 @@
           latitude: 50.5
           longitude: 29.25
         -
+          name: "Rohachi"
+          latitude: 49.64413
+          longitude: 29.36076
+        -
           name: "Romaniv"
           latitude: 50.14802
           longitude: 27.93124
@@ -7546,17 +7302,117 @@
           latitude: 49.7228
           longitude: 29.20455
         -
+          name: "Slovechne"
+          latitude: 51.38111111
+          longitude: 28.35444444
+        -
           name: "Stavyshche"
           latitude: 50.40051
           longitude: 29.52796
+        -
+          name: "Tabory"
+          latitude: 50.27833333
+          longitude: 27.5975
+        -
+          name: "Taraschanka"
+          latitude: 50.64583333
+          longitude: 27.515
         -
           name: "Topory"
           latitude: 49.65186
           longitude: 29.31741
         -
-          name: "Yemil’chyne"
+          name: "Travneve"
+          latitude: 50.42611111
+          longitude: 29.08
+        -
+          name: "Velyki Korovyntsi"
+          latitude: 49.97138889
+          longitude: 28.29472222
+        -
+          name: "Veresna"
+          latitude: 50.38222222
+          longitude: 27.3075
+        -
+          name: "Virlya"
+          latitude: 50.34111111
+          longitude: 27.70083333
+        -
+          name: "Yablunets"
+          latitude: 50.8
+          longitude: 28.06666667
+        -
+          name: "Yarun"
+          latitude: 50.54333333
+          longitude: 27.46611111
+        -
+          name: "Yemilchyne"
           latitude: 50.87349
           longitude: 27.80604
+        -
+          name: "Zabaro-Davidivka"
+          latitude: 50.97027778
+          longitude: 27.45305556
+        -
+          name: "Zakrinichchia"
+          latitude: 50.4
+          longitude: 27.28416667
+        -
+          name: "Zalissia"
+          latitude: 51.26444444
+          longitude: 29.19805556
+        -
+          name: "Zaliznia"
+          latitude: 50.15
+          longitude: 28.52222222
+        -
+          name: "Zaluzhne"
+          latitude: 50.23833333
+          longitude: 27.96805556
+        -
+          name: "Zapadnia"
+          latitude: 50.19055556
+          longitude: 29.32916667
+        -
+          name: "Zarichchia"
+          latitude: 49.71111111
+          longitude: 29.22888889
+        -
+          name: "Zarudintsi"
+          latitude: 49.65333333
+          longitude: 29.19222222
+        -
+          name: "Zbranki"
+          latitude: 51.29833333
+          longitude: 28.64583333
+        -
+          name: "Zdorovets"
+          latitude: 50.90694444
+          longitude: 27.88611111
+        -
+          name: "Zherdeli"
+          latitude: 49.89888889
+          longitude: 28.97
+        -
+          name: "Zhitintsi"
+          latitude: 49.91388889
+          longitude: 27.57194444
+        -
+          name: "Zhovte"
+          latitude: 50.40444444
+          longitude: 27.82166667
+        -
+          name: "Zhovtii Brid"
+          latitude: 50.28361111
+          longitude: 28.10638889
+        -
+          name: "Zhupanivka"
+          latitude: 50.9275
+          longitude: 28.355
+        -
+          name: "Zhurbintsi"
+          latitude: 49.97944444
+          longitude: 28.71583333
         -
           name: "Zhytomyr"
           latitude: 50.26487
@@ -7565,3 +7421,31 @@
           name: "Zhytomyr Raion"
           latitude: 50.25
           longitude: 28.58333
+        -
+          name: "Zlobichi"
+          latitude: 50.85611111
+          longitude: 28.69111111
+        -
+          name: "Zoriane"
+          latitude: 49.64916667
+          longitude: 29.24444444
+        -
+          name: "Zorokiv"
+          latitude: 50.39416667
+          longitude: 28.62388889
+        -
+          name: "Zosimivka"
+          latitude: 50.73888889
+          longitude: 27.64888889
+        -
+          name: "Zubivshchina"
+          latitude: 50.95944444
+          longitude: 28.81722222
+        -
+          name: "Zviahel"
+          latitude: 50.59412
+          longitude: 27.6165
+        -
+          name: "Zvizdal"
+          latitude: 51.17386
+          longitude: 29.24655

@@ -34,10 +34,6 @@
           latitude: 45.88601
           longitude: 13.90946
         -
-          name: "Cirkulane"
-          latitude: 46.34408
-          longitude: 15.99472
-        -
           name: "Lokavec"
           latitude: 45.90167
           longitude: 13.87972
@@ -91,10 +87,6 @@
           name: "Lipovci"
           latitude: 46.62833
           longitude: 16.22806
-        -
-          name: "Zgornje Gorje"
-          latitude: 46.37962
-          longitude: 14.06937
     -
       name: "Benedikt"
       native: "Benedikt"
@@ -138,10 +130,6 @@
           latitude: 46.36917
           longitude: 14.11361
         -
-          name: "Kostanjevica na Krki"
-          latitude: 45.84611
-          longitude: 15.42222
-        -
           name: "Zasip"
           latitude: 46.39284
           longitude: 14.10869
@@ -174,10 +162,6 @@
           latitude: 46.27216
           longitude: 13.9535
         -
-          name: "Dragomer"
-          latitude: 46.01667
-          longitude: 14.38333
-        -
           name: "Log pri Brezovici"
           latitude: 46.01667
           longitude: 14.36667
@@ -195,10 +179,6 @@
           name: "Borovnica"
           latitude: 45.91583
           longitude: 14.36306
-        -
-          name: "Makole"
-          latitude: 46.31722
-          longitude: 15.66722
     -
       name: "Bovec"
       native: "Bovec"
@@ -213,10 +193,6 @@
           name: "Bovec"
           latitude: 46.33808
           longitude: 13.55245
-        -
-          name: "Mirna"
-          latitude: 45.95528
-          longitude: 15.06194
     -
       name: "Braslovče"
       native: "Braslovče"
@@ -263,10 +239,6 @@
           name: "Brežice"
           latitude: 45.90333
           longitude: 15.59111
-        -
-          name: "Poljčane"
-          latitude: 46.31194
-          longitude: 15.57917
     -
       name: "Brezovica"
       native: "Brezovica"
@@ -289,10 +261,6 @@
           name: "Opština Ljubljana-Vič-Rudnik"
           latitude: 46.03333
           longitude: 14.41667
-        -
-          name: "Rečica ob Savinji"
-          latitude: 46.31667
-          longitude: 14.91667
         -
           name: "Vnanje Gorice"
           latitude: 46.00722
@@ -403,7 +371,10 @@
       latitude: 46.3438075
       longitude: 15.9944724
       cities:
-        []
+        -
+          name: "Cirkulane"
+          latitude: 46.34408
+          longitude: 15.99472
     -
       name: "Črenšovci"
       native: "Črenšovci"
@@ -682,7 +653,10 @@
       latitude: 46.3944847
       longitude: 13.9912881
       cities:
-        []
+        -
+          name: "Zgornje Gorje"
+          latitude: 46.37962
+          longitude: 14.06937
     -
       name: "Gornja Radgona"
       native: "Gornja Radgona"
@@ -771,6 +745,10 @@
           name: "Spodnja Hajdina"
           latitude: 46.40889
           longitude: 15.84694
+        -
+          name: "Zgornja Hajdina"
+          latitude: 46.40609
+          longitude: 15.83837
     -
       name: "Hoče–Slivnica"
       native: "Hoče–Slivnica"
@@ -853,6 +831,10 @@
       latitude: 45.5623318
       longitude: 14.0125663
       cities:
+        -
+          name: "Hrpelje"
+          latitude: 45.60722
+          longitude: 13.94278
         -
           name: "Kozina"
           latitude: 45.61
@@ -1169,7 +1151,10 @@
       latitude: 45.8456674
       longitude: 15.4202287
       cities:
-        []
+        -
+          name: "Kostanjevica na Krki"
+          latitude: 45.84611
+          longitude: 15.42222
     -
       name: "Kostel"
       native: "Cerkev"
@@ -1339,7 +1324,7 @@
       longitude: 15.8262125
       cities:
         -
-          name: "Lenart v Slov. Goricah"
+          name: "Lenart v Slovenskih Goricah"
           latitude: 46.57611
           longitude: 15.83139
     -
@@ -1380,6 +1365,10 @@
       latitude: 46.0569465
       longitude: 14.5057515
       cities:
+        -
+          name: "Črnuče"
+          latitude: 46.11506
+          longitude: 14.55371
         -
           name: "Dravlje"
           latitude: 46.0729
@@ -1462,7 +1451,10 @@
       latitude: 46.0178747
       longitude: 14.3687767
       cities:
-        []
+        -
+          name: "Dragomer"
+          latitude: 46.01667
+          longitude: 14.38333
     -
       name: "Logatec"
       native: "Logatec"
@@ -1571,7 +1563,10 @@
       latitude: 46.3168697
       longitude: 15.6664126
       cities:
-        []
+        -
+          name: "Makole"
+          latitude: 46.31722
+          longitude: 15.66722
     -
       name: "Maribor"
       native: "Maribor"
@@ -1730,7 +1725,10 @@
       latitude: 45.9515647
       longitude: 15.0620977
       cities:
-        []
+        -
+          name: "Mirna"
+          latitude: 45.95528
+          longitude: 15.06194
     -
       name: "Mirna Peč"
       native: "Mirna Peč"
@@ -2090,7 +2088,10 @@
       latitude: 46.3139853
       longitude: 15.5784791
       cities:
-        []
+        -
+          name: "Poljčane"
+          latitude: 46.31194
+          longitude: 15.57917
     -
       name: "Polzela"
       native: "Polzela"
@@ -2313,7 +2314,10 @@
       latitude: 46.323379
       longitude: 14.922367
       cities:
-        []
+        -
+          name: "Rečica ob Savinji"
+          latitude: 46.31667
+          longitude: 14.91667
     -
       name: "Renče–Vogrsko"
       native: "Renče–Vogrsko"
@@ -2324,6 +2328,10 @@
       latitude: 45.8954617
       longitude: 13.6785673
       cities:
+        -
+          name: "Bukovica"
+          latitude: 45.90083
+          longitude: 13.66722
         -
           name: "Renče"
           latitude: 45.89
@@ -2928,6 +2936,10 @@
       longitude: 15.7974141
       cities:
         -
+          name: "Jurovski Dol"
+          latitude: 46.60667
+          longitude: 15.78464
+        -
           name: "Sveti Jurij ob Ščavnici"
           latitude: 46.5695
           longitude: 16.02347
@@ -3057,10 +3069,6 @@
       latitude: 46.1298241
       longitude: 14.5577637
       cities:
-        -
-          name: "Črnuče"
-          latitude: 46.11506
-          longitude: 14.55371
         -
           name: "Trzin"
           latitude: 46.13333
@@ -3288,7 +3296,7 @@
           latitude: 46.27418
           longitude: 15.15186
         -
-          name: "Šempeter v Savinj. Dolini"
+          name: "Šempeter v Savinjski Dolini"
           latitude: 46.25639
           longitude: 15.12194
         -
@@ -3365,6 +3373,10 @@
       latitude: 46.4046083
       longitude: 14.1353229
       cities:
+        -
+          name: "Breznica"
+          latitude: 46.39385
+          longitude: 14.15409
         -
           name: "Žirovnica"
           latitude: 46.40472

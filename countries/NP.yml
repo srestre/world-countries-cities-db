@@ -30,9 +30,17 @@
       longitude: 85.2929758
       cities:
         -
+          name: "Banepā"
+          latitude: 27.6327
+          longitude: 85.52201
+        -
           name: "Bhaktapur"
           latitude: 27.6774344
           longitude: 85.403867
+        -
+          name: "Bharatpur"
+          latitude: 27.68027
+          longitude: 84.43647
         -
           name: "Chitwan"
           latitude: 27.6195362
@@ -46,6 +54,10 @@
           latitude: 27.823719
           longitude: 85.5599189
         -
+          name: "Hetauda"
+          latitude: 27.42839
+          longitude: 85.03219
+        -
           name: "Kathmandu"
           latitude: 27.7090302
           longitude: 85.2849327
@@ -54,9 +66,17 @@
           latitude: 27.5453981
           longitude: 85.3041673
         -
+          name: "Ki̇̄rtipur"
+          latitude: 27.67851
+          longitude: 85.27574
+        -
           name: "Lalitpur"
           latitude: 27.5482023
           longitude: 85.0420147
+        -
+          name: "Madhyapur Thimi"
+          latitude: 27.68056
+          longitude: 85.3875
         -
           name: "Makwanpur"
           latitude: 27.4372082
@@ -65,6 +85,10 @@
           name: "Nuwakot"
           latitude: 27.9220549
           longitude: 84.0596846
+        -
+          name: "Panauti"
+          latitude: 27.58466
+          longitude: 85.52122
         -
           name: "Ramechhap"
           latitude: 27.5374985
@@ -135,6 +159,10 @@
           name: "Tanahun"
           latitude: 27.9356556
           longitude: 83.9179311
+        -
+          name: "Wāliṅ"
+          latitude: 27.9837
+          longitude: 83.75925
     -
       name: "Karnali"
       native: "कर्णाली"
@@ -196,9 +224,17 @@
       longitude: 87.0066582
       cities:
         -
+          name: "Bhadrapur"
+          latitude: 26.54404
+          longitude: 88.09436
+        -
           name: "Bhojpur"
           latitude: 27.1643203
           longitude: 86.9739908
+        -
+          name: "Biratnagar"
+          latitude: 26.45505
+          longitude: 87.27007
         -
           name: "Dhankuta"
           latitude: 26.9844561
@@ -207,6 +243,10 @@
           name: "Ilam"
           latitude: 26.8985601
           longitude: 87.8816007
+        -
+          name: "Īṭahari̇̄"
+          latitude: 26.66371
+          longitude: 87.27403
         -
           name: "Jhapa"
           latitude: 26.5837746
@@ -274,6 +314,10 @@
           latitude: 28.3720167
           longitude: 81.0831683
         -
+          name: "Butwāl"
+          latitude: 27.69121
+          longitude: 83.45251
+        -
           name: "Dang"
           latitude: 27.9788799
           longitude: 82.4684176
@@ -281,6 +325,10 @@
           name: "Eastern Rukum"
           latitude: 28.6724804
           longitude: 82.4894003
+        -
+          name: "Gulariyā"
+          latitude: 28.2058
+          longitude: 81.34532
         -
           name: "Gulmi"
           latitude: 28.0959782
@@ -293,6 +341,10 @@
           name: "Nawalparasi (West of Bardaghat Susta)"
           latitude: 27.519779
           longitude: 83.4049481
+        -
+          name: "Nepalgunj"
+          latitude: 28.05
+          longitude: 81.61667
         -
           name: "Palpa"
           latitude: 27.8106874
@@ -309,6 +361,14 @@
           name: "Rupandehi"
           latitude: 27.5493142
           longitude: 83.0893067
+        -
+          name: "Siddharthanagar"
+          latitude: 27.5
+          longitude: 83.45
+        -
+          name: "Tānsen"
+          latitude: 27.86655
+          longitude: 83.54587
     -
       name: "Madhesh"
       native: "मधेश"
@@ -324,6 +384,10 @@
           latitude: 27.1076631
           longitude: 84.7387894
         -
+          name: "Birgañj"
+          latitude: 27.01736
+          longitude: 84.88047
+        -
           name: "Dhanusha"
           latitude: 26.8511257
           longitude: 85.7243307
@@ -332,9 +396,17 @@
           latitude: 26.8843934
           longitude: 85.2196324
         -
+          name: "Malaṅgawā"
+          latitude: 26.85622
+          longitude: 85.56032
+        -
           name: "Parsa"
           latitude: 27.2196086
           longitude: 83.5454157
+        -
+          name: "Rājbirāj"
+          latitude: 26.53968
+          longitude: 86.74796
         -
           name: "Rautahat"
           latitude: 26.9889241
@@ -386,6 +458,10 @@
           latitude: 29.9127333
           longitude: 80.7937159
         -
+          name: "Dhangaḍhi̇̄"
+          latitude: 28.70159
+          longitude: 80.58991
+        -
           name: "Doti"
           latitude: 29.1883361
           longitude: 80.5268261
@@ -397,3 +473,7 @@
           name: "Kanchanpur"
           latitude: 28.8439451
           longitude: 80.2833071
+        -
+          name: "Ṭikāpur"
+          latitude: 28.52819
+          longitude: 81.11828

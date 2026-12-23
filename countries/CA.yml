@@ -1348,6 +1348,10 @@
           latitude: 46.68073
           longitude: -64.88044
         -
+          name: "Riverview"
+          latitude: 46.05455
+          longitude: -64.81597
+        -
           name: "Sackville"
           latitude: 45.91875
           longitude: -64.38455
@@ -1501,6 +1505,10 @@
           name: "Mount Pearl"
           latitude: 47.51659
           longitude: -52.78135
+        -
+          name: "Paradise"
+          latitude: 47.52909
+          longitude: -52.88136
         -
           name: "Pasadena"
           latitude: 49.01671
@@ -1890,9 +1898,17 @@
           latitude: 43.46679
           longitude: -81.59977
         -
+          name: "Bolton"
+          latitude: 43.87952
+          longitude: -79.73791
+        -
           name: "Bourget"
           latitude: 45.4334
           longitude: -75.1493
+        -
+          name: "Bowmanville"
+          latitude: 43.91682
+          longitude: -78.68286
         -
           name: "Bracebridge"
           latitude: 45.03341
@@ -1914,6 +1930,10 @@
           latitude: 44.59132
           longitude: -75.68705
         -
+          name: "Brooklin"
+          latitude: 43.95833
+          longitude: -78.95972
+        -
           name: "Brussels"
           latitude: 43.73339
           longitude: -81.24975
@@ -1925,6 +1945,10 @@
           name: "Burlington"
           latitude: 43.38621
           longitude: -79.83713
+        -
+          name: "Caledon"
+          latitude: 43.86544
+          longitude: -79.99322
         -
           name: "Cambridge"
           latitude: 43.3601
@@ -2058,6 +2082,14 @@
           latitude: 43.3435863
           longitude: -81.4972602
         -
+          name: "Fallingbrook"
+          latitude: 45.47558
+          longitude: -75.48401
+        -
+          name: "Fergus"
+          latitude: 43.70604
+          longitude: -80.37761
+        -
           name: "Fort Erie"
           latitude: 42.90012
           longitude: -78.93286
@@ -2097,6 +2129,10 @@
           name: "Greenstone"
           latitude: 49.73343
           longitude: -87.16668
+        -
+          name: "Grimsby"
+          latitude: 43.20011
+          longitude: -79.56631
         -
           name: "Guelph"
           latitude: 43.54594
@@ -2217,6 +2253,10 @@
           name: "Lappe"
           latitude: 48.5668
           longitude: -89.35013
+        -
+          name: "LaSalle"
+          latitude: 42.24481
+          longitude: -83.06095
         -
           name: "Leamington"
           latitude: 42.05009
@@ -2610,6 +2650,10 @@
           latitude: 44.26681
           longitude: -79.53292
         -
+          name: "Stouffville"
+          latitude: 43.96682
+          longitude: -79.2496
+        -
           name: "Stratford"
           latitude: 43.36679
           longitude: -80.94972
@@ -2621,6 +2665,10 @@
           name: "Tavistock"
           latitude: 43.31679
           longitude: -80.83302
+        -
+          name: "Tecumseh"
+          latitude: 42.316
+          longitude: -82.884
         -
           name: "Temiskaming Shores"
           latitude: 47.49376
@@ -2788,10 +2836,6 @@
           latitude: 46.22652
           longitude: -63.21809
         -
-          name: "Fallingbrook"
-          latitude: 45.47558
-          longitude: -75.48401
-        -
           name: "Kensington"
           latitude: 46.43343
           longitude: -63.64871
@@ -2849,10 +2893,6 @@
           name: "Ange-Gardien"
           latitude: 45.35008
           longitude: -72.93244
-        -
-          name: "Asbestos"
-          latitude: 45.76678
-          longitude: -71.9324
         -
           name: "Baie-Comeau"
           latitude: 49.21679
@@ -4141,6 +4181,10 @@
           name: "Val-des-Monts"
           latitude: 45.6501
           longitude: -75.66604
+        -
+          name: "Val-des-Sources"
+          latitude: 45.76678
+          longitude: -71.9324
         -
           name: "Val-Morin"
           latitude: 46.00008

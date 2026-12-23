@@ -31,6 +31,17 @@
       cities:
         []
     -
+      name: "Ascension"
+      native: "Ascension"
+      code: "AC"
+      iso3166_2: "SH-AC"
+      type: "geographical entity"
+      type_es: "geographical entity"
+      latitude: -7.94166667
+      longitude: -14.3625
+      cities:
+        []
+    -
       name: "Blue Hill"
       native: "Blue Hill"
       code: "02"
@@ -86,6 +97,17 @@
       cities:
         []
     -
+      name: "Saint Helena"
+      native: "Saint Helena"
+      code: "HL"
+      iso3166_2: "SH-HL"
+      type: "geographical entity"
+      type_es: "geographical entity"
+      latitude: -15.96388889
+      longitude: -5.70694444
+      cities:
+        []
+    -
       name: "Saint Paul's"
       native: "Saint Paul's"
       code: "08"
@@ -105,5 +127,16 @@
       type_es: "distrito"
       latitude: -16.0060601
       longitude: -5.7127075
+      cities:
+        []
+    -
+      name: "Tristan da Cunha"
+      native: "Tristan da Cunha"
+      code: "TA"
+      iso3166_2: "SH-TA"
+      type: "geographical entity"
+      type_es: "geographical entity"
+      latitude: -37.11284
+      longitude: -12.28343
       cities:
         []

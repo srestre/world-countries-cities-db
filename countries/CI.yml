@@ -72,9 +72,17 @@
           latitude: 4.95384
           longitude: -6.08531
         -
+          name: "Soubré"
+          latitude: 5.78377
+          longitude: -6.59388
+        -
           name: "Tabou"
           latitude: 4.42295
           longitude: -7.3528
+        -
+          name: "Yabayo"
+          latitude: 5.93876
+          longitude: -6.59826
     -
       name: "Comoé"
       native: "Comoé"
@@ -82,8 +90,8 @@
       iso3166_2: "CI-CM"
       type: "district"
       type_es: "distrito"
-      latitude: 6.2219079
-      longitude: -4.6072799
+      latitude: 6.73333333
+      longitude: -3.48333333
       cities:
         -
           name: "Abengourou"
@@ -101,6 +109,10 @@
           name: "Agnibilékrou"
           latitude: 7.13113
           longitude: -3.20415
+        -
+          name: "Ahigbé Koffikro"
+          latitude: 5.40755
+          longitude: -3.38023
         -
           name: "Ayamé"
           latitude: 5.6052
@@ -128,8 +140,8 @@
       iso3166_2: "CI-DN"
       type: "district"
       type_es: "distrito"
-      latitude: 48.0707763
-      longitude: -68.5609341
+      latitude: 9.5
+      longitude: -7.41699982
       cities:
         -
           name: "Folon"
@@ -188,8 +200,8 @@
       iso3166_2: "CI-LC"
       type: "district"
       type_es: "distrito"
-      latitude: 48.1980169
-      longitude: -80.4564412
+      latitude: 6.65
+      longitude: -4.7
       cities:
         -
           name: "Arrah"
@@ -231,10 +243,6 @@
           name: "Toumodi"
           latitude: 6.55799
           longitude: -5.01769
-        -
-          name: "Yamoussoukro"
-          latitude: 6.82055
-          longitude: -5.27674
     -
       name: "Lagunes"
       native: "Tombé en panne"
@@ -278,6 +286,10 @@
           latitude: 5.30487
           longitude: -4.39247
         -
+          name: "Ndouci"
+          latitude: 5.86383
+          longitude: -4.7609
+        -
           name: "Tiassalé"
           latitude: 5.89839
           longitude: -4.82293
@@ -288,8 +300,8 @@
       iso3166_2: "CI-MG"
       type: "district"
       type_es: "distrito"
-      latitude: 6.8871664
-      longitude: -9.1070644
+      latitude: 7.4
+      longitude: -7.55
       cities:
         -
           name: "Bangolo"
@@ -342,6 +354,10 @@
       longitude: -6.2375947
       cities:
         -
+          name: "Bonon"
+          latitude: 6.9268
+          longitude: -6.0489
+        -
           name: "Bouaflé"
           latitude: 6.99041
           longitude: -5.7442
@@ -365,6 +381,10 @@
           name: "Vavoua"
           latitude: 7.38194
           longitude: -6.47778
+        -
+          name: "Zaliohouan"
+          latitude: 6.79519
+          longitude: -6.2355
         -
           name: "Zuénoula"
           latitude: 7.43027
@@ -391,6 +411,10 @@
           name: "Ferkéssédougou"
           latitude: 9.60055
           longitude: -5.19611
+        -
+          name: "Kaouara"
+          latitude: 10.09085
+          longitude: -5.19482
         -
           name: "Kong"
           latitude: 9.15
@@ -458,6 +482,10 @@
           latitude: 8.13728
           longitude: -5.10095
         -
+          name: "Niakaramandougou"
+          latitude: 8.65759
+          longitude: -5.29109
+        -
           name: "Sakassou"
           latitude: 7.45462
           longitude: -5.29263
@@ -505,7 +533,10 @@
       latitude: 6.8276228
       longitude: -5.2893433
       cities:
-        []
+        -
+          name: "Yamoussoukro"
+          latitude: 6.82055
+          longitude: -5.27674
     -
       name: "Zanzan"
       native: "Zanzan"

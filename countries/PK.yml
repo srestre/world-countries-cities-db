@@ -30,21 +30,49 @@
       longitude: 73.796642
       cities:
         -
-          name: "Bhimbar"
+          name: "Athmuqam"
+          latitude: 34.58833333
+          longitude: 73.91277778
+        -
+          name: "Bāgh"
+          latitude: 33.98111
+          longitude: 73.77608
+        -
+          name: "Bhimber"
           latitude: 32.97465
           longitude: 74.07846
+        -
+          name: "Charhoi"
+          latitude: 33.301
+          longitude: 73.954
+        -
+          name: "Dhirkot"
+          latitude: 34.03917
+          longitude: 73.57694
+        -
+          name: "Forward Kahuta"
+          latitude: 33.88388889
+          longitude: 74.10416667
+        -
+          name: "Hajira"
+          latitude: 33.77389
+          longitude: 73.89438
+        -
+          name: "Hattian Bala"
+          latitude: 34.1691
+          longitude: 73.7432
+        -
+          name: "Islamgarh"
+          latitude: 33.18969
+          longitude: 73.83834
+        -
+          name: "Khai Gala"
+          latitude: 33.84589
+          longitude: 73.82722
         -
           name: "Kotli"
           latitude: 33.51836
           longitude: 73.9022
-        -
-          name: "Kotli District"
-          latitude: 33.44559
-          longitude: 73.91557
-        -
-          name: "Mirpur"
-          latitude: 33.21556
-          longitude: 73.75144
         -
           name: "Muzaffarābād"
           latitude: 34.37002
@@ -54,7 +82,7 @@
           latitude: 33.14782
           longitude: 73.75187
         -
-          name: "Rawala Kot"
+          name: "Rawalakot"
           latitude: 33.85782
           longitude: 73.76043
     -
@@ -79,10 +107,6 @@
           name: "Barkhan"
           latitude: 29.89773
           longitude: 69.52558
-        -
-          name: "Bārkhān District"
-          latitude: 29.98482
-          longitude: 69.69944
         -
           name: "Bela"
           latitude: 26.22718
@@ -116,9 +140,9 @@
           latitude: 29.03619
           longitude: 69.15849
         -
-          name: "Dera Bugti District"
-          latitude: 28.9425
-          longitude: 69.06883
+          name: "Dera Murad Jamali"
+          latitude: 28.54657
+          longitude: 68.22308
         -
           name: "Duki"
           latitude: 30.15307
@@ -140,6 +164,10 @@
           latitude: 30.10077
           longitude: 67.93824
         -
+          name: "Hub"
+          latitude: 25.02888889
+          longitude: 66.88194444
+        -
           name: "Jāfarābād"
           latitude: 28.30104
           longitude: 68.19783
@@ -156,10 +184,6 @@
           latitude: 29.02663
           longitude: 66.59361
         -
-          name: "Kalāt District"
-          latitude: 28.88242
-          longitude: 66.53165
-        -
           name: "Khadan Khak"
           latitude: 30.75236
           longitude: 67.71133
@@ -168,17 +192,9 @@
           latitude: 28.58459
           longitude: 65.41501
         -
-          name: "Khārān District"
-          latitude: 27.96308
-          longitude: 64.57113
-        -
           name: "Khuzdar"
           latitude: 27.81193
           longitude: 66.61096
-        -
-          name: "Khuzdār District"
-          latitude: 27.4868
-          longitude: 66.58703
         -
           name: "Kohlu"
           latitude: 29.89651
@@ -188,17 +204,9 @@
           latitude: 30.20379
           longitude: 66.98723
         -
-          name: "Lasbela"
-          latitude: 25.78634
-          longitude: 66.6033
-        -
           name: "Loralai"
           latitude: 30.37051
           longitude: 68.59795
-        -
-          name: "Loralai District"
-          latitude: 30.30253
-          longitude: 68.84636
         -
           name: "Mach"
           latitude: 29.86371
@@ -207,10 +215,6 @@
           name: "Mastung"
           latitude: 29.79966
           longitude: 66.84553
-        -
-          name: "Mastung District"
-          latitude: 29.79455
-          longitude: 66.72068
         -
           name: "Mehrabpur"
           latitude: 28.10773
@@ -252,10 +256,6 @@
           latitude: 30.18414
           longitude: 67.00141
         -
-          name: "Quetta District"
-          latitude: 30.17458
-          longitude: 66.76203
-        -
           name: "Sibi"
           latitude: 29.54299
           longitude: 67.87726
@@ -284,17 +284,9 @@
           latitude: 31.34082
           longitude: 69.4493
         -
-          name: "Zhob District"
-          latitude: 31.36444
-          longitude: 69.20749
-        -
           name: "Ziarat"
           latitude: 30.38244
           longitude: 67.72562
-        -
-          name: "Ziārat District"
-          latitude: 30.43591
-          longitude: 67.50962
     -
       name: "Gilgit-Baltistan"
       native: "گلگٹ بلتستان"
@@ -306,17 +298,149 @@
       longitude: 75.0000023
       cities:
         -
+          name: "Aliabad"
+          latitude: 36.30777778
+          longitude: 74.61777778
+        -
+          name: "Altit"
+          latitude: 36.31944444
+          longitude: 74.6825
+        -
+          name: "Askole"
+          latitude: 35.68222222
+          longitude: 75.8175
+        -
+          name: "Astore"
+          latitude: 35.3575
+          longitude: 74.85722222
+        -
           name: "Barishal"
           latitude: 36.32162
           longitude: 74.69502
+        -
+          name: "Bunji"
+          latitude: 35.65333333
+          longitude: 74.63027778
+        -
+          name: "Chilas"
+          latitude: 35.41287
+          longitude: 74.10407
+        -
+          name: "Danyor"
+          latitude: 35.92055555
+          longitude: 74.37833333
+        -
+          name: "Gahkuch"
+          latitude: 36.17683
+          longitude: 73.76383
+        -
+          name: "Ghawari"
+          latitude: 35.18361111
+          longitude: 76.05916667
         -
           name: "Gilgit"
           latitude: 35.91869
           longitude: 74.31245
         -
+          name: "Goma"
+          latitude: 35.1485852
+          longitude: 76.7912153
+        -
+          name: "Gorikot"
+          latitude: 35.28222222
+          longitude: 74.8425
+        -
+          name: "Gulmit"
+          latitude: 36.385
+          longitude: 74.865
+        -
+          name: "Hushe"
+          latitude: 35.4525
+          longitude: 76.35722222
+        -
+          name: "Hussaini"
+          latitude: 36.42555556
+          longitude: 74.87555556
+        -
+          name: "Jaglot"
+          latitude: 35.68842
+          longitude: 74.62412
+        -
+          name: "Jutial"
+          latitude: 35.90833333
+          longitude: 74.35833333
+        -
+          name: "Karimabad"
+          latitude: 36.32692
+          longitude: 74.66141
+        -
+          name: "Khaplu"
+          latitude: 35.16221
+          longitude: 76.33381
+        -
+          name: "Kharmang"
+          latitude: 34.96666667
+          longitude: 76.20972222
+        -
+          name: "Mehdiabad"
+          latitude: 35.13333333
+          longitude: 75.95833333
+        -
+          name: "Misgar"
+          latitude: 36.7875
+          longitude: 74.76666667
+        -
+          name: "Nagarkhas"
+          latitude: 36.27611111
+          longitude: 74.71666667
+        -
+          name: "Nasirabad"
+          latitude: 36.26472222
+          longitude: 74.525
+        -
+          name: "Olding"
+          latitude: 34.741
+          longitude: 76.17
+        -
+          name: "Passu"
+          latitude: 36.46555556
+          longitude: 74.89388889
+        -
+          name: "Phander"
+          latitude: 36.16638889
+          longitude: 72.91138889
+        -
+          name: "Sermik"
+          latitude: 35.17916667
+          longitude: 75.90833333
+        -
+          name: "Shigar"
+          latitude: 35.42376
+          longitude: 75.73911
+        -
+          name: "Sikandarabad"
+          latitude: 36.24257
+          longitude: 74.37522
+        -
           name: "Skardu"
           latitude: 35.29787
           longitude: 75.63372
+        -
+          name: "Sust"
+          latitude: 36.69
+          longitude: 74.821
+        -
+          name: "Teru"
+          latitude: 36.18138889
+          longitude: 72.76666667
+        -
+          name: "Thagus"
+          latitude: 35.2297
+          longitude: 76.3986
+        -
+          name: "Tolti"
+          latitude: 35.02861111
+          longitude: 76.0925
     -
       name: "Islamabad"
       native: "اسلام آباد"
@@ -328,9 +452,21 @@
       longitude: 73.0651511
       cities:
         -
+          name: "Golra Sharif"
+          latitude: 33.67388889
+          longitude: 72.94888889
+        -
           name: "Islamabad"
           latitude: 33.72148
           longitude: 73.04329
+        -
+          name: "Saidpur"
+          latitude: 33.74188
+          longitude: 73.07046
+        -
+          name: "Tarnol"
+          latitude: 33.64944444
+          longitude: 72.90805556
     -
       name: "Khyber Pakhtunkhwa"
       native: "خیبر پختوننہوا"
@@ -346,7 +482,7 @@
           latitude: 34.1463
           longitude: 73.21168
         -
-          name: "Akora"
+          name: "Akora Khattak"
           latitude: 34.00337
           longitude: 72.12561
         -
@@ -382,14 +518,6 @@
           latitude: 34.67719
           longitude: 73.02329
         -
-          name: "Battagram District"
-          latitude: 34.68051
-          longitude: 73.00535
-        -
-          name: "Buner"
-          latitude: 34.44301
-          longitude: 72.49933
-        -
           name: "Charsadda"
           latitude: 34.14822
           longitude: 71.7406
@@ -402,13 +530,13 @@
           latitude: 35.8518
           longitude: 71.78636
         -
+          name: "Daggar"
+          latitude: 34.51106
+          longitude: 72.48438
+        -
           name: "Dera Ismail Khan"
           latitude: 31.83129
           longitude: 70.9017
-        -
-          name: "Dera Ismāīl Khān District"
-          latitude: 31.85963
-          longitude: 70.64879
         -
           name: "Doaba"
           latitude: 33.4245
@@ -429,6 +557,14 @@
           name: "Havelian"
           latitude: 34.05348
           longitude: 73.15993
+        -
+          name: "Jahangira"
+          latitude: 33.96416
+          longitude: 72.22097
+        -
+          name: "Jamrud"
+          latitude: 34.00152
+          longitude: 71.38007
         -
           name: "Kakad Wari Dir Upper"
           latitude: 34.99798
@@ -502,6 +638,10 @@
           latitude: 32.10502
           longitude: 70.97055
         -
+          name: "Parachinar"
+          latitude: 33.89968
+          longitude: 70.10012
+        -
           name: "Peshawar"
           latitude: 34.008
           longitude: 71.57849
@@ -509,6 +649,10 @@
           name: "Risalpur Cantonment"
           latitude: 34.06048
           longitude: 71.99276
+        -
+          name: "Saidu Sharif"
+          latitude: 34.74655
+          longitude: 72.35568
         -
           name: "Sarai Naurang"
           latitude: 32.82581
@@ -550,9 +694,17 @@
           latitude: 35.47836
           longitude: 72.24383
         -
+          name: "Timargara"
+          latitude: 34.82659
+          longitude: 71.84423
+        -
           name: "Topi"
           latitude: 34.07034
           longitude: 72.62147
+        -
+          name: "Tordher"
+          latitude: 33.99047
+          longitude: 72.2863
         -
           name: "Upper Dir"
           latitude: 35.2074
@@ -636,6 +788,10 @@
           latitude: 32.26576
           longitude: 72.89809
         -
+          name: "Bhaun"
+          latitude: 32.86048
+          longitude: 72.75677
+        -
           name: "Bhawana"
           latitude: 31.56884
           longitude: 72.64917
@@ -692,7 +848,7 @@
           latitude: 29.79713
           longitude: 72.85772
         -
-          name: "Choa Saidanshah"
+          name: "Choa Saidan Shah"
           latitude: 32.71962
           longitude: 72.98625
         -
@@ -820,10 +976,6 @@
           latitude: 32.15567
           longitude: 74.18705
         -
-          name: "Gujranwala Division"
-          latitude: 32.45
-          longitude: 74.13333
-        -
           name: "Gujrat"
           latitude: 32.5742
           longitude: 74.07542
@@ -863,6 +1015,10 @@
           name: "Hujra Shah Muqeem"
           latitude: 30.74168
           longitude: 73.82327
+        -
+          name: "Jahanian"
+          latitude: 30.03928
+          longitude: 71.8167
         -
           name: "Jahanian Shah"
           latitude: 31.80541
@@ -980,7 +1136,7 @@
           latitude: 32.26
           longitude: 72.5
         -
-          name: "Khairpur Tamiwali"
+          name: "Khairpur Tamewali"
           latitude: 29.58139
           longitude: 72.23804
         -
@@ -992,7 +1148,7 @@
           latitude: 30.30173
           longitude: 71.93212
         -
-          name: "Khanga Dogran"
+          name: "Khangah Dogran"
           latitude: 31.83294
           longitude: 73.62213
         -
@@ -1024,7 +1180,7 @@
           latitude: 29.62382
           longitude: 71.91673
         -
-          name: "Kot Addu Tehsil"
+          name: "Kot Addu"
           latitude: 30.46907
           longitude: 70.96699
         -
@@ -1084,10 +1240,6 @@
           latitude: 30.96128
           longitude: 70.93904
         -
-          name: "Layyah District"
-          latitude: 30.968
-          longitude: 70.943
-        -
           name: "Liliani"
           latitude: 32.20393
           longitude: 72.9512
@@ -1115,10 +1267,6 @@
           name: "Mandi Bahauddin"
           latitude: 32.58704
           longitude: 73.49123
-        -
-          name: "Mandi Bahauddin District"
-          latitude: 32.58333333
-          longitude: 73.5
         -
           name: "Mangla"
           latitude: 31.89306
@@ -1159,10 +1307,6 @@
           name: "Multan"
           latitude: 30.19679
           longitude: 71.47824
-        -
-          name: "Multan District"
-          latitude: 30.08333333
-          longitude: 71.66666667
         -
           name: "Muridke"
           latitude: 31.80258
@@ -1245,8 +1389,8 @@
           longitude: 71.67164
         -
           name: "Qila Didar Singh"
-          latitude: 32.8
-          longitude: 74.1
+          latitude: 32.13419
+          longitude: 74.01631
         -
           name: "Rabwah"
           latitude: 31.75511
@@ -1255,10 +1399,6 @@
           name: "Rahim Yar Khan"
           latitude: 28.41987
           longitude: 70.30345
-        -
-          name: "Rahimyar Khan"
-          latitude: 28.4602
-          longitude: 70.52837
         -
           name: "Raiwind"
           latitude: 31.24895
@@ -1279,10 +1419,6 @@
           name: "Rawalpindi"
           latitude: 33.59733
           longitude: 73.0479
-        -
-          name: "Rawalpindi District"
-          latitude: 33.42987
-          longitude: 73.23092
         -
           name: "Renala Khurd"
           latitude: 30.87878
@@ -1324,7 +1460,7 @@
           latitude: 32.08586
           longitude: 72.67418
         -
-          name: "Shahkot Tehsil"
+          name: "Shahkot"
           latitude: 31.56166667
           longitude: 73.4875
         -
@@ -1392,11 +1528,7 @@
           latitude: 30.97127
           longitude: 72.48275
         -
-          name: "Umerkot"
-          latitude: 25.36138889
-          longitude: 69.73611111
-        -
-          name: "Vihari"
+          name: "Vehari"
           latitude: 30.0445
           longitude: 72.3556
         -
@@ -1497,6 +1629,10 @@
           name: "Dadu"
           latitude: 26.73033
           longitude: 67.7769
+        -
+          name: "Daharki"
+          latitude: 28.05361
+          longitude: 69.70249
         -
           name: "Daromehar"
           latitude: 24.79382
@@ -1701,6 +1837,10 @@
           name: "Mehar"
           latitude: 27.18027
           longitude: 67.82051
+        -
+          name: "Mian Sahib"
+          latitude: 28.15341
+          longitude: 68.64182
         -
           name: "Miro Khan"
           latitude: 27.75985
@@ -1907,8 +2047,8 @@
           longitude: 69.74184
         -
           name: "Umerkot"
-          latitude: 25.37
-          longitude: 69.73
+          latitude: 25.36138889
+          longitude: 69.73611111
         -
           name: "Warah"
           latitude: 27.44805

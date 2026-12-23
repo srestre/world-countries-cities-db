@@ -16,6 +16,7 @@ INSERT INTO countries (id, name, name_es, iso2, iso3, region, region_es, subregi
 (74, 'Finland', 'Finlandia', 'FI', 'FIN', 'Europe', 'Europa', 'Northern Europe', 'Europa del Norte', 'Helsinki', 'EUR', 64, 26, '🇫🇮');
 
 INSERT INTO states (id, name, native, country_id, country_code, state_code, type, type_es, latitude, longitude) VALUES
+(1509, 'Åland Islands', 'Åland', 74, 'FI', '01', 'region', 'región', 60.25, 20),
 (1511, 'Central Finland', 'Suomen keskus', 74, 'FI', '08', 'region', 'región', 62.6093658, 25.579461),
 (1494, 'Central Ostrobothnia', 'Keskeinen ostrobothnia', 74, 'FI', '07', 'region', 'región', 63.6476557, 24.1114113),
 (1507, 'Finland Proper', 'Suomi', 74, 'FI', '19', 'region', 'región', 60.3036113, 22.4113084),
@@ -107,6 +108,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (38963, 'Oripää', 1507, 74, 60.85, 22.68333),
 (38970, 'Paimio', 1507, 74, 60.45671, 22.68694),
 (38972, 'Pargas', 1507, 74, 60.30672, 22.30097),
+(39119, 'Pargas', 1507, 74, 60.29972, 22.3004),
 (38978, 'Perniö', 1507, 74, 60.2, 23.13333),
 (38980, 'Pertteli', 1507, 74, 60.43333, 23.26667),
 (38986, 'Piikkiö', 1507, 74, 60.42481, 22.51601),
@@ -125,7 +127,6 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (39081, 'Turku', 1507, 74, 60.45148, 22.26869),
 (39093, 'Uusikaupunki', 1507, 74, 60.80043, 21.40841),
 (39096, 'Vahto', 1507, 74, 60.6, 22.3),
-(39119, 'Väståboland', 1507, 74, 60.29972, 22.3004),
 (39118, 'Västanfjärd', 1507, 74, 60.05, 22.68333),
 (39102, 'Vehmaa', 1507, 74, 60.68333, 21.66667),
 (39104, 'Velkua', 1507, 74, 60.46667, 21.66667),
@@ -234,6 +235,8 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (39121, 'Yli-Ii', 1505, 74, 65.37181, 25.8458),
 (39123, 'Ylikiiminki', 1505, 74, 65.08333, 26.25),
 (39126, 'Ylivieska', 1505, 74, 64.08333, 24.55),
+(164713, 'Kuopio', 1503, 74, 62.89238, 27.67703),
+(164716, 'Varkaus', 1503, 74, 62.31533, 27.873),
 (38771, 'Hietalahti', 1508, 74, 63.0848, 21.61716),
 (38792, 'Isokyrö', 1508, 74, 63.01172, 22.33332),
 (38795, 'Jakobstad', 1508, 74, 63.67486, 22.70256),
@@ -447,6 +450,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (38845, 'Kerava', 1510, 74, 60.40338, 25.105),
 (38853, 'Kilo', 1510, 74, 60.21746, 24.78151),
 (38856, 'Kirkkonummi', 1510, 74, 60.12381, 24.43853),
+(164715, 'Klaukkala', 1510, 74, 60.38244, 24.751),
 (38873, 'Koukkuniemi', 1510, 74, 60.15261, 24.76467),
 (38896, 'Lapinjärvi', 1510, 74, 60.62443, 26.1972),
 (38904, 'Lauttasaari', 1510, 74, 60.15896, 24.86797),
@@ -465,6 +469,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (38993, 'Porvoo', 1510, 74, 60.39233, 25.66507),
 (38996, 'Pukkila', 1510, 74, 60.65, 25.56667),
 (39011, 'Raaseporin', 1510, 74, 60.00273, 23.55499),
+(164714, 'Raseborg', 1510, 74, 59.97735, 23.43967),
 (39029, 'Ruotsinpyhtää', 1510, 74, 60.5268, 26.46203),
 (39038, 'Sammatti', 1510, 74, 60.31991, 23.82085),
 (39045, 'Sibbo', 1510, 74, 60.37752, 25.26906),

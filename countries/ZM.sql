@@ -25,7 +25,7 @@ INSERT INTO states (id, name, native, country_id, country_code, state_code, type
 (1982, 'Northern', 'Northern', 246, 'ZM', '05', 'province', 'provincia', -9.4514165, 30.8881001),
 (1985, 'Northwestern', 'Northwestern', 246, 'ZM', '06', 'province', 'provincia', -13.0050258, 24.9042208),
 (1990, 'Southern', 'Southern', 246, 'ZM', '07', 'province', 'provincia', -16.5381715, 26.7374997),
-(1983, 'Western', 'Western', 246, 'ZM', '01', 'province', 'provincia', 6.9016086, 80.0087746);
+(1983, 'Western', 'Western', 246, 'ZM', '01', 'province', 'provincia', -16.05611111, 23.75222222);
 
 INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (131332, 'Chibombo', 1986, 246, -14.65685, 28.07057),
@@ -47,7 +47,9 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (131378, 'Mufulira', 1984, 246, -12.54982, 28.24071),
 (131388, 'Ndola', 1984, 246, -12.95867, 28.63659),
 (131329, 'Chadiza', 1991, 246, -14.06779, 32.43917),
+(131330, 'Chama', 1991, 246, -11.21303, 33.1521),
 (131338, 'Chipata', 1991, 246, -13.63333, 32.65),
+(165916, 'Katete', 1991, 246, -14.05, 32.08333),
 (131364, 'Lundazi', 1991, 246, -12.29292, 33.1782),
 (131389, 'Nyimba', 1991, 246, -14.55656, 30.8149),
 (131390, 'Petauke', 1991, 246, -14.24117, 31.31975),
@@ -60,7 +62,6 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (131346, 'Kafue', 1988, 246, -15.76911, 28.18136),
 (131361, 'Luangwa', 1988, 246, -15.61667, 30.41667),
 (131365, 'Lusaka', 1988, 246, -15.40669, 28.28713),
-(131330, 'Chama', 1989, 246, -11.21303, 33.1521),
 (131337, 'Chinsali', 1989, 246, -10.54142, 32.08162),
 (131342, 'Isoka', 1989, 246, -10.16062, 32.63353),
 (131374, 'Mpika', 1989, 246, -11.83431, 31.45287),
@@ -83,6 +84,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (131339, 'Choma', 1990, 246, -16.80889, 26.9875),
 (131341, 'Gwembe', 1990, 246, -16.49755, 27.60691),
 (131343, 'Itezhi-Tezhi', 1990, 246, -15.74092, 26.04146),
+(165917, 'Kalomo', 1990, 246, -17.02581, 26.48369),
 (131360, 'Livingstone', 1990, 246, -17.84194, 25.85425),
 (131367, 'Maamba', 1990, 246, -17.36667, 27.15),
 (131369, 'Mazabuka', 1990, 246, -15.85601, 27.748),

@@ -78,7 +78,7 @@ INSERT INTO cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (39189, 'Nett', 2581, 143, 6.95152, 158.22437),
 (39190, 'Ngatik', 2581, 143, 5.78849, 157.15954),
 (39193, 'Nukuoro', 2581, 143, 3.841, 154.93),
-(39198, 'Palikir - National Government Center', 2581, 143, 6.92477, 158.16109),
+(39198, 'Palikir', 2581, 143, 6.92477, 158.16109),
 (39203, 'Pingelap', 2581, 143, 6.20908, 160.71033),
 (39211, 'Sapwuahfik', 2581, 143, 5.815, 157.28),
 (39215, 'Sokehs', 2581, 143, 6.93273, 158.1427),
