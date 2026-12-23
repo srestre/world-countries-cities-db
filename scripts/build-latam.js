@@ -4,7 +4,7 @@
  * Builds the frontend-ready LATAM section under /latam (chained Country -> City selects).
  *
  * This is the richer LATAM dataset (more cities than the dr5hn snapshot), sourced from
- * Yerikmiller/Countries-States-Cities-JSON (derived from dr5hn), under ODbL. It is kept
+ * Yerikmiller/Countries-States-Cities-JSON (MIT, derived from dr5hn, which is ODbL). It is kept
  * alongside the dr5hn world data so you can choose either source:
  *   - /latam/...                  Yerikmiller (this script) - richer, slug-keyed, bilingual
  *   - /bundles/latam.json         dr5hn (build.js) - same 20 countries, ISO2-keyed hierarchy
