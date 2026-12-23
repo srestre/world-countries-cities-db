@@ -30,6 +30,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { updateDataInfo } = require('./lib/data-info.js');
 
 // English name, Spanish name, English slug, ISO3, ISO2. Colombia first (primary market);
 // the rest are sorted alphabetically by English name at output time.
@@ -137,6 +138,10 @@ async function main() {
   writeJSON(path.join(DIR_LATAM, 'latam-cities.json'), consolidated);
 
   const total = counts.reduce((a, c) => a + c.n, 0);
+  updateDataInfo(path.resolve(__dirname, '..'), 'latam', {
+    source: 'Yerikmiller/Countries-States-Cities-JSON', license: 'ODbL-1.0',
+    countries: counts.length, cities: total,
+  });
   console.log(`\nLATAM: ${counts.length} countries, ${total} cities (Yerikmiller source).`);
 }
 

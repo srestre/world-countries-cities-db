@@ -37,6 +37,8 @@ const {
   yamlScalar, yamlLines, writeYAML, sqlStr, sqlNum, sqlId, flushInserts,
 } = require('./lib/format.js');
 const { BUNDLES } = require('./lib/groups.js');
+const { flatCities } = require('./lib/flat.js');
+const { updateDataInfo } = require('./lib/data-info.js');
 
 const SRC = 'https://raw.githubusercontent.com/dr5hn/countries-states-cities-database/master/json/countries%2Bstates%2Bcities.json';
 const ROOT = path.resolve(__dirname, '..');
@@ -341,21 +343,6 @@ function writeSQL(file, rawCountries) {
   fs.writeFileSync(file, out.join('\n') + '\n', 'utf8');
 }
 
-// ----- Flat cities (dedup + locale sort) -----------------------------------
-
-function flatCities(rawCountry) {
-  const seen = new Map();
-  for (const s of (rawCountry.states || [])) {
-    for (const ci of (s.cities || [])) {
-      const name = String(ci.name || '').trim();
-      if (!name) continue;
-      const key = name.toLocaleLowerCase('es');
-      if (!seen.has(key)) seen.set(key, name);
-    }
-  }
-  return Array.from(seen.values()).sort((a, b) => collator.compare(a, b));
-}
-
 // ---------------------------------------------------------------------------
 // Per-scope file emitters
 // ---------------------------------------------------------------------------
@@ -529,6 +516,11 @@ async function main() {
   console.log('metadata/ done.');
 
   const totalCities = raw.reduce((a, c) => a + (c.states || []).reduce((b, s) => b + (s.cities || []).length, 0), 0);
+  const totalStates = raw.reduce((a, c) => a + (c.states || []).length, 0);
+  updateDataInfo(ROOT, 'cities', {
+    source: 'dr5hn/countries-states-cities-database', license: 'ODbL-1.0',
+    countries: raw.length, states: totalStates, cities: totalCities,
+  });
   console.log(`\nSummary: ${raw.length} countries, ${totalCities} cities, ~${files} files generated.`);
 }
 

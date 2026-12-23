@@ -4,8 +4,13 @@
  * build-postal.js - builds /postal-codes from GeoNames (CC BY 4.0). Downloads
  * allCountries.zip (plus CA_full/NL_full), writes one JSON+CSV per country
  * (splitting >15 MB and always CA/NL by admin1), and emits regional manifest
- * bundles + a coverage index. Country names come from metadata/index.json, so
- * run build.js first if it is missing. Set POSTAL_ONLY=CO,MX to limit countries.
+ * bundles + a coverage index (index.json) + the list of current files per
+ * country (files.json). Country names come from metadata/index.json, so run
+ * build.js first if it is missing. Set POSTAL_ONLY=CO,MX to limit countries.
+ *
+ * The builder never deletes: a file that the source no longer produces (a
+ * region renamed upstream) stays on disk, frozen, and simply drops out of
+ * files.json. That keeps old URLs alive; files.json says what is current.
  *
  * Source: GeoNames postal code files, https://www.geonames.org/ (CC BY 4.0).
  * SPDX-License-Identifier: MIT (code). Data: CC BY 4.0 (see LICENSE-DATA-POSTAL).
@@ -17,7 +22,8 @@ const { ensureDir } = require('./lib/format.js');
 const { unzip } = require('./lib/unzip.js');
 const { parseLine, toRecord } = require('./lib/postal.js');
 const { writeCountry } = require('./lib/postal-write.js');
-const { buildIndex, writeBundles } = require('./lib/postal-index.js');
+const { buildIndex, buildManifest, writeBundles } = require('./lib/postal-index.js');
+const { updateDataInfo } = require('./lib/data-info.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const BASE = 'https://download.geonames.org/export/zip/';
@@ -100,8 +106,16 @@ async function main() {
 
   writeBundles(path.join(dir, 'bundles'), entries);
   fs.writeFileSync(path.join(dir, 'index.json'), JSON.stringify(buildIndex(entries)), 'utf8');
+  fs.writeFileSync(path.join(dir, 'files.json'), JSON.stringify(buildManifest(entries)), 'utf8');
 
   const total = [...entries.values()].reduce((a, e) => a + e.records, 0);
+  // A partial run (POSTAL_ONLY) must not present its subset as the whole dataset.
+  if (!only) {
+    updateDataInfo(ROOT, 'postal_codes', {
+      source: 'GeoNames postal codes (Colombia coordinates: 4-72)', license: 'CC-BY-4.0',
+      countries: entries.size, records: total,
+    });
+  }
   console.log('Done: ' + entries.size + ' countries, ' + total + ' postal records.');
 }
 

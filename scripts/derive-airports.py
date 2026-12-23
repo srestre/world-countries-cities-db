@@ -22,6 +22,7 @@ import io
 import json
 import os
 import urllib.request
+from datetime import datetime, timezone
 
 SOURCE = "https://davidmegginson.github.io/ourairports-data/airports.csv"
 KEEP_TYPES = {"large_airport", "medium_airport"}
@@ -49,6 +50,26 @@ def to_record(row):
         "lat": round(float(row["latitude_deg"]), 5),
         "lng": round(float(row["longitude_deg"]), 5),
     }
+
+
+def stamp_data_info(root, records):
+    """Record the date and total of this run in metadata/data-info.json.
+
+    Same file and layout that scripts/lib/data-info.js keeps for the Node
+    builders: only the "airports" section is replaced, keys stay sorted."""
+    path = os.path.join(root, "metadata", "data-info.json")
+    info = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            info = json.load(f)
+    info["airports"] = {
+        "source": "OurAirports",
+        "license": "public domain",
+        "records": records,
+        "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+    }
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(info.items())), f, ensure_ascii=False, separators=(",", ":"))
 
 
 def main():
@@ -83,6 +104,7 @@ def main():
         for r in out:
             w.writerow(r)
 
+    stamp_data_info(root, len(out))
     print(f"wrote {len(out)} airports to {json_path} and {csv_path}")
 
 

@@ -49,7 +49,7 @@ function main() {
     if (fs.statSync(full).isDirectory()) {
       if (name === 'bundles') continue;
       check(/^[A-Za-z]{2}$/.test(name), 'safe iso2 dir: ' + name);
-    } else if (name.endsWith('.json') && name !== 'index.json') {
+    } else if (name.endsWith('.json') && name !== 'index.json' && name !== 'files.json') {
       check(/^[A-Za-z]{2}\.json$/.test(name), 'safe iso2 file: ' + name);
     }
   }
@@ -91,6 +91,36 @@ function main() {
       ? fs.existsSync(path.join(DIR, iso2))
       : fs.existsSync(path.join(DIR, iso2 + '.json'));
     check(ok, 'index matches files for ' + iso2);
+  }
+
+  // files.json lists the current files of every country: each one must exist
+  // and together they must hold exactly the records the index announces.
+  const manifestPath = path.join(DIR, 'files.json');
+  check(fs.existsSync(manifestPath), 'postal-codes/files.json present');
+  if (fs.existsSync(manifestPath)) {
+    const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    check(Object.keys(manifest).sort().join() === Object.keys(index).sort().join(), 'files.json and index.json list the same countries');
+    const current = new Set();
+    for (const iso2 of Object.keys(manifest)) {
+      let records = 0;
+      for (const rel of manifest[iso2]) {
+        const full = path.join(ROOT, rel);
+        current.add(full);
+        if (!fs.existsSync(full)) { check(false, 'file listed in files.json is missing: ' + rel); continue; }
+        if (rel.endsWith('.json')) records += JSON.parse(fs.readFileSync(full, 'utf8')).length;
+      }
+      check(index[iso2] && records === index[iso2].records,
+        'records in the files of ' + iso2 + ' (' + records + ') match index.json (' + (index[iso2] && index[iso2].records) + ')');
+    }
+    // Files on disk that files.json does not list are frozen leftovers kept so
+    // old URLs keep working. They are allowed, but worth seeing in the log.
+    const frozen = walkAll(DIR).filter((f) => !current.has(f)
+      && !f.split(path.sep).includes('bundles')
+      && !['index.json', 'files.json'].includes(path.relative(DIR, f)));
+    if (frozen.length) {
+      console.log('note: ' + frozen.length + ' frozen file(s) not in files.json (deprecated, kept for old URLs):');
+      for (const f of frozen) console.log('  ' + path.relative(ROOT, f));
+    }
   }
 
   if (errors) { console.error('\n' + errors + ' check(s) failed.'); process.exit(1); }

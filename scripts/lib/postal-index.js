@@ -1,7 +1,7 @@
 'use strict';
 /*
- * postal-index.js - builds the global coverage index and the lightweight
- * regional bundle manifests (member countries + counts + file paths). Bundles
+ * postal-index.js - builds the global coverage index, the per-country list of
+ * current files and the lightweight regional bundle manifests (member countries + counts + file paths). Bundles
  * are manifests, not data concatenations, so they stay small and jsDelivr-safe.
  *
  * SPDX-License-Identifier: MIT
@@ -17,6 +17,15 @@ function buildIndex(entriesByIso2) {
     index[iso2] = { country_name: e.country_name, records: e.records, split: e.split };
   }
   return index;
+}
+
+// Current data files of every country, as repo-relative paths. For a split
+// country this is the only complete list: its directory can also hold frozen
+// files from earlier builds that the source no longer produces.
+function buildManifest(entriesByIso2) {
+  const manifest = Object.create(null); // null-proto: keys are upstream iso2
+  for (const iso2 of [...entriesByIso2.keys()].sort()) manifest[iso2] = entriesByIso2.get(iso2).files;
+  return manifest;
 }
 
 function writeBundles(bundlesDir, entriesByIso2) {
@@ -38,4 +47,4 @@ function writeBundles(bundlesDir, entriesByIso2) {
   return written;
 }
 
-module.exports = { buildIndex, writeBundles };
+module.exports = { buildIndex, buildManifest, writeBundles };
