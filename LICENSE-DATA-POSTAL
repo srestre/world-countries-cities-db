@@ -1,4 +1,5 @@
-Postal code data in /postal-codes is sourced from GeoNames
+Postal code data in /postal-codes and /postal-lookup (the same records in
+smaller files) is sourced from GeoNames
 (https://www.geonames.org/) and is licensed under the
 Creative Commons Attribution 4.0 License (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
@@ -15,8 +16,15 @@ https://www.datos.gov.co/Ordenamiento-Territorial/C-digos-Postales-Nacionales/ix
 That source is licensed CC BY-SA 4.0
 (https://creativecommons.org/licenses/by-sa/4.0/). Because of ShareAlike, the
 Colombian postal coordinates and zone polygons in this repository
-(postal-codes/CO.*, data/co-postal-zones-4-72.json, and postal-zones/co/) are
-likewise distributed under CC BY-SA 4.0.
+(postal-codes/CO.*, postal-lookup/CO/, data/co-postal-zones-4-72.json, and
+postal-zones/co/) are likewise distributed under CC BY-SA 4.0.
+
+Colombia (CO) - detail table:
+postal-codes-detail/CO.json and CO.csv (neighborhoods, veredas and boundaries
+of each postal code) come from the same 4-72 dataset, read from its open data
+API, and are distributed under CC BY-SA 4.0. The names were only cleaned
+(capitals, accents, abbreviations spelled out); scripts/build-postal-detail-co.py
+documents every rule.
 
 Attribution: "Codigos postales de Colombia (c) Servicios Postales Nacionales
 4-72, CC BY-SA 4.0, https://www.datos.gov.co/". Centroids derived with
@@ -32,7 +40,7 @@ domain.". Derived with scripts/derive-airports.py (filters the OurAirports
 airports.csv to large/medium airports and any airport with an IATA code).
 
 Coverage notes (from the GeoNames readme):
-- Roughly 121 countries are covered; countries without a postal system or
+- 125 countries are covered (December 2026); countries without a postal system or
   without compatibly licensed data are absent.
 - Partial data: Argentina (first 5 positions), Brazil (major codes only),
   Chile / China / Ireland / Malta (partial for copyright), Canada / Netherlands

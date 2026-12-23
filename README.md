@@ -13,16 +13,22 @@ GeoNames for country / state / city lookups and lists.
 [![CDN](https://img.shields.io/badge/CDN-jsDelivr-e84d3d?style=for-the-badge)](https://www.jsdelivr.com/package/gh/srestre/world-countries-cities-db)
 
 ![Countries](https://img.shields.io/badge/countries-250-brightgreen?style=for-the-badge)
-![States](https://img.shields.io/badge/states-5%2C308-brightgreen?style=for-the-badge)
-![Cities](https://img.shields.io/badge/cities-156%2C025-brightgreen?style=for-the-badge)
+![States](https://img.shields.io/badge/states-5%2C327-brightgreen?style=for-the-badge)
+![Cities](https://img.shields.io/badge/cities-172%2C352-brightgreen?style=for-the-badge)
 ![Formats](https://img.shields.io/badge/formats-JSON_CSV_SQL_YAML-orange?style=for-the-badge)
+![Postal codes](https://img.shields.io/badge/postal_codes-3%2C199%2C555-brightgreen?style=for-the-badge)
 ![Labels](https://img.shields.io/badge/labels-EN_%2F_ES-blueviolet?style=for-the-badge)
+![Data updated](https://img.shields.io/badge/data_updated-2026--12--23-informational?style=for-the-badge)
 
 | Regions | Subregions | Countries | States | Cities | Formats |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| 6 | 22 | 250 | 5,308 | 156,025 | 4 |
+| 6 | 22 | 250 | 5,327 | 172,352 | 4 |
 
 </div>
+
+**Data refreshed on 2026-12-23** from every source (dates and totals per dataset in
+[`metadata/data-info.json`](metadata/data-info.json)). Latest release: **v1.1.0**, see the
+[changelog](CHANGELOG.md). Found something wrong? [Report it](#contributing): it takes a minute.
 
 ## See it in use
 
@@ -66,6 +72,12 @@ Every level is an independent file. Pick the smallest one that answers your need
 | One state of a large country | `/large-countries/US/states/california.json` |
 | Metadata for every country | `/metadata/countries.json` |
 | A richer, ready-to-use LATAM country/city set | `/latam/countries.json`, `/latam/cities/colombia.json` |
+| One postal code, without downloading the country | `/postal-lookup/index.json`, then `/postal-lookup/DE/10.json` |
+| Every postal code of a country | `/postal-codes/CO.json` |
+| Colombian postal codes with neighborhoods and boundaries | `/postal-codes-detail/CO.json` |
+| The outline of a Colombian postal code, for a map | `/postal-zones/co/05/050022.geojson` |
+| Airports of the world | `/airports/airports.json` |
+| How fresh each dataset is | `/metadata/data-info.json` |
 
 ## Structure
 
@@ -75,6 +87,7 @@ Every level is an independent file. Pick the smallest one that answers your need
     index.json                 { iso2: { name, name_es, iso3, region, region_es, subregion, subregion_es } }
     regions.json               tree region -> subregion -> [iso2] + bilingual indexes with counts
     bundles.json               { slug: { name, name_es, countries: [iso2] } }
+    data-info.json             { dataset: { source, license, updated, totals } }: how fresh each dataset is
 /countries/<ISO2>.{json,csv,sql,yml}            hierarchical: country -> states -> cities (multi-format, bilingual)
 /regions/<slug>.{json,csv,sql,yml}              every country in a region (multi-format)
 /subregions/<slug>.{json,csv,sql,yml}           every country in a subregion (multi-format)
@@ -86,10 +99,14 @@ Every level is an independent file. Pick the smallest one that answers your need
     index.json                                  { slug: { name_en, name_es, iso2, iso3 } }
     cities/<slug>.json                          flat city array per country
     latam-cities.json                           consolidated { slug: [cities...] }
-/scripts/build.js                               builds the worldwide data
-/scripts/build-latam.js                         builds the LATAM set
-/scripts/validate.js                            integrity check of the generated output
-/package.json                                   npm scripts: build, build:latam, build:all, validate
+/postal-codes/                                  postal codes of 125 countries, one file per country (see below)
+/postal-lookup/                                 the same postal codes in small files, to resolve one code (see below)
+/postal-codes-detail/CO.{json,csv}              Colombian postal codes with neighborhoods, veredas and boundaries
+/postal-zones/co/<DD>/<code>.geojson            outline of each Colombian postal code
+/airports/airports.{json,csv}                   airports of the world
+/scripts/                                       builders, validators and their helpers (see "Scripts")
+/test/                                          unit tests of the helpers (npm test)
+/package.json                                   npm scripts: build:*, validate:*, check:stability, test
 ```
 
 ## Formats per level
@@ -175,10 +192,31 @@ For production, pin to a commit: replace `@main` with `@<commit-hash>`.
 - `@main` serves the latest commit, but jsDelivr caches it (about 12h on the CDN, up to
   7 days in the browser), so a push is not reflected instantly. Force a refresh with
   `https://purge.jsdelivr.net/gh/srestre/world-countries-cities-db@main/<path>`.
-- `@<commit-hash>` (and git tags / semver like `@v1.0.0` or `@1`) are immutable and cached
-  permanently. Pin a commit or a tag in production.
+- `@<commit-hash>` and exact tags like `@1.1.0` are immutable and cached permanently. Pin a
+  commit or a tag in production: your site then changes only when you decide.
+- `@1` follows the newest `1.x` release: you get refreshed data and new files, never a
+  removed one (see the promise below).
 - Files are served with `Access-Control-Allow-Origin: *`, so you can `fetch` them directly
   from any browser or site.
+
+### Stability promise
+
+Sites load these files straight from the CDN, so a path that disappears breaks somebody's
+page. Within a major version (`1.x`):
+
+- **No published file is deleted or renamed.** When the source makes a file obsolete (a
+  region renamed upstream), the old file stays where it was, frozen, and the
+  [changelog](CHANGELOG.md) lists it as deprecated.
+- **No field is removed or renamed**, and no field changes meaning. New fields and new
+  files can appear.
+- **The values do change**: the data is refreshed from the sources every few months, and a
+  refresh adds, corrects and sometimes drops records (a city the source removed, a postal
+  code that was retired). Pin a tag or a commit if you need frozen values.
+
+Version numbers follow that promise: a **major** version is the only place where a file or
+a field can go away; a **minor** version adds datasets, files or fields, or refreshes the
+data; a **patch** fixes data or documentation. `npm run check:stability` enforces the first
+point against the last release before anything is published.
 
 ## Regions
 
@@ -220,19 +258,26 @@ Edit the `BUNDLES` object in `scripts/build.js` to add or change groups.
 
 ## Totals
 
-- **250** countries, **5308** states, **156025** cities.
-- **~2250** files, ~203MB total. Largest single file is under 10MB (well within GitHub limits).
-- These totals cover the country/state/city data only. Postal codes (see below) add their own `/postal-codes` tree.
+- **250** countries, **5327** states, **172352** cities (data of 2026-12-23).
+- **~2250** files, ~228MB total. Largest single file is about 10MB (well within GitHub limits).
+- These totals cover the country/state/city data only. Postal codes (see below) add their own
+  `/postal-codes` and `/postal-lookup` trees.
+- The date and the totals of every dataset are also in [`metadata/data-info.json`](metadata/data-info.json),
+  written by the builders themselves.
 
 ## Postal codes (GeoNames, CC BY 4.0)
 
-Worldwide postal codes live under `/postal-codes`, one file per country. **121 countries,
-3,190,093 postal codes** (~1.3 GB across ~708 files; every file stays under 15 MB).
+Worldwide postal codes live under `/postal-codes`, one file per country. **125 countries,
+3,199,555 postal codes** (~1.3 GB across ~785 files; every file stays under 15 MB). To resolve
+a single code use the light files of [`/postal-lookup`](#postal-code-lookup-light-files) instead.
 
 - `postal-codes/<ISO2>.json` and `postal-codes/<ISO2>.csv` - all postal codes for one country.
 - `postal-codes/<ISO2>/<admin1-slug>.{json,csv}` - for large countries (over 15MB, and always CA / NL) the data is split by first-level admin region.
 - `postal-codes/bundles/<region>.json` - lightweight regional manifests (member countries, record counts and file paths). Bundles are indexes, not data concatenations.
 - `postal-codes/index.json` - per-country coverage (record count, split flag).
+- `postal-codes/files.json` - the current files of every country, `{ ISO2: [paths] }`. For a
+  split country this is the list to read: do not guess the region file names, they follow the
+  source. Split today: AE, CA, FR, ID, IN, JP, MX, NL, PE, PL, PT, SG.
 
 Each record: `country_code`, `country_name`, `country_name_es`, `postal_code`, `place`, `admin1` (+ `admin1_code`), `admin2` (+ `admin2_code`), `admin3` (+ `admin3_code`), `latitude`, `longitude`, `accuracy`, `slug`.
 
@@ -243,10 +288,84 @@ GeoNames publishes; some are partial (AR, BR, CL, CN, IE, MT, GB) and CA / NL us
 `*_full` dumps. The data is served as-is. See [`LICENSE-DATA-POSTAL`](LICENSE-DATA-POSTAL) for
 attribution and the full coverage notes.
 
+**Deprecated files:** GeoNames now gives Indonesia its provinces, so `postal-codes/ID/` holds
+one file per province. The four files it had before (`ID/unknown-1` and `ID/unknown-2`, JSON
+and CSV) are kept frozen with the June 2026 data so their URLs keep answering; they are not in
+`files.json` and will go away in the next major version.
+
 **Colombia coordinates:** every Colombian postal code's `latitude`/`longitude` is the real
 per-zone centroid from the official 4-72 postal shapefile (not the GeoNames municipality
 centroid), so the codes of a city no longer share one point. This adds a CC BY-SA 4.0
 obligation - see the license section and [`LICENSE-DATA-POSTAL`](LICENSE-DATA-POSTAL).
+
+## Postal code lookup (light files)
+
+`/postal-lookup` holds the same records as `/postal-codes`, cut by the first characters of the
+postal code: **13,619 files, none above 300 KB** (the country files reach 14 MB). Use it when
+you need one code, for example to fill the city and the state of a form from the postal code.
+
+- `postal-lookup/index.json` - `{ ISO2: { country_name, country_name_es, prefix_length, files, records } }`.
+- `postal-lookup/<ISO2>/<PREFIX>.json` - every record whose code starts with `PREFIX`:
+  `{ country_code, country_name, country_name_es, prefix, fields, rows }`.
+- `postal-lookup/<ISO2>/_index.json` - the prefixes of the country with their record counts.
+
+How to find the file: take the code, uppercase it, drop everything that is not a letter or a
+digit, and keep the first `prefix_length` characters (it is 1 for most countries, 2 for
+Germany, the United Kingdom or the United States, 3 for Mexico or Canada). A code shorter than
+that uses the whole code. `rows` are arrays in the order given by `fields`, which is the record
+of `/postal-codes` without the three country fields:
+
+```javascript
+const BASE = 'https://cdn.jsdelivr.net/gh/srestre/world-countries-cities-db@1/postal-lookup';
+const clean = (code) => String(code).toUpperCase().replace(/[^A-Z0-9]/g, '');
+
+async function lookupPostalCode(iso2, code) {
+  const index = await (await fetch(`${BASE}/index.json`)).json(); // small: fetch once and keep it
+  const country = index[iso2];
+  if (!country) return []; // country not covered
+  const wanted = clean(code);
+  const res = await fetch(`${BASE}/${iso2}/${wanted.slice(0, country.prefix_length)}.json`);
+  if (!res.ok) return []; // no code starts like that
+  const { fields, rows } = await res.json();
+  return rows
+    .filter((row) => clean(row[0]) === wanted)
+    .map((row) => Object.fromEntries(fields.map((field, i) => [field, row[i]])));
+}
+
+// await lookupPostalCode('DE', '10115')
+// -> [{ postal_code: '10115', place: 'Berlin', admin1: 'Land Berlin', latitude: 52.5323, longitude: 13.3846, ... }]
+```
+
+A code can have several records (one per place it serves). The `prefix_length` of a country
+never changes within a major version, and a prefix that loses all its codes keeps an empty
+file, so a URL that worked keeps working. Same sources and licenses as `/postal-codes`.
+`scripts/validate-postal-lookup.js` checks on every build that each record of `/postal-codes`
+is in exactly one lookup file, with the same values.
+
+## Postal code detail (Colombia, 4-72, CC BY-SA 4.0)
+
+`/postal-codes-detail/CO.json` and `CO.csv` hold one row for each of the **3,681** Colombian
+postal codes with what the official source says about it, which `/postal-codes/CO` does not
+have:
+
+| Field | Content |
+|-------|---------|
+| `postal_code` | the six-digit code |
+| `department`, `department_code` | department name and its DANE code (first two digits of the postal code) |
+| `municipality`, `municipality_code` | municipality name and its five-digit DANE code |
+| `zone_type` | `Urbano` or `Rural`, as the source classifies the zone |
+| `neighborhoods`, `veredas` | names inside the zone (arrays in JSON; joined with `; ` in CSV) |
+| `boundary_north`, `boundary_south`, `boundary_east`, `boundary_west` | the limits of the zone, as text |
+| `lists_truncated` | `true` when the source cut the lists at 255 characters: they are partial (484 codes) |
+| `latitude`, `longitude` | centroid of the zone |
+
+Names carry their accents and capitals (the source writes them in capitals and mostly without
+accents) and road abbreviations are spelled out. No name is added or merged. Regenerate with
+`scripts/build-postal-detail-co.py`, which explains each cleanup rule.
+
+Example (jsDelivr): `https://cdn.jsdelivr.net/gh/srestre/world-countries-cities-db@main/postal-codes-detail/CO.json`
+
+Source: Servicios Postales Nacionales 4-72, open data, CC BY-SA 4.0.
 
 ## Postal zones (Colombia, 4-72, CC BY-SA 4.0)
 
@@ -281,7 +400,15 @@ it). No attribution is legally required; we credit OurAirports as a courtesy.
 
 The data can carry some noise (misclassified names, entries that are neighborhoods, or
 cities that appear in the wrong country due to upstream errors). It is served as-is; if you
-need a curated list for a country, filter on your application side.
+need a curated list for a country, filter on your application side. If you find an error,
+[report it](#contributing): we check it and take it to the source.
+
+**Territories without cities.** The source lists no cities for 27 small territories. For 22 of
+them `/flat-cities/<ISO2>.json` falls back to the capital the source gives, so a dropdown is
+never empty (Anguilla, Gibraltar, Macau, Vatican City, the Falkland Islands...). Five have no
+capital either and stay empty: Antarctica (AQ), Bouvet Island (BV), Heard Island and McDonald
+Islands (HM), Tokelau (TK) and the United States Minor Outlying Islands (UM). Their
+`/countries/<ISO2>.json` keeps exactly what the source has.
 
 ## Usage examples
 
@@ -340,42 +467,52 @@ Switch `name_es` to `name_en` (LATAM) or `name` (worldwide metadata) for English
 The data files in this repo are **pre-generated and committed**. To *use* the data you do
 **not** need the scripts at all: just fetch the JSON/CSV/SQL/YAML (via the CDN, a clone, or
 the GitHub API). The scripts exist only to **(re)generate, update and validate** the data and
-to document, reproducibly, how it is derived. There are two builders (one per data source)
-plus one validator.
+to document, reproducibly, how it is derived.
 
-| Script | Purpose | Reads from | Runtime |
-|--------|---------|-----------|---------|
-| `scripts/build.js` | builds the whole worldwide dataset: `/countries`, `/regions`, `/subregions`, `/bundles`, `/flat-cities`, `/large-countries`, `/metadata` (all four formats) | the upstream combined world file (~47MB), downloaded once | ~10s |
-| `scripts/build-latam.js` | builds the richer `/latam` set (20 countries, slug-keyed) | the 20 LATAM country files | ~1s |
-| `scripts/validate.js` | integrity check of the generated output: JSON/CSV/SQL/YAML parse, format consistency, slug collisions, bilingual completeness, file sizes. Exits non-zero on any error | the files already in the repo | ~3s |
+| Script | Purpose | Reads from |
+|--------|---------|-----------|
+| `scripts/build.js` | the worldwide dataset: `/countries`, `/regions`, `/subregions`, `/bundles`, `/flat-cities`, `/large-countries`, `/metadata` (all four formats) | the upstream combined world file (~47MB) |
+| `scripts/build-latam.js` | the richer `/latam` set (20 countries, slug-keyed) | the 20 LATAM country files |
+| `scripts/build-postal.js` | `/postal-codes` | the GeoNames postal dumps |
+| `scripts/build-postal-lookup.js` | `/postal-lookup` | the files already in `/postal-codes` |
+| `scripts/build-postal-detail-co.py` | `/postal-codes-detail/CO.*` | the 4-72 open data API and `/postal-codes/CO.csv` |
+| `scripts/build-postal-zones-co.py`, `scripts/derive-postal-zones-4-72.py` | `/postal-zones/co` and the Colombian centroids | the 4-72 shapefile (downloaded by hand) |
+| `scripts/derive-airports.py` | `/airports` | the OurAirports CSV |
+| `scripts/validate.js` | integrity of the generated output: JSON/CSV/SQL/YAML parse, format consistency, slug collisions, bilingual completeness, file sizes | the files in the repo |
+| `scripts/validate-postal.js` | `/postal-codes`: safe paths, required fields, sizes, index and file list in agreement | the files in the repo |
+| `scripts/validate-postal-lookup.js` | `/postal-lookup` holds every record of `/postal-codes`, once, in the right file | the files in the repo |
+| `scripts/check-stability.js` | no published file deleted or renamed since the last release | git |
 
-All three are plain Node.js (v20+), **zero dependencies**, and re-runnable. Run the builders
-only when the upstream data changes or when you change the structure (add a bundle, add a
-large country, adjust a translation), then run the validator before committing.
-
-Using the `package.json` scripts:
-
-```bash
-npm run build        # worldwide data  (scripts/build.js)
-npm run build:latam  # LATAM set       (scripts/build-latam.js)
-npm run build:all    # both builders
-npm run validate     # integrity check (scripts/validate.js)
-```
-
-Or directly with node:
+The Node scripts need Node.js v20+ and have **zero dependencies**; the Python ones use the
+standard library, except the two that read the shapefile (`pyshp`, `shapely`). All are
+re-runnable. Every builder stamps its date and totals in `metadata/data-info.json`.
 
 ```bash
-node --max-old-space-size=4096 scripts/build.js
-node scripts/build-latam.js
-node scripts/validate.js
+npm run build            # worldwide data          (scripts/build.js)
+npm run build:latam      # LATAM set               (scripts/build-latam.js)
+npm run build:postal     # postal codes            (scripts/build-postal.js)
+npm run build:lookup     # light postal lookup     (scripts/build-postal-lookup.js)
+npm run build:all        # the four above, in order
+npm run validate:all     # the three validators
+npm run check:stability  # nothing published was deleted or renamed
+npm test                 # unit tests
 ```
+
+The steps to refresh the data and publish a release are in
+[`docs/refreshing-the-data.md`](docs/refreshing-the-data.md).
 
 ## Contributing
 
-The data files are generated. Do not hand-edit them: change `scripts/build.js` or
-`scripts/build-latam.js` and re-run, then run `npm run validate` before committing. Good
-first changes: add or adjust a bundle (the `BUNDLES` object), add a large country for
-per-state drill-down (`LARGE_COUNTRIES`), or refine a Spanish translation
+**Found wrong data?** A city in the wrong country, a misspelled name, a postal code that does
+not exist: [open a data error report](https://github.com/srestre/world-countries-cities-db/issues/new?template=data-error.yml).
+You only need to say which file and which value, and where the right value can be checked. It
+can be written in English or in Spanish.
+
+To change the data or the scripts yourself, read [`CONTRIBUTING.md`](CONTRIBUTING.md) first.
+In short: the data files are generated, so do not hand-edit them; change the builder and
+re-run it, then run `npm test`, `npm run validate:all` and `npm run check:stability` before
+you send the change. Good first changes: add or adjust a bundle (the `BUNDLES` object), add a
+large country for per-state drill-down (`LARGE_COUNTRIES`), or refine a Spanish translation
 (`REGION_ES` / `SUBREGION_ES` / `STATE_TYPE_ES`).
 
 ## Resumen (español)
@@ -384,6 +521,18 @@ Base de datos mundial de **países, estados y ciudades** (JSON, CSV, SQL, YAML),
 piezas granulares por país, región, subregión y grupo (bundle) para hacer llamadas ligeras
 por CDN sin descargar todo. Nombres **bilingües inglés/español**. Incluye una sección LATAM
 lista para un **select encadenado país -> ciudad** (con Colombia primero).
+
+Además trae **códigos postales de 125 países** (`/postal-codes`), los mismos códigos en
+**archivos livianos para buscar un solo código** sin descargar el país entero
+(`/postal-lookup`), la **tabla detallada de Colombia** con barrios, veredas y límites de cada
+código (`/postal-codes-detail`), el contorno de cada código postal de Colombia para mapas
+(`/postal-zones`) y los aeropuertos del mundo (`/airports`).
+
+Los datos se actualizan desde las fuentes cada pocos meses; la fecha de cada conjunto está en
+`metadata/data-info.json`. Dentro de una misma versión mayor no se borra ni se renombra
+ningún archivo publicado. **¿Encontró un dato malo?** Repórtelo en el
+[formulario de errores](https://github.com/srestre/world-countries-cities-db/issues/new?template=data-error.yml),
+en español o en inglés: basta decir el archivo, el valor y dónde se puede comprobar el correcto.
 
 ## Sources, license and acknowledgements
 
@@ -399,7 +548,8 @@ from two sources, one under the **Open Database License (ODbL) v1.0** and one de
   (a dr5hn derivative): the richer LATAM city lists under `/latam`. Published under MIT
   ([notice](LICENSE-LATAM-SOURCE)); as it derives from dr5hn, `/latam` is distributed here under ODbL.
 - **[GeoNames](https://www.geonames.org/)**: the worldwide postal codes under `/postal-codes`. CC BY 4.0.
-- **[Servicios Postales Nacionales 4-72](https://www.datos.gov.co/Ordenamiento-Territorial/C-digos-Postales-Nacionales/ixig-z8b5)**: the official Colombian postal-zone polygons (`/postal-zones/co`) and the per-zone centroids used for Colombian coordinates in `/postal-codes`. CC BY-SA 4.0.
+- **[Servicios Postales Nacionales 4-72](https://www.datos.gov.co/Ordenamiento-Territorial/C-digos-Postales-Nacionales/ixig-z8b5)**: the official Colombian postal-zone polygons (`/postal-zones/co`), the neighborhoods, veredas and boundaries of each code (`/postal-codes-detail`) and the per-zone centroids used for Colombian coordinates in `/postal-codes`. CC BY-SA 4.0.
+- **[OurAirports](https://ourairports.com/)**: the airports under `/airports`. Public domain.
 
 For the 20 LATAM countries you therefore have two interchangeable options in this same repo:
 
@@ -415,20 +565,22 @@ English key, while the rest of the repo uses `name`. Both use `name_es` for Span
 
 ### License
 
-This project is **triple-licensed** by area:
+This project is **licensed by area**:
 
 - **City data** (`/countries`, `/regions`, `/subregions`, `/bundles`, `/flat-cities`,
   `/large-countries`, `/latam`, `/metadata`): **Open Database License (ODbL) v1.0**, see
   [`LICENSE`](LICENSE). The data is a derivative of the two sources above;
   attribution to both is required and any adapted database must stay under ODbL.
-- **Postal data** (`/postal-codes`): **Creative Commons Attribution 4.0 (CC BY 4.0)**, see
+- **Postal data** (`/postal-codes`, `/postal-lookup`): **Creative Commons Attribution 4.0 (CC BY 4.0)**, see
   [`LICENSE-DATA-POSTAL`](LICENSE-DATA-POSTAL); attribution to GeoNames (link to
   www.geonames.org) is required.
-- **Colombian postal coordinates and zones** (`/postal-zones/co`, and the `latitude`/
-  `longitude` in `/postal-codes/CO.*`): **CC BY-SA 4.0**, derived from the 4-72 shapefile.
+- **Colombian postal coordinates, zones and detail** (`/postal-zones/co`,
+  `/postal-codes-detail`, and the `latitude`/`longitude` of Colombia in `/postal-codes/CO.*`
+  and `/postal-lookup/CO`): **CC BY-SA 4.0**, derived from the 4-72 open data.
   Attribution to Servicios Postales Nacionales 4-72 is required and any adapted data must
   stay under CC BY-SA 4.0.
-- **Code** (`/scripts`): **MIT License**, Copyright (c) 2026 srestre, see
+- **Airports** (`/airports`): public domain (OurAirports).
+- **Code** (`/scripts`, `/test`): **MIT License**, Copyright (c) 2026 srestre, see
   [`LICENSE-CODE`](LICENSE-CODE).
 
 ### Acknowledgements

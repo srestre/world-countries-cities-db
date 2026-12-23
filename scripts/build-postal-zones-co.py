@@ -25,6 +25,25 @@ import shapefile  # pyshp
 from shapely.geometry import shape, mapping
 
 
+def stamp_data_info(records):
+    """Record date and total in metadata/data-info.json (same layout as scripts/lib/data-info.js)."""
+    from datetime import datetime, timezone
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    path = os.path.join(root, "metadata", "data-info.json")
+    info = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            info = json.load(f)
+    info["postal_zones_co"] = {
+        "source": "Servicios Postales Nacionales 4-72 (shapefile)",
+        "license": "CC-BY-SA-4.0",
+        "records": records,
+        "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+    }
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(info.items())), f, ensure_ascii=False, separators=(",", ":"))
+
+
 def round_coords(obj, nd=5):
     if isinstance(obj, float):
         return round(obj, nd)
@@ -68,6 +87,7 @@ def main():
             json.dump(fc, f, separators=(",", ":"))
         count += 1
 
+    stamp_data_info(count)
     print(f"wrote {count} per-code zone files under {out}")
 
 

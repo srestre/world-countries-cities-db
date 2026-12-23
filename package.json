@@ -1,10 +1,10 @@
 {
   "name": "world-countries-cities-db",
-  "version": "1.0.0",
-  "description": "Worldwide countries, states and cities database (JSON, CSV, SQL, YAML), split by country/region/subregion/bundle, bilingual EN/ES, plus a ready-to-use LATAM set.",
+  "version": "1.1.0",
+  "description": "Worldwide countries, states and cities database (JSON, CSV, SQL, YAML), split by country/region/subregion/bundle, bilingual EN/ES, plus a ready-to-use LATAM set, postal codes of 125 countries with light lookup files, and airports.",
   "private": true,
   "license": "MIT",
-  "//license": "MIT applies to the code in /scripts (see LICENSE-CODE). Country/state/city DATA is under ODbL v1.0 (see LICENSE). Postal-code DATA is under CC BY 4.0 (see LICENSE-DATA-POSTAL).",
+  "//license": "MIT applies to the code in /scripts (see LICENSE-CODE). Country/state/city DATA is under ODbL v1.0 (see LICENSE). Postal-code DATA is under CC BY 4.0 and the Colombian 4-72 data under CC BY-SA 4.0 (see LICENSE-DATA-POSTAL).",
   "engines": {
     "node": ">=20"
   },
@@ -35,6 +35,10 @@
     "yaml",
     "dataset",
     "geodata",
-    "latam"
+    "latam",
+    "postal-codes",
+    "zip-codes",
+    "airports",
+    "colombia"
   ]
 }
