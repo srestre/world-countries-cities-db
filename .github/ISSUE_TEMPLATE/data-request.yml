@@ -1,0 +1,38 @@
+name: "New data or format / Datos o formato nuevos"
+description: "Propose a dataset, a country, a field or a way to split the files. / Proponer un conjunto de datos, un país, un campo o una forma de dividir los archivos."
+title: "[Request] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or in Spanish. / Puede escribir en inglés o en español.
+  - type: textarea
+    id: need
+    attributes:
+      label: "What do you need, and what for? / ¿Qué necesita y para qué?"
+      description: "The use helps us choose the right shape. / El uso nos ayuda a elegir la forma adecuada."
+      placeholder: "Postal codes of Bolivia, to fill the city of a checkout form from the code."
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Is there an open source for it? / ¿Hay una fuente abierta?"
+      description: "A link to the data. / Un enlace a los datos."
+      placeholder: "https://"
+    validations:
+      required: false
+  - type: input
+    id: license
+    attributes:
+      label: "Its license / Su licencia"
+      description: "Only data that can be redistributed can be added (public domain, CC0, CC BY, CC BY-SA, ODbL...). / Solo se pueden agregar datos que se puedan redistribuir (dominio público, CC0, CC BY, CC BY-SA, ODbL...)."
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Anything else? / ¿Algo más?"
+    validations:
+      required: false

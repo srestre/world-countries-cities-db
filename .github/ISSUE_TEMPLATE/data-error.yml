@@ -1,0 +1,55 @@
+name: "Wrong data / Dato incorrecto"
+description: "A name, a place or a code that is wrong or missing. / Un nombre, un lugar o un código que está mal o que falta."
+title: "[Data] "
+labels: ["data error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. You can write in English or in Spanish. Only the first three fields are required.
+
+        Gracias. Puede escribir en inglés o en español. Solo los tres primeros campos son obligatorios.
+  - type: dropdown
+    id: dataset
+    attributes:
+      label: "Which data? / ¿Qué datos?"
+      options:
+        - "Countries, states, cities / Países, estados, ciudades"
+        - "Spanish names / Nombres en español"
+        - "Postal codes / Códigos postales"
+        - "Postal code lookup (/postal-lookup)"
+        - "Colombia: postal detail or zones / Colombia: detalle o zonas postales"
+        - "Airports / Aeropuertos"
+        - "LATAM set / Conjunto LATAM"
+        - "Other / Otro"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: "What is wrong, and where? / ¿Qué está mal y dónde?"
+      description: "The file and the value. A link to the file or the pasted line is enough. / El archivo y el valor. Basta un enlace al archivo o la línea pegada."
+      placeholder: "flat-cities/CO.json has \"Medelin\"; it should be \"Medellín\"."
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: "What should it be? / ¿Cuál es el valor correcto?"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Where can we check it? / ¿Dónde lo podemos comprobar?"
+      description: "An official site, a government list, the postal operator. Without a source we cannot tell which value is right. / Un sitio oficial, una lista del gobierno, el operador postal. Sin una fuente no podemos saber cuál valor es el correcto."
+      placeholder: "https://"
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Anything else? / ¿Algo más?"
+      description: "For example, how you load the file (CDN URL, version). / Por ejemplo, cómo carga el archivo (URL del CDN, versión)."
+    validations:
+      required: false
