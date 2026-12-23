@@ -24,6 +24,12 @@ GeoNames for country / state / city lookups and lists.
 
 </div>
 
+## See it in use
+
+[codigospostales.co](https://codigospostales.co) is a postal code finder built on this dataset. For
+Colombia it also offers a free [postal code table](https://codigospostales.co/co/tabla-codigos-postales)
+to download as CSV or Excel, with the municipality, its DANE code and the neighborhoods of each code.
+
 ## Bilingual data (English + Spanish)
 
 Display labels are provided in both languages so a frontend can render either one:
