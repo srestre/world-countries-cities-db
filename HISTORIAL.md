@@ -4,6 +4,22 @@ Lo que se hizo, con fecha, commit y cómo revertirlo. Lo más reciente va primer
 quien usa los datos está, en inglés, en `CHANGELOG.md`; el detalle de cada cambio está en el
 mensaje de su commit.
 
+## 2026-12-23 - A dónde va el repo, y descripción y temas en GitHub
+
+Quién: srestre. Motivo: el repo ya trae códigos postales y aeropuertos, pero su ficha en GitHub
+solo hablaba de países y ciudades, y en ninguna parte decía para qué existe ni cómo ayudar.
+
+| Qué | Antes | Después | Cómo revertir |
+|-----|-------|---------|---------------|
+| Descripción del repo en GitHub | "World countries, states & cities database (JSON, CSV, SQL, YAML), split by country/region/subregion/bundle for granular CDN calls. Bilingual EN/ES names + ready-to-use LATAM country-city dataset. Data from dr5hn & Yerikmiller (ODbL)." | Menciona también los códigos postales de 125 países, los archivos livianos, los aeropuertos y las cuatro fuentes | `gh repo edit --description` con el texto de antes |
+| Temas del repo | Tenía `odbl`, `yaml`, `sql` y `countries-database` | En su lugar: `postal-codes`, `zip-codes`, `codigos-postales` y `airports` (GitHub admite 20 temas y ya había 20) | `gh repo edit --add-topic` y `--remove-topic` |
+| README: sección "Where this is going" | No existía | Dice la meta (un lugar abierto y bien organizado para los datos geográficos básicos), reconoce que todavía no lo es y que depende de sus fuentes, y pide tres ayudas concretas | `git revert` del commit |
+| README: insignia del CDN | Fija, decía solo "jsDelivr" | Muestra las peticiones del último mes y se actualiza sola | `git revert` del commit |
+
+Decisión: la meta se dice como propósito y como invitación, no como logro. El repo deriva de
+dr5hn, GeoNames, 4-72 y OurAirports y lo mantiene muy poca gente; presentarlo como "el repo
+mundial" habría sido falso y descortés con esas fuentes.
+
 ## 2026-12-23 - Versión 1.1.0: datos frescos, archivos livianos y reglas de estabilidad
 
 Quién: srestre. Primera versión desde junio de 2026 (la 1.0.0 es anterior a los códigos

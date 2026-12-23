@@ -10,7 +10,7 @@ GeoNames for country / state / city lookups and lists.
 [![License](https://img.shields.io/badge/license-MIT_%2B_ODbL-blue?style=for-the-badge)](#license)
 [![Stars](https://img.shields.io/github/stars/srestre/world-countries-cities-db?style=for-the-badge)](https://github.com/srestre/world-countries-cities-db/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/srestre/world-countries-cities-db?style=for-the-badge)](https://github.com/srestre/world-countries-cities-db/commits/main)
-[![CDN](https://img.shields.io/badge/CDN-jsDelivr-e84d3d?style=for-the-badge)](https://www.jsdelivr.com/package/gh/srestre/world-countries-cities-db)
+[![CDN requests per month](https://img.shields.io/jsdelivr/gh/hm/srestre/world-countries-cities-db?style=for-the-badge&label=CDN%20requests&color=e84d3d)](https://www.jsdelivr.com/package/gh/srestre/world-countries-cities-db)
 
 ![Countries](https://img.shields.io/badge/countries-250-brightgreen?style=for-the-badge)
 ![States](https://img.shields.io/badge/states-5%2C327-brightgreen?style=for-the-badge)
@@ -35,6 +35,30 @@ GeoNames for country / state / city lookups and lists.
 [codigospostales.co](https://codigospostales.co) is a postal code finder built on this dataset. For
 Colombia it also offers a free [postal code table](https://codigospostales.co/co/tabla-codigos-postales)
 to download as CSV or Excel, with the municipality, its DANE code and the neighborhoods of each code.
+
+## Where this is going
+
+Which countries exist, what their states and cities are called, which postal code belongs to
+which place: all of it is public knowledge. Yet every project still gathers it again from a
+different source, in a different format and under a different license, and cleans it once more.
+
+The aim of this repo is simple to say: **one open, well-organized place for the basic
+geographic data of the world**. Already split into small files, documented, dated and clearly
+licensed, so that anyone can load just the piece they need and count on the path staying where
+it is (see the [stability promise](#stability-promise)).
+
+It is not there yet, and it does not replace its sources. It stands on the work of dr5hn,
+GeoNames, 4-72 and OurAirports, credits them, and points the errors reported here back to
+them. It is also a small project, and it only gets better when people who know a place help:
+
+- **Tell us what is wrong** in the country you know.
+  [A report](https://github.com/srestre/world-countries-cities-db/issues/new?template=data-error.yml)
+  takes a minute, in English or in Spanish.
+- **Point us to open official data.** Colombia has the neighborhoods and boundaries of every
+  postal code here because its postal operator publishes them under an open license. If your
+  country does too, [tell us where](https://github.com/srestre/world-countries-cities-db/issues/new?template=data-request.yml).
+- **Tell us how you use it.** Knowing which files real sites depend on decides what we take
+  most care of.
 
 ## Bilingual data (English + Spanish)
 
@@ -527,6 +551,12 @@ Además trae **códigos postales de 125 países** (`/postal-codes`), los mismos 
 (`/postal-lookup`), la **tabla detallada de Colombia** con barrios, veredas y límites de cada
 código (`/postal-codes-detail`), el contorno de cada código postal de Colombia para mapas
 (`/postal-zones`) y los aeropuertos del mundo (`/airports`).
+
+**Hacia dónde va.** La idea es sencilla: un lugar abierto y bien organizado para los datos
+geográficos básicos del mundo, ya dividido en archivos pequeños, documentado, con fecha y con
+licencia clara. Todavía no lo es, y no reemplaza a sus fuentes: se apoya en ellas y les da el
+crédito. Es un proyecto pequeño que mejora cuando ayuda quien conoce un lugar, reportando un
+dato malo o avisando de una fuente oficial abierta de su país.
 
 Los datos se actualizan desde las fuentes cada pocos meses; la fecha de cada conjunto está en
 `metadata/data-info.json`. Dentro de una misma versión mayor no se borra ni se renombra
