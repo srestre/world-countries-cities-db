@@ -1,7 +1,7 @@
 node_modules/
 .DS_Store
 
-# Secretos: nunca commitear credenciales (repo público)
+# Secrets: never commit credentials (this repo is public)
 .env
 .env.*
 !.env.example
@@ -9,6 +9,6 @@ node_modules/
 # Playwright MCP review snapshots (scratch)
 .playwright-mcp/
 
-# Fuente cruda 4-72 (68MB): se procesa, no se commitea
+# Raw 4-72 source (68 MB): it is processed, never committed
 Shapefile_Codigo_Postal.zip
 Codigo_Postal/
