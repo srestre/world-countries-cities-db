@@ -4,6 +4,46 @@ The history log: what was done, with date, commit and how to revert it. Most rec
 What users of the data notice is in `CHANGELOG.md`; the detail of each change is in its commit
 message.
 
+## 2026-12-23 - Version 1.1.1: citation metadata, ready for the first Zenodo archive
+
+Who: srestre. Why: the repo is used in other people's work and had no way to be cited, and
+the owner opened a Zenodo account to keep a permanent copy of each release with a DOI. This
+version only adds documentation; no data file changed.
+
+| What | Before | After | How to revert |
+|------|--------|-------|---------------|
+| `.zenodo.json` | Did not exist: Zenodo would have described the record as software, titled it with the release name, used the release notes as description and guessed the author and the license | Title, type `dataset`, author, license, keywords, a description with the license of each folder, and links to the repo and to the five sources | `git revert` of the commit |
+| `CITATION.cff` | Did not exist | GitHub shows "Cite this repository" | `git revert` of the commit |
+| `test/citation.test.js` | Did not exist | Fails if `.zenodo.json` is not what Zenodo accepts, or if the citation files, `package.json`, the changelog and the country counts disagree | `git revert` of the commit |
+| README | No citation section | "How to cite" | `git revert` of the commit |
+| Version | 1.1.0 | 1.1.1 (patch: documentation only) | Not reverted: a published version is kept |
+
+Decisions:
+
+- **One license in the record, ODbL.** The file takes a single license id. The description
+  lists the license of every folder, and the LICENSE files travel inside the archive.
+- **Author as `srestre`**, the name already given as copyright holder in `LICENSE-CODE`. It
+  can be edited in the Zenodo record later; the archived files cannot.
+- **No `version` or date in `.zenodo.json`**: Zenodo takes them from the tag, so there is
+  nothing to forget on the next release.
+- **The repo URL is listed among the related identifiers.** Giving that list replaces the
+  link to the repo that Zenodo adds by default.
+- **Rounded totals in the description**, exact only for the number of countries (checked by
+  the test). The exact totals of each version are in `metadata/data-info.json`.
+
+Checked on 2026-12-23 against Zenodo's own code (`zenodo/zenodo-rdm`, `site/zenodo_rdm/vcs/`
+and `site/zenodo_rdm/legacy/deserializers/`) and its vocabularies API: the file is read from
+the release tag; if it is not valid the release is rejected; `odbl-1.0` and the relations
+`isSupplementTo`, `isDerivedFrom` and `isSourceOf` exist; when `.zenodo.json` is present,
+`CITATION.cff` is ignored. The zip of the repo that Zenodo downloads weighs 170 MB.
+
+Changes outside the code (on GitHub): the release `v1.1.1` saved as a **draft**, with the
+changelog entry as notes. A draft creates no tag and is not archived. To undo it:
+`gh release delete v1.1.1` while it is still a draft.
+
+Still to do, in `BACKLOG.md`: the owner turns on the repo in Zenodo, the release is published
+and the DOI goes into the README. A published Zenodo record cannot be removed.
+
 ## 2026-12-23 - Working files translated to English
 
 Who: srestre. Why: this is a public repo with users around the world, and `CLAUDE.md`,

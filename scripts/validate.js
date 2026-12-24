@@ -90,7 +90,8 @@ for (const file of allFiles) {
   const r = rel(file);
   if (r.startsWith('scripts' + path.sep) || r === 'scripts') continue; // skip code
   const base = path.basename(file);
-  if (base === 'package.json' || base === 'package-lock.json') continue; // config, not data
+  // Config and the Zenodo record description: written by hand and kept readable, not data.
+  if (base === 'package.json' || base === 'package-lock.json' || base === '.zenodo.json') continue;
   const ext = path.extname(file);
   let size;
   try { size = fs.statSync(file).size; } catch (e) { continue; }

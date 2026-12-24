@@ -1,0 +1,33 @@
+{
+  "title": "World Countries, States & Cities Database",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "odbl-1.0",
+  "language": "eng",
+  "creators": [
+    { "name": "srestre" }
+  ],
+  "description": "<p>Open dataset of the countries, states and cities of the world in JSON, CSV, SQL and YAML, with names in English and Spanish, together with the postal codes of 125 countries and the airports of the world. It is split into small files (by country, region, subregion and bundle, and the postal codes by the first characters of the code), so that a site can load only the piece it needs from a CDN.</p><p>What it contains:</p><ul><li>250 countries with their states and cities: more than 5,000 states and 170,000 cities, plus a ready-to-use set for 20 Latin American countries.</li><li>More than 3 million postal code records of 125 countries, also cut into light lookup files of at most 300 KB each.</li><li>The postal codes of Colombia with their neighborhoods, veredas, boundaries and the outline of each code.</li><li>More than 9,000 airports.</li></ul><p>The exact totals, the source and the date of each dataset in this version are in <code>metadata/data-info.json</code>.</p><p>This is a derivative database, licensed by folder:</p><ul><li>Countries, states and cities (<code>/countries</code>, <code>/regions</code>, <code>/subregions</code>, <code>/bundles</code>, <code>/flat-cities</code>, <code>/large-countries</code>, <code>/latam</code>, <code>/metadata</code>): from dr5hn/countries-states-cities-database and Yerikmiller/Countries-States-Cities-JSON, under the Open Database License (ODbL) v1.0.</li><li>Postal codes (<code>/postal-codes</code>, <code>/postal-lookup</code>): from GeoNames, under CC BY 4.0.</li><li>Colombian postal zones and detail (<code>/postal-zones/co</code>, <code>/postal-codes-detail</code>) and the coordinates of the Colombian postal codes: from Servicios Postales Nacionales 4-72, under CC BY-SA 4.0.</li><li>Airports (<code>/airports</code>): from OurAirports, public domain.</li><li>Code (<code>/scripts</code>, <code>/test</code>): MIT License.</li></ul><p>The license shown for this record, ODbL, is the one of the main database. The files of the other folders keep the license listed above. The full terms and the attribution that each source requires are in the README and the LICENSE files inside the archive.</p><p>Within a major version no published file is deleted or renamed and no field is removed. The dataset is maintained at <a href=\"https://github.com/srestre/world-countries-cities-db\">github.com/srestre/world-countries-cities-db</a>, where errors in the data can be reported. It is in use at <a href=\"https://codigospostales.co\">codigospostales.co</a>, a postal code finder built on it.</p>",
+  "keywords": [
+    "countries",
+    "states",
+    "cities",
+    "postal codes",
+    "zip codes",
+    "airports",
+    "geodata",
+    "open data",
+    "gazetteer",
+    "Latin America",
+    "Colombia"
+  ],
+  "related_identifiers": [
+    { "identifier": "https://github.com/srestre/world-countries-cities-db", "relation": "isSupplementTo" },
+    { "identifier": "https://github.com/dr5hn/countries-states-cities-database", "relation": "isDerivedFrom" },
+    { "identifier": "https://github.com/Yerikmiller/Countries-States-Cities-JSON", "relation": "isDerivedFrom" },
+    { "identifier": "https://www.geonames.org/", "relation": "isDerivedFrom" },
+    { "identifier": "https://www.datos.gov.co/Ordenamiento-Territorial/C-digos-Postales-Nacionales/ixig-z8b5", "relation": "isDerivedFrom" },
+    { "identifier": "https://ourairports.com/", "relation": "isDerivedFrom" },
+    { "identifier": "https://codigospostales.co", "relation": "isSourceOf" }
+  ]
+}

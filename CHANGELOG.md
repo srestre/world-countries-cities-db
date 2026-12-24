@@ -13,6 +13,24 @@ Data values change in minor and patch releases (that is what a refresh is). If y
 values frozen, pin an exact tag or a commit hash in the CDN URL. See the stability promise in
 the [README](README.md#stability-promise).
 
+## 1.1.1 - 2026-12-23
+
+Documentation only. No data file changed, so there is nothing to update on your side.
+
+### Added
+
+- **Citation metadata.** `CITATION.cff` gives the repo its "Cite this repository" button on
+  GitHub, and `.zenodo.json` is the description Zenodo reads when it archives a release. See
+  "How to cite" in the README.
+- **"Where this is going"** in the README: what the repo aims to be, what it is not yet, and
+  three ways to help.
+- A pull request template, in English and Spanish.
+
+### Changed
+
+- The working files of the repo (`CLAUDE.md`, `BACKLOG.md`, `HISTORIAL.md`) are now in
+  English, like the rest of it.
+
 ## 1.1.0 - 2026-12-23
 
 First release since June. It gathers everything added to `main` after 1.0.0 and refreshes

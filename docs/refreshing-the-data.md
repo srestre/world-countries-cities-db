@@ -70,6 +70,11 @@ from the shapefile, so the zones have to be regenerated first.
 - `README.md`: the badges, the totals, the "Data refreshed on" line and the counts of the
   postal sections.
 - `package.json`: the version.
+- `CITATION.cff`: `version` and `date-released`, the same as the new changelog entry.
+- `.zenodo.json`: the counts in `description` (countries, and the rounded totals) if they
+  changed. Do not add `version` or a date there: Zenodo takes them from the tag.
+
+`npm test` fails if these files disagree with each other or with `metadata/data-info.json`.
 
 A refresh is a **minor** version. See the top of the changelog for when it is a major one.
 
@@ -88,6 +93,11 @@ https://cdn.jsdelivr.net/gh/srestre/world-countries-cities-db@<commit>/metadata/
 Then create the release with the tag `vX.Y.Z` and the changelog section as its notes. The tag
 is what `@1` and `@X.Y.Z` resolve to on the CDN, so do not create it before the checks pass,
 and never move a tag that was already published.
+
+Once the repo is enabled in Zenodo, publishing the release also archives it there for good,
+with a DOI. Zenodo reads `.zenodo.json` from the tag and rejects the release if that file is
+not valid, so `npm test` has to pass on the commit that gets tagged. Saving a draft release
+archives nothing; publishing it does.
 
 ## What is safe to rerun
 
