@@ -4,6 +4,37 @@ The history log: what was done, with date, commit and how to revert it. Most rec
 What users of the data notice is in `CHANGELOG.md`; the detail of each change is in its commit
 message.
 
+## 2026-12-23 - Release 1.1.1 published and archived in Zenodo, with a DOI
+
+Who: srestre. The owner turned on the repo in Zenodo and the draft release was published
+(04:28 UTC of 2026-12-24, tag `v1.1.1` on commit `e3880cc`). Zenodo archived it within a
+minute. This closes the "citable copy with a DOI" item of the backlog.
+
+| What | Value |
+|------|-------|
+| Zenodo record of 1.1.1 | `https://zenodo.org/records/25588604`, DOI `10.5281/zenodo.25588604` |
+| DOI of all versions | `10.5281/zenodo.25588603` (always opens the latest) |
+| Archived file | `world-countries-cities-db-v1.1.1.zip`, 171 MB |
+| Webhook on the repo | Added by Zenodo, event `release` |
+
+Checked after publishing: the record came out as written in `.zenodo.json` (title, type
+dataset, author, ODbL, keywords, the seven related links and the description); both DOIs
+resolve; the CDN answers with 1.1.1 at `@1.1.1`, `@1` and `@main`.
+
+After the archive, on `main` only (not part of the 1.1.1 tag): the DOI badge and "How to
+cite" with the DOI in the README, and `doi:` in `CITATION.cff`.
+
+Notes for the next release:
+
+- GitHub sends Zenodo two notices for one release, `published` and `released`. This time the
+  first answered 500 and the second 202, and a single record was created. Do not resend the
+  failed one: look for the record first.
+- Zenodo dates the record with the UTC day of the release (2026-12-24 here), which can be a
+  day after the date of the changelog entry.
+
+How to revert: the README and `CITATION.cff` with `git revert`. The Zenodo record and the tag
+stay: neither can be removed.
+
 ## 2026-12-23 - Version 1.1.1: citation metadata, ready for the first Zenodo archive
 
 Who: srestre. Why: the repo is used in other people's work and had no way to be cited, and

@@ -64,8 +64,8 @@ Semver over the stability promise (README and the header of `CHANGELOG.md`): maj
 something is removed, minor if data is added or refreshed, patch for a fix. The `vX.Y.Z` tag is
 created after publishing and checking, and a published tag is never moved.
 
-Once the repo is enabled in Zenodo, every published GitHub release is archived there for good,
-with a DOI. Zenodo reads `.zenodo.json` from the tag and rejects the release if the file is
+The repo is enabled in Zenodo since 1.1.1: every published GitHub release is archived there
+for good, with its own DOI (all versions: `10.5281/zenodo.25588603`). Zenodo reads `.zenodo.json` from the tag and rejects the release if the file is
 not valid; `CITATION.cff` is only for GitHub's "Cite this repository" button.
 `test/citation.test.js` keeps both in step with `package.json` and the changelog. What to bump
 on a release is in `docs/refreshing-the-data.md`.

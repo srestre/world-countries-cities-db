@@ -94,8 +94,9 @@ Then create the release with the tag `vX.Y.Z` and the changelog section as its n
 is what `@1` and `@X.Y.Z` resolve to on the CDN, so do not create it before the checks pass,
 and never move a tag that was already published.
 
-Once the repo is enabled in Zenodo, publishing the release also archives it there for good,
-with a DOI. Zenodo reads `.zenodo.json` from the tag and rejects the release if that file is
+Publishing the release also archives it in Zenodo for good, with its own DOI (the repo is
+enabled there since 1.1.1). It takes about a minute; check that the new version shows at
+`https://doi.org/10.5281/zenodo.25588603`. Zenodo reads `.zenodo.json` from the tag and rejects the release if that file is
 not valid, so `npm test` has to pass on the commit that gets tagged. Saving a draft release
 archives nothing; publishing it does.
 

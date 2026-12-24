@@ -4,14 +4,6 @@ What is left to do. What gets closed moves to `HISTORIAL.md` in the same commit.
 
 ## Next
 
-- **First archive in Zenodo, with a DOI.** The metadata is ready since 1.1.1 (`.zenodo.json`
-  and `CITATION.cff`). What is left, in this order:
-  1. The owner turns on the repo in Zenodo (its GitHub page, switch of this repo). Zenodo
-     only archives releases published after that.
-  2. Publish the `v1.1.1` release on GitHub. It is saved as a draft with its notes; check
-     first that the repo has the Zenodo webhook. Once archived it cannot be removed.
-  3. When Zenodo gives the DOI, add the badge and the DOI to "How to cite" in the README and
-     `doi:` to `CITATION.cff`, and move this item to `HISTORIAL.md`.
 - **Refresh the data between March and June 2027.** Procedure in
   `docs/refreshing-the-data.md`. Release as 1.2.0.
 - **Handle the data reports** that arrive through the issue form: confirm, find the source and

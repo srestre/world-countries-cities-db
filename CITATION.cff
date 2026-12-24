@@ -16,6 +16,9 @@ authors:
   - name: "srestre"
 version: "1.1.1"
 date-released: 2026-12-23
+# DOI of all versions in Zenodo: it always resolves to the latest release, so it does not
+# change from one version to the next.
+doi: 10.5281/zenodo.25588603
 url: "https://github.com/srestre/world-countries-cities-db"
 repository: "https://github.com/srestre/world-countries-cities-db"
 license:
