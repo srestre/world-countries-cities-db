@@ -12,7 +12,11 @@ What is left to do. What gets closed moves to `HISTORIAL.md` in the same commit.
 ## Data improvements
 
 Gaps measured on the published data on 2026-12-23. Countries are complete (250: the 249 of
-ISO 3166-1 plus Kosovo) and Colombia has its 1,122 municipalities. What is missing:
+ISO 3166-1 plus Kosovo) and Colombia has its 1,122 municipalities. What is missing is below.
+
+Suggested order: the full United Kingdom postcodes first (the source already publishes the
+file), then the reports to dr5hn for Ecuador and Madagascar, then one national postal source
+at a time, starting with Spanish-speaking America.
 
 - **Ecuador lacks about 100 cantons.** `/countries/EC` has 139 cities; the postal data of
   this same repo lists 220 cantons, and 98 of them match no city by name (Durán, Girón,
